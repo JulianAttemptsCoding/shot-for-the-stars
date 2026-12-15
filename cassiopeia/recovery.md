@@ -39,3 +39,9 @@ Each simulated set contains 24 distinct real primaries matched on brightness, pr
 The repository fetch and check commands run [cutout retrieval](imaging.py), [image fits](recover_pairs.py), [Gaia queries](associations.py), [supplement parsing](wdss.py) and [field comparisons](matched.py). The FITS cutouts and raw catalogue files stay outside Git. Credits include Pan-STARRS1, STScI/MAST, ESA Gaia/DPAC, USNO and the Georgia State University mirror.
 
 The defensible result so far is an archival measurement of previously catalogued Gaia sources. A potential human contribution would be an independent observing campaign with calibrated multi-epoch relative astrometry and a documented analysis. Recognition depends on originality and review. The [USNO FAQ](https://crf.usno.navy.mil/wdscfaq) discusses discoverer codes. No name or discovery credit has been assigned.
+
+## Can earlier positions establish relative motion?
+
+The [Pan-STARRS detections](results/epoch_measures.csv) test both components on the same image with S/N at least 5 and PSF quality above 0.9. Leads 1 and 4 yield no paired detections. Leads 2, 3 and 5 yield 7, 11 and 37 on 5, 8 and 20 separate MJD days. Their [median residuals](results/epoch_summary.csv) of 89, 92 and 80 mas dwarf predicted shifts of only 2.5, 1.8 and 1.6 mas.
+
+For lead 2, anchoring at Gaia epoch 2017.5 gives eastward motion of −13.6 mas/yr (night bootstrap interval −22.2 to −5.1). Fitting Pan-STARRS alone gives +50.5 mas/yr. The [seeing split](results/epoch_sensitivity.csv) shifts the median east residual from 20 to 65 mas. Night resampling cannot remove centroid bias. These images cannot establish binding. The [WDS supplement](https://www.astro.gsu.edu/wds/Supplement/wdss.html) also illustrates why a survey pair offers no assured personal designation. Reproduce with the [optional pipeline](../search/west.md).

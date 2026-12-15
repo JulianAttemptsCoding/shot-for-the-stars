@@ -17,3 +17,5 @@ Use Python 3.12 and the packages in [requirements.txt](requirements.txt). From t
 Raw archives and derived tables retain the original projects’ attribution requirements. This repository makes no claim of formal submission, scientific priority or ownership.
 
 [Earlier work on eclipses and stellar companions](eclipses/README.md)
+
+See the [six-field extension](search/west.md) for two additional candidate stellar groups, independent photometry and limits on their interpretation.

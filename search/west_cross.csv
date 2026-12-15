@@ -1,0 +1,13 @@
+seed,survey,rows,within1arcsec,within2arcsec,within5arcsec
+35447,spec,372,0,0,0
+35447,medspec,16360,1,1,1
+35447,apogee,24,1,1,1
+35447,lamost,162,0,0,0
+35447,simbad,1454,1,1,1
+35447,clean_2mass,9471,7,7,7
+91779,spec,372,0,0,0
+91779,medspec,16360,0,0,0
+91779,apogee,24,0,0,0
+91779,lamost,162,0,0,0
+91779,simbad,1454,0,0,0
+91779,clean_2mass,9471,1,1,1
