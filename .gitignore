@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.venv/
+search/dr4/
+search/groups/
+search/*.log
+auriga/data/*.csv
+!auriga/data/hit79793.csv
+auriga/data/*.gz
+auriga/data/*.fits
+orion/groups/*.csv
+!orion/groups/kerr.csv
+!orion/groups/seedsouth30_724.csv
+

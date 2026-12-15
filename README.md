@@ -1,0 +1,18 @@
+# Shot for the Stars
+
+Exploratory research record • 15 December 2026
+
+A search for previously unreported stellar groups using public astrometry, photometry and spectra. The candidates are provisional. This AI-assisted work needs independent scientific review.
+
+| Field | Assessment | Evidence |
+|---|---|---|
+| [Auriga](auriga/README.md) | Promising concentration of 16 stars. Priority unresolved, especially against GaiaDR4_OC_6. | [Local verification](auriga/METHODS.md) · [Search controls](search/README.md) |
+| [Orion](orion/Orion.md) | Lower priority. All ten were already listed within Ori–Per. | Run `python fetch.py` then `python replicate.py` inside `orion` for the local test. |
+
+## Quick start
+
+Use Python 3.12 and the packages in [requirements.txt](requirements.txt). From the repository root run `python fetch.py` to download the public inputs, then `python check.py`. The latter command reruns the Auriga checks and the saved survey summary without network access. The optional larger search is documented separately. CSV source IDs must be handled as strings or 64-bit integers.
+
+Raw archives and derived tables retain the original projects’ attribution requirements. This repository makes no claim of formal submission, scientific priority or ownership.
+
+[Earlier work on eclipses and stellar companions](eclipses/README.md)

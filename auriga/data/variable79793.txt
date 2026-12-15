@@ -1,0 +1,1 @@
+SELECT TOP 3 * FROM gaiadr4.vari_classifier_result WHERE source_id=190637620991839872
