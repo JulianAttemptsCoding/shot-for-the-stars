@@ -1,0 +1,1 @@
+SELECT TOP 5000 main_id,otype,ra,dec,pmra,pmdec,plx_value,nbref FROM basic WHERE 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',19.30295692261739,68.12961131013134,0.35))

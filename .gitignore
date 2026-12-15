@@ -15,3 +15,5 @@ orion/groups/*.csv
 
 # graft's local graph cache — regenerable, not committed (run `graft build`).
 /graft/
+cassiopeia/data/*.csv
+!cassiopeia/data/hit20282.csv

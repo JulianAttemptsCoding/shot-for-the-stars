@@ -1,0 +1,1 @@
+SELECT TOP 2 * FROM gaiadr4.vari_classifier_result WHERE source_id=531815430551081600

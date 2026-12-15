@@ -38,4 +38,6 @@ def fetch_auriga():
         download(u,p.with_suffix('.csv'),dict(REQUEST='doQuery',LANG='ADQL',FORMAT='csv',QUERY=q,MAXREC=200000),[b'ra,',b'source_id',b'postcard_url',b'product_url',b'designation',b'main_id',b'solution_id',b'"'])
     for obs in [43312021,254912247]:
         download(f'https://www.lamost.org/dr9/v1.1/spectrum/fits/{obs}',data/f'{obs}.fits',allowed=[b'SIMPLE',b'\x1f\x8b'])
-if __name__=='__main__':fetch_auriga()
+if __name__=='__main__':
+    fetch_auriga()
+    subprocess.run([sys.executable,'cassiopeia/fetch_inputs.py'],check=True,cwd=base)
