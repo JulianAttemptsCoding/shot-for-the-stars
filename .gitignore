@@ -12,3 +12,6 @@ orion/groups/*.csv
 !orion/groups/kerr.csv
 !orion/groups/seedsouth30_724.csv
 
+
+# graft's local graph cache — regenerable, not committed (run `graft build`).
+/graft/
