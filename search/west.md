@@ -30,4 +30,4 @@ python search/west_pipeline.py --fetch
 
 Omit the directory changes too when skipping recovery. The optional pipeline includes the earlier close-pair audit. Omit `--fetch` for cached inputs. Query text is in [six_cones.py](six_cones.py), [six_vizier.py](six_vizier.py), [west.py](west.py) and [epochs.py](../cassiopeia/epochs.py). Raw records remain local.
 
-Next priority is a blind search with the full detection procedure repeated on matched control fields and a comparison against alternative published centres. A reproducible independent confirmation and prior-work audit could support an authored discovery report with proposed catalogue labels. Personal naming would depend on community adoption. No designation has been requested.
+The [wider Cassiopeia study](west_followup.md) tests whether the excess survives after removing both centres and repeating the search on shuffled skies.

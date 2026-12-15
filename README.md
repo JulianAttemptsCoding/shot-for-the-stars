@@ -19,3 +19,5 @@ Raw archives and derived tables retain the original projects’ attribution requ
 [Earlier work on eclipses and stellar companions](eclipses/README.md)
 
 See the [six-field extension](search/west.md) for two additional candidate stellar groups, independent photometry and limits on their interpretation.
+
+The [wider Cassiopeia study](search/west_followup.md) tests whether the excess survives after removing both centres and repeating the search on shuffled skies.
