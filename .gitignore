@@ -21,3 +21,5 @@ cassiopeia/data/*.xml
 cassiopeia/data/*.cmd
 cassiopeia/data/*.txz
 cassiopeia/data/vizmem*.tsv
+cassiopeia/data/cut*.fits
+cassiopeia/data/wdss_slice.dat

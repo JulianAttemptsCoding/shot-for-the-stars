@@ -10,12 +10,18 @@ target=root/'cassiopeia/data'
 from panstarrs import fetch_ps
 from model_inputs import additional
 from noc import fetch_noc
+from associations import fetch as fetch_associations
+from imaging import cutouts
+from wdss import get_wdss
 from vizier_members import fetch_tables
 
 def get():
     fetch_ps(download,target)
     additional(download,target)
     fetch_noc(target)
+    fetch_associations()
+    get_wdss()
+    cutouts()
     fetch_tables()
     members=root/'search/groups/UCC_members.parquet'
     members.parent.mkdir(exist_ok=True)

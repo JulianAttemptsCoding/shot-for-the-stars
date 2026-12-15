@@ -1,0 +1,11 @@
+table,queried,rows,identifiers_in_five_pairs
+nss_multiplicity,39,4,0
+nss_resolved_pair,39,0,0
+nss_resolved_pair_supp,39,0,0
+optical_pair,39,0,0
+resolved_pair_orbit,39,0,0
+nss_acceleration_astro,39,0,0
+nss_acceleration_astro_supp,39,0,0
+nss_two_body_orbit,39,0,0
+nss_two_body_orbit_supp,39,0,0
+gaia_source_environment,39,4,0
