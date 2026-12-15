@@ -8,9 +8,11 @@ sys.path.insert(0,str(root))
 from fetch import download
 target=root/'cassiopeia/data'
 from panstarrs import fetch_ps
+from model_inputs import additional
 
 def get():
     fetch_ps(download,target)
+    additional(download,target)
     for q in sorted(target.glob('*.txt')):
         url='https://gea.esac.esa.int/tap-server/tap/sync'
         if q.stem.startswith('sim'):url='https://simbad.harvard.edu/simbad/sim-tap/sync'

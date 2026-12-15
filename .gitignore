@@ -17,3 +17,6 @@ orion/groups/*.csv
 /graft/
 cassiopeia/data/*.csv
 !cassiopeia/data/hit20282.csv
+cassiopeia/data/*.xml
+cassiopeia/data/*.cmd
+cassiopeia/data/*.txz
