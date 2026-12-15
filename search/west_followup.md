@@ -45,3 +45,5 @@ python west_map.py
 ```
 
 [Gaia DR3 and VizieR queries](west_extra.py), [the wider ESA query](west_region.py) and [the MAST query](west_pan.py) cache inputs locally. The first two commands also accept a directory containing previously downloaded row groups as the first argument. The replay accepts the number of alternating local and field shuffles as a second argument, defaulting to 20.
+
+The [physical follow-up](west_physics.md) tests a common distance without preselecting stars by parallax and examines the colours and velocities of a 42-star shortlist.

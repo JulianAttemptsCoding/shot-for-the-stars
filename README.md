@@ -21,3 +21,5 @@ Raw archives and derived tables retain the original projects’ attribution requ
 See the [six-field extension](search/west.md) for two additional candidate stellar groups, independent photometry and limits on their interpretation.
 
 The [wider Cassiopeia study](search/west_followup.md) tests whether the excess survives after removing both centres and repeating the search on shuffled skies.
+
+The [physical follow-up](search/west_physics.md) tests a common distance without preselecting stars by parallax and examines the colours and velocities of a 42-star shortlist.
