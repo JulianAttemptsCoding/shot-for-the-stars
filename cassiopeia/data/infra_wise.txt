@@ -1,0 +1,1 @@
+SELECT TOP 20000 designation,ra,dec,w1mpro,w1sigmpro,w2mpro,w2sigmpro,w3mpro,w3sigmpro,w4mpro,w4sigmpro,ph_qual,cc_flags,ext_flg,nb FROM allwise_p3as_psd WHERE 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',19.30295692261739,68.12961131013134,0.17))

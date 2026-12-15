@@ -1,6 +1,6 @@
 # What would establish priority?
 
-The position for comparison is 01h 17m 12.7s, +68° 07′ 46.6″. The working label is a constellation and a position, with no claim of a new catalogue designation.
+The position for comparison is 01h 17m 12.7s, +68Â° 07â€² 46.6â€³. The working label is a constellation and a position, with no claim of a new catalogue designation.
 
 1. Compare the 18 source IDs and the surrounding 24 bright candidates with newly released member lists. Check for a subgroup or extension of a published system even when catalogue centres differ. Cross-release Gaia IDs can change.
 2. Obtain reliable radial velocities for several of the bright stars and evaluate the spread. Neither a common distance nor compatible motion on the sky can show that the stars are bound. The two objects with occasional multiple image peaks and the possible variable deserve separate treatment.
@@ -10,3 +10,9 @@ The position for comparison is 01h 17m 12.7s, +68° 07′ 46.6″. The working l
 ## Rechecking the comparisons
 
 The [UCC](https://ucc.ar/database/) web manifest used here selected clusters_26061511.csv.gz. The [Hunt & Reffert comparison file](https://zenodo.org/records/19051090) is a separate table. SIMBAD returned no entries under the queried Gaia DR3 IDs using the identifier and bibliography join. In addition, VizieR was queried within two arcseconds of [the brightest candidate](https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-c=19.3327540%20%2B68.1100617&-c.rs=2&-out.max=300) and the central candidate 531815430551081600. The returned rows did not establish a cluster identification. Some services list catalogues they examined even if no objects matched. Absence of a result does not establish novelty.
+
+## Published 486-cluster table checked directly
+
+We matched all 18 Cassiopeia seeds and the 16 bright Auriga candidates against the 24,749 member positions in the [Zenodo release](https://zenodo.org/records/24431850) linked from [the 486-cluster study](https://arxiv.org/abs/2611.29181). The files lack Gaia source IDs. Transforming the sky positions into Galactic coordinates gives minimum member separations of 2.28° and 2.66°, respectively. The nearest Cassiopeia centre is CWNU_702 at 2.38°. This rules out a direct positional match to that release. It leaves other publications and unreleased lists open. See the [comparison](results/noc.csv) and [reproduction code](noc.py).
+
+An unrelated catalogue issue emerged during the radius check. Dutra-Bica_58 has a listed 90% radius of 157.518°, yet all 48 members lie within 0.089° of its listed centre. Both spherical matching and a separate haversine calculation give 0.0712° for the empirical 90th percentile. The stars straddle Galactic longitude zero. An ordinary mean longitude of 202.497° reproduces the enormous radius within 0.002°, whereas a circular mean of 359.997° recovers the compact distribution. This strongly suggests a wraparound issue. The original authors' computation has not been inspected. The [diagnostic](results/longitude_check.csv) and [radius differences](results/noc_radii.csv) use the published membership and rounded centres. Minor differences can reflect estimator choices. This is a catalogue quality check on a previously named object.

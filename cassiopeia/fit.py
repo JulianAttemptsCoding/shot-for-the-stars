@@ -55,6 +55,7 @@ assert distance.max()*206265<.1
 check=ps.iloc[which][[b+'MeanPSFMag' for b in 'rzy']].values
 assert (check>0).all()
 rows=[]
+dust_rows=[]
 for metal,age,points in grid():
     pair=np.vstack([points,points-np.r_[np.full(4,2.5*np.log10(2)),0,np.full(3,2.5*np.log10(2))]])
     def nearest(start,end,transform,q):
@@ -76,6 +77,13 @@ for metal,age,points in grid():
         idx=np.where(use,idb+len(points),ids)
         raw=np.where(use,db**2+1,ds**2)
         cost=np.minimum(raw,9).sum(axis=1)
+        # Hold dust fixed and allow only the near-parallax distance grid.
+        for reddening in [.58,.62,.66,.70,.74,.78,.82,.86]:
+            subset=(np.abs(dm-12.7)<.101)&np.isclose(e,reddening)
+            i=np.argmin(np.where(subset,cost,np.inf))
+            fit=pair[idx[i]]
+            terr=np.median(abs(10**fit[:,4]-teff))
+            dust_rows.append([model,metal,age,round(dm[i],2),reddening,cost[i],(raw[i]>=9).sum(),use[i].sum(),terr])
         for modulus in np.unique(dm):
             i=np.argmin(np.where(dm==modulus,cost,np.inf))
             fit=pair[idx[i]]
@@ -89,6 +97,10 @@ a=pd.DataFrame(rows,columns=cols)
 a['branch']=np.where(a.log_age<7.5,'young','older')
 def best(df,by):
     return df.loc[df.groupby(by).loss.idxmin()].sort_values(by)
+profiles=pd.DataFrame(dust_rows,columns='model feh log_age dm reddening loss capped binary median_temp_error'.split())
+profiles['branch']=np.where(profiles.log_age<7.5,'young','older')
+dust=best(profiles,['model','branch','reddening'])
+dust.to_csv(out/'iso_dust.csv',index=False,float_format='%.4f')
 t=best(a,['model','branch','dm'])
 t.to_csv(out/'iso_distance.csv',index=False,float_format='%.4f')
 u=best(a,['model','branch','feh'])
