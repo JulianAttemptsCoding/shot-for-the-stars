@@ -4,7 +4,7 @@ import subprocess
 import sys
 import pandas as pd
 base=Path(__file__).resolve().parent
-for step in ['auriga/recover.py','auriga/diagnostics.py','auriga/catalog_checks.py','auriga/spectra.py','auriga/figure.py','search/summary.py','cassiopeia/stress.py','cassiopeia/figure.py']:
+for step in ['auriga/recover.py','auriga/diagnostics.py','auriga/catalog_checks.py','auriga/spectra.py','auriga/figure.py','search/summary.py','cassiopeia/stress.py','cassiopeia/figure.py','cassiopeia/ps.py']:
     path=base/step
     print(step,flush=True)
     subprocess.run([sys.executable,path.name],check=True,cwd=path.parent)

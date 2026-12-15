@@ -1,0 +1,1 @@
+SELECT source_id,ra,dec,phot_g_mean_mag,bp_rp,pmra,pmdec,parallax,ruwe,ipd_frac_multi_peak FROM gaiadr3.gaia_source WHERE 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',19.358357375142457,68.14093870469038,0.001))

@@ -1,0 +1,7 @@
+region,match,cut,smallest_pool,observed_MAD,median_control_MAD,count_le,draws
+wide,im,99,277,0.067906,0.225680,9,5000
+wide,im,5,9,0.067906,0.269937,6,5000
+wide,phot_g_mean_mag,99,236,0.067906,0.229953,5,5000
+wide,phot_g_mean_mag,5,9,0.067906,0.267498,6,5000
+local,im,99,16,0.067906,0.211225,21,5000
+local,phot_g_mean_mag,99,17,0.067906,0.210813,23,5000
