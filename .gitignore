@@ -20,3 +20,4 @@ cassiopeia/data/*.csv
 cassiopeia/data/*.xml
 cassiopeia/data/*.cmd
 cassiopeia/data/*.txz
+cassiopeia/data/vizmem*.tsv

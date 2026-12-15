@@ -45,6 +45,8 @@ The strongest next evidence would be an independent membership comparison with n
 
 [Foreground dust and youth tests](dust.md) use 30 field giants to constrain reddening. The age remains model-dependent, and SDSS DR19 supplies no matching velocity.
 
+[Individual membership and nearby groups](membership.md) compares all 24 bright candidates against the UCC and ten VizieR tables. No matches were found. The catalogue checks leave discovery priority open.
+
 ## Reproduction
 
 From the repository root use `python fetch.py` followed by `python check.py`. The [source identifiers](results/stars.csv), [counts](results/counts.csv), [proper-motion controls](results/velocity_controls.csv) and [methods](METHODS.md) are included. This analysis uses [ESA Gaia / DPAC](https://www.cosmos.esa.int/web/gaia-users/credits), SIMBAD at CDS, the Unified Cluster Catalogue, LAMOST, and 2MASS, a joint project of the University of Massachusetts and IPAC/Caltech funded by NASA and NSF.

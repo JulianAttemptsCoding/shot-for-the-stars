@@ -10,11 +10,16 @@ target=root/'cassiopeia/data'
 from panstarrs import fetch_ps
 from model_inputs import additional
 from noc import fetch_noc
+from vizier_members import fetch_tables
 
 def get():
     fetch_ps(download,target)
     additional(download,target)
     fetch_noc(target)
+    fetch_tables()
+    members=root/'search/groups/UCC_members.parquet'
+    members.parent.mkdir(exist_ok=True)
+    download('https://zenodo.org/records/20705026/files/UCC_members.parquet?download=1',members,allowed=[b'PAR1'])
     for q in sorted(target.glob('*.txt')):
         url='https://gea.esac.esa.int/tap-server/tap/sync'
         if q.stem.startswith('sim'):url='https://simbad.harvard.edu/simbad/sim-tap/sync'
