@@ -1,0 +1,1 @@
+SELECT TOP 100000 source_id,ra,dec,phot_g_mean_mag,bp_rp,pmra,pmdec,parallax,pmra_error,pmdec_error,parallax_error,ruwe FROM gaiadr4.gaia_source WHERE 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',315.90909,29.85766,1.2)) AND pmra BETWEEN 0.32797 AND 3.32797 AND pmdec BETWEEN -2.46221 AND 0.53779 AND parallax BETWEEN -0.23855 AND 0.96145 AND phot_g_mean_mag<20.5 AND ruwe<1.45

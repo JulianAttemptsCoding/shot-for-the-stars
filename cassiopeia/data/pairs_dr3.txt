@@ -1,0 +1,1 @@
+SELECT TOP 40000 source_id,ra,dec,phot_g_mean_mag,pmra,pmdec,parallax,pmra_error,pmdec_error,parallax_error,ruwe,ipd_frac_multi_peak,visibility_periods_used FROM gaiadr3.gaia_source WHERE 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',19.30295692261739,68.12961131013134,0.14))

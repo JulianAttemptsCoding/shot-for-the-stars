@@ -28,6 +28,13 @@ def fetch_tables():
         r.raise_for_status()
         assert '#Name: '+table in r.text and '#Column' in r.text and 'error=' not in r.text.lower()
         path.write_bytes(r.content)
+    for label,table in [('wds','B/wds/wds'),('elbadry','J/MNRAS/506/2269/catalog')]:
+        path=folder/f'vizmem_{label}.tsv'
+        if not path.exists():
+            r=requests.get(url,params={'-source':table,'-c':'19.3029569 +68.1296113','-c.rm':7,'-out.add':'_RAJ,_DEJ','-out.max':10000},timeout=60)
+            r.raise_for_status()
+            assert '#Name: '+table in r.text and '#Column' in r.text
+            path.write_bytes(r.content)
 def check():
     s=pd.read_csv(root/'results/bright.csv')
     targets=SkyCoord(s.ra,s.dec,unit='deg')
