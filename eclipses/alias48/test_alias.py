@@ -49,6 +49,18 @@ class AliasTest(unittest.TestCase):
         self.assertAlmostEqual(r.m1_sin3i+r.m2_sin3i,
             1.03615e-7*(r.k1_kms+r.k2_kms)**3*r.tess_days*(1-r.eccentricity**2)**1.5,places=4)
 
+    def test_qlp(self):
+        q = read('qlp')
+        self.assertEqual(len(q),15)
+        self.assertTrue(q.k.is_unique)
+        self.assertNotIn(114,q.k.to_list())
+        self.assertLess(q.crossing_gap_min.max(),31)
+        self.assertLess(q.difference_min.abs().max()*60,33)
+        np.testing.assert_allclose(q.mid_cutout,read('eclipses').set_index('k').loc[q.k,'mid'],rtol=0,atol=1e-8)
+        for _, group in q.groupby('deep'):
+            p = np.polyfit(group.k/2,group.mid_qlp,1)[0]
+            self.assertAlmostEqual(p,13.14011,delta=.000002)
+
     def test_infrared(self):
         ir = read('infrared')
         self.assertEqual(len(ir),296)

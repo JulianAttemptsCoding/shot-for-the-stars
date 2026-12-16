@@ -9,6 +9,14 @@ ICRS 121.11161°, −10.68624°
 
 ![Four consecutive eclipses in sector 34, the two eclipse profiles across TESS sectors, and infrared dimming near predicted centres](alias48.png)
 
+## Prior work and scope
+
+**The eclipses and short orbital period were reported before this study.** Michelle Morawski’s *Eclipses by Appointment* project [documented TIC 170081245 on 30 October 2026](https://github.com/Snowstar38/eclipses-by-appointment/blob/d261bb8464ed19f14bd68e8473e1679bbcfc964f/reviews/2026-10-30-final34/batch01/reports/170081245/REPORT.md). Its [catalogue, row R145](https://github.com/Snowstar38/eclipses-by-appointment/blob/main/catalogue/systems-table.csv), matches both the TIC number and Gaia source ID. That analysis measured a 13.14022437-day period from TESS and compared it with Gaia DR3 spectroscopy.
+
+This study extends the timing baseline through TESS sector 111, tests the predictions in NEOWISE and quantifies the discrepancy with the [Gaia DR4 eclipse model](https://gea.esac.esa.int/archive/documentation/GDR4/Gaia_archive/chap_datamodel/sec_dm_variability/ssec_dm_vari_eclipsing_binary.html). A search by the TIC, Gaia, Tycho, 2MASS and GALAH identifiers and by period found no earlier report specifically quantifying this factor of 48. The search cannot establish priority. Related work includes [Kadlec (2026)](https://doi.org/10.5817/OEJV2026-0284) on other TESS binaries.
+
+[SIMBAD](https://simbad.cds.unistra.fr/simbad/sim-id?Ident=TYC+5417-2278-1) already lists the system as TYC 5417-2278-1. No match was found in the [IAU Catalogue of Star Names](https://exopla.net/star-names/modern-iau-star-names/). A catalogue designation identifies the source unambiguously. This note proposes no proper name.
+
 ## Why there are two clocks
 
 The light dips every 6.57 days. Alternate dips have different depths because a different star passes in front each time. The deeper events remove about 51% of the measured aperture light and the shallower events about 41%. The full pattern repeats after two dips. In sector 34 alone, TESS saw the deeper eclipse twice and the shallower eclipse twice in 25 days.
@@ -22,11 +30,12 @@ The light dips every 6.57 days. Alternate dips have different depths because a d
 
 The [period ratio](orbit.csv) is 48.00266. This is consistent with a multiple-period alias in the catalogue light-curve fit. The Gaia model's primary centre at its reference cycle falls about 23 minutes from a predicted deeper eclipse after conversion from TCB to TDB. Sparse sampling could produce this near alignment. We did not reconstruct the individual Gaia brightness measurements, so the precise cause remains undetermined.
 
-Gaia had already identified the system and measured the short spectroscopic period. The contribution here is a timed optical eclipse sequence, an infrared check and a proposed correction to the photometric interpretation. This draft makes no first-discovery or publication-priority claim.
+The result concerns the photometric model. The Gaia DR4 spectroscopic orbit agrees with the TESS estimate within its quoted period uncertainty.
 
 ## Testing the prediction
 
 * **Later observations.** We fitted eight eclipses from TESS sectors 7 and 34. The nine later events in sectors 61, 88 and 111 all landed within 1.47 minutes of the extrapolated times. This retrospective check used early data for the fit. We inspected the full series during analysis.
+* **Different photometry pipeline.** A second extraction from [MIT Quick-Look Pipeline](https://archive.stsci.edu/hlsp/qlp) light curves used quality-zero SAP flux for sectors 7, 34, 61 and 88. We measured midpoints between the two crossings of 80% flux without using the cutout fit. We excluded one sector 34 event because a 46-hour gap made interpolation unreliable. The [15 retained times](qlp.csv) agree with the cutout centres within 33 seconds. Separate linear fits to the shallow and deep events give 13.140109 and 13.140111 days. The two reductions share the underlying TESS exposures.
 * **Older observations.** Of 296 clean NEOWISE measurements, seven across six visits fall within 90 minutes of a predicted midpoint. Every one dimmed by more than 0.2 magnitudes in both W1 and W2 relative to its visit median. None of the other 289 did. The [individual measurements](infrared.csv) include visits from 2014 to 2016, before TESS observations began. Shifting the clock by 2,000 evenly spaced offsets between 0.15 days and half an orbit minus 0.15 days captured no such double-band dips. The shifted windows exclude the actual eclipse zone by construction. Thresholds were explored using these data, and exposures within visits are correlated. This check is descriptive.
 * **Location.** All 17 difference-image centroids are within 0.21 TESS pixels of the target. A Gaia neighbour about 7 arcsec away, source 3037915310032541440, has G = 18.23 against 10.43 for the target. With similar Gaia colours it contributes far too little light to explain a 40–50% dip. The [brightest nearby sources](neighbors.csv) also lie well below the target's brightness. Unresolved companions and dilution can affect the measured depths.
 
@@ -50,11 +59,12 @@ NEOWISE exposures require AA photometric grades, clean contamination flags and p
 
 ## Reproduce
 
-Use Python 3.12 and the repository [dependencies](../../requirements.txt) in this directory. The [flux series](flux.csv), timings, catalogue comparison and infrared measurements support the offline tests. The first command below downloads missing raw data into the ignored search/groups cache. The other commands reproduce the results from that cache.
+Use Python 3.12 and the repository [dependencies](../../requirements.txt) in this directory. The [flux series](flux.csv), timings, catalogue comparison and infrared measurements support the offline tests. The fetch and QLP scripts download missing raw data into the ignored search/groups cache. The other commands reproduce the results from that cache.
 
 ~~~sh
 python fetch.py
 python measure.py
+python qlp.py
 python verify.py
 python figure.py
 python -m unittest test_alias
