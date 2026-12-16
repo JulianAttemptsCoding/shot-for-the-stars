@@ -1,0 +1,10 @@
+catalog,field,ra_deg,dec_deg,radius_arcsec,rows_max_40,nearest_returned_arcsec,returned_within_10_arcsec
+V/164/dr5,control,79.4724,54.0337,900,40,129.268,0
+V/164/dr5,puppis,113.77813192,-12.20947425,60,0,,0
+V/164/dr5,north,79.4724,54.0337,60,1,53.981,0
+III/283/ravedr6,control,75.0,-45.0,3600,40,555.083,0
+III/283/ravedr6,puppis,113.77813192,-12.20947425,60,0,,0
+III/283/ravedr6,north,79.4724,54.0337,60,0,,0
+J/MNRAS/508/4202/table1,positive,222.88208,-60.93078,60,1,0.01,1
+J/MNRAS/508/4202/table1,puppis,113.77813192,-12.20947425,60,0,,0
+J/MNRAS/508/4202/table1,north,79.4724,54.0337,60,0,,0
