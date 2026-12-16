@@ -33,9 +33,12 @@ python verify.py
 python hensel.py
 python search.py
 python bounds.py
+python certificates.py
 ~~~
 
-The first program independently expands rotations and reflections, checks the nine-cell orbit without any box restriction, checks every single-class deletion, and exports the Golly MAP rule. The search uses a moving window and sequential cardinality encoding. The second SAT implementation uses a fixed 6 by 6 grid, an explicit halo of dead cells, and a totalizer. It excludes a bound of 24, finds the same solution at 25, then blocks that rule and checks for a second solution. The scripts supply rerunnable solver tests. They do not include a formally checked proof certificate.
+The first program independently expands rotations and reflections, checks the nine-cell orbit without any box restriction, checks every single-class deletion, and exports the Golly MAP rule. The search uses a moving window and sequential cardinality encoding. The second SAT implementation uses a fixed 6 by 6 grid, an explicit halo of dead cells, and a totalizer. It excludes a bound of 24, finds the same solution at 25, then blocks that rule and checks for a second solution. The [proof archive](proofs/) contains seven compressed reverse unit propagation (RUP) certificates. Run `python certificates.py` with python-sat 1.9.dev27 to replay them without a SAT search. Glucose generated the proofs. The checker asks MiniSat 2.2 to propagate the negation of each proposed clause and accepts it only if propagation encounters a conflict. The last clause must be empty. Period 2 already conflicts by unit propagation on the input alone.
+
+For period 8, the input allows **up to** 25 live classes and excludes the exact 102-class assignment already verified by direct simulation. Any smaller solution or different equally small solution would satisfy that input. The checked contradiction therefore rules out both. This certifies the encoded finite problems. Correct translation of the mathematical question into clauses remains a separate assumption, tested with the alternate search implementation. The proof depends on the variable numbering and totalizer encoding in `bounds.py`. Use `python certificates.py --generate` only to replace the local proofs.
 
 ## Prior work and credit
 

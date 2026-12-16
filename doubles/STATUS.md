@@ -25,7 +25,7 @@ For 07351-1212 the edge-on mass model allows at most 1.18 km/s of radial differe
 ## Next high-value tests
 
 1. Check both fields for independent radial velocities using targeted LAMOST or southern survey releases. Check recent multiplicity supplements by coordinates and both identifier orders. Do not repeat the same SDSS queries or generic text search. Focus on better systemic velocities for the inner binaries as well as outer-star spectra. Model radial velocity systematics if an independent measurement is found.
-2. Hensel round-trip and web checks are done. Compare julian/equivalents.txt with a suitable isotropic non-totalistic spaceship corpus if one becomes available. The Catagolue connection timed out. If useful, add machine-verifiable proof certificates for the constrained uniqueness result. Preserve attribution for AI assistance.
+2. Hensel round-trip and web checks are done. Compare julian/equivalents.txt with a suitable isotropic non-totalistic spaceship corpus if one becomes available. The Catagolue connection timed out. RUP certificates now cover periods 2 through 8 in julian/proofs. They were replayed by a different solver using unit propagation. Avoid repeating this unless the encoding changes. Preserve attribution for AI assistance.
 3. The [WDS FAQ](https://www.astro.gsu.edu/wds/faq.html) explains how published discoveries receive codes. JUL has no match in the checked files. Only the catalog can confirm availability and eligibility. Avoid submissions without permission.
 
 ## Efficient handoff
