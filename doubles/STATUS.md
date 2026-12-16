@@ -1,4 +1,4 @@
-# Discovery checkpoint · 16 December 2026
+# Discovery checkpoint Â· 16 December 2026
 
 Julian wants a real, independently verifiable discovery with a recognized route to his name or initials. Other fields are welcome. Check credit rules and prior records early. No external contact, publishing, submitting or pushing without authorization.
 
@@ -6,9 +6,9 @@ Julian wants a real, independently verifiable discovery with a recognized route 
 
 Use [the revised draft](review_draft.docx) and [the six-row audit](audit.csv). The older JDSO manuscript, preview and six-pair cover letter are superseded. No pair has secured priority, binding confirmation, a name or an assigned code.
 
-* **07351−1212 in Puppis** is strongest. Both stars are known. The possible discovery is a third member of TYC 5405-1190-1. The 2MASS, Pan-STARRS, Gaia and 5 kpc checks are recorded in [triples](../triples/README.md). The faint companion lacks a Gaia radial velocity. No checked Gaia pairing table linked this exact pair.
-* **05178+5402** is a second lead. Use the inner binary's systemic velocity of 24.85 ± 2.89 km/s, not the single-star radial velocity. The outer star has 24.16 ± 2.38 km/s. Their difference has an uncertainty of 3.75 km/s, much greater than the indicative escape speed. The parallax discrepancy is 2.05 combined standard errors.
-* **03359−4003 and 14322−6429** already have Gaia DR4 ResolvedPairLinear solutions. **17159−4619** is explicitly linked in nss_multiplicity. A processing link need not be a discovery of a physical association. Exclude these from a first-pairing claim. **18151−2950** has nominal relative speed 2.91 km/s versus estimated escape speed 0.88 km/s, with radial uncertainty 1.39 km/s. This is tension, not a definitive rejection.
+* **07351âˆ’1212 in Puppis** is strongest. Both stars are known. The possible discovery is a third member of TYC 5405-1190-1. The 2MASS, Pan-STARRS, Gaia and 5 kpc checks are recorded in [triples](../triples/README.md). The faint companion lacks a Gaia radial velocity. No checked Gaia pairing table linked this exact pair.
+* **05178+5402** is a second lead. Use the inner binary's systemic velocity of 24.85 Â± 2.89 km/s, not the single-star radial velocity. The outer star has 24.16 Â± 2.38 km/s. Their difference has an uncertainty of 3.75 km/s, much greater than the indicative escape speed. The parallax discrepancy is 2.05 combined standard errors.
+* **03359âˆ’4003 and 14322âˆ’6429** already have Gaia DR4 ResolvedPairLinear solutions. **17159âˆ’4619** is explicitly linked in nss_multiplicity. A processing link need not be a discovery of a physical association. Exclude these from a first-pairing claim. **18151âˆ’2950** has nominal relative speed 2.91 km/s versus estimated escape speed 0.88 km/s, with radial uncertainty 1.39 km/s. This is tension, not a definitive rejection.
 
 ## Completed follow-up
 
@@ -19,7 +19,7 @@ Use [the revised draft](review_draft.docx) and [the six-row audit](audit.csv). T
 ## Next high-value tests
 
 1. Check both fields for independent radial velocities using targeted LAMOST or southern survey releases. Check recent multiplicity supplements by coordinates and both identifier orders. Do not repeat the same SDSS queries or generic text search. Recalculate the velocity limits using Gaia SB1 mass bounds, projection, systemic-velocity uncertainties and systematics.
-2. Check for an existing equivalent of Julian's Knight using canonical Hensel rule notation, rule database searches and symmetry-equivalent patterns. If useful, add machine-verifiable proof certificates for the constrained uniqueness result. Preserve attribution for AI assistance.
+2. Hensel round-trip and web checks are done. Compare julian/equivalents.txt with a suitable isotropic non-totalistic spaceship corpus if one becomes available. The Catagolue connection timed out. If useful, add machine-verifiable proof certificates for the constrained uniqueness result. Preserve attribution for AI assistance.
 3. The [WDS FAQ](https://www.astro.gsu.edu/wds/faq.html) explains how published discoveries receive codes. JUL has no match in the checked files. Only the catalog can confirm availability and eligibility. Avoid submissions without permission.
 
 ## Efficient handoff

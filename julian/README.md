@@ -30,6 +30,7 @@ Run from this directory. The simulator needs only Python. The searches need pyth
 
 ~~~sh
 python verify.py
+python hensel.py
 python search.py
 python bounds.py
 ~~~
@@ -41,3 +42,9 @@ The first program independently expands rotations and reflections, checks the ni
 [Knightships](https://conwaylife.com/wiki/Oblique_spaceship) and the speed (2,1)c/8 already exist in cellular automata. This pattern uses a custom rule. It does not run under standard Conway Life. A web search for the complete MAP string, the seed RLE and the proposed name did not locate a matching construction. Search engines do not reliably index pattern files or punctuation. Worldwide priority and exclusive naming remain unverified.
 
 [Pattern naming](https://conwaylife.com/wiki/Pattern_naming) is a community convention. Julian's Knight is a proposed name for this construction. Julian requested the project and the namesake. Codex designed the search, found the rule and ran the tests. Keep this attribution clear if sharing the work.
+
+## Rule and symmetry checks, 16 December 2026
+
+The [Hensel RLE](hensel.rle) uses `B2cek3e4aijy5any/S1c2-ei3ae4jr5aikr6c`. The converter follows [Golly's canonical notation](https://golly.sourceforge.io/Help/Algorithms/QuickLife.html) and the neighborhood ordering in [Golly's implementation](https://github.com/AlephAlpha/golly/blob/master/gollybase/liferules.cpp). It reproduces all 512 bits of the original rule after decoding, matches Golly's example normalizations and verifies the MAP encoding. [Search keys](equivalents.txt) cover all eight phases in all eight orientations, normalized for translation. All 64 are distinct.
+
+Exact web searches for the canonical rule and its birth and survival halves yielded no indexed match. Catagolue requests timed out. The 64 keys are prepared for comparison, not yet checked against an exhaustive corpus. Other rules can produce the same moving shape, so rule searches alone cannot establish novelty.
