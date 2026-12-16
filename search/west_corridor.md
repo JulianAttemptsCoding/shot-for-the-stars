@@ -47,4 +47,4 @@ python west_link_spectra.py
 python west_link_plot.py
 ```
 
-The next useful distinction is whether projection and Galactic rotation account for the motion difference at a common distance. Until the kinematic relationship and prior designations are resolved, this remains a research candidate without a proposed name.
+The [kinematic follow-up](west_hsc_shear.md) tests projection and Galactic rotation without assuming a radial velocity. At 3 kpc a difference remains. The relationship and prior designations are still open.

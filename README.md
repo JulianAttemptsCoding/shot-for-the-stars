@@ -27,3 +27,5 @@ The [physical follow-up](search/west_physics.md) tests a common distance without
 The [time-series and spatial tests](search/west_independent.md) recover a previously recorded stellar period and examine whether the wider structure separates into two groups.
 
 The [HSC 1001 comparison](search/west_corridor.md) tests whether the Cassiopeia population connects to a known cluster.
+
+[Julian’s kinematic analysis](search/west_hsc_shear.md) finds a 3.02 km/s difference between the western peak and HSC 1001 at an assumed common distance of 3 kpc, even after allowing for Galactic rotation.
