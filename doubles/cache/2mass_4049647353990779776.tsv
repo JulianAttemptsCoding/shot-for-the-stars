@@ -1,0 +1,117 @@
+#
+#   VizieR Astronomical Server vizier.cfa.harvard.edu
+#    Date: 2026-12-16T08:54:59 [V7.6.1]
+#   In case of problem, please report to:	cds-question@unistra.fr
+#
+#
+#Coosys	J2000:	eq_FK5 J2000
+#INFO	service_protocol=ASU	  IVOID of the protocol through which the data was retrieved
+#INFO	request_date=2026-12-16T08:54:59	  Query execution date
+#INFO	request=https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=II%2F246%2Fout&-c=273.79154515057417+-29.83277358054734&-c.rs=30&-out=%2A%2A&-out.max=200	  Full request URL
+#INFO	contact=cds-question@unistra.fr	  Email or URL to contact publisher
+#INFO	server_software=VizieR/7.6.1	  Software version
+#INFO	publisher=CDS	  Data centre that produced the VOTable
+#INFO	-c=273.791545-29.832774,rs=30.	
+#Constraint -out.max=200
+
+#RESOURCE=yCat_2246
+#Name: II/246
+#Title: 2MASS All-Sky Catalog of Point Sources (Cutri+ 2003)
+#INFO	ivoid=ivo://cds.vizier/ii/246	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/ii/246	    IVOID of underlying data collection
+#INFO	creator=Cutri R.M.	    First author or institution
+#INFO	cites=bibcode:2003yCat.2246....0C	    Bibcode of the dataset
+#INFO	journal=yCat	    Journal name
+#INFO	original_date=2003	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/II/246	    Dataset landing page
+#INFO	publication_date=2025-03-11	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	II_246_out:
+#Name: II/246/out
+#Title: 2MASS Point Source Catalogue, output (on a total of 470,992,970 sources)
+#Column	_r	(F6.3)	Distance from center (273.791545-29.832774)[FK5/J2000]	[ucd=pos.angDistance]
+#Column	RAJ2000	(F10.6)	(ra) Right ascension (J2000)	[ucd=pos.eq.ra;meta.main]
+#Column	DEJ2000	(F10.6)	(dec) Declination (J2000) (dec)	[ucd=pos.eq.dec;meta.main]
+#Column	errMaj	(F5.2)	(err_maj) Semi-major axis of position error ellipse	[ucd=stat.error]
+#Column	errMin	(F5.2)	(err_min) Semi-minor axis of position error ellipse	[ucd=stat.error]
+#Column	errPA	(I3)	[0,180] (err_ang) Position angle of error ellipse major axis (E of N)	[ucd=stat.error]
+#Column	2MASS	(a17)	(designation) Source designation (1)	[ucd=meta.id;meta.main]
+#Column	Jmag	(F6.3)	?(j_m) J selected default magnitude (2)	[ucd=phot.mag;em.IR.J]
+#Column	Jcmsig	(F6.3)	?(j_cmsig) J default magnitude uncertainty (3)	[ucd=stat.error;phot.mag]
+#Column	e_Jmag	(F6.3)	?(j_msigcom) J total magnitude uncertainty (4)	[ucd=stat.error;phot.mag]
+#Column	Jsnr	(F9.1)	?(j_snr) J Signal-to-noise ratio	[ucd=stat.snr]
+#Column	Hmag	(F6.3)	?(h_m) H selected default magnitude (2)	[ucd=phot.mag;em.IR.H]
+#Column	Hcmsig	(F6.3)	?(h_cmsig) H default magnitude uncertainty (3)	[ucd=stat.error;phot.mag]
+#Column	e_Hmag	(F6.3)	?(h_msigcom) H total magnitude uncertainty (4)	[ucd=stat.error;phot.mag]
+#Column	Hsnr	(F9.1)	?(h_snr) H Signal-to-noise ratio	[ucd=stat.snr]
+#Column	Kmag	(F6.3)	?(k_m) K selected default magnitude (2)	[ucd=phot.mag;em.IR.K]
+#Column	Kcmsig	(F6.3)	?(k_cmsig) K default magnitude uncertainty (3)	[ucd=stat.error;phot.mag]
+#Column	e_Kmag	(F6.3)	?(k_msigcom) K total magnitude uncertainty (4)	[ucd=stat.error;phot.mag]
+#Column	Ksnr	(F9.1)	?(k_snr) K Signal-to-noise ratio	[ucd=stat.snr]
+#Column	Qflg	(A3)	(ph_qual) JHK Photometric quality flag (5)	[ucd=meta.code.qual;phot]
+#Column	Rflg	(A3)	(rd_flg) Source of JHK default mag (6)	[ucd=meta.ref]
+#Column	Bflg	(A3)	(bl_flg) JHK components fit to source (7)	[ucd=meta.code]
+#Column	Cflg	(A3)	(cc_flg) Artifact contamination, confusion (8)	[ucd=meta.code]
+#Column	Ndet	(a6)	(ndet) Number of aperture measurements (jjhhkk) (9)	[ucd=meta.number]
+#Column	prox	(F5.1)	Distance between source and nearest neighbour	[ucd=pos.angDistance]
+#Column	pxPA	(I3)	? (pxpa) Position angle of vector from source to nearest neighbour (E of N)	[ucd=pos.posAng]
+#Column	pxCntr	(I10)	(pxcntr) Sequence number of nearest neighbour	[ucd=meta.number]
+#Column	Xflg	(I1)	[0,2] (gal_contam) Extended source contamination (10)	[ucd=meta.code]
+#Column	Aflg	(I1)	[0,1] (mp_flg) Association with asteroid or comet (11)	[ucd=meta.code]
+#Column	Cntr	(I10)	(pts_key) Unique source identifier in catalogue	[ucd=meta.id;meta.table]
+#Column	Hemis	(A1)	[ns] (hemis) Hemisphere of observation	[ucd=obs.param;obs]
+#Column	Date	(a10)	(date) Observation date	[ucd=time.epoch;obs]
+#Column	Scan	(I3)	(scan) Scan number (within date)	[ucd=obs.field]
+#Column	GLON	(F7.3)	(glon) Galactic longitude (12)	[ucd=pos.galactic.lon]
+#Column	GLAT	(F7.3)	(glat) Galactic latitude (12)	[ucd=pos.galactic.lat]
+#Column	Xscan	(F6.1)	(x_scan) Distance of source from focal plane centerline	[ucd=pos.cartesian;instr.det]
+#Column	JD	(F12.4)	(jdate) Julian date of source measurement (13)	[ucd=time.epoch]
+#Column	Jpsfchi	(F6.2)	?(j_psfchi) J band reduced chi2 value of fit	[ucd=stat.fit.chi2;stat.value]
+#Column	Hpsfchi	(F6.2)	?(h_psfchi) H band reduced chi2 value of fit	[ucd=stat.fit.chi2;stat.value]
+#Column	Kpsfchi	(F6.2)	?(k_psfchi) K band reduced chi2 value of fit	[ucd=stat.fit.chi2;stat.value]
+#Column	Jstdap	(F6.3)	?(j_m_stdap) J standard aperture magnitude (18)	[ucd=phot.mag;em.IR.J]
+#Column	e_Jstdap	(F6.3)	?(j_msig_stdap) error on Jstdap	[ucd=stat.error]
+#Column	Hstdap	(F6.3)	?(h_m_stdap) H standard aperture magnitude (18)	[ucd=phot.mag;em.IR.H]
+#Column	e_Hstdap	(F6.3)	?(h_msig_stdap) error on Hstdap	[ucd=stat.error]
+#Column	Kstdap	(F6.3)	?(k_m_stdap) K standard aperture magnitude (18)	[ucd=phot.mag;em.IR.K]
+#Column	e_Kstdap	(F6.3)	?(k_msig_stdap) error on Kstdap	[ucd=stat.error]
+#Column	edgeNS	(I5)	(dist_edge_ns) Distance from the source to the nearest North or South scan edge	[ucd=pos;arith.diff]
+#Column	edgeEW	(I3)	(dist_edge_ew) Distance from the source to the nearest East or West scan edge	[ucd=pos;arith.diff]
+#Column	edge	(A2)	[nsew] (dist_edge_flg) flag indicating to which edges the edgeNS and edgeEW values refer	[ucd=pos.cartesian;instr.det]
+#Column	dup	(I1)	(dup_src) Flag indicating duplicate source (14)	[ucd=meta.code]
+#Column	use	(I1)	(use_src) Use source flag (15)	[ucd=meta.code]
+#Column	opt	(A1)	[0UT] (a) Associated optical source (16)	[ucd=meta.id;meta.dataset]
+#Column	Dopt	(F4.1)	?(dist_opt) Distance to associated optical source	[ucd=pos.angDistance]
+#Column	PAopt	(I3)	[0,360]? (phi_opt) position angle from optical source to the 2MASS source position	[ucd=pos.posAng]
+#Column	Bmag	(F5.2)	?(b_m_opt) Blue magnitude of associated optical source	[ucd=phot.mag;em.opt.B]
+#Column	Rmag	(F5.2)	?(vr_m_opt) Visual or red mag of associated optical source	[ucd=phot.mag;em.opt.R]
+#Column	Nopt	(I1)	(nopt_mchs) Number of optical sources within 5arcsec (17)	[ucd=meta.number]
+#Column	extKey	(I7)	?(ext_key) Record Identifier in XSC	[ucd=meta.id.cross]
+#Column	scanKey	(I5)	(scan_key) Record Identifier in the Scan Information Table	[ucd=meta.id]
+#Column	coaddKey	(I7)	(coadd_key) Record Identifier in the Atlas Image Data Table	[ucd=meta.id;meta.dataset]
+#Column	coadd	(I3)	(coadd) Sequence number of the Atlas Image	[ucd=meta.number]
+#Column	Opt	(A3)	Show the nearby Optical Sources from USNO and GSC Catalogues	[ucd=meta.ref.url]
+_r	RAJ2000	DEJ2000	errMaj	errMin	errPA	2MASS	Jmag	Jcmsig	e_Jmag	Jsnr	Hmag	Hcmsig	e_Hmag	Hsnr	Kmag	Kcmsig	e_Kmag	Ksnr	Qflg	Rflg	Bflg	Cflg	Ndet	prox	pxPA	pxCntr	Xflg	Aflg	Cntr	Hemis	Date	Scan	GLON	GLAT	Xscan	JD	Jpsfchi	Hpsfchi	Kpsfchi	Jstdap	e_Jstdap	Hstdap	e_Hstdap	Kstdap	e_Kstdap	edgeNS	edgeEW	edge	dup	use	opt	Dopt	PAopt	Bmag	Rmag	Nopt	extKey	scanKey	coaddKey	coadd	Opt
+arcsec	deg	deg	arcsec	arcsec	deg	 	mag	mag	mag	 	mag	mag	mag	 	mag	mag	mag	 	 	 	 	 	 	arcsec	deg	 	 	 	 	 	 	 	deg	deg	arcsec	d	 	 	 	mag	mag	mag	mag	mag	mag	arcsec	arcsec	 	 	 	 	arcsec	deg	mag	mag	 	 	 	 	 	
+------	----------	----------	-----	-----	---	-----------------	------	------	------	---------	------	------	------	---------	------	------	------	---------	---	---	---	---	------	-----	---	----------	-	-	----------	-	----------	---	-------	-------	------	------------	------	------	------	------	------	------	------	------	------	-----	---	--	-	-	-	----	---	-----	-----	-	-------	-----	-------	---	---
+22.711	273.785779	-29.836618	 0.08	 0.08	 45	18150858-2950118 	14.808	 0.062	 0.064	      9.1	14.279	 0.061	 0.062	      8.1	13.320	      	      	         	BBU	226	220	cc0	62600 	  3.8	 72	1154222014	0	0	1154222022	s	2000-09-29	 18	  2.402	 -6.034	 -95.0	2451816.5123	  0.58	  0.62	      	14.360	 0.055	13.556	 0.090	      	      	  598	157	se	0	1	0	    	   	     	     	0	       	61931	1424413	267	Opt
+19.208	273.786919	-29.836290	 0.08	 0.08	135	18150886-2950106 	13.881	 0.075	 0.076	     21.4	13.326	 0.087	 0.088	     19.4	12.793	      	      	         	AAU	226	220	cc0	666600	  3.8	252	1154222022	0	0	1154222014	s	2000-09-29	 18	  2.403	 -6.034	 -98.5	2451816.5123	  1.51	  1.10	      	13.666	 0.035	12.953	 0.031	      	      	  599	153	se	0	1	0	    	   	     	     	0	       	61931	1424413	267	Opt
+24.529	273.784261	-29.835323	 0.08	 0.08	 45	18150822-2950071 	13.904	      	      	         	13.291	 0.061	 0.062	     20.1	13.094	 0.042	 0.043	     24.5	UAA	22 	11 	0cc	4655  	  4.6	275	1154221996	0	0	1154222001	s	2000-09-29	 18	  2.403	 -6.032	 -90.2	2451816.5123	      	  0.79	  1.14	      	      	13.508	 0.053	13.205	 0.053	  603	161	se	0	1	0	    	   	     	     	0	       	61931	1424413	267	Opt
+27.388	273.789283	-29.840124	 0.07	 0.07	 45	18150942-2950244 	15.245	 0.069	 0.070	      6.1	14.666	 0.086	 0.086	      5.7	14.506	 0.093	 0.093	      6.7	CCC	222	111	ccc	60606 	  5.8	259	1154222081	0	0	1154222077	s	2000-09-29	 18	  2.400	 -6.038	-105.9	2451816.5123	  0.38	  0.70	  0.83	15.660	 0.171	15.051	 0.347	15.397	 0.512	  585	146	se	0	1	U	 1.5	117	17.60	16.60	1	       	61931	1424413	267	Opt
+28.699	273.782798	-29.835218	 0.11	 0.11	135	18150787-2950067 	14.807	      	      	         	14.536	 0.073	 0.074	      6.4	14.076	      	      	         	UCU	20 	10 	0c0	600   	  4.6	 95	1154222001	0	0	1154221996	s	2000-09-29	 18	  2.402	 -6.031	 -85.7	2451816.5123	      	  1.16	      	      	      	17.930	 6.370	      	      	  603	166	se	0	1	0	    	   	     	     	0	       	61931	1424413	267	Opt
+21.004	273.785451	-29.830305	 0.12	 0.11	 80	18150850-2949490 	14.043	      	      	         	13.639	      	      	         	13.963	 0.068	 0.069	     11.0	UUA	2  	1  	00c	6     	  5.3	146	1154221927	0	0	1154221904	s	2000-09-29	 18	  2.407	 -6.030	 -94.0	2451816.5123	      	      	  0.71	      	      	      	      	14.032	 0.079	  621	158	se	0	1	0	    	   	     	     	0	       	61931	1424413	267	Opt
+16.667	273.786402	-29.831537	 0.13	 0.11	 45	18150873-2949535 	13.143	      	      	         	12.528	      	      	         	12.703	 0.129	 0.129	     35.1	UUB	2  	1  	00c	66    	  5.3	326	1154221904	0	0	1154221927	s	2000-09-29	 18	  2.407	 -6.032	 -96.9	2451816.5123	      	      	  1.57	      	      	      	      	12.492	 0.044	  616	155	se	0	1	0	    	   	     	     	0	       	61931	1424413	267	Opt
+ 0.261	273.791593	-29.832714	 0.06	 0.06	 90	18150998-2949577 	11.401	 0.023	 0.026	    209.9	11.035	 0.025	 0.026	    160.3	10.946	 0.024	 0.026	    177.0	AAA	222	111	000	666655	  7.8	  8	1154221908	0	0	1154221958	s	2000-09-29	 18	  2.408	 -6.036	-113.1	2451816.5123	  1.13	  1.07	  1.15	11.380	 0.013	11.008	 0.015	10.952	 0.012	  612	139	se	0	1	0	    	   	     	     	0	       	61931	1424413	267	Opt
+23.287	273.784094	-29.832521	 0.11	 0.11	 45	18150818-2949570 	13.532	      	      	         	13.048	      	      	         	13.007	 0.058	 0.059	     26.5	UUA	2  	1  	00c	45    	  8.0	 64	1154221927	0	0	1154221949	s	2000-09-29	 18	  2.405	 -6.030	 -89.7	2451816.5123	      	      	  0.92	      	      	      	      	13.146	 0.111	  613	162	se	0	1	0	    	   	     	     	0	       	61931	1424413	267	Opt
+15.159	273.791300	-29.836979	 0.11	 0.11	135	18150991-2950131 	14.219	 0.062	 0.064	     15.7	13.436	      	      	         	13.393	      	      	         	AUU	266	200	c00	660000	  3.7	279	1154222023	0	0	1154222027	s	2000-09-29	 18	  2.404	 -6.038	-112.2	2451816.5123	  1.06	      	      	13.904	 0.056	      	      	      	      	  597	139	se	0	1	0	    	   	     	     	0	       	61931	1424413	267	Opt
+15.219	273.790115	-29.836815	 0.11	 0.11	 45	18150962-2950125 	14.935	 0.070	 0.071	      8.1	13.654	      	      	         	13.587	      	      	         	BUU	266	200	c00	560000	  3.7	 99	1154222027	0	0	1154222023	s	2000-09-29	 18	  2.404	 -6.037	-108.5	2451816.5123	  1.14	      	      	14.127	 0.042	      	      	      	      	  597	143	se	0	1	0	    	   	     	     	0	       	61931	1424413	267	Opt
+12.594	273.787640	-29.833647	 0.06	 0.06	 90	18150903-2950011 	 8.602	 0.029	 0.034	   2764.6	 7.960	 0.037	 0.040	   2722.1	 7.845	 0.023	 0.027	   3079.1	AAA	111	111	000	666666	  8.5	333	1154221927	0	0	1154221973	s	2000-09-29	 18	  2.405	 -6.034	-100.8	2451816.5123	  0.98	  1.18	  1.19	      	      	      	      	 7.881	 0.034	  609	151	se	0	1	U	 3.8	 96	12.90	11.60	1	       	61931	1424413	267	Opt
+16.639	273.795866	-29.835478	 0.07	 0.06	 86	18151100-2950077 	14.821	 0.034	 0.036	      9.0	14.209	 0.048	 0.049	      8.6	14.057	 0.081	 0.081	     10.1	BBA	222	111	ccc	60626 	  5.8	304	1154221986	0	0	1154222002	s	2000-09-29	 18	  2.407	 -6.041	-126.5	2451816.5123	  1.49	  0.76	  0.71	14.915	 0.111	14.333	 0.127	13.681	 0.161	  602	125	se	0	1	0	    	   	     	     	0	       	61931	1424413	267	Opt
+16.519	273.796707	-29.831772	 0.06	 0.06	 90	18151120-2949543 	10.919	 0.028	 0.030	    327.2	10.099	 0.031	 0.032	    379.6	 9.873	 0.024	 0.026	    475.6	AAA	222	111	000	666666	  7.6	111	1154221950	0	0	1154221930	s	2000-09-29	 18	  2.411	 -6.040	-129.1	2451816.5123	  0.92	  1.01	  1.33	10.898	 0.013	10.063	 0.020	 9.868	 0.015	  615	123	se	0	1	0	    	   	     	     	0	       	61931	1424413	267	Opt
+10.801	273.794322	-29.834562	 0.06	 0.06	 90	18151063-2950044 	12.220	 0.021	 0.024	     98.7	11.468	 0.020	 0.022	    107.6	11.214	 0.019	 0.021	    138.3	AAA	222	111	000	666666	  5.8	124	1154222002	0	0	1154221986	s	2000-09-29	 18	  2.407	 -6.039	-121.7	2451816.5123	  1.12	  0.71	  0.78	12.208	 0.009	11.456	 0.030	11.238	 0.024	  605	130	se	0	1	0	    	   	     	     	0	       	61931	1424413	267	Opt
+21.236	273.793350	-29.838461	 0.06	 0.06	 90	18151040-2950184 	12.464	 0.018	 0.022	     78.9	11.783	 0.020	 0.021	     80.5	11.633	 0.019	 0.021	     94.0	AAA	222	111	000	666644	  8.3	310	1154222027	0	0	1154222055	s	2000-09-29	 18	  2.403	 -6.040	-118.6	2451816.5123	  0.79	  0.60	  0.90	12.507	 0.014	11.782	 0.034	11.712	 0.034	  591	133	se	0	1	U	 2.5	129	18.20	17.20	1	       	61931	1424413	267	Opt
+29.763	273.797187	-29.839437	 0.06	 0.06	 90	18151132-2950219 	10.844	 0.026	 0.029	    350.6	 9.909	 0.029	 0.030	    452.2	 9.592	 0.021	 0.023	    616.1	AAA	222	111	000	666655	  7.2	100	1154222070	0	0	1154222067	s	2000-09-29	 18	  2.404	 -6.044	-130.6	2451816.5123	  3.33	  1.95	  2.79	10.802	 0.012	 9.848	 0.012	 9.565	 0.010	  588	121	se	0	1	U	 0.5	319	16.90	17.40	1	       	61931	1424413	267	Opt
+23.216	273.798974	-29.832535	 0.06	 0.06	 90	18151175-2949571 	 9.669	 0.021	 0.024	   1034.7	 8.717	 0.039	 0.042	   1355.5	 8.413	 0.023	 0.027	   1824.8	AAA	211	111	000	666666	  6.3	 17	1154221914	0	0	1154221950	s	2000-09-29	 18	  2.411	 -6.042	-136.2	2451816.5123	  1.01	  1.04	  1.34	 9.654	 0.013	 8.741	 0.028	 8.424	 0.005	  613	115	se	0	1	U	 1.9	174	16.40	15.80	1	       	61931	1424413	267	Opt
+25.905	273.799544	-29.830868	 0.10	 0.09	 79	18151189-2949511 	14.122	 0.156	 0.157	     17.1	13.337	 0.229	 0.230	     19.2	13.210	 0.136	 0.136	     22.0	CDB	222	111	ccc	666666	  6.3	197	1154221950	0	0	1154221914	s	2000-09-29	 18	  2.413	 -6.042	-138.0	2451816.5123	  0.86	  0.92	  0.79	13.253	 0.069	12.321	 0.117	12.165	 0.048	  619	114	se	0	1	U	 4.6	 26	16.40	15.80	1	       	61931	1424413	267	Opt
+ 8.036	273.791926	-29.830566	 0.07	 0.07	135	18151006-2949500 	14.985	 0.071	 0.072	      7.7	14.654	 0.080	 0.081	      5.7	14.537	 0.111	 0.112	      6.5	BCC	222	111	ccc	60606 	  7.8	188	1154221958	0	0	1154221908	s	2000-09-29	 18	  2.410	 -6.036	-114.2	2451816.5123	  0.61	  0.89	  0.83	15.453	 0.139	15.788	 0.327	15.799	 0.391	  620	137	se	0	1	0	    	   	     	     	0	       	61931	1424413	267	Opt
+

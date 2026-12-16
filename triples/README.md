@@ -1,5 +1,7 @@
 # A candidate third star in Puppis
 
+> Update 16 December 2026: this pair and five more are written up for the *Journal of Double Star Observations* in [doubles/](../doubles/README.md).
+
 Julian | AI-assisted archival analysis | 2026-12-15 Pacific time | Unpublished
 
 **TYC 5405-1190-1 (TIC 405169627)** is already a spectroscopic binary. Gaia DR4 reports an inner period of 2.562316 days from 22 primary velocity observations. A much fainter star lies 5.849 arcseconds southwest. Its distance and motion make it a plausible third member. Both points were already cataloged. The potential discovery is their association as a wide pair around an inner binary.
