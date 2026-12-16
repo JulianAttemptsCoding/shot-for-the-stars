@@ -4,6 +4,8 @@ Julian · AI-assisted research note · 15 December 2026 · Draft for review
 
 **The bright stars form a local concentration with similar motions. The evidence does not yet establish a separate stellar group or first discovery.** The candidate lies at ICRS 19.88206°, +57.48940°. The number 91779 identifies a search seed. The [22 stars](priority_members.csv) are candidates, and some could be unrelated field stars.
 
+The [cross-release identification table](priority_crosswalk.csv) lists all 22 candidates with DR4 positions in degrees, G magnitudes, proper motions in mas/yr, corrected parallaxes and errors in mas, probable DR3 counterparts and positional DR2 matches. Import all source identifiers as text to avoid spreadsheet rounding. The [full neighbourhood links](priority_members.csv) preserve two alternative DR3 matches.
+
 ## Did anyone report it first?
 
 The closest unresolved lead is a wider population. [Ward, Kruijssen & Rix (2020), section 2 and Table A1, association 2](https://arxiv.org/pdf/1910.06974#page=21) report 312 stars, including nine OB stars, at approximately 3,145 pc. The [SIMBAD centre](https://simbad.idia.ac.za/simbad/sim-id?Ident=%5BWKR2020%5D%202) is 1.10° north of this peak. At their distance the candidates lie 54–66 pc in projection from the published centre. The authors report sky-plane dispersions of 38 and 23 pc. These describe spread, not a membership boundary.
@@ -18,6 +20,12 @@ All 22 have [Gaia DR2 counterparts and historical distance estimates](priority_w
 | [Gaia DR4 cluster paper, section 2.1](https://arxiv.org/pdf/2612.03738#page=4) | Its new-cluster search covered Galactic longitudes 140°–240°. This peak is near 126.7°, outside that search. The paper also revisited known clusters. I could not cross-check its complete updated membership files. |
 
 The [earlier catalogue checks](west_independent.md) complement this audit. Catalogue omissions, new work since the UCC snapshot, broad associations without public member lists and alternative designations limit any priority claim. The two nearby UCC entries may also trace overlapping populations.
+
+### How many could have appeared in the 2020 sample?
+
+**At most 11 of 22 under a specific assumption.** This [consistency check](priority_overlap.csv) assumes that the published mean and dispersion refer to the same individual DR2 distance estimates recovered here, with equal weights. The authors describe most likely distances and a line-of-sight spread. Different definitions, distance processing or weights could change the result. This calculation limits possible historical list overlap. It cannot exclude physical membership in a more extensive association.
+
+Table A1 gives 312 stars at a mean of 3,145 pc with a standard deviation of 75 pc. Even allowing rounding, their total squared deviations cannot exceed 312 × 75.5² pc². For each candidate we took the smallest possible absolute deviation across the rounding interval of the mean, also allowing 0.001 pc for file rounding. The 12 smallest squared deviations alone require 104.7% of that total. A separate test enumerated all 646,646 subsets of 12, allowing the remaining 300 stars to take ideal distances. None fit. Allowing each candidate's distance to shift by up to 100 pc relaxes the upper limit to 13. The bound does not tell us which stars were included, or whether the earlier study already contained the core of this peak.
 
 ## Does it behave like a cluster?
 
@@ -41,6 +49,18 @@ The strongest bright peak lies at (−1.20, −1.15) mas/yr, 0.078 mas/yr from t
 
 These are local tests. The sky centre, parallax and broad motion range were chosen from earlier work. The permutations cannot correct the [original search across fields](west_followup.md), spatially varying extinction or a structured background. The fractions are not probabilities of discovery.
 
+## Do the stars share an iron abundance?
+
+The [22 Gaia XP iron estimates](priority_iron.csv) show no unusually tight grouping. Their median absolute deviation is 0.147 dex. Typical [matched samples](priority_iron_test.csv) give 0.143–0.149 dex. Between 47% and 55% of the comparison samples are at least as tight. Restricting the comparison to temperatures below 7,000 K leaves 18 candidates and 32%–41% of comparison samples as tight.
+
+We selected 1,694 comparison stars between 10 and 36 arcmin from the peak within the western motion query, with G below 18.5 and corrected parallax within 0.18 mas of 0.34 mas. We drew 10,000 sets per configuration without replacement within sets. Each candidate drew from its 25 or 50 nearest neighbours in scaled Euclidean distance, in random target order. Both methods used G and parallax with scales of 0.5 mag and 0.06 mas. One added BP−RP at 0.12 mag, the other effective temperature and log surface gravity at 400 K and 0.2 dex. These [Gaia GSP-Phot estimates](https://gea.esac.esa.int/archive/documentation/GDR4/Data_analysis/chap_cu8par/sec_cu8par_validation/ssec_cu8par_qa_apxp.html) depend on stellar models and noisy low-resolution data. They share inputs with the selection. A real group could have a small intrinsic spread obscured by measurement errors.
+
+## Can existing spectra settle the question?
+
+The [Gaia DR4 flags](priority_rvs_flags.csv) give a misleading first impression. Although 21 stars have the epoch velocity flag, all 21 have epoch spectrum code 1. [ESA documents a known issue with the velocity flag](https://gea.esac.esa.int/archive/documentation/GDR4/Gaia_archive/chap_datamodel/sec_dm_all--source_catalogues/ssec_dm_all_source_flags.html) and says the pipeline computed no epoch velocities for code 1. The remaining star has no epoch spectrum. All 22 lack a median radial velocity. Of the 16 mean spectra, seven are extremely weak and nine are weak. [Gaia generally shifts mean spectra to the stellar rest frame](https://gea.esac.esa.int/archive/documentation/GDR4/Gaia_archive/chap_datamodel/sec_dm_spectroscopy/ssec_dm_rvs_mean_spectrum.html), so reading their line positions as observed velocities would be unreliable.
+
+The [additional sky matches](priority_archives.csv) cover four [SDSS DR20](https://skyserver.sdss.org/dr20/) tables and the [DESI DR1 Milky Way Survey table](https://datalab.noirlab.edu/data/desi). No entry falls within 5 arcsec of a candidate. The nearest BOSS target is 9.16 arcsec away. The DESI query returned no stars in this rectangle. These are coverage limits, not evidence against membership.
+
 ## What would resolve this?
 
 [None of the 22](priority_spectra.csv) have a reported Gaia radial velocity in the shortlist or a match within 5 arcsec in the cached LAMOST and APOGEE data. [Six spectroscopy targets](priority_targets.csv) are the brightest candidates within 0.10 mas/yr and 0.05 mas of the reference, with RUWE below 1.2. Repeated velocities would help identify binaries and test for a shared velocity against nearby field stars. A direct comparison with the original association 2 membership list would address prior identification. Even a shared velocity would not establish gravitational binding or naming rights.
@@ -55,9 +75,13 @@ python priority_check.py
 python priority_scan.py
 python priority_spectra.py
 python priority_ward.py
-python -m unittest test_priority test_west_motion
+python priority_bound.py
+python priority_archives.py
+python priority_chem.py
+python priority_crosswalk.py
+python -m unittest test_priority test_priority_followup test_west_motion
 ~~~
 
-The first and fifth scripts fetch missing inputs from ESA Gaia and SIMBAD. Other inputs use the existing local caches. The VizieR check uses the original 49 arcmin cones with validated row counts. The new narrow queries encountered mirror errors and were excluded. Unit tests read the saved results offline. Keep source identifiers as 64-bit integers or strings.
+The inputs, Ward, archive and chemistry scripts fetch missing inputs from ESA Gaia, SIMBAD, SDSS and NOIRLab. Other inputs use the existing local caches. The VizieR check uses the original 49 arcmin cones with validated row counts. The new narrow queries encountered mirror errors and were excluded. Unit tests read the saved results offline. Keep source identifiers as 64-bit integers or strings.
 
-Data credit goes to ESA Gaia / DPAC, CDS SIMBAD and VizieR, UCC, Bailer-Jones et al., LAMOST, SDSS/APOGEE and the cited catalogue authors.
+Data credit goes to ESA Gaia / DPAC, CDS SIMBAD and VizieR, UCC, Bailer-Jones et al., LAMOST, SDSS/APOGEE/BOSS, DESI, NSF NOIRLab Astro Data Lab and the cited catalogue authors.

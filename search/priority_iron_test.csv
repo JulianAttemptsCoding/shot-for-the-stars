@@ -1,0 +1,9 @@
+match,cool,n,pool,mad,control_median,count_le,trials
+photometry,False,22,25,0.1468,0.1492,4713,10000
+photometry,False,22,50,0.1468,0.1494,4684,10000
+photometry,True,18,25,0.12475,0.1342,4083,10000
+photometry,True,18,50,0.12475,0.14205,3220,10000
+atmosphere,False,22,25,0.1468,0.1464,5062,10000
+atmosphere,False,22,50,0.1468,0.14325,5464,10000
+atmosphere,True,18,25,0.12475,0.136375,3688,10000
+atmosphere,True,18,50,0.12475,0.133,4097,10000
