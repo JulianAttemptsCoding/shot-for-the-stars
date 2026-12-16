@@ -25,3 +25,5 @@ The [wider Cassiopeia study](search/west_followup.md) tests whether the excess s
 The [physical follow-up](search/west_physics.md) tests a common distance without preselecting stars by parallax and examines the colours and velocities of a 42-star shortlist.
 
 The [time-series and spatial tests](search/west_independent.md) recover a previously recorded stellar period and examine whether the wider structure separates into two groups.
+
+The [HSC 1001 comparison](search/west_corridor.md) tests whether the Cassiopeia population connects to a known cluster.

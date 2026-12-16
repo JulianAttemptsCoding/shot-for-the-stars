@@ -52,3 +52,5 @@ python west_shape.py
 ```
 
 The remaining opportunity for credit lies in establishing whether the wider population is distinct from previously mapped Galactic structure. Accurate velocities across the field and a search for continuity beyond the original cone would help. An authored discovery report could propose a catalogue label if the object survives those checks. Adoption is uncertain.
+
+The [HSC 1001 comparison](west_corridor.md) tests whether the Cassiopeia population connects to a known cluster.
