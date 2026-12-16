@@ -1,0 +1,13 @@
+matching,statistic,field,observed,mean,count_ge,draws
+colour,reported,5691,8,6.423,5910,20000
+colour,period,5691,7,6.07205,8085,20000
+colour,multi,5691,5,5.5217,13719,20000
+colour,fast,5691,5,2.9164,2944,20000
+physical,reported,4630,8,5.58505,3213,20000
+physical,period,4630,7,5.4846,5841,20000
+physical,multi,4630,5,4.98535,11782,20000
+physical,fast,4630,5,2.8369,2575,20000
+precision,reported,5691,8,6.802,7145,20000
+precision,period,5691,7,6.75235,10748,20000
+precision,multi,5691,5,6.39475,16479,20000
+precision,fast,5691,5,3.8515,6804,20000

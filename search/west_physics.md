@@ -47,3 +47,5 @@ python west_fit.py
 python west_transfer.py
 python west_parallax.py
 ```
+
+The [time-series and spatial tests](west_independent.md) recover a previously recorded stellar period and examine whether the wider structure separates into two groups.
