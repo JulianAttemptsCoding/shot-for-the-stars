@@ -8,9 +8,18 @@ The [cross-release identification table](priority_crosswalk.csv) lists all 22 ca
 
 ## Did anyone report it first?
 
-The closest unresolved lead is a wider population. [Ward, Kruijssen & Rix (2020), section 2 and Table A1, association 2](https://arxiv.org/pdf/1910.06974#page=21) report 312 stars, including nine OB stars, at approximately 3,145 pc. The [SIMBAD centre](https://simbad.idia.ac.za/simbad/sim-id?Ident=%5BWKR2020%5D%202) is 1.10° north of this peak. At their distance the candidates lie 54–66 pc in projection from the published centre. The authors report sky-plane dispersions of 38 and 23 pc. These describe spread, not a membership boundary.
+**None of the 22 candidates appears in any of the 109 associations published by Ward, Kruijssen & Rix (2020).** The [original VizieR membership catalogue](https://doi.org/10.26093/cds/vizier.74950663) contains the individual Gaia DR2 identifiers in the table named `allstars`. This resolves the earlier uncertainty about list overlap. A shared physical origin with the wider population remains possible.
 
-All 22 have [Gaia DR2 counterparts and historical distance estimates](priority_ward.csv). Each positional match is closer than 0.004 arcsec and agrees within 0.023 mag in G. Fourteen of the [Bailer-Jones et al. estimates](https://arxiv.org/abs/1804.10121) have intervals spanning 3,145 pc. Only three point estimates fall within 75 pc of it, the reported line-of-sight dispersion. The estimates are broad. Neither count reproduces the paper's neighbour and velocity selection. Its appendix gives aggregate properties. I could not verify individual membership or find a separate identification of this peak there.
+![Sky positions of all 312 Ward association 2 members and 22 candidates](priority_ward.png)
+
+### Direct membership check
+
+* The [original association 2 query](https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FMNRAS%2F495%2F663%2Fallstars&Assoc=2&-out.max=1000) returned 312 distinct IDs. They agree exactly with the association 2 subset of the full download. The [312-star table](priority_ward2.csv) includes Gaia DR2 positions, motions, parallaxes and G magnitudes.
+* All 109 raw group counts agree with VizieR Table A1. The full list has 1,775,465 rows and 1,766,983 distinct DR2 IDs. Some stars occur in multiple groups. Association 79 has 20 repeated rows within the group. These do not change the result.
+* All [22 positional counterparts](priority_ward.csv) in DR2 are within 0.004 arcsec and 0.023 mag of the DR4 entries. The [Gaia DR3 to DR2 neighbourhood check](priority_ward_links.csv) confirmed all 22 primary identifications. Including alternate DR3 neighbours gave 28 paths to 24 distinct DR2 IDs. None appears anywhere in the Ward list.
+* The [closest candidate–member pair](priority_ward_matches.csv) is 7.18 arcmin apart using DR2 coordinates on both sides. The nearest Ward member to the search centre is 13.94 arcmin away, outside the 8 arcmin aperture. Plots use small-angle offsets. The reported distances use spherical separations.
+
+[Ward et al., section 2 and Table A1](https://arxiv.org/pdf/1910.06974#page=21) place association 2 about 1.10° north of the peak at a mean distance of 3,145 pc. Fourteen candidates have [DR2 distance intervals](priority_ward.csv) spanning that distance. The authors used neighbours of OB stars and velocity cuts. A population missed by that selection could still be physically related. The direct comparison settles only whether these specific stars were listed.
 
 | Check | Outcome |
 |---|---|
@@ -21,11 +30,7 @@ All 22 have [Gaia DR2 counterparts and historical distance estimates](priority_w
 
 The [earlier catalogue checks](west_independent.md) complement this audit. Catalogue omissions, new work since the UCC snapshot, broad associations without public member lists and alternative designations limit any priority claim. The two nearby UCC entries may also trace overlapping populations.
 
-### How many could have appeared in the 2020 sample?
-
-**At most 11 of 22 under a specific assumption.** This [consistency check](priority_overlap.csv) assumes that the published mean and dispersion refer to the same individual DR2 distance estimates recovered here, with equal weights. The authors describe most likely distances and a line-of-sight spread. Different definitions, distance processing or weights could change the result. This calculation limits possible historical list overlap. It cannot exclude physical membership in a more extensive association.
-
-Table A1 gives 312 stars at a mean of 3,145 pc with a standard deviation of 75 pc. Even allowing rounding, their total squared deviations cannot exceed 312 × 75.5² pc². For each candidate we took the smallest possible absolute deviation across the rounding interval of the mean, also allowing 0.001 pc for file rounding. The 12 smallest squared deviations alone require 104.7% of that total. A separate test enumerated all 646,646 subsets of 12, allowing the remaining 300 stars to take ideal distances. None fit. Allowing each candidate's distance to shift by up to 100 pc relaxes the upper limit to 13. The bound does not tell us which stars were included, or whether the earlier study already contained the core of this peak.
+The [earlier distance-based upper bound](priority_overlap.csv) is retained for reproducibility. The individual identifiers supersede it.
 
 ## Does it behave like a cluster?
 
@@ -63,7 +68,7 @@ The [additional sky matches](priority_archives.csv) cover four [SDSS DR20](https
 
 ## What would resolve this?
 
-[None of the 22](priority_spectra.csv) have a reported Gaia radial velocity in the shortlist or a match within 5 arcsec in the cached LAMOST and APOGEE data. [Six spectroscopy targets](priority_targets.csv) are the brightest candidates within 0.10 mas/yr and 0.05 mas of the reference, with RUWE below 1.2. Repeated velocities would help identify binaries and test for a shared velocity against nearby field stars. A direct comparison with the original association 2 membership list would address prior identification. Even a shared velocity would not establish gravitational binding or naming rights.
+[None of the 22](priority_spectra.csv) have a reported Gaia radial velocity in the shortlist or a match within 5 arcsec in the cached LAMOST and APOGEE data. [Six spectroscopy targets](priority_targets.csv) are the brightest candidates within 0.10 mas/yr and 0.05 mas of the reference, with RUWE below 1.2. Repeated velocities would help identify binaries and test for a shared velocity against nearby field stars. The Ward membership comparison is complete. Wider discovery priority remains open. Even a shared velocity would not establish gravitational binding or naming rights.
 
 ## Reproduce
 
@@ -79,9 +84,11 @@ python priority_bound.py
 python priority_archives.py
 python priority_chem.py
 python priority_crosswalk.py
-python -m unittest test_priority test_priority_followup test_west_motion
+python ward_members.py
+python ward_plot.py
+python -m unittest test_priority test_priority_followup test_west_motion test_ward_members
 ~~~
 
-The inputs, Ward, archive and chemistry scripts fetch missing inputs from ESA Gaia, SIMBAD, SDSS and NOIRLab. Other inputs use the existing local caches. The VizieR check uses the original 49 arcmin cones with validated row counts. The new narrow queries encountered mirror errors and were excluded. Unit tests read the saved results offline. Keep source identifiers as 64-bit integers or strings.
+The input, Ward, archive and chemistry scripts fetch missing inputs from ESA Gaia, CDS VizieR, SIMBAD, SDSS and NOIRLab. The full Ward catalogue download is about 43 MB. Other inputs use the existing local caches. The earlier ten-table VizieR check uses the original 49 arcmin cones with validated row counts. The new narrow queries encountered mirror errors and were excluded. Unit tests read the saved results offline. Keep source identifiers as 64-bit integers or strings.
 
 Data credit goes to ESA Gaia / DPAC, CDS SIMBAD and VizieR, UCC, Bailer-Jones et al., LAMOST, SDSS/APOGEE/BOSS, DESI, NSF NOIRLab Astro Data Lab and the cited catalogue authors.
