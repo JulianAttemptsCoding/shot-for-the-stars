@@ -1,3 +1,10 @@
+# Candidate wide companions
+
+**The six-pair submission is superseded. Do not submit it or its cover letter.** See the [updated audit and next steps](STATUS.md) and [two-candidate review draft](review_draft.docx).
+
+<details>
+<summary>Historical six-pair proposal and old instructions</summary>
+
 # Six new double stars: the route to a name in the WDS
 
 Julian | AI-assisted archival analysis | 16 December 2026 | Manuscript ready to submit, not yet submitted
@@ -58,3 +65,5 @@ The submission must come from you, so it hasn't been sent.
 ## Limitations
 
 Projected separations and tangential velocities cannot prove a bound orbit. A shared motion through space without a bound orbit is still possible, especially for the widest pair. Masses come from the main sequence and ignore extinction. 14322−6429 is marginal. Two pairs are closer than about 2″, where Gaia astrometry is less reliable. The catalogue checks cannot rule out a recent or pending publication. The 2MASS position of 18151−2950 is probably affected by crowding.
+
+</details>

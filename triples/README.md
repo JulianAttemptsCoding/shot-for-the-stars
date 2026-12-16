@@ -1,6 +1,6 @@
 # A candidate third star in Puppis
 
-> Update 16 December 2026: this pair and five more are written up for the *Journal of Double Star Observations* in [doubles/](../doubles/README.md).
+> Updated 16 December 2026. [Two candidates remain under review](../doubles/STATUS.md) after checking all six proposed pairings against additional Gaia DR4 tables.
 
 Julian | AI-assisted archival analysis | 2026-12-15 Pacific time | Unpublished
 

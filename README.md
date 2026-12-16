@@ -10,9 +10,11 @@ A search for previously unreported stellar groups using public astrometry, photo
 | [Auriga](auriga/README.md) | Promising concentration of 16 stars. Priority unresolved, especially against GaiaDR4_OC_6. | [Local verification](auriga/METHODS.md) · [Search controls](search/README.md) |
 | [Orion](orion/Orion.md) | Lower priority. All ten were already listed within Ori–Per. | Run `python fetch.py` then `python replicate.py` inside `orion` for the local test. |
 
-## Six new double stars, ready to submit
+## Two candidate wide companions under review
 
-[Julian's six new double stars](doubles/README.md) are wide companions to Gaia DR4 spectroscopic binaries, and probably triple stars. The [manuscript](doubles/JDSO_manuscript.docx) is formatted for the refereed *Journal of Double Star Observations*. Once it is published, the Washington Double Star Catalog can list the pairs under a discoverer code in Julian's name. Under IAU rules, this is the realistic route for archival discoveries.
+[Current evidence and next checks](doubles/STATUS.md) · [Revised research draft](doubles/review_draft.docx)
+
+Three of the original six pairings have Gaia DR4 links. A fourth shows a velocity discrepancy. Neither remaining candidate has confirmed discovery credit.
 
 ## Eclipse timing
 
