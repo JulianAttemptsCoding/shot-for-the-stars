@@ -10,6 +10,10 @@ A search for previously unreported stellar groups using public astrometry, photo
 | [Auriga](auriga/README.md) | Promising concentration of 16 stars. Priority unresolved, especially against GaiaDR4_OC_6. | [Local verification](auriga/METHODS.md) · [Search controls](search/README.md) |
 | [Orion](orion/Orion.md) | Lower priority. All ten were already listed within Ori–Per. | Run `python fetch.py` then `python replicate.py` inside `orion` for the local test. |
 
+## Eclipse timing
+
+[Julian measured 17 eclipses in TIC 170081245](eclipses/alias48/README.md). The binary completes 48 orbits during one cycle of the Gaia DR4 eclipse model. Independent NEOWISE infrared observations support the TESS timing.
+
 ## Quick start
 
 Use Python 3.12 and the packages in [requirements.txt](requirements.txt). From the repository root run `python fetch.py` to download the public inputs, then `python check.py`. The latter command reruns the Cassiopeia and Auriga checks and the saved survey summary without network access. The optional larger search is documented separately. CSV source IDs must be handled as strings or 64-bit integers.

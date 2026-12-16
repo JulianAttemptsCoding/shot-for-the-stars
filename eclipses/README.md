@@ -1,5 +1,9 @@
 # Eclipse timing and stellar companions
 
+[TIC 170081245 completes 48 orbits in one Gaia eclipse-model cycle](alias48/README.md). The analysis includes all 17 eclipse times, an infrared check, predictions, code and offline tests.
+
+## Earlier studies
+
 These earlier research notes describe measurements made in public archives. They concern known systems and should not be taken as announcements of new objects. Open downloaded HTML files in a browser to inspect the interactive plots. Reproduction notes in those reports refer to separate analysis archives. This directory preserves the reports and figures only.
 
 | Object | Finding under review |
