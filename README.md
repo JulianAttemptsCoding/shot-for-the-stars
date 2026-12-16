@@ -10,6 +10,10 @@ A search for previously unreported stellar groups using public astrometry, photo
 | [Auriga](auriga/README.md) | Promising concentration of 16 stars. Priority unresolved, especially against GaiaDR4_OC_6. | [Local verification](auriga/METHODS.md) · [Search controls](search/README.md) |
 | [Orion](orion/Orion.md) | Lower priority. All ten were already listed within Ori–Per. | Run `python fetch.py` then `python replicate.py` inside `orion` for the local test. |
 
+## Julian's Knight
+
+[A nine-cell J with a unique minimum rule under explicit constraints](julian/README.md) | [Interactive demo](julian/knight.html)
+
 ## Two candidate wide companions under review
 
 [Current evidence and next checks](doubles/STATUS.md) · [Revised research draft](doubles/review_draft.docx)
