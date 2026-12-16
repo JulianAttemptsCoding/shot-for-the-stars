@@ -1,5 +1,7 @@
 # Eclipse timing and stellar companions
 
+[The eclipses of TIC 454543162 drift from a constant period](third-body/README.md). Gaia 2017 photometry confirms a prediction made from TESS alone, and the most likely cause is a hidden third star.
+
 [TIC 170081245 completes 48 orbits in one Gaia eclipse-model cycle](alias48/README.md). The analysis includes all 17 eclipse times, an infrared check, predictions, code and offline tests.
 
 ## Earlier studies

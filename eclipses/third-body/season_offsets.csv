@@ -1,0 +1,13 @@
+source,season,kind,offset_min,err_min,depth,events
+qlp,A,primary,1.3740,0.1758,0.0758,4
+qlp,A,secondary,4.6061,0.2945,0.0071,2
+qlp,B,primary,-1.9757,0.0355,0.0832,18
+qlp,B,secondary,1.3807,0.7463,0.0072,17
+qlp,C,primary,0.7849,0.1003,0.0820,20
+qlp,C,secondary,4.8513,0.7594,0.0071,19
+cut,A,primary,1.6552,0.1304,0.0790,6
+cut,A,secondary,3.6846,0.4199,0.0074,4
+cut,B,primary,-1.9001,0.0665,0.0753,21
+cut,B,secondary,0.1909,0.9435,0.0067,19
+cut,C,primary,0.7410,0.0739,0.0803,22
+cut,C,secondary,5.4373,0.8940,0.0072,22

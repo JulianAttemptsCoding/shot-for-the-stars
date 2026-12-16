@@ -12,6 +12,8 @@ A search for previously unreported stellar groups using public astrometry, photo
 
 ## Eclipse timing
 
+[Julian found that the eclipses of TIC 454543162 are drifting](eclipses/third-body/README.md). A curve fitted to TESS eclipse times from 2019 to 2023 predicted that 2017 eclipses would arrive 13.2 minutes late; independent Gaia photometry measures 13.0 ± 1.2 minutes. The likely cause is an unseen third star, and the two leading models disagree by about 40 minutes for eclipses in 2027.
+
 [Julian measured 17 eclipses in TIC 170081245](eclipses/alias48/README.md). The binary completes 48 orbits during one cycle of the Gaia DR4 eclipse model. Independent NEOWISE infrared observations support the TESS timing.
 
 ## Quick start
