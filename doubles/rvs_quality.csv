@@ -1,0 +1,5 @@
+source_id,grvs_mag,radial_velocity_single,radial_velocity_single_error,radial_velocity_single_is_valid,rv_invalid_reason,radial_velocity_sys,rv_nb_stat_transits,rv_nb_stat_transits_robust,rv_nb_deblended_transits,rv_min_robust,rv_max_robust,rv_amplitude_robust,rv_interquartile_range_robust,rv_mean_of_errors,rv_chisq_pvalue,fraction_double_lined
+3033874742246494848,10.6037245,-3.3417466,12.822135,true,0,,22,22,1,-64.16414,82.77562,146.93976,93.84585,5.4043226,0.0,0.0
+3033874742246495744,15.519169,249.58778,27.681263,false,8388608,,,,4,,,,,,,
+266583779637681408,12.308074,-6.1112847,2.2506282,true,0,,34,32,12,-52.492348,81.41973,133.91208,61.995064,8.088271,0.0,0.0
+266583779637681024,13.156632,24.15774,2.3820953,true,0,,37,31,9,-65.06588,232.71887,297.78476,50.51853,11.986664,0.0,0.0
