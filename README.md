@@ -1,6 +1,6 @@
 # Shot for the Stars
 
-Exploratory research record • 15 December 2026
+Exploratory research record • 20 December 2026
 
 A search for previously unreported stellar groups using public astrometry, photometry and spectra. The candidates are provisional. This AI-assisted work needs independent scientific review.
 
@@ -10,9 +10,17 @@ A search for previously unreported stellar groups using public astrometry, photo
 | [Auriga](auriga/README.md) | Promising concentration of 16 stars. Priority unresolved, especially against GaiaDR4_OC_6. | [Local verification](auriga/METHODS.md) · [Search controls](search/README.md) |
 | [Orion](orion/Orion.md) | Lower priority. All ten were already listed within Ori–Per. | Run `python fetch.py` then `python replicate.py` inside `orion` for the local test. |
 
+## Latest results
+
+[Review the evidence](discovery/RESULTS.md) · [Gaia velocity curves](discovery/double_orbits/four-clocks.png) · [TESS signal locations](discovery/double_orbits/tess-positions.png)
+
+A fresh search of Gaia spectra recovered both published orbital periods in 28 of 41 candidate pairs. The strongest follow-up target is **pair 15**. TESS images from two observing seasons show separate brightness variations near the expected positions. Whether the binaries orbit one another remains open. The possible fifth star has a conflicting distance estimate.
+
 ## Julian's Knight
 
 [A nine-cell J with a unique minimum rule under explicit constraints](julian/README.md) | [Interactive demo](julian/knight.html)
+
+[Download the verified recovery packet](discovery/Julian-Knight-Recovery.zip) · [Recovery tests and timing limits](discovery/knight_adder/RECOVERY.md)
 
 ## Two candidate wide companions under review
 
@@ -22,7 +30,7 @@ Three of the original six pairings have Gaia DR4 links. A fourth shows a velocit
 
 ## Eclipse timing
 
-[Julian found that the eclipses of TIC 454543162 are drifting](eclipses/third-body/README.md). A curve fitted to TESS eclipse times from 2019 to 2023 predicted that 2017 eclipses would arrive 13.2 minutes late; independent Gaia photometry measures 13.0 ± 1.2 minutes. The likely cause is an unseen third star, and the two leading models disagree by about 40 minutes for eclipses in 2027.
+[Julian found that the eclipses of TIC 454543162 are drifting](eclipses/third-body/README.md). A curve fitted to TESS eclipse times from 2019 to 2023 predicted that 2017 eclipses would arrive 13.2 minutes late; independent Gaia photometry measures 13.0 ± 1.2 minutes. The cause remains open. Gaia velocity measurements disfavor the original circular third-star model.
 
 [Julian measured 17 eclipses in TIC 170081245](eclipses/alias48/README.md). The binary completes 48 orbits during one cycle of the Gaia DR4 eclipse model. Independent NEOWISE infrared observations support the TESS timing.
 

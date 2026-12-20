@@ -1,0 +1,92 @@
+#
+#   VizieR Astronomical Server vizier.cfa.harvard.edu
+#    Date: 2026-12-17T12:47:17 [V7.6.1]
+#   In case of problem, please report to:	cds-question@unistra.fr
+#
+#
+#Coosys	J2000:	eq_FK5 J2000
+#INFO	service_protocol=ASU	  IVOID of the protocol through which the data was retrieved
+#INFO	request_date=2026-12-17T12:47:17	  Query execution date
+#INFO	request=https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FApJ%2F954%2F134%2Ftable1%2CJ%2FMNRAS%2F506%2F2269%2Fcatalog%2CB%2Fwds%2Fwds&-c=219.17638685+%2B12.16960000&-c.rs=60&-out.max=100&-out.add=_r&-out=Gaia%2CSCYA%2CPyoung%2CPmem%2CFound%2CSource1%2CSource2%2CWDS%2CDisc	  Full request URL
+#INFO	contact=cds-question@unistra.fr	  Email or URL to contact publisher
+#INFO	server_software=VizieR/7.6.1	  Software version
+#INFO	publisher=CDS	  Data centre that produced the VOTable
+#INFO	CatalogsExamined=3	
+#  3 catalogues with potential matches were examined.
+#
+#INFO	-c=219.176387+12.169600,rs=60.	
+#Constraint -out=Gaia,SCYA,Pyoung,Pmem,Found,Source1,Source2,WDS,Disc
+
+#RESOURCE=yCat_19540134
+#Name: J/ApJ/954/134
+#Title: SPYGLASS. IV. Young stars from Gaia DR3 (Kerr+, 2023)
+#INFO	ivoid=ivo://cds.vizier/j/apj/954/134	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/j/apj/954/134	    IVOID of underlying data collection
+#INFO	creator=Kerr R.	    First author or institution
+#INFO	cites=bibcode:2023ApJ...954..134K	    Article or Data origin sources
+#INFO	journal=ApJ	    Journal name
+#INFO	original_date=2023	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/J/ApJ/954/134	    Dataset landing page
+#INFO	citation=doi:10.26093/cds/vizier/ba-xt-46	    Dataset identifier that can be used for citation
+#INFO	publication_date=2026-07-02	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Coosys	H_2016.000:	ICRS
+#Table	J_ApJ_954_134_table1:
+#Name: J/ApJ/954/134/table1
+#Title: Candidate members of young associations
+#Column	_r	(F6.3)	Distance from center (219.17638685000+12.16960000000)[ICRS], at Epoch=J2016.0	[ucd=pos.angDistance]
+#Column	Gaia	(I19)	Gaia DR3 object identifier	[ucd=meta.id;meta.main]
+#Column	SCYA	(I3)	[1/116] SPYGLASS Catalog of Young Associations Group Identifier	[ucd=meta.id.parent]
+#Column	Pyoung	(D22.15)	[0/1.01]? Probability, stellar age<50Myr	[ucd=stat.probability]
+#Column	Pmem	(D21.14)	[2e-14/1] Probability, membership in SCYA group	[ucd=stat.probability]
+#Column	Found	(I1)	[0/1] SCYA Founding group member (4)	[ucd=meta.code]
+
+#RESOURCE=yCat_75062269
+#Name: J/MNRAS/506/2269
+#Title: Validation of Gaia EDR3 parallaxes (El-Badry+, 2021)
+#INFO	ivoid=ivo://cds.vizier/j/mnras/506/2269	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/j/mnras/506/2269	    IVOID of underlying data collection
+#INFO	creator=El-Badry K.	    First author or institution
+#INFO	cites=bibcode:2021MNRAS.506.2269E	    Article or Data origin sources
+#INFO	journal=MNRA	    Journal name
+#INFO	original_date=2021	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/J/MNRAS/506/2269	    Dataset landing page
+#INFO	publication_date=2026-08-07	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	J_MNRAS_506_2269_catalog:
+#Name: J/MNRAS/506/2269/catalog
+#Title: *Full binary catalogue
+#Column	_r	(F6.3)	Distance from center (219.1763868500000000950+12.1696000000000026375)[ICRS], at Epoch=J2016.0	[ucd=pos.angDistance]
+#Column	Source1	(I19)	Unique source identifier from Gaia EDR3 (I/350) (source_id1)	[ucd=meta.id;meta.main]
+#Column	Source2	(I19)	Unique source identifier from Gaia EDR3 (I/350) (source_id2)	[ucd=meta.id.assoc]
+_r	Source1	Source2
+arcsec	 	
+------	-------------------	-------------------
+ 0.093	1179022403117574272	1179022398821921664
+
+
+#RESOURCE=yCat_102026
+#Name: B/wds
+#Title: The Washington Visual Double Star Catalog (Mason+ 2001-) Supersedes {\bf I/237}
+#INFO	ivoid=ivo://cds.vizier/b/wds	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/b/wds	    IVOID of underlying data collection
+#INFO	creator=Mason B.D.	    First author or institution
+#INFO	cites=bibcode:2001AJ....122.3466M	    Article or Data origin sources
+#INFO	journal=AJ	    Journal name
+#INFO	original_date=2001	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/B/wds	    Dataset landing page
+#INFO	publication_date=2026-10-19	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Coosys	J2000_2000.000:	eq_FK5 J2000
+#Table	B_wds_wds:
+#Name: B/wds/wds
+#Title: The Washington Double Star Catalog (main part)
+#Column	_r	(F5.2)	Distance from center (14 36 42.33+12 10 10.6)[FK5/J2000], at Epoch=J2000.0	[ucd=pos.angDistance]
+#Column	WDS	(A10)	WDS name (based on J2000 position)	[ucd=meta.id;meta.main]
+#Column	Disc	(A7)	Discoverer Code (1 to 4 letters) and Number (5)	[ucd=meta.id]
+_r	WDS	Disc
+arcsec	 	
+-----	----------	-------
+ 0.82	14367+1210	STF1861
+ 0.82	14367+1210	STF1861
+

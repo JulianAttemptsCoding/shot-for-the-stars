@@ -1,0 +1,4 @@
+#N Three cells to Julian's Knight, six ticks to orbit
+#C Equivalent to tick6.rle. This rule preserves the orbit only.
+x = 5, y = 3, rule = B2-a3e4aijy5any/S01c2ackn3ae4eijqr5aiknr6c
+obo2$4bo!

@@ -1,0 +1,6 @@
+sample,n,observed,expected,greater_equal,tail,hits_narrow,hits_wide,seed,draws,grouped,exact_expected
+main,10,0,0.0,100000,1.0,0,0,362053,100000,False,0.0
+both_new,2,0,0.0,100000,1.0,0,0,362053,100000,False,0.0
+mass4,9,0,0.0,100000,1.0,0,0,362053,100000,False,0.0
+precise,10,0,0.0,100000,1.0,0,0,362053,100000,False,0.0
+grouped,10,0,0.0,100000,1.0,0,0,362053,100000,True,0.0

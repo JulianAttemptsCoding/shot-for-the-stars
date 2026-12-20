@@ -1,0 +1,9 @@
+Question | Could an upcoming TESS sector distinguish the already frozen 2027 ephemerides for TIC 454543162? A new on-chip sector, or disagreement with the six known positive controls, would change the next archive check.
+
+Evidence | [NASA's schedule](https://heasarc.gsfc.nasa.gov/docs/tess/sector.html) and [MIT's sector 114 page](https://tess.mit.edu/observations/sector-114/) include the March date. But [tess-point](https://github.com/tessgi/tess-point) predicts **no new on-chip sector through sector 134**, scheduled to end 13 September 2028. The closest [projected detector edges](../timing/near_misses.csv) in 111, 112, 113, 114 are 12.11°, 4.61°, 1.50° and 2.20° away. Other camera centers in [108–134](../timing/sector_calendar.csv) beyond 30° did not require chip-edge fits. Zeros in the camera/CCD columns denote skipped distant cameras.
+
+Check | From the project root run `python -m pip download tess-point==0.9.5.post1 --only-binary=:all: --no-deps -d search/groups` then `python discovery/timing/footprint.py`. The script verifies the PyPI SHA-256 digest. All 27 calendar pointings agree with package values within 0.01° per axis. Recovered exactly the [six sectors, cameras and CCDs](../timing/camera_check.csv) in MAST. Forward and inverse positions agree within 0.00001 arcsec as an internal numerical check, not telescope accuracy. No future sector covers any of 24 directions on a 0.10° test ring. All 19 project tests passed.
+
+Decision | Retire the earlier suggested January and April TESSCut checks under unchanged pointings. This stress test is not a distribution for spacecraft errors. The two timing extrapolations remain frozen. No data from 2027 were analyzed.
+
+Next | Seek an independent public historical survey with sufficient in-eclipse coverage, or an independent southern observation. Check public TESS plans again only upon revision or extension. A measured deviation can distinguish extrapolations without identifying its physical cause.

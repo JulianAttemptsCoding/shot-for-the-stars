@@ -1,0 +1,9 @@
+#N Knight addition
+#C One bit. (1, 0) then (0, 0). Spacing 84. Read at 581.
+x = 260, y = 223, rule = MAPBCleWGEkSjNgEeiBhDCAJEijSDKxzDLJFECBsDBAJJAohOiAAyKBJJIIgAJAoBBIBiKBJAgIooIA4BJAqAAIoA
+255b2o$255b2obo$255b2o2bo$258b2o18$247b3o$245bo2b2o$245bobobo$246bo18$
+67b2o$65bob2o$64bo2b2o$64b2o18$74b3o$74b2o2bo$74bobobo$77bo3$53bo2bo$5
+3bo3bo$53b4o$53bo18$64bo$63bo2b2o$64b4o$65bo6$2b2o$bobo2$3o$3o9b4o$14b
+o$14bo$12bobo$13bo2$21b3o$21b2o$21bobo$24bo$22b2o10bo$33bobo$35b2o$34b
+2o$34b2o$45bobo$45b2o$44bo2bo$44b3o87$58b2o$60bo$57bobo$57b2o$57b3o6$3
+6b3o$36b3o2$37bobo$38b2o!

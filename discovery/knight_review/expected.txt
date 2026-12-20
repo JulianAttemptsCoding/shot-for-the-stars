@@ -1,0 +1,11 @@
+Knight displacement (2, 1) fixed classes 58 60 70 70
+tile gaps (4, 4) population at 24+36n = 12+8n
+puffer free bits for exact path alone / with J / with both seeds 27 14 13
+mover free bits for exact path alone / with J / with both seeds 17 11 8
+incompatible representative indices [94, 118, 171, 383]
+family check, population / shapes / leaves 1 1 1
+family check, population / shapes / leaves 2 5 5
+family check, population / shapes / leaves 3 31 44
+fixed rule, population / connected / later contact / movers 4 2974 158 0 0
+fixed rule, population / connected / later contact / movers 5 51870 7480 16 0
+PASS

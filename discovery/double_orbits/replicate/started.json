@@ -1,0 +1,5 @@
+{
+  "utc": "2026-12-20T13:38:22Z",
+  "plan": "28611a2bbb2739e93cf5a637aef404757f674b334aff3a2e50200a10ee2e8cf1",
+  "query": "SELECT b.source_id,b.solution_type,b.period,b.period_error,b.eccentricity,b.semi_amplitude_primary,b.center_of_mass_velocity,b.center_of_mass_velocity_error,b.rv_n_obs_primary,g.ra,g.dec,g.parallax,g.parallax_error,g.pmra,g.pmdec,g.pmra_error,g.pmdec_error,g.phot_g_mean_mag,g.bp_rp,g.ruwe\nFROM gaiadr4.nss_two_body_orbit b JOIN gaiadr4.gaia_source g ON b.source_id=g.source_id\nWHERE b.solution_type IN ('SB1','SB2') AND b.period BETWEEN 0.3 AND 1200\nAND b.period_error>0 AND b.period_error<0.01*b.period AND b.rv_n_obs_primary>=12\nAND b.semi_amplitude_primary>=5 AND b.center_of_mass_velocity_error>0\nAND b.center_of_mass_velocity_error<5 AND g.parallax>0.35 AND g.parallax_over_error>=12\nAND g.ruwe<2 AND g.pm>1 AND g.phot_g_mean_mag<15"
+}

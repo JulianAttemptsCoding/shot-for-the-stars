@@ -1,0 +1,40 @@
+C.D.S.  -  SIMBAD4 rel 1.8  -  2026.12.17CET07:50:56
+
+coord 135.793026 -66.274911 (ICRS, J2000, 2000.0), radius: 20 arcsec
+--------------------------------------------------------------------
+
+Object TYC 8939-2139-1  ---  SB*  ---  OID=@7764878   (@@-1,255)  ---  coobox=21263
+
+Coordinates(ICRS,ep=J2000,eq=2000): 09 03 10.3656215160  -66 16 29.938540368 (Opt ) A [0.0091 0.0104 90] 2020yCat.1350....0G
+Coordinates(FK4,ep=B1950,eq=1950): 09 02 22.4640546815  -66 04 33.292493411
+Coordinates(Gal,ep=J2000,eq=2000): 282.6649667667272  -12.8716648177885
+hierarchy counts: #parents=1, #children=0, #siblings=0
+Proper motions: -13.606 14.748 [0.012 0.014 90] A 2020yCat.1350....0G
+Parallax: 1.4618 [0.0103] A 2020yCat.1350....0G
+Radial Velocity: 2.61 [5.82] D 2018yCat.1345....0G
+Redshift: 0.000009 [0.000019] D 2018yCat.1345....0G
+cz: 2.61 [5.82] D 2018yCat.1345....0G
+Flux B : 12.24 [0.18] D 2000A&A...355L..27H
+Flux V : 11.63 [0.14] D 2000A&A...355L..27H
+Flux G : 11.588381 [0.002759] C 2020yCat.1350....0G
+Flux J : 10.635 [0.032] C 2003yCat.2246....0C
+Flux H : 10.423 [0.033] C 2003yCat.2246....0C
+Flux K : 10.33 [0.026] C 2003yCat.2246....0C
+Spectral type: ~ ~ ~
+Morphological type: ~ ~ ~
+Angular size:     ~     ~   ~ (~)  ~ ~
+
+Identifiers (6):
+   TIC 302857678                        Gaia DR3 5248201103707836928         TYC 8939-2139-1                    
+   2MASS J09031034-6616300              Gaia DR1 5248201099407550976         Gaia DR2 5248201103707836928       
+
+Bibcodes  1850-2027 () (2):
+  2023A&A...674A..34G  2018A&A...615A..49C                        
+
+Measures (distance:2  PLX:3  PM:2  V*:1  velocities:1  ):
+distance:2PLX:3PM:2V*:1velocities:1
+
+Notes (0) :
+
+================================================================================
+

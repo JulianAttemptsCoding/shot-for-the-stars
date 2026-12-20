@@ -1,0 +1,2 @@
+!! No astronomical object found : 
+ coord 241.504211 -40.114426 (ICRS, J2000, 2000.0), radius: 15 arcsec

@@ -1,0 +1,159 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Julian’s Knight • Timing experiment</title>
+<style>
+*{box-sizing:border-box}body{background:#f6f4ec;color:#172d2a;font:16px/1.5 system-ui;margin:0}main{max-width:960px;margin:auto;padding:4vw 22px}small,b,button{font-weight:650}small{color:#356454;letter-spacing:.13em}h1{font:normal clamp(44px,8vw,77px)/1 Georgia;margin:14px 0}h2{margin:0 0 8px;font:normal 30px Georgia}section{padding:24px 0;border-top:1px solid #a6b8ac}input,button,select{font:inherit;border:1px solid #8ca69c;background:#fffdf7;border-radius:7px;padding:10px;display:block;width:100%;color:inherit}button{background:#174c40;cursor:pointer;color:white;border:0;padding:12px 18px;font-weight:650;width:auto}button:hover{background:#226551}button:disabled{opacity:.4}label{font-size:14px;font-weight:600}input,select{margin-top:6px;font-size:16px;font-weight:400}form{display:grid;grid-template-columns:1fr 1fr 1.5fr 2fr;gap:14px;align-items:end}form button,#why{grid-column:1/-1}aside{background:#183831;color:#fff;padding:22px;border-radius:10px;margin:10px 0 28px}#trail{display:flex;gap:5px;margin:20px 0 8px}#trail span{flex:1;padding:14px 2px;text-align:center;border:1px solid #67877c;border-radius:6px;font-size:clamp(12px,2vw,18px)}#trail span:nth-child(4){background:#f4cd71;color:#162f29}#out{font-weight:500}table{border-collapse:collapse;width:100%;text-align:left;font-size:14px}td,th{border-bottom:1px solid #c0cdc3;padding:10px 5px}p{max-width:76ch}#history{overflow:auto;margin:16px 0}#save{font-size:14px}footer{font-size:14px;color:#486157}@media(max-width:690px){form{grid-template-columns:1fr 1fr}aside{padding:16px}}
+</style>
+<main><small>EXPERIMENT 01 &nbsp; / &nbsp; BINARY ADDITION</small><h1>Julian’s Knight</h1>
+<p>Can five additions share one grid and still finish cleanly? Set the fourth addition and the interval between launches. Make a prediction before you run the rule.</p>
+<section><form id="f">
+<label>First number<input id="a" type="number" required min="0" max="15" value="8"></label>
+<label>Second number<input id="b" type="number" required min="0" max="15" value="0"></label>
+<label>Spacing in ticks<input id="gap" type="number" min="469" max="1200" value="469" required></label>
+<label>Prediction<select id="guess" required><option value="">Choose one</option><option>Clean</option><option>Mismatch</option></select></label>
+<label id="why">Reason or hypothesis<input id="note" placeholder="What do you expect to change, and why?" maxlength="500"></label>
+<button id="go">Run all five additions</button></form></section>
+<aside><h2>Launch order</h2><div id="trail"></div><div role="status" id="out">The grid starts with all data and clock pulses in place.</div></aside>
+<section><h2>Experiment log</h2><p>Change one setting at a time. To check a control, use 1,063 ticks. Compare 0 + 0 with 8 + 0 at a spacing of 557.</p>
+<div id="history"><table><thead><tr><th>Input</th><th>Gap</th><th>Prediction</th><th>Result</th><th>Extra</th><th>Missing</th></tr></thead><tbody id="log"></tbody></table></div>
+<button disabled id="save">Save observations (.json)</button></section>
+<footer>Four bits per input. “Clean” requires the exact expected cells across the grid at readout. It does not test every intermediate state. Runs stay on this device and clear when you close or reload the page. Save the log to keep predictions, notes and results. AI-assisted research tool for Julian.</footer></main>
+<script>
+/* Independent integer implementation for the calculator. x,y increase right,down. */
+'use strict';
+const KEY='MAPBCleWGEkSjNgEeiBhDCAJEijSDKxzDLJFECBsDBAJJAohOiAAyKBJJIIgAJAoBBIBiKBJAgIooIA4BJAqAAIoA';
+const stride=32768;
+function pt(x,y){return x+y*stride}
+function xy(p){const y=Math.round(p/stride);return [p-stride*y,y]}
+const bits=atob(KEY.substring(3)+'==');
+const map=Array.from({length:512},(_,i)=>bits.charCodeAt(i>>3)>>(7-i%8)&1);
+const delta=[-stride-1,-stride,1-stride,-1,0,1,stride-1,stride,stride+1];
+function step(s){
+ const codes=new Map();
+ for(const p of s){
+  for(let i=0;i<9;i++){
+   let q=p+delta[i];codes.set(q,(codes.get(q)||0)|(1<<i))
+  }
+ }
+ let out=[];codes.forEach((v,p)=>{if(map[v])out.push(p)});return out
+}
+const j=[[pt(0,0),pt(1,0),pt(2,0),pt(3,0),pt(2,1),pt(2,2),pt(0,3),pt(2,3),pt(1,4)]];
+for(let k=0;k<7;k++)j.push(step(j[k]));
+function J(t){let q=Math.floor(t/8);return j[t-8*q].map(p=>p+pt(2*q,q))}
+function add(s,x,y){return s.map(p=>p+pt(x,y))}
+function flip(s,fn){return s.map(p=>fn(...xy(p)))}
+function A(t){return J(t)}
+function B(t){return flip(J(t),(x,y)=>pt(x,10-y))}
+function D(t){return flip(J(t+1),(x,y)=>pt(y+15,x-24))}
+function E(t){return add(J(t+1),-12,-4)}
+function F(t){return flip(J(t+2),(x,y)=>pt(193-y,x-93))}
+function G(t){return flip(J(t+2),(x,y)=>pt(12+x,87-y))}
+function SUM(t){return add(E(t-183),34,19)}
+function site(s,i){return add(s,i*142,-24*i)}
+function launch(a,b,n,delay){
+ let cells=[];
+ for(let i=0;i<n;i++){
+  const t=-29-471*i-delay;
+  let clocks=[...D(t),...E(t),...add(D(t-183),34,19),...SUM(t),...F(t),...G(t)];
+  if((a>>i)&1)clocks.push(...A(t));if((b>>i)&1)clocks.push(...B(t));
+  cells.push(...site(clocks,i))
+ }
+ if(new Set(cells).size!==cells.length)throw Error('Inputs overlap');
+ return cells
+}
+function lane(i,n,t){let k=Math.min(i,n-1);return site((i===n?G:SUM)(t-29-k*471),k)}
+
+const rule=map.join('');
+if(!/^[01]{512}$/.test(rule)||rule[0]!=='0')throw Error('rule');
+const kernel=new Uint8Array(65536);
+for(let m=0;m<65536;m++){
+  let out=0;
+  for(const origin of [0,1,4,5]){
+    let mask=0;
+    for(const delta of [0,1,2,4,5,6,8,9,10])
+      mask=2*mask+((m>>>(origin+delta))&1);
+    out|=Number(rule[mask])<<origin;
+  }
+  kernel[m]=out;
+}
+const W=4096,O=4096,limit=262144;
+const blocks=new Uint16Array(W*W);
+const keys=new Int32Array(limit),vals=new Uint8Array(limit);
+const pending=new Int32Array(4*limit);
+function run(c){
+  let n=0;
+  for(const [x,y] of c.start){
+    if(!Number.isInteger(x)||!Number.isInteger(y)||Math.abs(x)>=O-4||Math.abs(y)>=O-4)
+      throw Error('input bounds');
+    const k=((x+O)>>1)+W*((y+O)>>1);
+    if(!blocks[k])keys[n++]=k;
+    if(n>=limit)throw Error('initial capacity');
+    blocks[k]|=1<<((x&1)+4*(y&1));
+  }
+  for(let j=0;j<n;j++){vals[j]=blocks[keys[j]];blocks[keys[j]]=0;}
+  for(let tick=0;tick<c.ticks;tick++){
+    const offset=(tick&1)?0:-W-1;
+    let used=0;
+    for(let j=0;j<n;j++){
+      const p=keys[j],v=vals[j],col=p&(W-1);
+      if(col<=0||col>=W-1||p<W||p>=W*(W-1))throw Error('evolution bounds');
+      const k=p+offset;
+      if(!blocks[k])pending[used++]=k;
+      blocks[k]|=v<<10;
+      if(!blocks[k+1])pending[used++]=k+1;
+      blocks[k+1]|=v<<8;
+      if(!blocks[k+W])pending[used++]=k+W;
+      blocks[k+W]|=v<<2;
+      if(!blocks[k+W+1])pending[used++]=k+W+1;
+      blocks[k+W+1]|=v;
+    }
+    n=0;
+    for(let j=0;j<used;j++){
+      const p=pending[j],v=kernel[blocks[p]];
+      blocks[p]=0;
+      if(v){
+        if(n>=limit)throw Error('evolution capacity');
+        keys[n]=p;vals[n++]=v;
+      }
+    }
+    if(n===0)break;
+  }
+  const result=[],shift=(c.ticks&1)-O;
+  for(let j=0;j<n;j++){
+    const p=keys[j],x=2*(p&(W-1))+shift,y=2*(p>>>12)+shift;
+    for(const b of [0,1,4,5])
+      if((vals[j]>>>b)&1)result.push([x+(b&1),y+(b>>>2)]);
+  }
+  return result;
+}
+
+const el=id=>document.getElementById(id),logbook=[];
+function batch(a,b,gap){
+ const seen=new Set(),near=new Set();let touching=false;
+ for(let m=0;m<5;m++){
+  const row=launch(m===3?a:0,m===3?b:0,4,m*gap);
+  for(let p of row)if(near.has(p))touching=true;
+  for(let p of row){seen.add(p);for(let dx=-2;dx<=2;dx++)for(let dy=-2;dy<=2;dy++)near.add(p+pt(dx,dy))}
+ }
+ const ticks=497+3*471+4*gap, start=Array.from(seen,xy);
+ const final=run({start,ticks});
+ const expected=new Set();for(let i=0;i<=4;i++)if(((a+b)>>i)&1)for(let p of lane(i,4,ticks-3*gap))expected.add(p);
+ const extra=final.filter(([x,y])=>!expected.has(pt(x,y))).length,missing=expected.size-final.length+extra;
+ return {ticks,touching,extra,missing,observed:extra||missing?'Mismatch':'Clean'}
+}
+function paint(){
+ el('trail').replaceChildren();for(let i=0;i<5;i++){
+ const e=document.createElement('span');e.textContent=i===3?el('a').value+' + '+el('b').value:'0 + 0';el('trail').append(e)}
+}
+paint();el('f').oninput=()=>{paint();el('out').textContent='Run to evaluate the current settings.'};
+el('f').onsubmit=e=>{
+ e.preventDefault();const a=+el('a').value,b=+el('b').value,gap=+el('gap').value,prediction=el('guess').value;
+ const test={utc:new Date().toISOString(),a,b,gap,prediction,reason:el('note').value};
+ try{
+ const s=batch(a,b,gap);logbook.push({...test,...s});
+ el('out').textContent=s.observed+' at tick '+s.ticks.toLocaleString('en-US')+'. Expected fourth answer '+(a+b)+'. '+s.extra+' extra cells and '+s.missing+' missing. '+(s.touching?'Some words already shared update windows at launch.':'Separate launch windows.');
+ const tr=el('log').insertRow(0);for(let v of [a+' + '+b,gap,prediction,s.observed,s.extra,s.missing])tr.insertCell().textContent=v;
+ el('save').disabled=false;el('guess').value='';el('note').value='';
+ }catch(error){el('out').textContent='No result. '+error.message}
+};
+el('save').onclick=()=>{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify({rule:KEY,width:4,order:'Five zero additions with fourth input varied',trials:logbook},null,2)],{type:'application/json'}));a.download='julian-knight-observations.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),5000)};
+</script></html>

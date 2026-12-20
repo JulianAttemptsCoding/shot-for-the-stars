@@ -1,0 +1,44 @@
+C.D.S.  -  SIMBAD4 rel 1.8  -  2026.12.20CET14:54:01
+
+Gaia DR3 6185430995676754816
+----------------------------
+
+Object UCAC4 305-071332  ---  SB*  ---  OID=@19705384   (@@-1,255)  ---  coobox=15971
+
+Coordinates(ICRS,ep=J2000,eq=2000): 12 52 59.7430658264  -29 03 20.409184372 (Opt ) A [0.0184 0.0150 90] 2020yCat.1350....0G
+Coordinates(FK4,ep=B1950,eq=1950): 12 50 17.7411923268  -28 47 02.878757020
+Coordinates(Gal,ep=J2000,eq=2000): 303.3416774540521  +33.8148389785878
+hierarchy counts: #parents=0, #children=0, #siblings=0
+Proper motions: -1.472 -9.496 [0.022 0.015 90] A 2020yCat.1350....0G
+Parallax: 2.7844 [0.0208] A 2020yCat.1350....0G
+Radial Velocity: 9.27 [7.51] D 2022yCat.1355....0G
+Redshift: 0.000031 [0.000025] D 2022yCat.1355....0G
+cz: 9.27 [7.51] D 2022yCat.1355....0G
+Flux B : 12.982 [0.02] D 2012yCat.1322....0Z
+Flux V : 12.270 [0.02] D 2012yCat.1322....0Z
+Flux G : 12.118115 [0.002802] C 2022yCat.1355....0G
+Flux R : 12.173 [0.07] E 2012yCat.1322....0Z
+Flux J : 10.989 [0.023] C 2003yCat.2246....0C
+Flux H : 10.658 [0.026] C 2003yCat.2246....0C
+Flux K : 10.563 [0.021] C 2003yCat.2246....0C
+Flux g : 12.576 [0.02] D 2012yCat.1322....0Z
+Flux r : 12.081 [0.03] D 2012yCat.1322....0Z
+Flux i : 11.907 [0.07] D 2012yCat.1322....0Z
+Spectral type: ~ ~ ~
+Morphological type: ~ ~ ~
+Angular size:     ~     ~   ~ (~)  ~ ~
+
+Identifiers (4):
+   Gaia DR3 6185430995676754816         UCAC4 305-071332                     2MASS J12525973-2903203            
+   WISE J125259.75-290320.4                                                                                     
+
+Bibcodes  1850-2027 () (1):
+  2023A&A...674A..34G                                    
+
+Measures (distance:1  PLX:1  PM:1  V*:1  velocities:1  ):
+distance:1PLX:1PM:1V*:1velocities:1
+
+Notes (0) :
+
+================================================================================
+

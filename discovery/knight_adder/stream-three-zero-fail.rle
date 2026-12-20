@@ -1,0 +1,28 @@
+#N Knight addition
+#C Deliberate failure. 3 bits. [(0, 0), (0, 0), (0, 0)]. Gap 480. Check after 2399 ticks.
+x = 991, y = 905, rule = MAPBCleWGEkSjNgEeiBhDCAJEijSDKxzDLJFECBsDBAJJAohOiAAyKBJJIIgAJAoBBIBiKBJAgIooIA4BJAqAAIoA
+986b2o$987b2obo$986b3obo40$342b2o$339bob2o$339bob3o24$328b4o$328bo2bo$
+328bob3o$329b4o49$926b2o$927b2obo$926b3obo19$786b4o$786bo2bo$785b3obo$
+785b4o18$402b2o$399bob2o$399bob3o19$256b4o$256bo2bo$256bob3o$257b4o2$3
+88b4o$388bo2bo$388bob3o$389b4o19$245b3o$245b2o2bo$245bobobo$248bo27$86
+6b2o$867b2obo$866b3obo19$726b4o$726bo2bo$725b3obo$725b4o18$462b2o$459b
+ob2o123b3o$459bob3o120bo2b2o$584bobobo$585bo17$316b4o$316bo2bo$316bob3
+o$317b4o2$448b4o$448bo2bo$448bob3o$449b4o14$50b2o121b3o$173b2o2bo$50b2
+o121bobobo$49b3o124bo$49bobo8b3o$60bo2bo241b3o$60bob2o241b2o2bo$60b4o2
+41bobobo$62b2o244bo19$163bo$162bo2b2o$163b4o$164bo26$666b4o$666bo2bo$6
+65b3obo$665b4o$170b2o2$170b2o$169b3o$169bobo8b3o$180bo2bo$180bob2o$180
+b4o$182b2o10$526b3o$524bo2b2o$524bobobo$525bo2$24b3o$24bo2bo$24bob2o$2
+4b4o$26b2o8b3o$36b2o$36bobo$39bo$37b2o7$376b4o$376bo2bo$376bob3o$377b4
+o19$233b3o54b2o$233b2o2bo$233bobobo52b2o$236bo52b3o$289bobo8b3o$300bo2
+bo61b3o$300bob2o61b2o2bo$300b4o61bobobo$302b2o64bo15$144b3o$144bo2bo$1
+44bob2o$144b4o$146b2o8b3o64bo$156b2o64bo2b2o$156bobo64b4o$159bo64bo$15
+7b2o15$3o$2o$obo$3bo$b2o10bo$12bobo$14b2o$13b2o$13b2o24$466b3o$464bo2b
+2o$464bobobo$465bo2$264b3o$264bo2bo$264bob2o$264b4o$266b2o8b3o$276b2o$
+276bobo$279bo$277b2o15$120b3o$120b2o$120bobo$123bo$121b2o10bo$132bobo$
+134b2o$133b2o$133b2o6$293b3o$293b2o2bo$293bobobo$296bo24$283bo$282bo2b
+2o$283b4o$284bo16$240b3o$240b2o$240bobo$243bo$241b2o10bo$252bobo$254b2
+o$253b2o$253b2o91$277b2o$279bo$276bobo$276b2o$276b3o31$302b2o$300b4o$3
+00bob2o$300bo2bo$300b3o21$157b2o$159bo$156bobo$156b2o$156b3o6$325bobo$
+325b3o$326b2o2$326b2o21$182b2o$180b4o$180bob2o$180bo2bo$180b3o21$37b2o
+$39bo$36bobo$36b2o$36b3o6$205bobo$205b3o$206b2o2$206b2o21$62b2o$60b4o$
+60bob2o$60bo2bo$60b3o31$85bobo$85b3o$86b2o2$86b2o!

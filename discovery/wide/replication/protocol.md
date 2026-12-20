@@ -1,0 +1,7 @@
+# Second sample · 2026-12-18 UTC
+
+Question | Does the excess of candidate companions over 120″ displaced fields survive in a fresh set of primaries? At high contrast the G < 19.5 limit can favor brighter primaries. Check how many preferred pairs remain if we impose a common contrast ceiling of six magnitudes, and report 5 ≤ ΔG < 6 separately. ΔG is neighbor G minus primary G.
+
+Use the frozen 30,000-row parent from [fetch.py](../fetch.py), SHA-256 09b7342807760c33d96bed911b0cee083a55541222182464a9836e524e4c7f11. Keep parallax > 1 mas and absolute Galactic latitude > 12°. Exclude every primary ID in the first 2,400, triples/targets.csv, search/priority_targets.csv and wide/mass_targets.csv. Drop duplicate IDs and missing systemic uncertainties. Select the next 160 by increasing formal systemic uncertainty, then source ID. Use NumPy default_rng(181226) for uniform position angles at 120″. Save and hash the full target and control list before any neighbor query. This is a disjoint replication of the wide screen using the same capped parent catalog.
+
+Apply [the original cuts](../protocol.md) to each real and comparison field. Retain rejected rows with reasons. The main comparison is the number of distinct centers with at least one preferred candidate before and after the contrast ceiling. Zero or reversed excess weakens replication. Repeat with 0.03 mas added in quadrature to the combined parallax error. Report any prior checks separately. Neither the comparison nor a null in a small bin establishes binding, priority or completeness.

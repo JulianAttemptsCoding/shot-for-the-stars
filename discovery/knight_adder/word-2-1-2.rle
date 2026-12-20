@@ -1,0 +1,10 @@
+#N Knight addition
+#C 2 bits. 1 + 2. Read after 968 ticks.
+x = 430, y = 369, rule = MAPBCleWGEkSjNgEeiBhDCAJEijSDKxzDLJFECBsDBAJJAohOiAAyKBJJIIgAJAoBBIBiKBJAgIooIA4BJAqAAIoA
+426b4o$426bo2bo$425b3obo$425b4o39$136b4o$136bo2bo$136bob3o$137b4o24$12
+5b3o$125b2o2bo$125bobobo$128bo70$226b3o$224bo2b2o$224bobobo$225bo2$24b
+3o$24bo2bo$24bob2o$24b4o$26b2o8b3o$36b2o$36bobo$39bo$37b2o29$53b3o$53b
+2o2bo$53bobobo$56bo24$43bo$42bo2b2o$43b4o$44bo16$3o$2o$obo$3bo$b2o10bo
+$12bobo$14b2o$13b2o$13b2o$24bobo$24b2o$23bo2bo$23b3o45$49b2o$49b2o$50b
+2o$48bobo$49bo38$37b2o$39bo$36bobo$36b2o$36b3o31$62b2o$60b4o$60bob2o$6
+0bo2bo$60b3o!

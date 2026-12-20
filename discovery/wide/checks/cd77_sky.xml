@@ -1,0 +1,1451 @@
+<?xml version="1.0" encoding="utf-8"?><?xml-stylesheet type="text/xsl" href="votable_sia.xsl"?>
+<!-- Produced with astropy.io.votable version 7.2.0
+     http://www.astropy.org/ -->
+<VOTABLE version="1.2" xmlns="http://www.ivoa.net/xml/VOTable/v1.2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.ivoa.net/xml/VOTable/v1.2">
+ <DESCRIPTION>
+  SkyMapper DR4 Image Access
+ </DESCRIPTION>
+ <RESOURCE type="results">
+  <DESCRIPTION>
+   By downloading SkyMapper data you agree to observe the policies
+   published at http://skymapper.anu.edu.au/policies/
+  </DESCRIPTION>
+  <INFO name="QUERY_STATUS" value="OK"/>
+  <PARAM ID="Service_Name" arraysize="*" datatype="char" name="Service Name" value="SkyMapper DR4 Simple Image Access Service (Public Access)"/>
+  <PARAM ID="Service_Identifier" arraysize="*" datatype="char" name="Service Identifier" value="ivo://nci.org.au/skymapper/siap"/>
+  <PARAM ID="Service_URL" arraysize="*" datatype="char" name="Service URL" value="https://api.skymapper.nci.org.au/public/siap/dr4/query?"/>
+  <PARAM ID="Service_Publisher" arraysize="*" datatype="char" name="Service Publisher" value="National Computational Infrastructure Australia (ivo://nci.org.au)"/>
+  <PARAM ID="Service_Contact" arraysize="*" datatype="char" name="Service Contact" value="SkyMapper Helpdesk (skymapper@anu.edu.au)"/>
+  <PARAM ID="INPUT_POS" arraysize="*" datatype="char" name="INPUT:POS" value="230.8258,-78.4148"/>
+  <PARAM ID="INPUT_SIZE" arraysize="*" datatype="char" name="INPUT:SIZE" value="0.105"/>
+  <PARAM ID="INPUT_BAND" arraysize="*" datatype="char" name="INPUT:BAND" value="g,r,i,z"/>
+  <PARAM ID="INPUT_FORMAT" arraysize="*" datatype="char" name="INPUT:FORMAT" value="image/fits"/>
+  <PARAM ID="INPUT_VERB" arraysize="*" datatype="char" name="INPUT:VERB" value="3"/>
+  <TABLE nrows="47">
+   <FIELD ID="image_name" arraysize="*" datatype="char" name="image_name" ucd="VOX:Image_Title">
+    <DESCRIPTION>
+     Image name
+    </DESCRIPTION>
+   </FIELD>
+   <FIELD ID="format" arraysize="*" datatype="char" name="format" ucd="VOX_Image_Format">
+    <DESCRIPTION>
+     MIME-type of the requested image
+    </DESCRIPTION>
+   </FIELD>
+   <FIELD ID="band" arraysize="*" datatype="char" name="band" ucd="VOX:BandPass_ID">
+    <DESCRIPTION>
+     SkyMapper filter (u,v,g,r,i,z)
+    </DESCRIPTION>
+   </FIELD>
+   <FIELD ID="get_image" arraysize="*" datatype="char" name="get_image" ucd="VOX:Image_AccessReference">
+    <DESCRIPTION>
+     Image download URL
+    </DESCRIPTION>
+   </FIELD>
+   <FIELD ID="preview" arraysize="*" datatype="char" name="preview" ucd="meta.ref.url">
+    <DESCRIPTION>
+     Download PNG preview
+    </DESCRIPTION>
+   </FIELD>
+   <FIELD ID="get_fits" arraysize="*" datatype="char" name="get_fits" ucd="meta.ref.url">
+    <DESCRIPTION>
+     Download FITS
+    </DESCRIPTION>
+   </FIELD>
+   <FIELD ID="get_mask" arraysize="*" datatype="char" name="get_mask" ucd="meta.ref.url">
+    <DESCRIPTION>
+     Download FITS bitmask
+    </DESCRIPTION>
+   </FIELD>
+   <FIELD ID="ra_cntr" datatype="double" name="ra_cntr" precision="F5" ucd="POS_EQ_RA_MAIN" unit="deg">
+    <DESCRIPTION>
+     ICRS Right Ascension of the image centre
+    </DESCRIPTION>
+   </FIELD>
+   <FIELD ID="dec_cntr" datatype="double" name="dec_cntr" precision="F5" ucd="POS_EQ_DEC_MAIN" unit="deg">
+    <DESCRIPTION>
+     ICRS Declination of the image centre
+    </DESCRIPTION>
+   </FIELD>
+   <FIELD ID="exptime" datatype="float" name="exptime" precision="F1" ucd="time.duration;obs.exposure" unit="s">
+    <DESCRIPTION>
+     On-sky exposure time
+    </DESCRIPTION>
+   </FIELD>
+   <FIELD ID="mjd_obs" datatype="double" name="mjd_obs" precision="F5" ucd="VOX:Image_MJDateObs" unit="d">
+    <DESCRIPTION>
+     Modified Julian Date of exposure start
+    </DESCRIPTION>
+   </FIELD>
+   <FIELD ID="size" arraysize="2" datatype="int" name="size" ucd="phys.angsize" unit="arcsec">
+    <DESCRIPTION>
+     Angular size of image
+    </DESCRIPTION>
+   </FIELD>
+   <FIELD ID="naxis" arraysize="2" datatype="short" name="naxis" ucd="VOX:Image_Naxis" unit="pix">
+    <DESCRIPTION>
+     Image size in pixels
+    </DESCRIPTION>
+   </FIELD>
+   <FIELD ID="scale" arraysize="2" datatype="float" name="scale" precision="F4" ucd="VOX:Image_Scale" unit="arcsec.pix-1">
+    <DESCRIPTION>
+     WCS pixel scale of each image axis
+    </DESCRIPTION>
+   </FIELD>
+   <FIELD ID="unique_image_id" arraysize="*" datatype="char" name="unique_image_id" ucd="meta.id;meta.main">
+    <DESCRIPTION>
+     Unique image identifier [image_id]-[ccd]
+    </DESCRIPTION>
+   </FIELD>
+   <FIELD ID="image_type" arraysize="*" datatype="char" name="image_type" ucd="meta.note">
+    <DESCRIPTION>
+     Type of image
+    </DESCRIPTION>
+   </FIELD>
+   <FIELD ID="filesize" datatype="int" name="filesize" ucd="VOX:Image_Filesize" unit="kbyte">
+    <DESCRIPTION>
+     Estimated FITS filesize in kB
+    </DESCRIPTION>
+   </FIELD>
+   <FIELD ID="pixflags" arraysize="*" datatype="char" name="pixflags" ucd="VOX:Image_PixFlags">
+    <DESCRIPTION>
+     Pixel flags of source image (C=raw cutout, V=suitable for
+     visualisation only)
+    </DESCRIPTION>
+   </FIELD>
+   <FIELD ID="airmass" datatype="float" name="airmass" precision="F2" ucd="obs.airmass">
+    <DESCRIPTION>
+     Airmass of exposure
+    </DESCRIPTION>
+   </FIELD>
+   <FIELD ID="mean_fwhm" datatype="float" name="mean_fwhm" precision="F2" ucd="instr.obsty.seeing;stat.mean" unit="arcsec">
+    <DESCRIPTION>
+     Mean image seeing FWHM as calculated by Science Data Pipeline
+    </DESCRIPTION>
+   </FIELD>
+   <FIELD ID="mean_elong" datatype="float" name="mean_elong" precision="F2" ucd="phys.size.axisratio;stat.mean">
+    <DESCRIPTION>
+     Mean image source elongation as calculated by Science Data
+     Pipeline
+    </DESCRIPTION>
+   </FIELD>
+   <FIELD ID="zpapprox" datatype="float" name="zpapprox" precision="F3" ucd="arith.zp;phot.mag" unit="mag">
+    <DESCRIPTION>
+     Approximate frame zeropoint. Refer to docs for more info.
+    </DESCRIPTION>
+   </FIELD>
+   <FIELD ID="crpix" arraysize="2" datatype="float" name="crpix" precision="F3" ucd="VOX:WCS_CoordRefPixel" unit="pix">
+    <DESCRIPTION>
+     Pixel coordinates of the WCS reference pixel
+    </DESCRIPTION>
+   </FIELD>
+   <FIELD ID="crval" arraysize="2" datatype="double" name="crval" precision="F5" ucd="VOX:WCS_CoordRefValue" unit="deg">
+    <DESCRIPTION>
+     World coordinates of the WCS reference pixel
+    </DESCRIPTION>
+   </FIELD>
+   <FIELD ID="cdmatrix" arraysize="4" datatype="double" name="cdmatrix" precision="E6" ucd="VOX:WCS_CDMatrix">
+    <DESCRIPTION>
+     WCS CD matrix. Elements are ordered as CD[i,j] = [1,1], [1,2],
+     [2,1], [2,2]
+    </DESCRIPTION>
+   </FIELD>
+   <PARAM ID="instrument" arraysize="16" datatype="char" name="instrument" ucd="INST_ID" value="SkyMapper.Imager">
+    <DESCRIPTION>
+     Instrument name
+    </DESCRIPTION>
+   </PARAM>
+   <PARAM ID="naxes" arraysize="1" datatype="short" name="naxes" ucd="VOX:Image_Naxes" value="2">
+    <DESCRIPTION>
+     Number of image axes
+    </DESCRIPTION>
+   </PARAM>
+   <PARAM ID="crefframe" arraysize="4" datatype="char" name="crefframe" ucd="VOX:STC_CoordRefFrame" value="ICRS">
+    <DESCRIPTION>
+     Coordinate system reference frame
+    </DESCRIPTION>
+   </PARAM>
+   <PARAM ID="proj" arraysize="3" datatype="char" name="proj" ucd="VOX:WCS_CoordProjection" value="TPV">
+    <DESCRIPTION>
+     Tangent plane projection with a polynomial distortion function
+     described by coefficients provided in a set of PVi_j keywords.
+     The first image axis represents Right Ascension and the second
+     represents Declination
+    </DESCRIPTION>
+   </PARAM>
+   <DATA>
+    <TABLEDATA>
+     <TR>
+      <TD>SkyMapper_g_20140318155601-03_230.767-78.415_294x378</TD>
+      <TD>image/fits</TD>
+      <TD>g</TD>
+      <TD>https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20140318155601-03&amp;format=fits&amp;pos=230.8258,-78.4148&amp;size=0.105,0.105</TD>
+      <TD>https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20140318155601-03&amp;format=png&amp;pos=230.8258,-78.4148&amp;size=0.105,0.105</TD>
+      <TD>https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20140318155601-03&amp;format=fits&amp;pos=230.8258,-78.4148&amp;size=0.105,0.105</TD>
+      <TD>https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20140318155601-03&amp;format=mask&amp;pos=230.8258,-78.4148&amp;size=0.105,0.105</TD>
+      <TD>230.76738</TD>
+      <TD>-78.41496</TD>
+      <TD>5.0</TD>
+      <TD>56734.66391</TD>
+      <TD>294 378</TD>
+      <TD>592 761</TD>
+      <TD>0.4976 0.4976</TD>
+      <TD>20140318155601-03</TD>
+      <TD>short</TD>
+      <TD>1773</TD>
+      <TD>C</TD>
+      <TD>1.50</TD>
+      <TD>4.16</TD>
+      <TD>1.11</TD>
+      <TD>25.698</TD>
+      <TD>1024.000 44.000</TD>
+      <TD>230.26804 -78.46257</TD>
+      <TD>-0.000138231 -8.33569e-07 -8.26379e-07 0.000138223</TD>
+     </TR>
+     <TR>
+      <TD>SkyMapper_r_20140318155632-03_230.766-78.415_293x378</TD>
+      <TD>image/fits</TD>
+      <TD>r</TD>
+      <TD>https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20140318155632-03&amp;format=fits&amp;pos=230.8258,-78.4148&amp;size=0.105,0.105</TD>
+      <TD>https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20140318155632-03&amp;format=png&amp;pos=230.8258,-78.4148&amp;size=0.105,0.105</TD>
+      <TD>https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20140318155632-03&amp;format=fits&amp;pos=230.8258,-78.4148&amp;size=0.105,0.105</TD>
+      <TD>https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20140318155632-03&amp;format=mask&amp;pos=230.8258,-78.4148&amp;size=0.105,0.105</TD>
+      <TD>230.76622</TD>
+      <TD>-78.41496</TD>
+      <TD>5.0</TD>
+      <TD>56734.66428</TD>
+      <TD>293 378</TD>
+      <TD>589 761</TD>
+      <TD>0.4976 0.4976</TD>
+      <TD>20140318155632-03</TD>
+      <TD>short</TD>
+      <TD>1764</TD>
+      <TD>C</TD>
+      <TD>1.50</TD>
+      <TD>3.83</TD>
+      <TD>1.10</TD>
+      <TD>25.495</TD>
+      <TD>1024.000 52.000</TD>
+      <TD>230.26581 -78.46147</TD>
+      <TD>-0.000138227 -8.26958e-07 -8.21157e-07 0.000138225</TD>
+     </TR>
+     <TR>
+      <TD>SkyMapper_i_20140318155658-03_230.767-78.415_294x378</TD>
+      <TD>image/fits</TD>
+      <TD>i</TD>
+      <TD>https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20140318155658-03&amp;format=fits&amp;pos=230.8258,-78.4148&amp;size=0.105,0.105</TD>
+      <TD>https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20140318155658-03&amp;format=png&amp;pos=230.8258,-78.4148&amp;size=0.105,0.105</TD>
+      <TD>https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20140318155658-03&amp;format=fits&amp;pos=230.8258,-78.4148&amp;size=0.105,0.105</TD>
+      <TD>https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20140318155658-03&amp;format=mask&amp;pos=230.8258,-78.4148&amp;size=0.105,0.105</TD>
+      <TD>230.76705</TD>
+      <TD>-78.41499</TD>
+      <TD>10.0</TD>
+      <TD>56734.66457</TD>
+      <TD>294 378</TD>
+      <TD>591 761</TD>
+      <TD>0.4977 0.4977</TD>
+      <TD>20140318155658-03</TD>
+      <TD>short</TD>
+      <TD>1770</TD>
+      <TD>C</TD>
+      <TD>1.50</TD>
+      <TD>3.42</TD>
+      <TD>1.07</TD>
+      <TD>25.462</TD>
+      <TD>1024.000 47.000</TD>
+      <TD>230.26726 -78.46220</TD>
+      <TD>-0.000138253 -8.30683e-07 -8.27675e-07 0.000138254</TD>
+     </TR>
+     <TR>
+      <TD>SkyMapper_z_20140318155734-03_230.766-78.415_292x378</TD>
+      <TD>image/fits</TD>
+      <TD>z</TD>
+      <TD>https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20140318155734-03&amp;format=fits&amp;pos=230.8258,-78.4148&amp;size=0.105,0.105</TD>
+      <TD>https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20140318155734-03&amp;format=png&amp;pos=230.8258,-78.4148&amp;size=0.105,0.105</TD>
+      <TD>https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20140318155734-03&amp;format=fits&amp;pos=230.8258,-78.4148&amp;size=0.105,0.105</TD>
+      <TD>https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20140318155734-03&amp;format=mask&amp;pos=230.8258,-78.4148&amp;size=0.105,0.105</TD>
+      <TD>230.76593</TD>
+      <TD>-78.41503</TD>
+      <TD>20.0</TD>
+      <TD>56734.66499</TD>
+      <TD>292 378</TD>
+      <TD>588 761</TD>
+      <TD>0.4977 0.4977</TD>
+      <TD>20140318155734-03</TD>
+      <TD>short</TD>
+      <TD>1761</TD>
+      <TD>C</TD>
+      <TD>1.50</TD>
+      <TD>2.74</TD>
+      <TD>1.07</TD>
+      <TD>25.467</TD>
+      <TD>1024.000 54.000</TD>
+      <TD>230.26513 -78.46127</TD>
+      <TD>-0.000138237 -8.28142e-07 -8.1728e-07 0.000138245</TD>
+     </TR>
+     <TR>
+      <TD>SkyMapper_g_20140414145341-03_230.826-78.415_378x378</TD>
+      <TD>image/fits</TD>
+      <TD>g</TD>
+      <TD>https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20140414145341-03&amp;format=fits&amp;pos=230.8258,-78.4148&amp;size=0.105,0.105</TD>
+      <TD>https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20140414145341-03&amp;format=png&amp;pos=230.8258,-78.4148&amp;size=0.105,0.105</TD>
+      <TD>https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20140414145341-03&amp;format=fits&amp;pos=230.8258,-78.4148&amp;size=0.105,0.105</TD>
+      <TD>https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20140414145341-03&amp;format=mask&amp;pos=230.8258,-78.4148&amp;size=0.105,0.105</TD>
+      <TD>230.82616</TD>
+      <TD>-78.41484</TD>
+      <TD>5.0</TD>
+      <TD>56761.62066</TD>
+      <TD>378 378</TD>
+      <TD>761 761</TD>
+      <TD>0.4976 0.4977</TD>
+      <TD>20140414145341-03</TD>
+      <TD>short</TD>
+      <TD>2276</TD>
+      <TD>C</TD>
+      <TD>1.47</TD>
+      <TD>2.59</TD>
+      <TD>1.09</TD>
+      <TD>25.683</TD>
+      <TD>823.000 874.000</TD>
+      <TD>230.52013 -78.34717</TD>
+      <TD>-0.000138232 -7.39648e-07 -7.40903e-07 0.000138257</TD>
+     </TR>
+     <TR>
+      <TD>SkyMapper_r_20140414145413-03_230.826-78.415_378x378</TD>
+      <TD>image/fits</TD>
+      <TD>r</TD>
+      <TD>https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20140414145413-03&amp;format=fits&amp;pos=230.8258,-78.4148&amp;size=0.105,0.105</TD>
+      <TD>https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20140414145413-03&amp;format=png&amp;pos=230.8258,-78.4148&amp;size=0.105,0.105</TD>
+      <TD>https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20140414145413-03&amp;format=fits&amp;pos=230.8258,-78.4148&amp;size=0.105,0.105</TD>
+      <TD>https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20140414145413-03&amp;format=mask&amp;pos=230.8258,-78.4148&amp;size=0.105,0.105</TD>
+      <TD>230.82619</TD>
+      <TD>-78.41479</TD>
+      <TD>5.0</TD>
+      <TD>56761.62100</TD>
+      <TD>378 378</TD>
+      <TD>761 761</TD>
+      <TD>0.4976 0.4977</TD>
+      <TD>20140414145413-03</TD>
+      <TD>short</TD>
+      <TD>2276</TD>
+      <TD>C</TD>
+      <TD>1.47</TD>
+      <TD>2.46</TD>
+      <TD>1.14</TD>
+      <TD>25.481</TD>
+      <TD>824.000 878.000</TD>
+      <TD>230.51948 -78.34658</TD>
+      <TD>-0.000138228 -7.35538e-07 -7.42334e-07 0.000138252</TD>
+     </TR>
+     <TR>
+      <TD>SkyMapper_i_20140414145438-03_230.826-78.415_378x378</TD>
+      <TD>image/fits</TD>
+      <TD>i</TD>
+      <TD>https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20140414145438-03&amp;format=fits&amp;pos=230.8258,-78.4148&amp;size=0.105,0.105</TD>
+      <TD>https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20140414145438-03&amp;format=png&amp;pos=230.8258,-78.4148&amp;size=0.105,0.105</TD>
+      <TD>https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20140414145438-03&amp;format=fits&amp;pos=230.8258,-78.4148&amp;size=0.105,0.105</TD>
+      <TD>https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20140414145438-03&amp;format=mask&amp;pos=230.8258,-78.4148&amp;size=0.105,0.105</TD>
+      <TD>230.82570</TD>
+      <TD>-78.41482</TD>
+      <TD>10.0</TD>
+      <TD>56761.62130</TD>
+      <TD>378 378</TD>
+      <TD>761 761</TD>
+      <TD>0.4977 0.4978</TD>
+      <TD>20140414145438-03</TD>
+      <TD>short</TD>
+      <TD>2276</TD>
+      <TD>C</TD>
+      <TD>1.47</TD>
+      <TD>1.83</TD>
+      <TD>1.09</TD>
+      <TD>25.469</TD>
+      <TD>822.000 875.000</TD>
+      <TD>230.52034 -78.34701</TD>
+      <TD>-0.000138246 -7.35879e-07 -7.45421e-07 0.000138265</TD>
+     </TR>
+     <TR>
+      <TD>SkyMapper_z_20140414145509-03_230.826-78.415_378x378</TD>
+      <TD>image/fits</TD>
+      <TD>z</TD>
+      <TD>https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20140414145509-03&amp;format=fits&amp;pos=230.8258,-78.4148&amp;size=0.105,0.105</TD>
+      <TD>https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20140414145509-03&amp;format=png&amp;pos=230.8258,-78.4148&amp;size=0.105,0.105</TD>
+      <TD>https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20140414145509-03&amp;format=fits&amp;pos=230.8258,-78.4148&amp;size=0.105,0.105</TD>
+      <TD>https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20140414145509-03&amp;format=mask&amp;pos=230.8258,-78.4148&amp;size=0.105,0.105</TD>
+      <TD>230.82573</TD>
+      <TD>-78.41480</TD>
+      <TD>20.0</TD>
+      <TD>56761.62164</TD>
+      <TD>378 378</TD>
+      <TD>761 761</TD>
+      <TD>0.4976 0.4977</TD>
+      <TD>20140414145509-03</TD>
+      <TD>short</TD>
+      <TD>2276</TD>
+      <TD>C</TD>
+      <TD>1.47</TD>
+      <TD>2.33</TD>
+      <TD>1.09</TD>
+      <TD>25.469</TD>
+      <TD>824.000 879.000</TD>
+      <TD>230.51903 -78.34645</TD>
+      <TD>-0.000138227 -7.3276e-07 -7.43026e-07 0.000138249</TD>
+     </TR>
+     <TR>
+      <TD>SkyMapper_g_20140708095814-03_230.826-78.415_378x378</TD>
+      <TD>image/fits</TD>
+      <TD>g</TD>
+      <TD>https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20140708095814-03&amp;format=fits&amp;pos=230.8258,-78.4148&amp;size=0.105,0.105</TD>
+      <TD>https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20140708095814-03&amp;format=png&amp;pos=230.8258,-78.4148&amp;size=0.105,0.105</TD>
+      <TD>https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20140708095814-03&amp;format=fits&amp;pos=230.8258,-78.4148&amp;size=0.105,0.105</TD>
+      <TD>https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20140708095814-03&amp;format=mask&amp;pos=230.8258,-78.4148&amp;size=0.105,0.105</TD>
+      <TD>230.82613</TD>
+      <TD>-78.41489</TD>
+      <TD>5.0</TD>
+      <TD>56846.41545</TD>
+      <TD>378 378</TD>
+      <TD>761 761</TD>
+      <TD>0.4976 0.4977</TD>
+      <TD>20140708095814-03</TD>
+      <TD>short</TD>
+      <TD>2276</TD>
+      <TD>C</TD>
+      <TD>1.47</TD>
+      <TD>2.71</TD>
+      <TD>1.09</TD>
+      <TD>25.717</TD>
+      <TD>584.000 -360.000</TD>
+      <TD>230.68796 -78.51746</TD>
+      <TD>-0.000138217 -4.19132e-07 -4.36229e-07 0.000138249</TD>
+     </TR>
+     <TR>
+      <TD>SkyMapper_r_20140708095845-03_230.826-78.415_378x378</TD>
+      <TD>image/fits</TD>
+      <TD>r</TD>
+      <TD>https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20140708095845-03&amp;format=fits&amp;pos=230.8258,-78.4148&amp;size=0.105,0.105</TD>
+      <TD>https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20140708095845-03&amp;format=png&amp;pos=230.8258,-78.4148&amp;size=0.105,0.105</TD>
+      <TD>https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20140708095845-03&amp;format=fits&amp;pos=230.8258,-78.4148&amp;size=0.105,0.105</TD>
+      <TD>https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20140708095845-03&amp;format=mask&amp;pos=230.8258,-78.4148&amp;size=0.105,0.105</TD>
+      <TD>230.82626</TD>
+      <TD>-78.41481</TD>
+      <TD>5.0</TD>
+      <TD>56846.41582</TD>
+      <TD>378 378</TD>
+      <TD>761 761</TD>
+      <TD>0.4976 0.4977</TD>
+      <TD>20140708095845-03</TD>
+      <TD>short</TD>
+      <TD>2276</TD>
+      <TD>C</TD>
+      <TD>1.47</TD>
+      <TD>2.99</TD>
+      <TD>1.15</TD>
+      <TD>25.512</TD>
+      <TD>584.000 -360.000</TD>
+      <TD>230.68811 -78.51738</TD>
+      <TD>-0.000138218 -4.2438e-07 -4.36255e-07 0.000138241</TD>
+     </TR>
+     <TR>
+      <TD>SkyMapper_i_20140708095911-03_230.826-78.415_378x378</TD>
+      <TD>image/fits</TD>
+      <TD>i</TD>
+      <TD>https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20140708095911-03&amp;format=fits&amp;pos=230.8258,-78.4148&amp;size=0.105,0.105</TD>
+      <TD>https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20140708095911-03&amp;format=png&amp;pos=230.8258,-78.4148&amp;size=0.105,0.105</TD>
+      <TD>https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20140708095911-03&amp;format=fits&amp;pos=230.8258,-78.4148&amp;size=0.105,0.105</TD>
+      <TD>https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20140708095911-03&amp;format=mask&amp;pos=230.8258,-78.4148&amp;size=0.105,0.105</TD>
+      <TD>230.82573</TD>
+      <TD>-78.41479</TD>
+      <TD>10.0</TD>
+      <TD>56846.41612</TD>
+      <TD>378 378</TD>
+      <TD>761 761</TD>
+      <TD>0.4977 0.4977</TD>
+      <TD>20140708095911-03</TD>
+      <TD>short</TD>
+      <TD>2276</TD>
+      <TD>C</TD>
+      <TD>1.47</TD>
+      <TD>2.59</TD>
+      <TD>1.15</TD>
+      <TD>25.542</TD>
+      <TD>583.000 -359.000</TD>
+      <TD>230.68823 -78.51723</TD>
+      <TD>-0.00013824 -4.20405e-07 -4.37012e-07 0.000138261</TD>
+     </TR>
+     <TR>
+      <TD>SkyMapper_z_20140708095941-03_230.826-78.415_378x378</TD>
+      <TD>image/fits</TD>
+      <TD>z</TD>
+      <TD>https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20140708095941-03&amp;format=fits&amp;pos=230.8258,-78.4148&amp;size=0.105,0.105</TD>
+      <TD>https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20140708095941-03&amp;format=png&amp;pos=230.8258,-78.4148&amp;size=0.105,0.105</TD>
+      <TD>https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20140708095941-03&amp;format=fits&amp;pos=230.8258,-78.4148&amp;size=0.105,0.105</TD>
+      <TD>https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20140708095941-03&amp;format=mask&amp;pos=230.8258,-78.4148&amp;size=0.105,0.105</TD>
+      <TD>230.82596</TD>
+      <TD>-78.41487</TD>
+      <TD>20.0</TD>
+      <TD>56846.41647</TD>
+      <TD>378 378</TD>
+      <TD>761 761</TD>
+      <TD>0.4976 0.4977</TD>
+      <TD>20140708095941-03</TD>
+      <TD>short</TD>
+      <TD>2276</TD>
+      <TD>C</TD>
+      <TD>1.47</TD>
+      <TD>2.82</TD>
+      <TD>1.14</TD>
+      <TD>25.624</TD>
+      <TD>584.000 -357.000</TD>
+      <TD>230.68781 -78.51702</TD>
+      <TD>-0.000138216 -4.24513e-07 -4.44156e-07 0.000138243</TD>
+     </TR>
+     <TR>
+      <TD>SkyMapper_g_20170408150708-24_230.931-78.417_226x378</TD>
+      <TD>image/fits</TD>
+      <TD>g</TD>
+      <TD>https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20170408150708-24&amp;format=fits&amp;pos=230.8258,-78.4148&amp;size=0.105,0.105</TD>
+      <TD>https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20170408150708-24&amp;format=png&amp;pos=230.8258,-78.4148&amp;size=0.105,0.105</TD>
+      <TD>https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20170408150708-24&amp;format=fits&amp;pos=230.8258,-78.4148&amp;size=0.105,0.105</TD>
+      <TD>https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20170408150708-24&amp;format=mask&amp;pos=230.8258,-78.4148&amp;size=0.105,0.105</TD>
+      <TD>230.93091</TD>
+      <TD>-78.41656</TD>
+      <TD>5.0</TD>
+      <TD>57851.62998</TD>
+      <TD>226 378</TD>
+      <TD>457 763</TD>
+      <TD>0.4963 0.4962</TD>
+      <TD>20170408150708-24</TD>
+      <TD>short</TD>
+      <TD>1376</TD>
+      <TD>C</TD>
+      <TD>1.52</TD>
+      <TD>3.08</TD>
+      <TD>1.26</TD>
+      <TD>25.588</TD>
+      <TD>-567.000 677.000</TD>
+      <TD>231.49050 -78.38405</TD>
+      <TD>-0.000137551 9.80758e-06 9.4379e-06 0.00013747</TD>
+     </TR>
+     <TR>
+      <TD>SkyMapper_r_20170408150733-24_230.931-78.416_226x379</TD>
+      <TD>image/fits</TD>
+      <TD>r</TD>
+      <TD>https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20170408150733-24&amp;format=fits&amp;pos=230.8258,-78.4148&amp;size=0.105,0.105</TD>
+      <TD>https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20170408150733-24&amp;format=png&amp;pos=230.8258,-78.4148&amp;size=0.105,0.105</TD>
+      <TD>https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20170408150733-24&amp;format=fits&amp;pos=230.8258,-78.4148&amp;size=0.105,0.105</TD>
+      <TD>https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20170408150733-24&amp;format=mask&amp;pos=230.8258,-78.4148&amp;size=0.105,0.105</TD>
+      <TD>230.93054</TD>
+      <TD>-78.41641</TD>
+      <TD>5.0</TD>
+      <TD>57851.63027</TD>
+      <TD>226 379</TD>
+      <TD>457 764</TD>
+      <TD>0.4963 0.4961</TD>
+      <TD>20170408150733-24</TD>
+      <TD>short</TD>
+      <TD>1377</TD>
+      <TD>C</TD>
+      <TD>1.52</TD>
+      <TD>2.70</TD>
+      <TD>1.20</TD>
+      <TD>25.385</TD>
+      <TD>-567.000 677.000</TD>
+      <TD>231.49010 -78.38397</TD>
+      <TD>-0.00013755 9.81314e-06 9.43118e-06 0.000137443</TD>
+     </TR>
+     <TR>
+      <TD>SkyMapper_i_20170408150759-24_230.931-78.416_226x378</TD>
+      <TD>image/fits</TD>
+      <TD>i</TD>
+      <TD>https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20170408150759-24&amp;format=fits&amp;pos=230.8258,-78.4148&amp;size=0.105,0.105</TD>
+      <TD>https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20170408150759-24&amp;format=png&amp;pos=230.8258,-78.4148&amp;size=0.105,0.105</TD>
+      <TD>https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20170408150759-24&amp;format=fits&amp;pos=230.8258,-78.4148&amp;size=0.105,0.105</TD>
+      <TD>https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20170408150759-24&amp;format=mask&amp;pos=230.8258,-78.4148&amp;size=0.105,0.105</TD>
+      <TD>230.93056</TD>
+      <TD>-78.41647</TD>
+      <TD>10.0</TD>
+      <TD>57851.63057</TD>
+      <TD>226 378</TD>
+      <TD>457 763</TD>
+      <TD>0.4964 0.4962</TD>
+      <TD>20170408150759-24</TD>
+      <TD>short</TD>
+      <TD>1376</TD>
+      <TD>C</TD>
+      <TD>1.52</TD>
+      <TD>2.55</TD>
+      <TD>1.18</TD>
+      <TD>25.371</TD>
+      <TD>-567.000 678.000</TD>
+      <TD>231.49029 -78.38381</TD>
+      <TD>-0.000137574 9.81294e-06 9.43396e-06 0.000137486</TD>
+     </TR>
+     <TR>
+      <TD>SkyMapper_z_20170408150831-24_230.931-78.417_226x378</TD>
+      <TD>image/fits</TD>
+      <TD>z</TD>
+      <TD>https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20170408150831-24&amp;format=fits&amp;pos=230.8258,-78.4148&amp;size=0.105,0.105</TD>
+      <TD>https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20170408150831-24&amp;format=png&amp;pos=230.8258,-78.4148&amp;size=0.105,0.105</TD>
+      <TD>https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20170408150831-24&amp;format=fits&amp;pos=230.8258,-78.4148&amp;size=0.105,0.105</TD>
+      <TD>https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20170408150831-24&amp;format=mask&amp;pos=230.8258,-78.4148&amp;size=0.105,0.105</TD>
+      <TD>230.93075</TD>
+      <TD>-78.41653</TD>
+      <TD>20.0</TD>
+      <TD>57851.63093</TD>
+      <TD>226 378</TD>
+      <TD>457 764</TD>
+      <TD>0.4963 0.4961</TD>
+      <TD>20170408150831-24</TD>
+      <TD>short</TD>
+      <TD>1377</TD>
+      <TD>C</TD>
+      <TD>1.52</TD>
+      <TD>2.89</TD>
+      <TD>1.24</TD>
+      <TD>25.380</TD>
+      <TD>-567.000 678.000</TD>
+      <TD>231.49036 -78.38395</TD>
+      <TD>-0.000137549 9.81167e-06 9.42998e-06 0.000137443</TD>
+     </TR>
+     <TR>
+      <TD>SkyMapper_g_20180424134045-07_230.826-78.415_379x378</TD>
+      <TD>image/fits</TD>
+      <TD>g</TD>
+      <TD>https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20180424134045-07&amp;format=fits&amp;pos=230.8258,-78.4148&amp;size=0.105,0.105</TD>
+      <TD>https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20180424134045-07&amp;format=png&amp;pos=230.8258,-78.4148&amp;size=0.105,0.105</TD>
+      <TD>https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20180424134045-07&amp;format=fits&amp;pos=230.8258,-78.4148&amp;size=0.105,0.105</TD>
+      <TD>https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20180424134045-07&amp;format=mask&amp;pos=230.8258,-78.4148&amp;size=0.105,0.105</TD>
+      <TD>230.82603</TD>
+      <TD>-78.41478</TD>
+      <TD>100.0</TD>
+      <TD>58232.56998</TD>
+      <TD>379 378</TD>
+      <TD>762 761</TD>
+      <TD>0.4974 0.4976</TD>
+      <TD>20180424134045-07</TD>
+      <TD>main</TD>
+      <TD>2279</TD>
+      <TD>C</TD>
+      <TD>1.49</TD>
+      <TD>2.14</TD>
+      <TD>1.06</TD>
+      <TD>28.930</TD>
+      <TD>-187.000 88.000</TD>
+      <TD>231.22309 -78.45314</TD>
+      <TD>-0.000138089 -4.17989e-06 -4.21396e-06 0.000138161</TD>
+     </TR>
+     <TR>
+      <TD>SkyMapper_r_20180424134245-07_230.825-78.415_379x378</TD>
+      <TD>image/fits</TD>
+      <TD>r</TD>
+      <TD>https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20180424134245-07&amp;format=fits&amp;pos=230.8258,-78.4148&amp;size=0.105,0.105</TD>
+      <TD>https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20180424134245-07&amp;format=png&amp;pos=230.8258,-78.4148&amp;size=0.105,0.105</TD>
+      <TD>https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20180424134245-07&amp;format=fits&amp;pos=230.8258,-78.4148&amp;size=0.105,0.105</TD>
+      <TD>https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20180424134245-07&amp;format=mask&amp;pos=230.8258,-78.4148&amp;size=0.105,0.105</TD>
+      <TD>230.82546</TD>
+      <TD>-78.41479</TD>
+      <TD>100.0</TD>
+      <TD>58232.57138</TD>
+      <TD>379 378</TD>
+      <TD>762 761</TD>
+      <TD>0.4974 0.4976</TD>
+      <TD>20180424134245-07</TD>
+      <TD>main</TD>
+      <TD>2279</TD>
+      <TD>C</TD>
+      <TD>1.49</TD>
+      <TD>1.97</TD>
+      <TD>1.06</TD>
+      <TD>28.753</TD>
+      <TD>-187.000 89.000</TD>
+      <TD>231.22250 -78.45301</TD>
+      <TD>-0.00013809 -4.17559e-06 -4.21472e-06 0.000138158</TD>
+     </TR>
+     <TR>
+      <TD>SkyMapper_i_20180424134848-07_230.826-78.415_378x378</TD>
+      <TD>image/fits</TD>
+      <TD>i</TD>
+      <TD>https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20180424134848-07&amp;format=fits&amp;pos=230.8258,-78.4148&amp;size=0.105,0.105</TD>
+      <TD>https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20180424134848-07&amp;format=png&amp;pos=230.8258,-78.4148&amp;size=0.105,0.105</TD>
+      <TD>https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20180424134848-07&amp;format=fits&amp;pos=230.8258,-78.4148&amp;size=0.105,0.105</TD>
+      <TD>https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20180424134848-07&amp;format=mask&amp;pos=230.8258,-78.4148&amp;size=0.105,0.105</TD>
+      <TD>230.82583</TD>
+      <TD>-78.41487</TD>
+      <TD>100.0</TD>
+      <TD>58232.57558</TD>
+      <TD>378 378</TD>
+      <TD>761 761</TD>
+      <TD>0.4974 0.4977</TD>
+      <TD>20180424134848-07</TD>
+      <TD>main</TD>
+      <TD>2276</TD>
+      <TD>C</TD>
+      <TD>1.49</TD>
+      <TD>2.00</TD>
+      <TD>1.06</TD>
+      <TD>28.039</TD>
+      <TD>-189.000 90.000</TD>
+      <TD>231.22395 -78.45295</TD>
+      <TD>-0.00013811 -4.18033e-06 -4.22001e-06 0.000138179</TD>
+     </TR>
+     <TR>
+      <TD>SkyMapper_z_20180424135048-07_230.826-78.415_379x378</TD>
+      <TD>image/fits</TD>
+      <TD>z</TD>
+      <TD>https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20180424135048-07&amp;format=fits&amp;pos=230.8258,-78.4148&amp;size=0.105,0.105</TD>
+      <TD>https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20180424135048-07&amp;format=png&amp;pos=230.8258,-78.4148&amp;size=0.105,0.105</TD>
+      <TD>https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20180424135048-07&amp;format=fits&amp;pos=230.8258,-78.4148&amp;size=0.105,0.105</TD>
+      <TD>https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20180424135048-07&amp;format=mask&amp;pos=230.8258,-78.4148&amp;size=0.105,0.105</TD>
+      <TD>230.82562</TD>
+      <TD>-78.41480</TD>
+      <TD>100.0</TD>
+      <TD>58232.57697</TD>
+      <TD>379 378</TD>
+      <TD>762 761</TD>
+      <TD>0.4973 0.4976</TD>
+      <TD>20180424135048-07</TD>
+      <TD>main</TD>
+      <TD>2279</TD>
+      <TD>C</TD>
+      <TD>1.49</TD>
+      <TD>1.83</TD>
+      <TD>1.08</TD>
+      <TD>27.332</TD>
+      <TD>-188.000 90.000</TD>
+      <TD>231.22331 -78.45288</TD>
+      <TD>-0.000138085 -4.17548e-06 -4.21912e-06 0.000138157</TD>
+     </TR>
+     <TR>
+      <TD>SkyMapper_g_20180429115048-30_230.826-78.415_378x379</TD>
+      <TD>image/fits</TD>
+      <TD>g</TD>
+      <TD>https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20180429115048-30&amp;format=fits&amp;pos=230.8258,-78.4148&amp;size=0.105,0.105</TD>
+      <TD>https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20180429115048-30&amp;format=png&amp;pos=230.8258,-78.4148&amp;size=0.105,0.105</TD>
+      <TD>https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20180429115048-30&amp;format=fits&amp;pos=230.8258,-78.4148&amp;size=0.105,0.105</TD>
+      <TD>https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20180429115048-30&amp;format=mask&amp;pos=230.8258,-78.4148&amp;size=0.105,0.105</TD>
+      <TD>230.82630</TD>
+      <TD>-78.41479</TD>
+      <TD>5.0</TD>
+      <TD>58237.49362</TD>
+      <TD>378 379</TD>
+      <TD>764 764</TD>
+      <TD>0.4955 0.4958</TD>
+      <TD>20180429115048-30</TD>
+      <TD>short</TD>
+      <TD>2294</TD>
+      <TD>C</TD>
+      <TD>1.59</TD>
+      <TD>3.12</TD>
+      <TD>1.15</TD>
+      <TD>25.748</TD>
+      <TD>1013.000 1449.000</TD>
+      <TD>230.32493 -78.27707</TD>
+      <TD>-0.000137032 -1.34169e-05 -1.2813e-05 0.000137072</TD>
+     </TR>
+     <TR>
+      <TD>SkyMapper_r_20180429115114-30_230.826-78.415_378x379</TD>
+      <TD>image/fits</TD>
+      <TD>r</TD>
+      <TD>https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20180429115114-30&amp;format=fits&amp;pos=230.8258,-78.4148&amp;size=0.105,0.105</TD>
+      <TD>https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20180429115114-30&amp;format=png&amp;pos=230.8258,-78.4148&amp;size=0.105,0.105</TD>
+      <TD>https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20180429115114-30&amp;format=fits&amp;pos=230.8258,-78.4148&amp;size=0.105,0.105</TD>
+      <TD>https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20180429115114-30&amp;format=mask&amp;pos=230.8258,-78.4148&amp;size=0.105,0.105</TD>
+      <TD>230.82629</TD>
+      <TD>-78.41476</TD>
+      <TD>5.0</TD>
+      <TD>58237.49392</TD>
+      <TD>378 379</TD>
+      <TD>764 764</TD>
+      <TD>0.4955 0.4958</TD>
+      <TD>20180429115114-30</TD>
+      <TD>short</TD>
+      <TD>2294</TD>
+      <TD>C</TD>
+      <TD>1.59</TD>
+      <TD>2.80</TD>
+      <TD>1.13</TD>
+      <TD>25.549</TD>
+      <TD>1015.000 1450.000</TD>
+      <TD>230.32337 -78.27694</TD>
+      <TD>-0.000137047 -1.34277e-05 -1.27955e-05 0.000137056</TD>
+     </TR>
+     <TR>
+      <TD>SkyMapper_i_20180429115139-30_230.826-78.415_378x379</TD>
+      <TD>image/fits</TD>
+      <TD>i</TD>
+      <TD>https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20180429115139-30&amp;format=fits&amp;pos=230.8258,-78.4148&amp;size=0.105,0.105</TD>
+      <TD>https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20180429115139-30&amp;format=png&amp;pos=230.8258,-78.4148&amp;size=0.105,0.105</TD>
+      <TD>https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20180429115139-30&amp;format=fits&amp;pos=230.8258,-78.4148&amp;size=0.105,0.105</TD>
+      <TD>https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20180429115139-30&amp;format=mask&amp;pos=230.8258,-78.4148&amp;size=0.105,0.105</TD>
+      <TD>230.82631</TD>
+      <TD>-78.41485</TD>
+      <TD>10.0</TD>
+      <TD>58237.49422</TD>
+      <TD>378 379</TD>
+      <TD>764 764</TD>
+      <TD>0.4955 0.4959</TD>
+      <TD>20180429115139-30</TD>
+      <TD>short</TD>
+      <TD>2294</TD>
+      <TD>C</TD>
+      <TD>1.59</TD>
+      <TD>2.77</TD>
+      <TD>1.14</TD>
+      <TD>25.563</TD>
+      <TD>1014.000 1452.000</TD>
+      <TD>230.32390 -78.27670</TD>
+      <TD>-0.000137049 -1.3436e-05 -1.27941e-05 0.000137091</TD>
+     </TR>
+     <TR>
+      <TD>SkyMapper_z_20180429115209-30_230.826-78.415_378x379</TD>
+      <TD>image/fits</TD>
+      <TD>z</TD>
+      <TD>https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20180429115209-30&amp;format=fits&amp;pos=230.8258,-78.4148&amp;size=0.105,0.105</TD>
+      <TD>https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20180429115209-30&amp;format=png&amp;pos=230.8258,-78.4148&amp;size=0.105,0.105</TD>
+      <TD>https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20180429115209-30&amp;format=fits&amp;pos=230.8258,-78.4148&amp;size=0.105,0.105</TD>
+      <TD>https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20180429115209-30&amp;format=mask&amp;pos=230.8258,-78.4148&amp;size=0.105,0.105</TD>
+      <TD>230.82632</TD>
+      <TD>-78.41487</TD>
+      <TD>20.0</TD>
+      <TD>58237.49457</TD>
+      <TD>378 379</TD>
+      <TD>764 764</TD>
+      <TD>0.4955 0.4958</TD>
+      <TD>20180429115209-30</TD>
+      <TD>short</TD>
+      <TD>2294</TD>
+      <TD>C</TD>
+      <TD>1.59</TD>
+      <TD>2.69</TD>
+      <TD>1.10</TD>
+      <TD>25.593</TD>
+      <TD>1017.000 1452.000</TD>
+      <TD>230.32195 -78.27680</TD>
+      <TD>-0.000137035 -1.34267e-05 -1.27913e-05 0.000137061</TD>
+     </TR>
+     <TR>
+      <TD>SkyMapper_g_20180507105521-03_230.826-78.415_378x378</TD>
+      <TD>image/fits</TD>
+      <TD>g</TD>
+      <TD>https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20180507105521-03&amp;format=fits&amp;pos=230.8258,-78.4148&amp;size=0.105,0.105</TD>
+      <TD>https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20180507105521-03&amp;format=png&amp;pos=230.8258,-78.4148&amp;size=0.105,0.105</TD>
+      <TD>https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20180507105521-03&amp;format=fits&amp;pos=230.8258,-78.4148&amp;size=0.105,0.105</TD>
+      <TD>https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20180507105521-03&amp;format=mask&amp;pos=230.8258,-78.4148&amp;size=0.105,0.105</TD>
+      <TD>230.82565</TD>
+      <TD>-78.41479</TD>
+      <TD>100.0</TD>
+      <TD>58245.45512</TD>
+      <TD>378 378</TD>
+      <TD>761 761</TD>
+      <TD>0.4978 0.4976</TD>
+      <TD>20180507105521-03</TD>
+      <TD>main</TD>
+      <TD>2276</TD>
+      <TD>C</TD>
+      <TD>1.62</TD>
+      <TD>2.61</TD>
+      <TD>1.11</TD>
+      <TD>28.667</TD>
+      <TD>537.000 880.000</TD>
+      <TD>230.71634 -78.34596</TD>
+      <TD>-0.000138264 -7.69641e-07 -7.42291e-07 0.000138224</TD>
+     </TR>
+     <TR>
+      <TD>SkyMapper_g_20180509102708-13_230.728-78.415_237x378</TD>
+      <TD>image/fits</TD>
+      <TD>g</TD>
+      <TD>https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20180509102708-13&amp;format=fits&amp;pos=230.8258,-78.4148&amp;size=0.105,0.105</TD>
+      <TD>https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20180509102708-13&amp;format=png&amp;pos=230.8258,-78.4148&amp;size=0.105,0.105</TD>
+      <TD>https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20180509102708-13&amp;format=fits&amp;pos=230.8258,-78.4148&amp;size=0.105,0.105</TD>
+      <TD>https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20180509102708-13&amp;format=mask&amp;pos=230.8258,-78.4148&amp;size=0.105,0.105</TD>
+      <TD>230.72774</TD>
+      <TD>-78.41473</TD>
+      <TD>100.0</TD>
+      <TD>58247.43553</TD>
+      <TD>237 378</TD>
+      <TD>477 761</TD>
+      <TD>0.4978 0.4976</TD>
+      <TD>20180509102708-13</TD>
+      <TD>main</TD>
+      <TD>1432</TD>
+      <TD>C</TD>
+      <TD>1.67</TD>
+      <TD>2.27</TD>
+      <TD>1.12</TD>
+      <TD>28.651</TD>
+      <TD>1024.000 -490.000</TD>
+      <TD>230.17946 -78.53419</TD>
+      <TD>-0.000138262 1.78632e-06 1.85727e-06 0.000138213</TD>
+     </TR>
+     <TR>
+      <TD>SkyMapper_r_20180509102907-13_230.727-78.415_236x378</TD>
+      <TD>image/fits</TD>
+      <TD>r</TD>
+      <TD>https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20180509102907-13&amp;format=fits&amp;pos=230.8258,-78.4148&amp;size=0.105,0.105</TD>
+      <TD>https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20180509102907-13&amp;format=png&amp;pos=230.8258,-78.4148&amp;size=0.105,0.105</TD>
+      <TD>https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20180509102907-13&amp;format=fits&amp;pos=230.8258,-78.4148&amp;size=0.105,0.105</TD>
+      <TD>https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20180509102907-13&amp;format=mask&amp;pos=230.8258,-78.4148&amp;size=0.105,0.105</TD>
+      <TD>230.72652</TD>
+      <TD>-78.41476</TD>
+      <TD>100.0</TD>
+      <TD>58247.43691</TD>
+      <TD>236 378</TD>
+      <TD>475 761</TD>
+      <TD>0.4978 0.4976</TD>
+      <TD>20180509102907-13</TD>
+      <TD>main</TD>
+      <TD>1426</TD>
+      <TD>C</TD>
+      <TD>1.66</TD>
+      <TD>2.12</TD>
+      <TD>1.15</TD>
+      <TD>28.602</TD>
+      <TD>1024.000 -488.000</TD>
+      <TD>230.17758 -78.53394</TD>
+      <TD>-0.000138255 1.79094e-06 1.85772e-06 0.000138205</TD>
+     </TR>
+     <TR>
+      <TD>SkyMapper_i_20180526125437-13_230.828-78.397_378x253</TD>
+      <TD>image/fits</TD>
+      <TD>i</TD>
+      <TD>https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20180526125437-13&amp;format=fits&amp;pos=230.8258,-78.4148&amp;size=0.105,0.105</TD>
+      <TD>https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20180526125437-13&amp;format=png&amp;pos=230.8258,-78.4148&amp;size=0.105,0.105</TD>
+      <TD>https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20180526125437-13&amp;format=fits&amp;pos=230.8258,-78.4148&amp;size=0.105,0.105</TD>
+      <TD>https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20180526125437-13&amp;format=mask&amp;pos=230.8258,-78.4148&amp;size=0.105,0.105</TD>
+      <TD>230.82820</TD>
+      <TD>-78.39730</TD>
+      <TD>100.0</TD>
+      <TD>58264.53794</TD>
+      <TD>378 253</TD>
+      <TD>761 509</TD>
+      <TD>0.4977 0.4977</TD>
+      <TD>20180526125437-13</TD>
+      <TD>main</TD>
+      <TD>1527</TD>
+      <TD>C</TD>
+      <TD>1.46</TD>
+      <TD>2.50</TD>
+      <TD>1.24</TD>
+      <TD>28.081</TD>
+      <TD>321.000 2048.000</TD>
+      <TD>230.90131 -78.14978</TD>
+      <TD>-0.000138194 3.58312e-06 3.6088e-06 0.000138217</TD>
+     </TR>
+     <TR>
+      <TD>SkyMapper_z_20180526125638-13_230.829-78.397_378x250</TD>
+      <TD>image/fits</TD>
+      <TD>z</TD>
+      <TD>https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20180526125638-13&amp;format=fits&amp;pos=230.8258,-78.4148&amp;size=0.105,0.105</TD>
+      <TD>https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20180526125638-13&amp;format=png&amp;pos=230.8258,-78.4148&amp;size=0.105,0.105</TD>
+      <TD>https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20180526125638-13&amp;format=fits&amp;pos=230.8258,-78.4148&amp;size=0.105,0.105</TD>
+      <TD>https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20180526125638-13&amp;format=mask&amp;pos=230.8258,-78.4148&amp;size=0.105,0.105</TD>
+      <TD>230.82876</TD>
+      <TD>-78.39694</TD>
+      <TD>100.0</TD>
+      <TD>58264.53933</TD>
+      <TD>378 250</TD>
+      <TD>761 504</TD>
+      <TD>0.4976 0.4977</TD>
+      <TD>20180526125638-13</TD>
+      <TD>main</TD>
+      <TD>1512</TD>
+      <TD>C</TD>
+      <TD>1.46</TD>
+      <TD>2.47</TD>
+      <TD>1.23</TD>
+      <TD>27.377</TD>
+      <TD>322.000 2048.000</TD>
+      <TD>230.90115 -78.14910</TD>
+      <TD>-0.000138175 3.57456e-06 3.60006e-06 0.000138198</TD>
+     </TR>
+     <TR>
+      <TD>SkyMapper_i_20190417132037-07_230.938-78.414_216x378</TD>
+      <TD>image/fits</TD>
+      <TD>i</TD>
+      <TD>https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20190417132037-07&amp;format=fits&amp;pos=230.8258,-78.4148&amp;size=0.105,0.105</TD>
+      <TD>https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20190417132037-07&amp;format=png&amp;pos=230.8258,-78.4148&amp;size=0.105,0.105</TD>
+      <TD>https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20190417132037-07&amp;format=fits&amp;pos=230.8258,-78.4148&amp;size=0.105,0.105</TD>
+      <TD>https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20190417132037-07&amp;format=mask&amp;pos=230.8258,-78.4148&amp;size=0.105,0.105</TD>
+      <TD>230.93828</TD>
+      <TD>-78.41434</TD>
+      <TD>100.0</TD>
+      <TD>58590.55600</TD>
+      <TD>216 378</TD>
+      <TD>435 761</TD>
+      <TD>0.4975 0.4976</TD>
+      <TD>20190417132037-07</TD>
+      <TD>main</TD>
+      <TD>1307</TD>
+      <TD>C</TD>
+      <TD>1.54</TD>
+      <TD>1.85</TD>
+      <TD>1.08</TD>
+      <TD>27.997</TD>
+      <TD>-589.000 -778.000</TD>
+      <TD>231.51760 -78.57170</TD>
+      <TD>-0.000138122 -4.17806e-06 -4.20413e-06 0.000138171</TD>
+     </TR>
+     <TR>
+      <TD>SkyMapper_z_20190417132239-07_230.938-78.414_216x378</TD>
+      <TD>image/fits</TD>
+      <TD>z</TD>
+      <TD>https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20190417132239-07&amp;format=fits&amp;pos=230.8258,-78.4148&amp;size=0.105,0.105</TD>
+      <TD>https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20190417132239-07&amp;format=png&amp;pos=230.8258,-78.4148&amp;size=0.105,0.105</TD>
+      <TD>https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20190417132239-07&amp;format=fits&amp;pos=230.8258,-78.4148&amp;size=0.105,0.105</TD>
+      <TD>https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20190417132239-07&amp;format=mask&amp;pos=230.8258,-78.4148&amp;size=0.105,0.105</TD>
+      <TD>230.93773</TD>
+      <TD>-78.41446</TD>
+      <TD>100.0</TD>
+      <TD>58590.55741</TD>
+      <TD>216 378</TD>
+      <TD>436 761</TD>
+      <TD>0.4974 0.4976</TD>
+      <TD>20190417132239-07</TD>
+      <TD>main</TD>
+      <TD>1310</TD>
+      <TD>C</TD>
+      <TD>1.54</TD>
+      <TD>1.87</TD>
+      <TD>1.07</TD>
+      <TD>27.241</TD>
+      <TD>-588.000 -777.000</TD>
+      <TD>231.51658 -78.57166</TD>
+      <TD>-0.000138099 -4.17383e-06 -4.1991e-06 0.00013815</TD>
+     </TR>
+     <TR>
+      <TD>SkyMapper_i_20190817090051-03_230.826-78.415_378x378</TD>
+      <TD>image/fits</TD>
+      <TD>i</TD>
+      <TD>https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20190817090051-03&amp;format=fits&amp;pos=230.8258,-78.4148&amp;size=0.105,0.105</TD>
+      <TD>https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20190817090051-03&amp;format=png&amp;pos=230.8258,-78.4148&amp;size=0.105,0.105</TD>
+      <TD>https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20190817090051-03&amp;format=fits&amp;pos=230.8258,-78.4148&amp;size=0.105,0.105</TD>
+      <TD>https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20190817090051-03&amp;format=mask&amp;pos=230.8258,-78.4148&amp;size=0.105,0.105</TD>
+      <TD>230.82609</TD>
+      <TD>-78.41485</TD>
+      <TD>100.0</TD>
+      <TD>58712.37560</TD>
+      <TD>378 378</TD>
+      <TD>761 761</TD>
+      <TD>0.4977 0.4977</TD>
+      <TD>20190817090051-03</TD>
+      <TD>main</TD>
+      <TD>2276</TD>
+      <TD>C</TD>
+      <TD>1.48</TD>
+      <TD>2.07</TD>
+      <TD>1.11</TD>
+      <TD>28.140</TD>
+      <TD>181.000 563.000</TD>
+      <TD>230.96358 -78.38967</TD>
+      <TD>-0.000138238 -1.95728e-07 -2.56351e-07 0.00013825</TD>
+     </TR>
+     <TR>
+      <TD>SkyMapper_z_20190817090250-03_230.826-78.415_378x378</TD>
+      <TD>image/fits</TD>
+      <TD>z</TD>
+      <TD>https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20190817090250-03&amp;format=fits&amp;pos=230.8258,-78.4148&amp;size=0.105,0.105</TD>
+      <TD>https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20190817090250-03&amp;format=png&amp;pos=230.8258,-78.4148&amp;size=0.105,0.105</TD>
+      <TD>https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20190817090250-03&amp;format=fits&amp;pos=230.8258,-78.4148&amp;size=0.105,0.105</TD>
+      <TD>https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20190817090250-03&amp;format=mask&amp;pos=230.8258,-78.4148&amp;size=0.105,0.105</TD>
+      <TD>230.82612</TD>
+      <TD>-78.41489</TD>
+      <TD>100.0</TD>
+      <TD>58712.37699</TD>
+      <TD>378 378</TD>
+      <TD>761 761</TD>
+      <TD>0.4976 0.4976</TD>
+      <TD>20190817090250-03</TD>
+      <TD>main</TD>
+      <TD>2276</TD>
+      <TD>C</TD>
+      <TD>1.48</TD>
+      <TD>2.08</TD>
+      <TD>1.14</TD>
+      <TD>27.398</TD>
+      <TD>181.000 566.000</TD>
+      <TD>230.96359 -78.38930</TD>
+      <TD>-0.000138216 -1.95589e-07 -2.57241e-07 0.000138234</TD>
+     </TR>
+     <TR>
+      <TD>SkyMapper_i_20200313135829-03_230.826-78.415_378x378</TD>
+      <TD>image/fits</TD>
+      <TD>i</TD>
+      <TD>https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20200313135829-03&amp;format=fits&amp;pos=230.8258,-78.4148&amp;size=0.105,0.105</TD>
+      <TD>https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20200313135829-03&amp;format=png&amp;pos=230.8258,-78.4148&amp;size=0.105,0.105</TD>
+      <TD>https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20200313135829-03&amp;format=fits&amp;pos=230.8258,-78.4148&amp;size=0.105,0.105</TD>
+      <TD>https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20200313135829-03&amp;format=mask&amp;pos=230.8258,-78.4148&amp;size=0.105,0.105</TD>
+      <TD>230.82590</TD>
+      <TD>-78.41482</TD>
+      <TD>100.0</TD>
+      <TD>58921.58230</TD>
+      <TD>378 378</TD>
+      <TD>761 761</TD>
+      <TD>0.4979 0.4977</TD>
+      <TD>20200313135829-03</TD>
+      <TD>main</TD>
+      <TD>2276</TD>
+      <TD>C</TD>
+      <TD>1.68</TD>
+      <TD>2.84</TD>
+      <TD>1.37</TD>
+      <TD>27.936</TD>
+      <TD>729.000 398.000</TD>
+      <TD>230.58622 -78.41265</TD>
+      <TD>-0.000138307 -2.51634e-07 -2.37116e-07 0.000138245</TD>
+     </TR>
+     <TR>
+      <TD>SkyMapper_z_20200313140032-03_230.826-78.415_378x378</TD>
+      <TD>image/fits</TD>
+      <TD>z</TD>
+      <TD>https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20200313140032-03&amp;format=fits&amp;pos=230.8258,-78.4148&amp;size=0.105,0.105</TD>
+      <TD>https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20200313140032-03&amp;format=png&amp;pos=230.8258,-78.4148&amp;size=0.105,0.105</TD>
+      <TD>https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20200313140032-03&amp;format=fits&amp;pos=230.8258,-78.4148&amp;size=0.105,0.105</TD>
+      <TD>https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20200313140032-03&amp;format=mask&amp;pos=230.8258,-78.4148&amp;size=0.105,0.105</TD>
+      <TD>230.82578</TD>
+      <TD>-78.41484</TD>
+      <TD>100.0</TD>
+      <TD>58921.58373</TD>
+      <TD>378 378</TD>
+      <TD>761 761</TD>
+      <TD>0.4978 0.4976</TD>
+      <TD>20200313140032-03</TD>
+      <TD>main</TD>
+      <TD>2276</TD>
+      <TD>C</TD>
+      <TD>1.67</TD>
+      <TD>2.76</TD>
+      <TD>1.34</TD>
+      <TD>27.188</TD>
+      <TD>735.000 401.000</TD>
+      <TD>230.58201 -78.41226</TD>
+      <TD>-0.000138281 -2.41786e-07 -2.27339e-07 0.000138226</TD>
+     </TR>
+     <TR>
+      <TD>SkyMapper_r_20200915101705-03_230.826-78.415_378x378</TD>
+      <TD>image/fits</TD>
+      <TD>r</TD>
+      <TD>https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20200915101705-03&amp;format=fits&amp;pos=230.8258,-78.4148&amp;size=0.105,0.105</TD>
+      <TD>https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20200915101705-03&amp;format=png&amp;pos=230.8258,-78.4148&amp;size=0.105,0.105</TD>
+      <TD>https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20200915101705-03&amp;format=fits&amp;pos=230.8258,-78.4148&amp;size=0.105,0.105</TD>
+      <TD>https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20200915101705-03&amp;format=mask&amp;pos=230.8258,-78.4148&amp;size=0.105,0.105</TD>
+      <TD>230.82567</TD>
+      <TD>-78.41486</TD>
+      <TD>100.0</TD>
+      <TD>59107.42850</TD>
+      <TD>378 378</TD>
+      <TD>761 761</TD>
+      <TD>0.4978 0.4975</TD>
+      <TD>20200915101705-03</TD>
+      <TD>main</TD>
+      <TD>2276</TD>
+      <TD>C</TD>
+      <TD>1.73</TD>
+      <TD>2.27</TD>
+      <TD>1.08</TD>
+      <TD>28.553</TD>
+      <TD>-57.000 441.000</TD>
+      <TD>231.12705 -78.40641</TD>
+      <TD>-0.000138267 -6.39127e-07 -7.15922e-07 0.000138197</TD>
+     </TR>
+     <TR>
+      <TD>SkyMapper_g_20200915101906-03_230.826-78.415_378x378</TD>
+      <TD>image/fits</TD>
+      <TD>g</TD>
+      <TD>https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20200915101906-03&amp;format=fits&amp;pos=230.8258,-78.4148&amp;size=0.105,0.105</TD>
+      <TD>https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20200915101906-03&amp;format=png&amp;pos=230.8258,-78.4148&amp;size=0.105,0.105</TD>
+      <TD>https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20200915101906-03&amp;format=fits&amp;pos=230.8258,-78.4148&amp;size=0.105,0.105</TD>
+      <TD>https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20200915101906-03&amp;format=mask&amp;pos=230.8258,-78.4148&amp;size=0.105,0.105</TD>
+      <TD>230.82603</TD>
+      <TD>-78.41480</TD>
+      <TD>100.0</TD>
+      <TD>59107.42990</TD>
+      <TD>378 378</TD>
+      <TD>761 761</TD>
+      <TD>0.4978 0.4975</TD>
+      <TD>20200915101906-03</TD>
+      <TD>main</TD>
+      <TD>2276</TD>
+      <TD>C</TD>
+      <TD>1.74</TD>
+      <TD>2.44</TD>
+      <TD>1.10</TD>
+      <TD>28.723</TD>
+      <TD>-56.000 441.000</TD>
+      <TD>231.12673 -78.40635</TD>
+      <TD>-0.000138273 -6.41253e-07 -7.10387e-07 0.000138202</TD>
+     </TR>
+     <TR>
+      <TD>SkyMapper_g_20210225144838-30_230.826-78.415_378x378</TD>
+      <TD>image/fits</TD>
+      <TD>g</TD>
+      <TD>https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20210225144838-30&amp;format=fits&amp;pos=230.8258,-78.4148&amp;size=0.105,0.105</TD>
+      <TD>https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20210225144838-30&amp;format=png&amp;pos=230.8258,-78.4148&amp;size=0.105,0.105</TD>
+      <TD>https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20210225144838-30&amp;format=fits&amp;pos=230.8258,-78.4148&amp;size=0.105,0.105</TD>
+      <TD>https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20210225144838-30&amp;format=mask&amp;pos=230.8258,-78.4148&amp;size=0.105,0.105</TD>
+      <TD>230.82619</TD>
+      <TD>-78.41489</TD>
+      <TD>5.0</TD>
+      <TD>59270.61714</TD>
+      <TD>378 378</TD>
+      <TD>764 764</TD>
+      <TD>0.4957 0.4958</TD>
+      <TD>20210225144838-30</TD>
+      <TD>short</TD>
+      <TD>2294</TD>
+      <TD>C</TD>
+      <TD>1.69</TD>
+      <TD>2.67</TD>
+      <TD>1.08</TD>
+      <TD>25.435</TD>
+      <TD>389.000 -94.000</TD>
+      <TD>230.84846 -78.48035</TD>
+      <TD>-0.000137283 -1.12503e-05 -1.06539e-05 0.000137269</TD>
+     </TR>
+     <TR>
+      <TD>SkyMapper_r_20210225144905-30_230.826-78.415_378x378</TD>
+      <TD>image/fits</TD>
+      <TD>r</TD>
+      <TD>https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20210225144905-30&amp;format=fits&amp;pos=230.8258,-78.4148&amp;size=0.105,0.105</TD>
+      <TD>https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20210225144905-30&amp;format=png&amp;pos=230.8258,-78.4148&amp;size=0.105,0.105</TD>
+      <TD>https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20210225144905-30&amp;format=fits&amp;pos=230.8258,-78.4148&amp;size=0.105,0.105</TD>
+      <TD>https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20210225144905-30&amp;format=mask&amp;pos=230.8258,-78.4148&amp;size=0.105,0.105</TD>
+      <TD>230.82604</TD>
+      <TD>-78.41482</TD>
+      <TD>5.0</TD>
+      <TD>59270.61745</TD>
+      <TD>378 378</TD>
+      <TD>764 764</TD>
+      <TD>0.4956 0.4958</TD>
+      <TD>20210225144905-30</TD>
+      <TD>short</TD>
+      <TD>2294</TD>
+      <TD>C</TD>
+      <TD>1.69</TD>
+      <TD>2.25</TD>
+      <TD>1.09</TD>
+      <TD>25.253</TD>
+      <TD>391.000 -94.000</TD>
+      <TD>230.84693 -78.48030</TD>
+      <TD>-0.000137259 -1.12467e-05 -1.06447e-05 0.00013726</TD>
+     </TR>
+     <TR>
+      <TD>SkyMapper_i_20210225144934-30_230.826-78.415_378x378</TD>
+      <TD>image/fits</TD>
+      <TD>i</TD>
+      <TD>https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20210225144934-30&amp;format=fits&amp;pos=230.8258,-78.4148&amp;size=0.105,0.105</TD>
+      <TD>https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20210225144934-30&amp;format=png&amp;pos=230.8258,-78.4148&amp;size=0.105,0.105</TD>
+      <TD>https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20210225144934-30&amp;format=fits&amp;pos=230.8258,-78.4148&amp;size=0.105,0.105</TD>
+      <TD>https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20210225144934-30&amp;format=mask&amp;pos=230.8258,-78.4148&amp;size=0.105,0.105</TD>
+      <TD>230.82579</TD>
+      <TD>-78.41481</TD>
+      <TD>10.0</TD>
+      <TD>59270.61778</TD>
+      <TD>378 378</TD>
+      <TD>764 764</TD>
+      <TD>0.4957 0.4958</TD>
+      <TD>20210225144934-30</TD>
+      <TD>short</TD>
+      <TD>2294</TD>
+      <TD>C</TD>
+      <TD>1.69</TD>
+      <TD>2.22</TD>
+      <TD>1.09</TD>
+      <TD>25.247</TD>
+      <TD>390.000 -93.000</TD>
+      <TD>230.84734 -78.48015</TD>
+      <TD>-0.000137283 -1.12583e-05 -1.0637e-05 0.000137268</TD>
+     </TR>
+     <TR>
+      <TD>SkyMapper_z_20210225145005-30_230.826-78.415_378x378</TD>
+      <TD>image/fits</TD>
+      <TD>z</TD>
+      <TD>https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20210225145005-30&amp;format=fits&amp;pos=230.8258,-78.4148&amp;size=0.105,0.105</TD>
+      <TD>https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20210225145005-30&amp;format=png&amp;pos=230.8258,-78.4148&amp;size=0.105,0.105</TD>
+      <TD>https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20210225145005-30&amp;format=fits&amp;pos=230.8258,-78.4148&amp;size=0.105,0.105</TD>
+      <TD>https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20210225145005-30&amp;format=mask&amp;pos=230.8258,-78.4148&amp;size=0.105,0.105</TD>
+      <TD>230.82597</TD>
+      <TD>-78.41485</TD>
+      <TD>20.0</TD>
+      <TD>59270.61814</TD>
+      <TD>378 378</TD>
+      <TD>764 764</TD>
+      <TD>0.4956 0.4957</TD>
+      <TD>20210225145005-30</TD>
+      <TD>short</TD>
+      <TD>2294</TD>
+      <TD>C</TD>
+      <TD>1.69</TD>
+      <TD>2.31</TD>
+      <TD>1.07</TD>
+      <TD>25.206</TD>
+      <TD>393.000 -93.000</TD>
+      <TD>230.84544 -78.48021</TD>
+      <TD>-0.000137255 -1.12484e-05 -1.06326e-05 0.000137243</TD>
+     </TR>
+     <TR>
+      <TD>SkyMapper_g_20210225152717-20_230.826-78.415_378x378</TD>
+      <TD>image/fits</TD>
+      <TD>g</TD>
+      <TD>https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20210225152717-20&amp;format=fits&amp;pos=230.8258,-78.4148&amp;size=0.105,0.105</TD>
+      <TD>https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20210225152717-20&amp;format=png&amp;pos=230.8258,-78.4148&amp;size=0.105,0.105</TD>
+      <TD>https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20210225152717-20&amp;format=fits&amp;pos=230.8258,-78.4148&amp;size=0.105,0.105</TD>
+      <TD>https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20210225152717-20&amp;format=mask&amp;pos=230.8258,-78.4148&amp;size=0.105,0.105</TD>
+      <TD>230.82582</TD>
+      <TD>-78.41476</TD>
+      <TD>5.0</TD>
+      <TD>59270.64398</TD>
+      <TD>378 378</TD>
+      <TD>764 764</TD>
+      <TD>0.4957 0.4958</TD>
+      <TD>20210225152717-20</TD>
+      <TD>short</TD>
+      <TD>2294</TD>
+      <TD>C</TD>
+      <TD>1.69</TD>
+      <TD>2.38</TD>
+      <TD>1.23</TD>
+      <TD>25.431</TD>
+      <TD>911.000 -46.000</TD>
+      <TD>230.43520 -78.46658</TD>
+      <TD>-0.000137018 1.40479e-05 1.35211e-05 0.000137004</TD>
+     </TR>
+     <TR>
+      <TD>SkyMapper_r_20210225152744-20_230.826-78.415_378x378</TD>
+      <TD>image/fits</TD>
+      <TD>r</TD>
+      <TD>https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20210225152744-20&amp;format=fits&amp;pos=230.8258,-78.4148&amp;size=0.105,0.105</TD>
+      <TD>https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20210225152744-20&amp;format=png&amp;pos=230.8258,-78.4148&amp;size=0.105,0.105</TD>
+      <TD>https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20210225152744-20&amp;format=fits&amp;pos=230.8258,-78.4148&amp;size=0.105,0.105</TD>
+      <TD>https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20210225152744-20&amp;format=mask&amp;pos=230.8258,-78.4148&amp;size=0.105,0.105</TD>
+      <TD>230.82614</TD>
+      <TD>-78.41483</TD>
+      <TD>5.0</TD>
+      <TD>59270.64429</TD>
+      <TD>378 378</TD>
+      <TD>764 764</TD>
+      <TD>0.4956 0.4957</TD>
+      <TD>20210225152744-20</TD>
+      <TD>short</TD>
+      <TD>2294</TD>
+      <TD>C</TD>
+      <TD>1.69</TD>
+      <TD>2.08</TD>
+      <TD>1.22</TD>
+      <TD>25.250</TD>
+      <TD>913.000 -45.000</TD>
+      <TD>230.43424 -78.46648</TD>
+      <TD>-0.000137014 1.40471e-05 1.35242e-05 0.00013699</TD>
+     </TR>
+     <TR>
+      <TD>SkyMapper_i_20210225152810-20_230.826-78.415_378x378</TD>
+      <TD>image/fits</TD>
+      <TD>i</TD>
+      <TD>https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20210225152810-20&amp;format=fits&amp;pos=230.8258,-78.4148&amp;size=0.105,0.105</TD>
+      <TD>https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20210225152810-20&amp;format=png&amp;pos=230.8258,-78.4148&amp;size=0.105,0.105</TD>
+      <TD>https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20210225152810-20&amp;format=fits&amp;pos=230.8258,-78.4148&amp;size=0.105,0.105</TD>
+      <TD>https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20210225152810-20&amp;format=mask&amp;pos=230.8258,-78.4148&amp;size=0.105,0.105</TD>
+      <TD>230.82626</TD>
+      <TD>-78.41484</TD>
+      <TD>10.0</TD>
+      <TD>59270.64460</TD>
+      <TD>378 378</TD>
+      <TD>764 764</TD>
+      <TD>0.4957 0.4958</TD>
+      <TD>20210225152810-20</TD>
+      <TD>short</TD>
+      <TD>2294</TD>
+      <TD>C</TD>
+      <TD>1.69</TD>
+      <TD>2.02</TD>
+      <TD>1.20</TD>
+      <TD>25.242</TD>
+      <TD>915.000 -43.000</TD>
+      <TD>230.43307 -78.46619</TD>
+      <TD>-0.000137019 1.40668e-05 1.35127e-05 0.000136994</TD>
+     </TR>
+     <TR>
+      <TD>SkyMapper_z_20210225152843-20_230.826-78.415_378x378</TD>
+      <TD>image/fits</TD>
+      <TD>z</TD>
+      <TD>https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20210225152843-20&amp;format=fits&amp;pos=230.8258,-78.4148&amp;size=0.105,0.105</TD>
+      <TD>https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20210225152843-20&amp;format=png&amp;pos=230.8258,-78.4148&amp;size=0.105,0.105</TD>
+      <TD>https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20210225152843-20&amp;format=fits&amp;pos=230.8258,-78.4148&amp;size=0.105,0.105</TD>
+      <TD>https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20210225152843-20&amp;format=mask&amp;pos=230.8258,-78.4148&amp;size=0.105,0.105</TD>
+      <TD>230.82628</TD>
+      <TD>-78.41486</TD>
+      <TD>20.0</TD>
+      <TD>59270.64497</TD>
+      <TD>378 378</TD>
+      <TD>764 764</TD>
+      <TD>0.4956 0.4957</TD>
+      <TD>20210225152843-20</TD>
+      <TD>short</TD>
+      <TD>2294</TD>
+      <TD>C</TD>
+      <TD>1.69</TD>
+      <TD>2.00</TD>
+      <TD>1.21</TD>
+      <TD>25.193</TD>
+      <TD>917.000 -43.000</TD>
+      <TD>230.43179 -78.46618</TD>
+      <TD>-0.000137002 1.40596e-05 1.35219e-05 0.000136975</TD>
+     </TR>
+     <TR>
+      <TD>SkyMapper_i_20210910101104-13_230.730-78.415_240x378</TD>
+      <TD>image/fits</TD>
+      <TD>i</TD>
+      <TD>https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20210910101104-13&amp;format=fits&amp;pos=230.8258,-78.4148&amp;size=0.105,0.105</TD>
+      <TD>https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20210910101104-13&amp;format=png&amp;pos=230.8258,-78.4148&amp;size=0.105,0.105</TD>
+      <TD>https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20210910101104-13&amp;format=fits&amp;pos=230.8258,-78.4148&amp;size=0.105,0.105</TD>
+      <TD>https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20210910101104-13&amp;format=mask&amp;pos=230.8258,-78.4148&amp;size=0.105,0.105</TD>
+      <TD>230.72968</TD>
+      <TD>-78.41462</TD>
+      <TD>100.0</TD>
+      <TD>59467.42434</TD>
+      <TD>240 378</TD>
+      <TD>483 761</TD>
+      <TD>0.4978 0.4976</TD>
+      <TD>20210910101104-13</TD>
+      <TD>main</TD>
+      <TD>1449</TD>
+      <TD>C</TD>
+      <TD>1.68</TD>
+      <TD>2.14</TD>
+      <TD>1.13</TD>
+      <TD>27.784</TD>
+      <TD>1024.000 -342.000</TD>
+      <TD>230.18070 -78.51279</TD>
+      <TD>-0.000138254 2.93517e-06 2.9047e-06 0.000138192</TD>
+     </TR>
+     <TR>
+      <TD>SkyMapper_z_20210910101305-13_230.729-78.415_239x378</TD>
+      <TD>image/fits</TD>
+      <TD>z</TD>
+      <TD>https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20210910101305-13&amp;format=fits&amp;pos=230.8258,-78.4148&amp;size=0.105,0.105</TD>
+      <TD>https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20210910101305-13&amp;format=png&amp;pos=230.8258,-78.4148&amp;size=0.105,0.105</TD>
+      <TD>https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20210910101305-13&amp;format=fits&amp;pos=230.8258,-78.4148&amp;size=0.105,0.105</TD>
+      <TD>https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20210910101305-13&amp;format=mask&amp;pos=230.8258,-78.4148&amp;size=0.105,0.105</TD>
+      <TD>230.72950</TD>
+      <TD>-78.41461</TD>
+      <TD>100.0</TD>
+      <TD>59467.42578</TD>
+      <TD>239 378</TD>
+      <TD>482 761</TD>
+      <TD>0.4977 0.4975</TD>
+      <TD>20210910101305-13</TD>
+      <TD>main</TD>
+      <TD>1446</TD>
+      <TD>C</TD>
+      <TD>1.68</TD>
+      <TD>2.33</TD>
+      <TD>1.10</TD>
+      <TD>27.088</TD>
+      <TD>1024.000 -342.000</TD>
+      <TD>230.18027 -78.51276</TD>
+      <TD>-0.000138232 2.93345e-06 2.90671e-06 0.000138171</TD>
+     </TR>
+    </TABLEDATA>
+   </DATA>
+  </TABLE>
+ </RESOURCE>
+</VOTABLE>

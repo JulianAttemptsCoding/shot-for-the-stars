@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Julian’s Knight · Adding with moving cells</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#0a131c;color:#eff5ed;font:16px/1.5 'Segoe UI',sans-serif;--fg:#eff5ed;--dim:#a5bbc9;--line:#2c414e;--mint:#76e8c4;--amber:#ffbb78;--panel:#101f2b;--mono:Consolas,monospace;color-scheme:dark}
+main{max-width:1340px;margin:auto;padding:26px clamp(16px,3vw,45px)}header,.bar,.between,.group,.bits,.labels{display:flex;align-items:center;gap:10px;flex-wrap:wrap}header,.between,.bar{justify-content:space-between}h1{font:normal clamp(30px,3.5vw,48px)/1.14 Georgia,serif;letter-spacing:-.04em;margin:4px 0}h2{font-size:20px;margin:0 0 12px}.cap,.headline,.note,small,.tiny{font:12px/1.4 var(--mono);color:var(--dim);letter-spacing:.045em}.cap{color:var(--mint);letter-spacing:.14em;text-transform:uppercase}.headline{color:var(--amber)}a,button,select{color:var(--fg);border:1px solid var(--line);text-decoration:none;background:#122432;border-radius:8px;cursor:pointer;padding:8px 12px;font:15px 'Segoe UI',sans-serif}button:hover,a:hover,button:focus-visible,a:focus-visible{border-color:var(--mint)}.yellow{color:var(--amber)}.green,.bar b{color:var(--mint)}.bold{font-weight:600}.primary{background:var(--mint);color:#072720;font-weight:700;min-width:88px}a{color:var(--mint)}.body{display:grid;grid-template-columns:344px minmax(0,1fr);gap:18px;align-items:stretch;margin-top:20px}.panel{background:var(--panel);border:1px solid var(--line);border-radius:16px;overflow:hidden}.ctrl{padding:22px}.group{gap:6px}p{font-size:15px;color:var(--dim);margin:8px 0 14px}.inputs{display:grid;grid-template-columns:1fr auto 1fr auto 1fr;align-items:center;gap:6px;margin:8px 0 14px}.inputs input,.inputs output{background:#0b1721;border:1px solid var(--line);padding:9px 0;font:28px var(--mono);border-radius:9px;text-align:center;width:100%;min-width:0}.inputs output{color:var(--mint);border-color:#378c76;background:#0e322f}.inputs input::-webkit-inner-spin-button{appearance:none}.mode button{font:13px var(--mono);padding:7px}.left{display:grid;gap:14px;align-content:start}.stage{padding:16px 0 0;border-top:1px solid var(--line)}.bits{gap:5px;flex-wrap:nowrap;margin-top:9px}.bits span{width:16px;font:15px var(--mono);color:var(--dim)}.bits button,.bits b{padding:6px 0;flex:1;min-width:0;border-radius:5px;font:16px var(--mono);text-align:center;background:#142734;color:#b5c6d2}.bits button[aria-pressed=true],.bits b.on{color:var(--mint);background:#163e38;border:1px solid #38786a}.bits b{border:1px solid var(--line)}.bits .blank{visibility:hidden}.bits b.pending{color:#8195a2}.labels{justify-content:space-between}.tape{display:grid;gap:6px;grid-template-columns:repeat(auto-fit,minmax(32px,1fr))}.tape button{padding:8px 0;text-align:center;min-width:0;font:14px var(--mono)}.tape button.hot{color:var(--amber);border-color:var(--amber)}.tape button.done{color:var(--mint);border-color:#377965}.board{display:flex;flex-direction:column}.bar{padding:12px 16px}.screen{position:relative;flex:1;min-height:360px;height:49vh;background:#081119;border-block:1px solid var(--line)}canvas{display:block;position:absolute;width:100%;height:100%;inset:0;cursor:grab;touch-action:none}canvas:active{cursor:grabbing}.tick{font:14px var(--mono);color:var(--dim)}.pad{padding:12px 16px}.bar button{padding:5px 9px;font-size:13px}.bar .selected{color:var(--mint);border-color:#458878}.slide{width:100%;accent-color:var(--mint);margin:5px 0 13px;cursor:pointer}#status{padding:11px 0 2px;font-size:14px;margin:0}.tiny{font-size:11px}details{color:var(--dim);margin-top:20px;border-top:1px solid var(--line);padding-top:14px}summary{cursor:pointer;color:var(--fg)}.note{margin-top:12px}.footer{margin-top:14px}#progress{color:var(--amber);font-size:15px}.highlight{color:#9cc8ff}.mode{margin-top:12px}.readout{border-left:3px solid var(--mint);padding:1px 0 2px 12px}.readout p{margin:2px 0}
+@media(max-width:850px){.body{display:flex;flex-direction:column}.screen{min-height:310px;flex:none;height:44vh}.ctrl{padding:14px}.left{gap:8px}.left .stage{padding-top:8px}.left p{margin:4px 0 8px}.bits{margin:5px 0}.inputs input,.inputs output{font-size:23px}.ctrl .intro{display:none}main{padding-top:16px}.screen{min-height:275px}.pad{padding:10px}.pad button{padding:7px 9px}.bar{padding:9px}header{gap:6px}.bar .tick{font-size:12px}.labels{gap:6px}#speed{width:75px;padding:6px}.body{margin-top:14px}.note{font-size:11px}}
+</style></head>
+<body><main>
+<header><div><div class="cap">Julian’s Knight · Arithmetic</div><h1>Adding with moving cells</h1></div><div class="group"><a href="Knight-Lab.html">Pattern lab</a><a id="rle">Save RLE ↓</a></div></header>
+<section class="body">
+<div class="panel ctrl left">
+<div><div class="between"><span class="headline">INPUTS · 0 TO 127</span><button id="change">Run</button></div>
+<div class="inputs"><input type="number" id="x" min="0" max="127" value="15" aria-label="First number"><span>+</span><input type="number" id="y" min="0" max="127" value="1" aria-label="Second number"><span>=</span><output id="answer">…</output></div>
+<div class="group mode"><button data-a="15" data-b="1">15 + 1</button><button data-a="13" data-b="7">13 + 7</button><button data-a="37" data-b="86">37 + 86</button></div>
+<p class="intro">The grid does the addition. Each digit passes its carry to the next as a moving Knight.</p></div>
+<div class="stage"><div class="labels"><small>FLIP AN INPUT BIT</small><small id="width"></small></div>
+<div class="bits" id="bitsA"></div><div class="bits" id="bitsB"></div><div class="bits" id="bitsOut"></div>
+<p id="status" aria-live="polite">Loading</p></div>
+<div class="stage"><div class="labels"><small>JUMP TO DIGIT</small><small>LOW → HIGH</small></div>
+<div class="tape mode" id="tape"></div>
+<div class="readout mode"><div id="progress"></div><p id="read"></p></div></div>
+</div>
+<div class="panel board">
+<div class="bar"><div class="tick" id="tick"></div><div class="group"><button id="wide">All cells</button><button id="follow">Follow</button><button id="zoomOut" aria-label="Zoom out">−</button><button id="zoomIn" aria-label="Zoom in">+</button></div></div>
+<div class="screen"><canvas id="field" role="img" aria-label="Cellular automaton"></canvas></div>
+<div class="pad"><input id="slider" class="slide" type="range" min="0" max="1910" value="0" aria-label="Simulation tick">
+<div class="between"><div class="group"><button id="play" class="primary">▶ Play</button><button id="reset" aria-label="Restart">↺</button><button id="back" aria-label="Back a tick">‹</button><button id="next" aria-label="Forward a tick">›</button><button id="result">End</button></div><select id="speed" aria-label="Ticks per second"><option value="8">8 t/s</option><option value="40">40 t/s</option><option value="160" selected>160 t/s</option><option value="480">480 t/s</option></select></div>
+<div class="note"><span class="green">■ Cells</span> &nbsp; <span class="yellow">■ Carry</span> &nbsp; <span class="highlight">■ Sum</span> &nbsp; · &nbsp; <span id="count"></span></div>
+</div></div></section>
+<div class="between footer"><small id="stats"></small><small>Original rule · No edits during playback</small></div>
+<details><summary>How the calculation is checked</summary><p>The initial grid contains one Knight for each 1 in your inputs and six supplied clock Knights per digit. All clocks are loaded once. Each tick applies the same 512-bit rule to every cell’s 3 × 3 neighborhood. The first output is readable at tick 497, then every 471 ticks. Each output is recognized by its entire shape at its predicted position. The final decimal number comes from those occupied lanes. Any leftover cell causes the run to fail.</p><p>The lab simulates the whole run when you enter numbers, then lets you examine each tick. The answer and final output bits are visible immediately. The highlighted carry appears as it leaves a stage. Zoom and drag to inspect individual cells. Small scales enlarge cells so they remain visible. Save the starting pattern to reproduce the result independently.</p><p>This is an unsigned, finite-width circuit in a custom cellular automaton. It provides no autonomous clock. The on-screen limit is seven input bits. The accompanying mathematical argument covers any fixed finite width. Historical priority is open.</p></details>
+</main><script>
+__ENGINE__
+const el=s=>document.getElementById(s),field=el('field'),ctx=field.getContext('2d');
+let z,t=0,playing=false,animation,wide=false,zoom=1,pan=[0,0],grab,url,box;
+function button(label,fn){const b=document.createElement('button');b.textContent=label;b.onclick=fn;return b}
+function inputs(which,value){
+ const row=el('bits'+which);row.replaceChildren();
+ let l=document.createElement('span');l.textContent=which;row.append(l);
+ let u=document.createElement('b');u.className='blank';row.append(u);
+ for(let i=z.n-1;i>=0;i--){
+  let bit=value>>i&1;
+  let b=button(bit,()=>{let a=z.a,c=z.b;if(which==='A')a^=1<<i;else c^=1<<i;run(a,c,z.n)});
+  b.setAttribute('aria-pressed',String(Boolean(bit)));b.setAttribute('aria-label',which+' bit '+i);row.append(b)
+ }
+}
+function run(a,b,n){
+ play(false);if(![a,b].every(v=>Number.isInteger(v)&&v>=0&&v<128)){el('status').textContent='Enter whole numbers from 0 to 127.';return}
+ n=n||Math.max(1,Math.ceil(Math.log2(Math.max(a,b)+1)));
+ el('x').value=a;el('y').value=b;el('answer').textContent='…';
+ z=compute(a,b,n);el('answer').textContent=z.answer;
+ el('width').textContent=z.n+' BIT'+(z.n>1?'S':'');
+ inputs('A',a);inputs('B',b);el('bitsOut').replaceChildren();
+ let l=document.createElement('span');l.textContent='Σ';el('bitsOut').append(l);
+ for(let i=n;i>=0;i--){let b=document.createElement('b');b.textContent=z.output[i];b.className=z.output[i]?'on':'';el('bitsOut').append(b)}
+ el('tape').replaceChildren(...z.stages.map((v,i)=>button('2'+('⁰¹²³⁴⁵⁶'[i]),()=>{play(false);seek(497+i*471)})));
+ el('slider').max=z.final;
+ let xl=Infinity,xh=-Infinity,yl=Infinity,yh=-Infinity;
+ for(let f of z.frames)for(let p of f){let [x,y]=xy(p);if(x<xl)xl=x;if(x>xh)xh=x;if(y<yl)yl=y;if(y>yh)yh=y}
+ box=[(xl+xh)/2,(yl+yh)/2,xh-xl+16,yh-yl+16];
+ el('status').textContent='Decoded '+z.output.slice().reverse().join('')+' · No stray cells';
+ el('stats').textContent=z.n*6+' clock Knights · '+z.frames[0].length+' starting cells · '+z.final.toLocaleString('en-US')+' updates';
+ if(url)URL.revokeObjectURL(url);
+ url=URL.createObjectURL(new Blob([rle(z.frames[0],'Julian Knight '+a+' + '+b+'  Read tick '+z.final)],{type:'text/plain'}));
+ el('rle').href=url;el('rle').download='knight-'+a+'-plus-'+b+'.rle';
+ pan=[0,0];zoom=1;seek(0)
+}
+function seek(time){
+ t=Math.max(0,Math.min(z.final,Math.floor(time)));
+ let i=Math.min(z.n-1,Math.max(0,Math.ceil((t-497)/471)));
+ el('tick').textContent='Tick '+t+' / '+z.final;el('count').textContent=z.frames[t].length+' live cells';
+ el('slider').value=t;
+ let k=497+i*471;
+ el('progress').textContent='Digit '+(i+1)+' of '+z.n+' · Value '+(1<<i);
+ el('read').textContent='Inputs '+(z.a>>i&1)+' and '+(z.b>>i&1)+', carry in '+(i?z.stages[i-1][1]:0)+'. '+(t>=k?'Sum '+z.stages[i][0]+', carry out '+z.stages[i][1]+'.':'Read at tick '+k+'.');
+ [...el('tape').children].forEach((b,j)=>b.className=i===j?'hot':j<i?'done':'');
+ draw()
+}
+function draw(){
+ if(!z)return;
+ let {width:w,height:h}=field.getBoundingClientRect();if(w<5||h<5)return;
+ let dpr=Math.min(3,devicePixelRatio||1);field.width=w*dpr;field.height=h*dpr;ctx.scale(dpr,dpr);
+ let i=Math.max(0,Math.min(z.n-1,Math.ceil((t-497)/471)));
+ let [cx,cy,sw,sh]=box;
+ if(!wide){
+  const stage=Math.max(0,Math.min(z.n-1,(t-200)/471));
+  let target=stage*142+Math.min(155,25+Math.max(0,(t-stage*471-100))*.3);
+  cx=target;cy=-24*stage+6;sw=226;sh=205;
+ }
+ let cell=Math.min((w-15)/sw,(h-15)/sh)*zoom;
+ let ox=w/2-cx*cell+pan[0],oy=h/2-cy*cell+pan[1];
+ let grid=cell*(cell<1?64:cell<3?16:cell<9?4:1);
+ ctx.strokeStyle='#152632';ctx.lineWidth=1;ctx.beginPath();
+ for(let x=ox%grid;x<w;x+=grid){ctx.moveTo(Math.round(x)+.5,0);ctx.lineTo(Math.round(x)+.5,h)}
+ for(let y=oy%grid;y<h;y+=grid){ctx.moveTo(0,Math.round(y)+.5);ctx.lineTo(w,Math.round(y)+.5)}
+ ctx.stroke();let colors=new Map(),live=new Set(z.frames[t]);
+ function paint(list,c){if(list.every(p=>live.has(p)))list.forEach(p=>colors.set(p,c))}
+ for(let j=0;j<z.n;j++){
+  let u=t-29-471*j;
+  if(u>=362)paint(site(SUM(u),j),'#9cc8ff');
+  if(u>=457)paint(site(G(u),j),'#ffbb78');
+ }
+ let side=Math.max(2.1,cell*.91);
+ for(let p of live){
+  let [x,y]=xy(p);ctx.fillStyle=colors.get(p)||'#76e8c4';ctx.fillRect(ox+x*cell-side/2,oy+y*cell-side/2,side,side)
+ }
+ let nodes=[];
+ for(let j=0;j<z.n;j++){
+  let px=ox+cell*142*j,py=oy-cell*24*j;
+  nodes.push([px,py]);ctx.strokeStyle=j===i?'#d7a56b':'#4a6476';ctx.beginPath();ctx.arc(px,py,Math.max(6,6*cell),0,2*Math.PI);ctx.stroke();
+  ctx.fillStyle=j===i?'#ffbb78':'#8195a2';ctx.font='12px Consolas,monospace';ctx.fillText('2'+('⁰¹²³⁴⁵⁶'[j]),px-6,py-Math.max(12,6*cell+8));
+ }
+ el('wide').className=wide?'selected':'';el('follow').className=!wide?'selected':'';
+ field.setAttribute('aria-label','Tick '+t+', '+live.size+' live cells. '+el('read').textContent)
+}
+function play(on){
+ cancelAnimationFrame(animation);playing=on;el('play').textContent=on?'Ⅱ Pause':'▶ Play';
+ if(!on)return;if(t===z.final)seek(0);
+ let last=performance.now();
+ function frame(now){
+  let ms=1000/Number(el('speed').value),n=Math.floor((now-last)/ms);
+  if(n>0){seek(t+n);last+=ms*n}
+  if(t===z.final)play(false);else animation=requestAnimationFrame(frame)
+ }
+ animation=requestAnimationFrame(frame)
+}
+function setView(mode){wide=mode;zoom=1;pan=[0,0];draw()}
+el('wide').onclick=()=>setView(true);el('follow').onclick=()=>setView(false);
+el('zoomIn').onclick=()=>{zoom=Math.min(48,zoom*1.7);draw()};el('zoomOut').onclick=()=>{zoom=Math.max(.35,zoom/1.7);draw()};
+field.onpointerdown=e=>{grab=[e.clientX-pan[0],e.clientY-pan[1]];field.setPointerCapture(e.pointerId)};
+field.onpointermove=e=>{if(grab){pan=[e.clientX-grab[0],e.clientY-grab[1]];draw()}};
+field.onpointerup=field.onpointercancel=()=>grab=null;field.ondblclick=()=>setView(wide);
+el('change').onclick=()=>run(el('x').valueAsNumber,el('y').valueAsNumber);
+document.querySelectorAll('[data-a]').forEach(b=>b.onclick=()=>run(+b.dataset.a,+b.dataset.b));
+el('play').onclick=()=>play(!playing);el('reset').onclick=()=>{play(false);seek(0)};
+el('next').onclick=()=>{play(false);seek(t+1)};el('back').onclick=()=>{play(false);seek(t-1)};
+el('slider').oninput=e=>{play(false);seek(+e.target.value)};el('result').onclick=()=>{play(false);setView(true);seek(z.final)};
+for(let e of [el('x'),el('y')]){
+ e.oninput=()=>{el('answer').textContent='…';el('status').textContent='Press Run to update the grid.'};
+ e.onkeydown=v=>{if(v.key==='Enter')el('change').click()}
+}
+run(15,1);new ResizeObserver(draw).observe(field);
+</script></body></html>

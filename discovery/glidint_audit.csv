@@ -1,0 +1,16 @@
+id,kind,label,tick
+498,same axial speed,mover58,29
+924,same axial speed,mover58,29
+1314,same axial speed,mover58,29
+1645,same axial speed,mover58,29
+1854,same axial speed,mover58,29
+5578,same axial speed,mover58,58
+7622,population,listed=8 start=10 min=10,8
+8530,population,listed=66 start=80 min=80,4
+14214,upper replay,return=False min=498 end=492,17
+14214,population,listed=468 start=498 min=498,17
+15480,population,listed=132 start=156 min=156,10
+18221,lower failed,432 to 440,19
+18221,upper replay,return=True min=432 end=432,19
+18221,population,listed=390 start=432 min=432,19
+19336,population,listed=118 start=126 min=126,18

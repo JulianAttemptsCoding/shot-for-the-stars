@@ -1,0 +1,14 @@
+#
+#   VizieR Astronomical Server vizier.cfa.harvard.edu
+#    Date: 2026-12-19T07:34:06 [V7.6.1]
+#   In case of problem, please report to:	cds-question@unistra.fr
+#
+#
+#Coosys	J2000:	eq_FK5 J2000
+#INFO	service_protocol=ASU	  IVOID of the protocol through which the data was retrieved
+#INFO	request_date=2026-12-19T07:34:06	  Query execution date
+#INFO	request=https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=II%2F372%2Fvariables%2CII%2F379%2Fasassn_v%2CII%2F365%2Fcat%2CII%2F362%2Fvarcat%2CII%2F390%2Ftable2%2CII%2F381%2Fxmatch&-c=291.27448600+34.27221932&-c.rs=4&-out.add=_r&-sort=_r	  Full request URL
+#INFO	contact=cds-question@unistra.fr	  Email or URL to contact publisher
+#INFO	server_software=VizieR/7.6.1	  Software version
+#INFO	publisher=CDS	  Data centre that produced the VOTable
+#INFO	Error=Table 'xmatch' does not exist in catalog: II/381	

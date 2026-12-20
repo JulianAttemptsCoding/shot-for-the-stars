@@ -1,0 +1,386 @@
+[
+  {
+    "first": 0,
+    "end_exclusive": 144115188075855872,
+    "count": 1889,
+    "sha256": "f5bf1be34c9c8d26e37c8001d89a615d45208fd8e2edf4d0f2b57bfd7316709c",
+    "query": "SELECT b.source_id,b.solution_type,b.period,b.period_error,b.eccentricity,b.semi_amplitude_primary,b.center_of_mass_velocity,b.center_of_mass_velocity_error,b.rv_n_obs_primary,g.ra,g.dec,g.parallax,g.parallax_error,g.pmra,g.pmdec,g.pmra_error,g.pmdec_error,g.phot_g_mean_mag,g.bp_rp,g.ruwe\nFROM gaiadr4.nss_two_body_orbit b JOIN gaiadr4.gaia_source g ON b.source_id=g.source_id\nWHERE b.solution_type IN ('SB1','SB2') AND b.period BETWEEN 0.3 AND 1200\nAND b.period_error>0 AND b.period_error<0.01*b.period AND b.rv_n_obs_primary>=12\nAND b.semi_amplitude_primary>=5 AND b.center_of_mass_velocity_error>0\nAND b.center_of_mass_velocity_error<5 AND g.parallax>0.35 AND g.parallax_over_error>=12\nAND g.ruwe<2 AND g.pm>1 AND g.phot_g_mean_mag<15 AND b.source_id>=0 AND b.source_id<144115188075855872 AND g.source_id>=0 AND g.source_id<144115188075855872",
+    "filename": "r_48_0_ece9f33a5f8e.csv.gz"
+  },
+  {
+    "first": 144115188075855872,
+    "end_exclusive": 288230376151711744,
+    "count": 3652,
+    "sha256": "565780e0abfe30bef980402c7fec771b67a75b56536206279f6c2a108e6f2c6a",
+    "query": "SELECT b.source_id,b.solution_type,b.period,b.period_error,b.eccentricity,b.semi_amplitude_primary,b.center_of_mass_velocity,b.center_of_mass_velocity_error,b.rv_n_obs_primary,g.ra,g.dec,g.parallax,g.parallax_error,g.pmra,g.pmdec,g.pmra_error,g.pmdec_error,g.phot_g_mean_mag,g.bp_rp,g.ruwe\nFROM gaiadr4.nss_two_body_orbit b JOIN gaiadr4.gaia_source g ON b.source_id=g.source_id\nWHERE b.solution_type IN ('SB1','SB2') AND b.period BETWEEN 0.3 AND 1200\nAND b.period_error>0 AND b.period_error<0.01*b.period AND b.rv_n_obs_primary>=12\nAND b.semi_amplitude_primary>=5 AND b.center_of_mass_velocity_error>0\nAND b.center_of_mass_velocity_error<5 AND g.parallax>0.35 AND g.parallax_over_error>=12\nAND g.ruwe<2 AND g.pm>1 AND g.phot_g_mean_mag<15 AND b.source_id>=144115188075855872 AND b.source_id<288230376151711744 AND g.source_id>=144115188075855872 AND g.source_id<288230376151711744",
+    "filename": "r_48_1_1b057c5087cd.csv.gz"
+  },
+  {
+    "first": 288230376151711744,
+    "end_exclusive": 432345564227567616,
+    "count": 3441,
+    "sha256": "3a46faee7f2a902e32dd441ac73a5a9954121b80d65c02c77d7c02c6f5b8b6ec",
+    "query": "SELECT b.source_id,b.solution_type,b.period,b.period_error,b.eccentricity,b.semi_amplitude_primary,b.center_of_mass_velocity,b.center_of_mass_velocity_error,b.rv_n_obs_primary,g.ra,g.dec,g.parallax,g.parallax_error,g.pmra,g.pmdec,g.pmra_error,g.pmdec_error,g.phot_g_mean_mag,g.bp_rp,g.ruwe\nFROM gaiadr4.nss_two_body_orbit b JOIN gaiadr4.gaia_source g ON b.source_id=g.source_id\nWHERE b.solution_type IN ('SB1','SB2') AND b.period BETWEEN 0.3 AND 1200\nAND b.period_error>0 AND b.period_error<0.01*b.period AND b.rv_n_obs_primary>=12\nAND b.semi_amplitude_primary>=5 AND b.center_of_mass_velocity_error>0\nAND b.center_of_mass_velocity_error<5 AND g.parallax>0.35 AND g.parallax_over_error>=12\nAND g.ruwe<2 AND g.pm>1 AND g.phot_g_mean_mag<15 AND b.source_id>=288230376151711744 AND b.source_id<432345564227567616 AND g.source_id>=288230376151711744 AND g.source_id<432345564227567616",
+    "filename": "r_48_2_7dac34bf64d4.csv.gz"
+  },
+  {
+    "first": 432345564227567616,
+    "end_exclusive": 576460752303423488,
+    "count": 3728,
+    "sha256": "3a3da3ed18e4ab6386cefb78e3210cf6e412c57f12f360ad1e46ce53d8b87c93",
+    "query": "SELECT b.source_id,b.solution_type,b.period,b.period_error,b.eccentricity,b.semi_amplitude_primary,b.center_of_mass_velocity,b.center_of_mass_velocity_error,b.rv_n_obs_primary,g.ra,g.dec,g.parallax,g.parallax_error,g.pmra,g.pmdec,g.pmra_error,g.pmdec_error,g.phot_g_mean_mag,g.bp_rp,g.ruwe\nFROM gaiadr4.nss_two_body_orbit b JOIN gaiadr4.gaia_source g ON b.source_id=g.source_id\nWHERE b.solution_type IN ('SB1','SB2') AND b.period BETWEEN 0.3 AND 1200\nAND b.period_error>0 AND b.period_error<0.01*b.period AND b.rv_n_obs_primary>=12\nAND b.semi_amplitude_primary>=5 AND b.center_of_mass_velocity_error>0\nAND b.center_of_mass_velocity_error<5 AND g.parallax>0.35 AND g.parallax_over_error>=12\nAND g.ruwe<2 AND g.pm>1 AND g.phot_g_mean_mag<15 AND b.source_id>=432345564227567616 AND b.source_id<576460752303423488 AND g.source_id>=432345564227567616 AND g.source_id<576460752303423488",
+    "filename": "r_48_3_a1179e9822d3.csv.gz"
+  },
+  {
+    "first": 576460752303423488,
+    "end_exclusive": 720575940379279360,
+    "count": 1773,
+    "sha256": "6ec926259d344200abadea8cc55bc3c77320100bb7e4e9b88d2e77efdca0e539",
+    "query": "SELECT b.source_id,b.solution_type,b.period,b.period_error,b.eccentricity,b.semi_amplitude_primary,b.center_of_mass_velocity,b.center_of_mass_velocity_error,b.rv_n_obs_primary,g.ra,g.dec,g.parallax,g.parallax_error,g.pmra,g.pmdec,g.pmra_error,g.pmdec_error,g.phot_g_mean_mag,g.bp_rp,g.ruwe\nFROM gaiadr4.nss_two_body_orbit b JOIN gaiadr4.gaia_source g ON b.source_id=g.source_id\nWHERE b.solution_type IN ('SB1','SB2') AND b.period BETWEEN 0.3 AND 1200\nAND b.period_error>0 AND b.period_error<0.01*b.period AND b.rv_n_obs_primary>=12\nAND b.semi_amplitude_primary>=5 AND b.center_of_mass_velocity_error>0\nAND b.center_of_mass_velocity_error<5 AND g.parallax>0.35 AND g.parallax_over_error>=12\nAND g.ruwe<2 AND g.pm>1 AND g.phot_g_mean_mag<15 AND b.source_id>=576460752303423488 AND b.source_id<720575940379279360 AND g.source_id>=576460752303423488 AND g.source_id<720575940379279360",
+    "filename": "r_48_4_b09a58cf3260.csv.gz"
+  },
+  {
+    "first": 720575940379279360,
+    "end_exclusive": 864691128455135232,
+    "count": 872,
+    "sha256": "2ce97a6fbe9a653d2294bc9d1a1d99e9a0a451399de4ff6711829e7f3f7eb4f8",
+    "query": "SELECT b.source_id,b.solution_type,b.period,b.period_error,b.eccentricity,b.semi_amplitude_primary,b.center_of_mass_velocity,b.center_of_mass_velocity_error,b.rv_n_obs_primary,g.ra,g.dec,g.parallax,g.parallax_error,g.pmra,g.pmdec,g.pmra_error,g.pmdec_error,g.phot_g_mean_mag,g.bp_rp,g.ruwe\nFROM gaiadr4.nss_two_body_orbit b JOIN gaiadr4.gaia_source g ON b.source_id=g.source_id\nWHERE b.solution_type IN ('SB1','SB2') AND b.period BETWEEN 0.3 AND 1200\nAND b.period_error>0 AND b.period_error<0.01*b.period AND b.rv_n_obs_primary>=12\nAND b.semi_amplitude_primary>=5 AND b.center_of_mass_velocity_error>0\nAND b.center_of_mass_velocity_error<5 AND g.parallax>0.35 AND g.parallax_over_error>=12\nAND g.ruwe<2 AND g.pm>1 AND g.phot_g_mean_mag<15 AND b.source_id>=720575940379279360 AND b.source_id<864691128455135232 AND g.source_id>=720575940379279360 AND g.source_id<864691128455135232",
+    "filename": "r_48_5_d00f83e2a773.csv.gz"
+  },
+  {
+    "first": 864691128455135232,
+    "end_exclusive": 1008806316530991104,
+    "count": 2717,
+    "sha256": "b90dd9ed823b705f2055bcc4e41a18af97f39121c05c9c091c116ef294d48ab5",
+    "query": "SELECT b.source_id,b.solution_type,b.period,b.period_error,b.eccentricity,b.semi_amplitude_primary,b.center_of_mass_velocity,b.center_of_mass_velocity_error,b.rv_n_obs_primary,g.ra,g.dec,g.parallax,g.parallax_error,g.pmra,g.pmdec,g.pmra_error,g.pmdec_error,g.phot_g_mean_mag,g.bp_rp,g.ruwe\nFROM gaiadr4.nss_two_body_orbit b JOIN gaiadr4.gaia_source g ON b.source_id=g.source_id\nWHERE b.solution_type IN ('SB1','SB2') AND b.period BETWEEN 0.3 AND 1200\nAND b.period_error>0 AND b.period_error<0.01*b.period AND b.rv_n_obs_primary>=12\nAND b.semi_amplitude_primary>=5 AND b.center_of_mass_velocity_error>0\nAND b.center_of_mass_velocity_error<5 AND g.parallax>0.35 AND g.parallax_over_error>=12\nAND g.ruwe<2 AND g.pm>1 AND g.phot_g_mean_mag<15 AND b.source_id>=864691128455135232 AND b.source_id<1008806316530991104 AND g.source_id>=864691128455135232 AND g.source_id<1008806316530991104",
+    "filename": "r_48_6_f2ac88339b03.csv.gz"
+  },
+  {
+    "first": 1008806316530991104,
+    "end_exclusive": 1152921504606846976,
+    "count": 1391,
+    "sha256": "5586bf53145f7e975f5448fb18d5b28ac3404d0fba36ba907eb9d9e7c896e40c",
+    "query": "SELECT b.source_id,b.solution_type,b.period,b.period_error,b.eccentricity,b.semi_amplitude_primary,b.center_of_mass_velocity,b.center_of_mass_velocity_error,b.rv_n_obs_primary,g.ra,g.dec,g.parallax,g.parallax_error,g.pmra,g.pmdec,g.pmra_error,g.pmdec_error,g.phot_g_mean_mag,g.bp_rp,g.ruwe\nFROM gaiadr4.nss_two_body_orbit b JOIN gaiadr4.gaia_source g ON b.source_id=g.source_id\nWHERE b.solution_type IN ('SB1','SB2') AND b.period BETWEEN 0.3 AND 1200\nAND b.period_error>0 AND b.period_error<0.01*b.period AND b.rv_n_obs_primary>=12\nAND b.semi_amplitude_primary>=5 AND b.center_of_mass_velocity_error>0\nAND b.center_of_mass_velocity_error<5 AND g.parallax>0.35 AND g.parallax_over_error>=12\nAND g.ruwe<2 AND g.pm>1 AND g.phot_g_mean_mag<15 AND b.source_id>=1008806316530991104 AND b.source_id<1152921504606846976 AND g.source_id>=1008806316530991104 AND g.source_id<1152921504606846976",
+    "filename": "r_48_7_196f78f81f60.csv.gz"
+  },
+  {
+    "first": 1152921504606846976,
+    "end_exclusive": 1297036692682702848,
+    "count": 896,
+    "sha256": "e41758eebbca9b669f8625aafc588fad69e76306483bd8c42c4b79ab506b4c9a",
+    "query": "SELECT b.source_id,b.solution_type,b.period,b.period_error,b.eccentricity,b.semi_amplitude_primary,b.center_of_mass_velocity,b.center_of_mass_velocity_error,b.rv_n_obs_primary,g.ra,g.dec,g.parallax,g.parallax_error,g.pmra,g.pmdec,g.pmra_error,g.pmdec_error,g.phot_g_mean_mag,g.bp_rp,g.ruwe\nFROM gaiadr4.nss_two_body_orbit b JOIN gaiadr4.gaia_source g ON b.source_id=g.source_id\nWHERE b.solution_type IN ('SB1','SB2') AND b.period BETWEEN 0.3 AND 1200\nAND b.period_error>0 AND b.period_error<0.01*b.period AND b.rv_n_obs_primary>=12\nAND b.semi_amplitude_primary>=5 AND b.center_of_mass_velocity_error>0\nAND b.center_of_mass_velocity_error<5 AND g.parallax>0.35 AND g.parallax_over_error>=12\nAND g.ruwe<2 AND g.pm>1 AND g.phot_g_mean_mag<15 AND b.source_id>=1152921504606846976 AND b.source_id<1297036692682702848 AND g.source_id>=1152921504606846976 AND g.source_id<1297036692682702848",
+    "filename": "r_48_8_b05242d9efea.csv.gz"
+  },
+  {
+    "first": 1297036692682702848,
+    "end_exclusive": 1441151880758558720,
+    "count": 1313,
+    "sha256": "8a99cd8fc3e9cafea3c88d0f2049ef2cd09a2083f3051d35bd033783980f86e1",
+    "query": "SELECT b.source_id,b.solution_type,b.period,b.period_error,b.eccentricity,b.semi_amplitude_primary,b.center_of_mass_velocity,b.center_of_mass_velocity_error,b.rv_n_obs_primary,g.ra,g.dec,g.parallax,g.parallax_error,g.pmra,g.pmdec,g.pmra_error,g.pmdec_error,g.phot_g_mean_mag,g.bp_rp,g.ruwe\nFROM gaiadr4.nss_two_body_orbit b JOIN gaiadr4.gaia_source g ON b.source_id=g.source_id\nWHERE b.solution_type IN ('SB1','SB2') AND b.period BETWEEN 0.3 AND 1200\nAND b.period_error>0 AND b.period_error<0.01*b.period AND b.rv_n_obs_primary>=12\nAND b.semi_amplitude_primary>=5 AND b.center_of_mass_velocity_error>0\nAND b.center_of_mass_velocity_error<5 AND g.parallax>0.35 AND g.parallax_over_error>=12\nAND g.ruwe<2 AND g.pm>1 AND g.phot_g_mean_mag<15 AND b.source_id>=1297036692682702848 AND b.source_id<1441151880758558720 AND g.source_id>=1297036692682702848 AND g.source_id<1441151880758558720",
+    "filename": "r_48_9_410e6d5f9dde.csv.gz"
+  },
+  {
+    "first": 1441151880758558720,
+    "end_exclusive": 1585267068834414592,
+    "count": 673,
+    "sha256": "fbc6574b619baf49d8ecb70deb0fd39712ef08f4696c6a1447e87a2b0cd75616",
+    "query": "SELECT b.source_id,b.solution_type,b.period,b.period_error,b.eccentricity,b.semi_amplitude_primary,b.center_of_mass_velocity,b.center_of_mass_velocity_error,b.rv_n_obs_primary,g.ra,g.dec,g.parallax,g.parallax_error,g.pmra,g.pmdec,g.pmra_error,g.pmdec_error,g.phot_g_mean_mag,g.bp_rp,g.ruwe\nFROM gaiadr4.nss_two_body_orbit b JOIN gaiadr4.gaia_source g ON b.source_id=g.source_id\nWHERE b.solution_type IN ('SB1','SB2') AND b.period BETWEEN 0.3 AND 1200\nAND b.period_error>0 AND b.period_error<0.01*b.period AND b.rv_n_obs_primary>=12\nAND b.semi_amplitude_primary>=5 AND b.center_of_mass_velocity_error>0\nAND b.center_of_mass_velocity_error<5 AND g.parallax>0.35 AND g.parallax_over_error>=12\nAND g.ruwe<2 AND g.pm>1 AND g.phot_g_mean_mag<15 AND b.source_id>=1441151880758558720 AND b.source_id<1585267068834414592 AND g.source_id>=1441151880758558720 AND g.source_id<1585267068834414592",
+    "filename": "r_48_10_fdd445dd777f.csv.gz"
+  },
+  {
+    "first": 1585267068834414592,
+    "end_exclusive": 1729382256910270464,
+    "count": 1093,
+    "sha256": "bcd8ffc58d804e307ad2c1fbd64ff0b7eaa0ea939a066550db9d2249ece09f94",
+    "query": "SELECT b.source_id,b.solution_type,b.period,b.period_error,b.eccentricity,b.semi_amplitude_primary,b.center_of_mass_velocity,b.center_of_mass_velocity_error,b.rv_n_obs_primary,g.ra,g.dec,g.parallax,g.parallax_error,g.pmra,g.pmdec,g.pmra_error,g.pmdec_error,g.phot_g_mean_mag,g.bp_rp,g.ruwe\nFROM gaiadr4.nss_two_body_orbit b JOIN gaiadr4.gaia_source g ON b.source_id=g.source_id\nWHERE b.solution_type IN ('SB1','SB2') AND b.period BETWEEN 0.3 AND 1200\nAND b.period_error>0 AND b.period_error<0.01*b.period AND b.rv_n_obs_primary>=12\nAND b.semi_amplitude_primary>=5 AND b.center_of_mass_velocity_error>0\nAND b.center_of_mass_velocity_error<5 AND g.parallax>0.35 AND g.parallax_over_error>=12\nAND g.ruwe<2 AND g.pm>1 AND g.phot_g_mean_mag<15 AND b.source_id>=1585267068834414592 AND b.source_id<1729382256910270464 AND g.source_id>=1585267068834414592 AND g.source_id<1729382256910270464",
+    "filename": "r_48_11_635f29437b05.csv.gz"
+  },
+  {
+    "first": 1729382256910270464,
+    "end_exclusive": 1873497444986126336,
+    "count": 4798,
+    "sha256": "192abb176b04f0c3145c9fdecf5d8a1c499540de03d98a9243add5322923b9d3",
+    "query": "SELECT b.source_id,b.solution_type,b.period,b.period_error,b.eccentricity,b.semi_amplitude_primary,b.center_of_mass_velocity,b.center_of_mass_velocity_error,b.rv_n_obs_primary,g.ra,g.dec,g.parallax,g.parallax_error,g.pmra,g.pmdec,g.pmra_error,g.pmdec_error,g.phot_g_mean_mag,g.bp_rp,g.ruwe\nFROM gaiadr4.nss_two_body_orbit b JOIN gaiadr4.gaia_source g ON b.source_id=g.source_id\nWHERE b.solution_type IN ('SB1','SB2') AND b.period BETWEEN 0.3 AND 1200\nAND b.period_error>0 AND b.period_error<0.01*b.period AND b.rv_n_obs_primary>=12\nAND b.semi_amplitude_primary>=5 AND b.center_of_mass_velocity_error>0\nAND b.center_of_mass_velocity_error<5 AND g.parallax>0.35 AND g.parallax_over_error>=12\nAND g.ruwe<2 AND g.pm>1 AND g.phot_g_mean_mag<15 AND b.source_id>=1729382256910270464 AND b.source_id<1873497444986126336 AND g.source_id>=1729382256910270464 AND g.source_id<1873497444986126336",
+    "filename": "r_48_12_4050707f4a6e.csv.gz"
+  },
+  {
+    "first": 1873497444986126336,
+    "end_exclusive": 2017612633061982208,
+    "count": 5029,
+    "sha256": "676efc92c430cce9f45469a97f6b3d015ecea2d251270be44c949e22cee2206e",
+    "query": "SELECT b.source_id,b.solution_type,b.period,b.period_error,b.eccentricity,b.semi_amplitude_primary,b.center_of_mass_velocity,b.center_of_mass_velocity_error,b.rv_n_obs_primary,g.ra,g.dec,g.parallax,g.parallax_error,g.pmra,g.pmdec,g.pmra_error,g.pmdec_error,g.phot_g_mean_mag,g.bp_rp,g.ruwe\nFROM gaiadr4.nss_two_body_orbit b JOIN gaiadr4.gaia_source g ON b.source_id=g.source_id\nWHERE b.solution_type IN ('SB1','SB2') AND b.period BETWEEN 0.3 AND 1200\nAND b.period_error>0 AND b.period_error<0.01*b.period AND b.rv_n_obs_primary>=12\nAND b.semi_amplitude_primary>=5 AND b.center_of_mass_velocity_error>0\nAND b.center_of_mass_velocity_error<5 AND g.parallax>0.35 AND g.parallax_over_error>=12\nAND g.ruwe<2 AND g.pm>1 AND g.phot_g_mean_mag<15 AND b.source_id>=1873497444986126336 AND b.source_id<2017612633061982208 AND g.source_id>=1873497444986126336 AND g.source_id<2017612633061982208",
+    "filename": "r_48_13_2d8bc6ac4f5d.csv.gz"
+  },
+  {
+    "first": 2017612633061982208,
+    "end_exclusive": 2161727821137838080,
+    "count": 5092,
+    "sha256": "1a54cbad3bcb9b24270656aea796c6f5255ea3944e57a0b5d72a4ab90959caa6",
+    "query": "SELECT b.source_id,b.solution_type,b.period,b.period_error,b.eccentricity,b.semi_amplitude_primary,b.center_of_mass_velocity,b.center_of_mass_velocity_error,b.rv_n_obs_primary,g.ra,g.dec,g.parallax,g.parallax_error,g.pmra,g.pmdec,g.pmra_error,g.pmdec_error,g.phot_g_mean_mag,g.bp_rp,g.ruwe\nFROM gaiadr4.nss_two_body_orbit b JOIN gaiadr4.gaia_source g ON b.source_id=g.source_id\nWHERE b.solution_type IN ('SB1','SB2') AND b.period BETWEEN 0.3 AND 1200\nAND b.period_error>0 AND b.period_error<0.01*b.period AND b.rv_n_obs_primary>=12\nAND b.semi_amplitude_primary>=5 AND b.center_of_mass_velocity_error>0\nAND b.center_of_mass_velocity_error<5 AND g.parallax>0.35 AND g.parallax_over_error>=12\nAND g.ruwe<2 AND g.pm>1 AND g.phot_g_mean_mag<15 AND b.source_id>=2017612633061982208 AND b.source_id<2161727821137838080 AND g.source_id>=2017612633061982208 AND g.source_id<2161727821137838080",
+    "filename": "r_48_14_273114578403.csv.gz"
+  },
+  {
+    "first": 2161727821137838080,
+    "end_exclusive": 2305843009213693952,
+    "count": 3749,
+    "sha256": "5ade3e431c68946e6e824dcd8e8b77c16933f303f8b23bc6357120f3d0db1df8",
+    "query": "SELECT b.source_id,b.solution_type,b.period,b.period_error,b.eccentricity,b.semi_amplitude_primary,b.center_of_mass_velocity,b.center_of_mass_velocity_error,b.rv_n_obs_primary,g.ra,g.dec,g.parallax,g.parallax_error,g.pmra,g.pmdec,g.pmra_error,g.pmdec_error,g.phot_g_mean_mag,g.bp_rp,g.ruwe\nFROM gaiadr4.nss_two_body_orbit b JOIN gaiadr4.gaia_source g ON b.source_id=g.source_id\nWHERE b.solution_type IN ('SB1','SB2') AND b.period BETWEEN 0.3 AND 1200\nAND b.period_error>0 AND b.period_error<0.01*b.period AND b.rv_n_obs_primary>=12\nAND b.semi_amplitude_primary>=5 AND b.center_of_mass_velocity_error>0\nAND b.center_of_mass_velocity_error<5 AND g.parallax>0.35 AND g.parallax_over_error>=12\nAND g.ruwe<2 AND g.pm>1 AND g.phot_g_mean_mag<15 AND b.source_id>=2161727821137838080 AND b.source_id<2305843009213693952 AND g.source_id>=2161727821137838080 AND g.source_id<2305843009213693952",
+    "filename": "r_48_15_a28c426c2d69.csv.gz"
+  },
+  {
+    "first": 2305843009213693952,
+    "end_exclusive": 2449958197289549824,
+    "count": 1017,
+    "sha256": "97197e69d2419aef4d07287459888675e16345b873d0303dbefcc76499dce87d",
+    "query": "SELECT b.source_id,b.solution_type,b.period,b.period_error,b.eccentricity,b.semi_amplitude_primary,b.center_of_mass_velocity,b.center_of_mass_velocity_error,b.rv_n_obs_primary,g.ra,g.dec,g.parallax,g.parallax_error,g.pmra,g.pmdec,g.pmra_error,g.pmdec_error,g.phot_g_mean_mag,g.bp_rp,g.ruwe\nFROM gaiadr4.nss_two_body_orbit b JOIN gaiadr4.gaia_source g ON b.source_id=g.source_id\nWHERE b.solution_type IN ('SB1','SB2') AND b.period BETWEEN 0.3 AND 1200\nAND b.period_error>0 AND b.period_error<0.01*b.period AND b.rv_n_obs_primary>=12\nAND b.semi_amplitude_primary>=5 AND b.center_of_mass_velocity_error>0\nAND b.center_of_mass_velocity_error<5 AND g.parallax>0.35 AND g.parallax_over_error>=12\nAND g.ruwe<2 AND g.pm>1 AND g.phot_g_mean_mag<15 AND b.source_id>=2305843009213693952 AND b.source_id<2449958197289549824 AND g.source_id>=2305843009213693952 AND g.source_id<2449958197289549824",
+    "filename": "r_48_16_b5e49eaf4fc2.csv.gz"
+  },
+  {
+    "first": 2449958197289549824,
+    "end_exclusive": 2594073385365405696,
+    "count": 1055,
+    "sha256": "cc29407998db5ffe6eb9aca5070efe0880d6fd0225553790fc562e4c99091efa",
+    "query": "SELECT b.source_id,b.solution_type,b.period,b.period_error,b.eccentricity,b.semi_amplitude_primary,b.center_of_mass_velocity,b.center_of_mass_velocity_error,b.rv_n_obs_primary,g.ra,g.dec,g.parallax,g.parallax_error,g.pmra,g.pmdec,g.pmra_error,g.pmdec_error,g.phot_g_mean_mag,g.bp_rp,g.ruwe\nFROM gaiadr4.nss_two_body_orbit b JOIN gaiadr4.gaia_source g ON b.source_id=g.source_id\nWHERE b.solution_type IN ('SB1','SB2') AND b.period BETWEEN 0.3 AND 1200\nAND b.period_error>0 AND b.period_error<0.01*b.period AND b.rv_n_obs_primary>=12\nAND b.semi_amplitude_primary>=5 AND b.center_of_mass_velocity_error>0\nAND b.center_of_mass_velocity_error<5 AND g.parallax>0.35 AND g.parallax_over_error>=12\nAND g.ruwe<2 AND g.pm>1 AND g.phot_g_mean_mag<15 AND b.source_id>=2449958197289549824 AND b.source_id<2594073385365405696 AND g.source_id>=2449958197289549824 AND g.source_id<2594073385365405696",
+    "filename": "r_48_17_8c08489d8496.csv.gz"
+  },
+  {
+    "first": 2594073385365405696,
+    "end_exclusive": 2738188573441261568,
+    "count": 1837,
+    "sha256": "60a34dbb7fee0ff8e8d3fa586c9e5b82bb748f21a134a611289f523b2f2ed899",
+    "query": "SELECT b.source_id,b.solution_type,b.period,b.period_error,b.eccentricity,b.semi_amplitude_primary,b.center_of_mass_velocity,b.center_of_mass_velocity_error,b.rv_n_obs_primary,g.ra,g.dec,g.parallax,g.parallax_error,g.pmra,g.pmdec,g.pmra_error,g.pmdec_error,g.phot_g_mean_mag,g.bp_rp,g.ruwe\nFROM gaiadr4.nss_two_body_orbit b JOIN gaiadr4.gaia_source g ON b.source_id=g.source_id\nWHERE b.solution_type IN ('SB1','SB2') AND b.period BETWEEN 0.3 AND 1200\nAND b.period_error>0 AND b.period_error<0.01*b.period AND b.rv_n_obs_primary>=12\nAND b.semi_amplitude_primary>=5 AND b.center_of_mass_velocity_error>0\nAND b.center_of_mass_velocity_error<5 AND g.parallax>0.35 AND g.parallax_over_error>=12\nAND g.ruwe<2 AND g.pm>1 AND g.phot_g_mean_mag<15 AND b.source_id>=2594073385365405696 AND b.source_id<2738188573441261568 AND g.source_id>=2594073385365405696 AND g.source_id<2738188573441261568",
+    "filename": "r_48_18_60d9d7b0c7ca.csv.gz"
+  },
+  {
+    "first": 2738188573441261568,
+    "end_exclusive": 2882303761517117440,
+    "count": 1694,
+    "sha256": "839fdc4e7144ed5d6496ee144965b502dc1c335a9601b797ebdc436fd6522b82",
+    "query": "SELECT b.source_id,b.solution_type,b.period,b.period_error,b.eccentricity,b.semi_amplitude_primary,b.center_of_mass_velocity,b.center_of_mass_velocity_error,b.rv_n_obs_primary,g.ra,g.dec,g.parallax,g.parallax_error,g.pmra,g.pmdec,g.pmra_error,g.pmdec_error,g.phot_g_mean_mag,g.bp_rp,g.ruwe\nFROM gaiadr4.nss_two_body_orbit b JOIN gaiadr4.gaia_source g ON b.source_id=g.source_id\nWHERE b.solution_type IN ('SB1','SB2') AND b.period BETWEEN 0.3 AND 1200\nAND b.period_error>0 AND b.period_error<0.01*b.period AND b.rv_n_obs_primary>=12\nAND b.semi_amplitude_primary>=5 AND b.center_of_mass_velocity_error>0\nAND b.center_of_mass_velocity_error<5 AND g.parallax>0.35 AND g.parallax_over_error>=12\nAND g.ruwe<2 AND g.pm>1 AND g.phot_g_mean_mag<15 AND b.source_id>=2738188573441261568 AND b.source_id<2882303761517117440 AND g.source_id>=2738188573441261568 AND g.source_id<2882303761517117440",
+    "filename": "r_48_19_41997dbb2c1d.csv.gz"
+  },
+  {
+    "first": 2882303761517117440,
+    "end_exclusive": 3026418949592973312,
+    "count": 3313,
+    "sha256": "ad1122bee6370c9a21002cd8beb106aed7868126395f9dfa149b0dcdd69a8008",
+    "query": "SELECT b.source_id,b.solution_type,b.period,b.period_error,b.eccentricity,b.semi_amplitude_primary,b.center_of_mass_velocity,b.center_of_mass_velocity_error,b.rv_n_obs_primary,g.ra,g.dec,g.parallax,g.parallax_error,g.pmra,g.pmdec,g.pmra_error,g.pmdec_error,g.phot_g_mean_mag,g.bp_rp,g.ruwe\nFROM gaiadr4.nss_two_body_orbit b JOIN gaiadr4.gaia_source g ON b.source_id=g.source_id\nWHERE b.solution_type IN ('SB1','SB2') AND b.period BETWEEN 0.3 AND 1200\nAND b.period_error>0 AND b.period_error<0.01*b.period AND b.rv_n_obs_primary>=12\nAND b.semi_amplitude_primary>=5 AND b.center_of_mass_velocity_error>0\nAND b.center_of_mass_velocity_error<5 AND g.parallax>0.35 AND g.parallax_over_error>=12\nAND g.ruwe<2 AND g.pm>1 AND g.phot_g_mean_mag<15 AND b.source_id>=2882303761517117440 AND b.source_id<3026418949592973312 AND g.source_id>=2882303761517117440 AND g.source_id<3026418949592973312",
+    "filename": "r_48_20_6d245248d7de.csv.gz"
+  },
+  {
+    "first": 3026418949592973312,
+    "end_exclusive": 3170534137668829184,
+    "count": 5165,
+    "sha256": "830e21e05ac4fa5b24182a77976ab77c03d11462776e03b37d760be6c2926350",
+    "query": "SELECT b.source_id,b.solution_type,b.period,b.period_error,b.eccentricity,b.semi_amplitude_primary,b.center_of_mass_velocity,b.center_of_mass_velocity_error,b.rv_n_obs_primary,g.ra,g.dec,g.parallax,g.parallax_error,g.pmra,g.pmdec,g.pmra_error,g.pmdec_error,g.phot_g_mean_mag,g.bp_rp,g.ruwe\nFROM gaiadr4.nss_two_body_orbit b JOIN gaiadr4.gaia_source g ON b.source_id=g.source_id\nWHERE b.solution_type IN ('SB1','SB2') AND b.period BETWEEN 0.3 AND 1200\nAND b.period_error>0 AND b.period_error<0.01*b.period AND b.rv_n_obs_primary>=12\nAND b.semi_amplitude_primary>=5 AND b.center_of_mass_velocity_error>0\nAND b.center_of_mass_velocity_error<5 AND g.parallax>0.35 AND g.parallax_over_error>=12\nAND g.ruwe<2 AND g.pm>1 AND g.phot_g_mean_mag<15 AND b.source_id>=3026418949592973312 AND b.source_id<3170534137668829184 AND g.source_id>=3026418949592973312 AND g.source_id<3170534137668829184",
+    "filename": "r_48_21_8c8d70203337.csv.gz"
+  },
+  {
+    "first": 3170534137668829184,
+    "end_exclusive": 3314649325744685056,
+    "count": 1854,
+    "sha256": "b2c1e4f8f0647c4a6d6b94590bec6d199b694f767f32577e97d07c54aa1337db",
+    "query": "SELECT b.source_id,b.solution_type,b.period,b.period_error,b.eccentricity,b.semi_amplitude_primary,b.center_of_mass_velocity,b.center_of_mass_velocity_error,b.rv_n_obs_primary,g.ra,g.dec,g.parallax,g.parallax_error,g.pmra,g.pmdec,g.pmra_error,g.pmdec_error,g.phot_g_mean_mag,g.bp_rp,g.ruwe\nFROM gaiadr4.nss_two_body_orbit b JOIN gaiadr4.gaia_source g ON b.source_id=g.source_id\nWHERE b.solution_type IN ('SB1','SB2') AND b.period BETWEEN 0.3 AND 1200\nAND b.period_error>0 AND b.period_error<0.01*b.period AND b.rv_n_obs_primary>=12\nAND b.semi_amplitude_primary>=5 AND b.center_of_mass_velocity_error>0\nAND b.center_of_mass_velocity_error<5 AND g.parallax>0.35 AND g.parallax_over_error>=12\nAND g.ruwe<2 AND g.pm>1 AND g.phot_g_mean_mag<15 AND b.source_id>=3170534137668829184 AND b.source_id<3314649325744685056 AND g.source_id>=3170534137668829184 AND g.source_id<3314649325744685056",
+    "filename": "r_48_22_718fff0bc813.csv.gz"
+  },
+  {
+    "first": 3314649325744685056,
+    "end_exclusive": 3458764513820540928,
+    "count": 4492,
+    "sha256": "5220c66a04a98d7e7379a175170cabe14be7bde24abc56e5f72e4ab4f0155c93",
+    "query": "SELECT b.source_id,b.solution_type,b.period,b.period_error,b.eccentricity,b.semi_amplitude_primary,b.center_of_mass_velocity,b.center_of_mass_velocity_error,b.rv_n_obs_primary,g.ra,g.dec,g.parallax,g.parallax_error,g.pmra,g.pmdec,g.pmra_error,g.pmdec_error,g.phot_g_mean_mag,g.bp_rp,g.ruwe\nFROM gaiadr4.nss_two_body_orbit b JOIN gaiadr4.gaia_source g ON b.source_id=g.source_id\nWHERE b.solution_type IN ('SB1','SB2') AND b.period BETWEEN 0.3 AND 1200\nAND b.period_error>0 AND b.period_error<0.01*b.period AND b.rv_n_obs_primary>=12\nAND b.semi_amplitude_primary>=5 AND b.center_of_mass_velocity_error>0\nAND b.center_of_mass_velocity_error<5 AND g.parallax>0.35 AND g.parallax_over_error>=12\nAND g.ruwe<2 AND g.pm>1 AND g.phot_g_mean_mag<15 AND b.source_id>=3314649325744685056 AND b.source_id<3458764513820540928 AND g.source_id>=3314649325744685056 AND g.source_id<3458764513820540928",
+    "filename": "r_48_23_965a285ae4e9.csv.gz"
+  },
+  {
+    "first": 3458764513820540928,
+    "end_exclusive": 3602879701896396800,
+    "count": 1481,
+    "sha256": "b1141af37962a4730880c5f86bd50d58f997987cee9ad70e4ba11f10f4031f23",
+    "query": "SELECT b.source_id,b.solution_type,b.period,b.period_error,b.eccentricity,b.semi_amplitude_primary,b.center_of_mass_velocity,b.center_of_mass_velocity_error,b.rv_n_obs_primary,g.ra,g.dec,g.parallax,g.parallax_error,g.pmra,g.pmdec,g.pmra_error,g.pmdec_error,g.phot_g_mean_mag,g.bp_rp,g.ruwe\nFROM gaiadr4.nss_two_body_orbit b JOIN gaiadr4.gaia_source g ON b.source_id=g.source_id\nWHERE b.solution_type IN ('SB1','SB2') AND b.period BETWEEN 0.3 AND 1200\nAND b.period_error>0 AND b.period_error<0.01*b.period AND b.rv_n_obs_primary>=12\nAND b.semi_amplitude_primary>=5 AND b.center_of_mass_velocity_error>0\nAND b.center_of_mass_velocity_error<5 AND g.parallax>0.35 AND g.parallax_over_error>=12\nAND g.ruwe<2 AND g.pm>1 AND g.phot_g_mean_mag<15 AND b.source_id>=3458764513820540928 AND b.source_id<3602879701896396800 AND g.source_id>=3458764513820540928 AND g.source_id<3602879701896396800",
+    "filename": "r_48_24_33f36cda66b5.csv.gz"
+  },
+  {
+    "first": 3602879701896396800,
+    "end_exclusive": 3746994889972252672,
+    "count": 972,
+    "sha256": "2c1b581d11331e5ba1b5f1958045bb92270eb2c7b6ea3e7ae64bfc6932b40987",
+    "query": "SELECT b.source_id,b.solution_type,b.period,b.period_error,b.eccentricity,b.semi_amplitude_primary,b.center_of_mass_velocity,b.center_of_mass_velocity_error,b.rv_n_obs_primary,g.ra,g.dec,g.parallax,g.parallax_error,g.pmra,g.pmdec,g.pmra_error,g.pmdec_error,g.phot_g_mean_mag,g.bp_rp,g.ruwe\nFROM gaiadr4.nss_two_body_orbit b JOIN gaiadr4.gaia_source g ON b.source_id=g.source_id\nWHERE b.solution_type IN ('SB1','SB2') AND b.period BETWEEN 0.3 AND 1200\nAND b.period_error>0 AND b.period_error<0.01*b.period AND b.rv_n_obs_primary>=12\nAND b.semi_amplitude_primary>=5 AND b.center_of_mass_velocity_error>0\nAND b.center_of_mass_velocity_error<5 AND g.parallax>0.35 AND g.parallax_over_error>=12\nAND g.ruwe<2 AND g.pm>1 AND g.phot_g_mean_mag<15 AND b.source_id>=3602879701896396800 AND b.source_id<3746994889972252672 AND g.source_id>=3602879701896396800 AND g.source_id<3746994889972252672",
+    "filename": "r_48_25_83942f7b4721.csv.gz"
+  },
+  {
+    "first": 3746994889972252672,
+    "end_exclusive": 3891110078048108544,
+    "count": 1420,
+    "sha256": "e1235dae066b2997c430da57a6a55e057e8f458c4d792cf7982d856955bcc6b4",
+    "query": "SELECT b.source_id,b.solution_type,b.period,b.period_error,b.eccentricity,b.semi_amplitude_primary,b.center_of_mass_velocity,b.center_of_mass_velocity_error,b.rv_n_obs_primary,g.ra,g.dec,g.parallax,g.parallax_error,g.pmra,g.pmdec,g.pmra_error,g.pmdec_error,g.phot_g_mean_mag,g.bp_rp,g.ruwe\nFROM gaiadr4.nss_two_body_orbit b JOIN gaiadr4.gaia_source g ON b.source_id=g.source_id\nWHERE b.solution_type IN ('SB1','SB2') AND b.period BETWEEN 0.3 AND 1200\nAND b.period_error>0 AND b.period_error<0.01*b.period AND b.rv_n_obs_primary>=12\nAND b.semi_amplitude_primary>=5 AND b.center_of_mass_velocity_error>0\nAND b.center_of_mass_velocity_error<5 AND g.parallax>0.35 AND g.parallax_over_error>=12\nAND g.ruwe<2 AND g.pm>1 AND g.phot_g_mean_mag<15 AND b.source_id>=3746994889972252672 AND b.source_id<3891110078048108544 AND g.source_id>=3746994889972252672 AND g.source_id<3891110078048108544",
+    "filename": "r_48_26_8d5f149ae10e.csv.gz"
+  },
+  {
+    "first": 3891110078048108544,
+    "end_exclusive": 4035225266123964416,
+    "count": 741,
+    "sha256": "d3a02add64e719be8d0583de176c78b193fcacab7b5741ce1c4bfbaa818061d5",
+    "query": "SELECT b.source_id,b.solution_type,b.period,b.period_error,b.eccentricity,b.semi_amplitude_primary,b.center_of_mass_velocity,b.center_of_mass_velocity_error,b.rv_n_obs_primary,g.ra,g.dec,g.parallax,g.parallax_error,g.pmra,g.pmdec,g.pmra_error,g.pmdec_error,g.phot_g_mean_mag,g.bp_rp,g.ruwe\nFROM gaiadr4.nss_two_body_orbit b JOIN gaiadr4.gaia_source g ON b.source_id=g.source_id\nWHERE b.solution_type IN ('SB1','SB2') AND b.period BETWEEN 0.3 AND 1200\nAND b.period_error>0 AND b.period_error<0.01*b.period AND b.rv_n_obs_primary>=12\nAND b.semi_amplitude_primary>=5 AND b.center_of_mass_velocity_error>0\nAND b.center_of_mass_velocity_error<5 AND g.parallax>0.35 AND g.parallax_over_error>=12\nAND g.ruwe<2 AND g.pm>1 AND g.phot_g_mean_mag<15 AND b.source_id>=3891110078048108544 AND b.source_id<4035225266123964416 AND g.source_id>=3891110078048108544 AND g.source_id<4035225266123964416",
+    "filename": "r_48_27_8264696cdba3.csv.gz"
+  },
+  {
+    "first": 4035225266123964416,
+    "end_exclusive": 4179340454199820288,
+    "count": 4612,
+    "sha256": "8211136050fd08ac955cfc3d25df15685ba41488c433fbd172f17163fcd62e54",
+    "query": "SELECT b.source_id,b.solution_type,b.period,b.period_error,b.eccentricity,b.semi_amplitude_primary,b.center_of_mass_velocity,b.center_of_mass_velocity_error,b.rv_n_obs_primary,g.ra,g.dec,g.parallax,g.parallax_error,g.pmra,g.pmdec,g.pmra_error,g.pmdec_error,g.phot_g_mean_mag,g.bp_rp,g.ruwe\nFROM gaiadr4.nss_two_body_orbit b JOIN gaiadr4.gaia_source g ON b.source_id=g.source_id\nWHERE b.solution_type IN ('SB1','SB2') AND b.period BETWEEN 0.3 AND 1200\nAND b.period_error>0 AND b.period_error<0.01*b.period AND b.rv_n_obs_primary>=12\nAND b.semi_amplitude_primary>=5 AND b.center_of_mass_velocity_error>0\nAND b.center_of_mass_velocity_error<5 AND g.parallax>0.35 AND g.parallax_over_error>=12\nAND g.ruwe<2 AND g.pm>1 AND g.phot_g_mean_mag<15 AND b.source_id>=4035225266123964416 AND b.source_id<4179340454199820288 AND g.source_id>=4035225266123964416 AND g.source_id<4179340454199820288",
+    "filename": "r_48_28_076e6139ae70.csv.gz"
+  },
+  {
+    "first": 4179340454199820288,
+    "end_exclusive": 4323455642275676160,
+    "count": 5065,
+    "sha256": "f05c4bf3b714aad7fe4c829fc278d79092c8f1a5b595bb2805f31025575ab618",
+    "query": "SELECT b.source_id,b.solution_type,b.period,b.period_error,b.eccentricity,b.semi_amplitude_primary,b.center_of_mass_velocity,b.center_of_mass_velocity_error,b.rv_n_obs_primary,g.ra,g.dec,g.parallax,g.parallax_error,g.pmra,g.pmdec,g.pmra_error,g.pmdec_error,g.phot_g_mean_mag,g.bp_rp,g.ruwe\nFROM gaiadr4.nss_two_body_orbit b JOIN gaiadr4.gaia_source g ON b.source_id=g.source_id\nWHERE b.solution_type IN ('SB1','SB2') AND b.period BETWEEN 0.3 AND 1200\nAND b.period_error>0 AND b.period_error<0.01*b.period AND b.rv_n_obs_primary>=12\nAND b.semi_amplitude_primary>=5 AND b.center_of_mass_velocity_error>0\nAND b.center_of_mass_velocity_error<5 AND g.parallax>0.35 AND g.parallax_over_error>=12\nAND g.ruwe<2 AND g.pm>1 AND g.phot_g_mean_mag<15 AND b.source_id>=4179340454199820288 AND b.source_id<4323455642275676160 AND g.source_id>=4179340454199820288 AND g.source_id<4323455642275676160",
+    "filename": "r_48_29_eb4c5b2f5a2a.csv.gz"
+  },
+  {
+    "first": 4323455642275676160,
+    "end_exclusive": 4467570830351532032,
+    "count": 1841,
+    "sha256": "378e92f218d9a9b4ec96264af5299b651fc24a08068ca15c66721d56a1ff9a30",
+    "query": "SELECT b.source_id,b.solution_type,b.period,b.period_error,b.eccentricity,b.semi_amplitude_primary,b.center_of_mass_velocity,b.center_of_mass_velocity_error,b.rv_n_obs_primary,g.ra,g.dec,g.parallax,g.parallax_error,g.pmra,g.pmdec,g.pmra_error,g.pmdec_error,g.phot_g_mean_mag,g.bp_rp,g.ruwe\nFROM gaiadr4.nss_two_body_orbit b JOIN gaiadr4.gaia_source g ON b.source_id=g.source_id\nWHERE b.solution_type IN ('SB1','SB2') AND b.period BETWEEN 0.3 AND 1200\nAND b.period_error>0 AND b.period_error<0.01*b.period AND b.rv_n_obs_primary>=12\nAND b.semi_amplitude_primary>=5 AND b.center_of_mass_velocity_error>0\nAND b.center_of_mass_velocity_error<5 AND g.parallax>0.35 AND g.parallax_over_error>=12\nAND g.ruwe<2 AND g.pm>1 AND g.phot_g_mean_mag<15 AND b.source_id>=4323455642275676160 AND b.source_id<4467570830351532032 AND g.source_id>=4323455642275676160 AND g.source_id<4467570830351532032",
+    "filename": "r_48_30_2f8b54c84196.csv.gz"
+  },
+  {
+    "first": 4467570830351532032,
+    "end_exclusive": 4611686018427387904,
+    "count": 3810,
+    "sha256": "350f358d7cbf921d69f0b22d2626d47fb30fd255d02f022a83c38e2bb5bd5eac",
+    "query": "SELECT b.source_id,b.solution_type,b.period,b.period_error,b.eccentricity,b.semi_amplitude_primary,b.center_of_mass_velocity,b.center_of_mass_velocity_error,b.rv_n_obs_primary,g.ra,g.dec,g.parallax,g.parallax_error,g.pmra,g.pmdec,g.pmra_error,g.pmdec_error,g.phot_g_mean_mag,g.bp_rp,g.ruwe\nFROM gaiadr4.nss_two_body_orbit b JOIN gaiadr4.gaia_source g ON b.source_id=g.source_id\nWHERE b.solution_type IN ('SB1','SB2') AND b.period BETWEEN 0.3 AND 1200\nAND b.period_error>0 AND b.period_error<0.01*b.period AND b.rv_n_obs_primary>=12\nAND b.semi_amplitude_primary>=5 AND b.center_of_mass_velocity_error>0\nAND b.center_of_mass_velocity_error<5 AND g.parallax>0.35 AND g.parallax_over_error>=12\nAND g.ruwe<2 AND g.pm>1 AND g.phot_g_mean_mag<15 AND b.source_id>=4467570830351532032 AND b.source_id<4611686018427387904 AND g.source_id>=4467570830351532032 AND g.source_id<4611686018427387904",
+    "filename": "r_48_31_2c2426bc02cb.csv.gz"
+  },
+  {
+    "first": 4611686018427387904,
+    "end_exclusive": 4755801206503243776,
+    "count": 1264,
+    "sha256": "14bec22a46644bc09abeed4414384d4647a87adb2bb2c1354f16c5b84e733332",
+    "query": "SELECT b.source_id,b.solution_type,b.period,b.period_error,b.eccentricity,b.semi_amplitude_primary,b.center_of_mass_velocity,b.center_of_mass_velocity_error,b.rv_n_obs_primary,g.ra,g.dec,g.parallax,g.parallax_error,g.pmra,g.pmdec,g.pmra_error,g.pmdec_error,g.phot_g_mean_mag,g.bp_rp,g.ruwe\nFROM gaiadr4.nss_two_body_orbit b JOIN gaiadr4.gaia_source g ON b.source_id=g.source_id\nWHERE b.solution_type IN ('SB1','SB2') AND b.period BETWEEN 0.3 AND 1200\nAND b.period_error>0 AND b.period_error<0.01*b.period AND b.rv_n_obs_primary>=12\nAND b.semi_amplitude_primary>=5 AND b.center_of_mass_velocity_error>0\nAND b.center_of_mass_velocity_error<5 AND g.parallax>0.35 AND g.parallax_over_error>=12\nAND g.ruwe<2 AND g.pm>1 AND g.phot_g_mean_mag<15 AND b.source_id>=4611686018427387904 AND b.source_id<4755801206503243776 AND g.source_id>=4611686018427387904 AND g.source_id<4755801206503243776",
+    "filename": "r_48_32_c6b6ef58f2d8.csv.gz"
+  },
+  {
+    "first": 4755801206503243776,
+    "end_exclusive": 4899916394579099648,
+    "count": 1418,
+    "sha256": "3c103d35d12b8e6878384fd6d9f4dca69282992be79f44aa3c2d4463dd23c137",
+    "query": "SELECT b.source_id,b.solution_type,b.period,b.period_error,b.eccentricity,b.semi_amplitude_primary,b.center_of_mass_velocity,b.center_of_mass_velocity_error,b.rv_n_obs_primary,g.ra,g.dec,g.parallax,g.parallax_error,g.pmra,g.pmdec,g.pmra_error,g.pmdec_error,g.phot_g_mean_mag,g.bp_rp,g.ruwe\nFROM gaiadr4.nss_two_body_orbit b JOIN gaiadr4.gaia_source g ON b.source_id=g.source_id\nWHERE b.solution_type IN ('SB1','SB2') AND b.period BETWEEN 0.3 AND 1200\nAND b.period_error>0 AND b.period_error<0.01*b.period AND b.rv_n_obs_primary>=12\nAND b.semi_amplitude_primary>=5 AND b.center_of_mass_velocity_error>0\nAND b.center_of_mass_velocity_error<5 AND g.parallax>0.35 AND g.parallax_over_error>=12\nAND g.ruwe<2 AND g.pm>1 AND g.phot_g_mean_mag<15 AND b.source_id>=4755801206503243776 AND b.source_id<4899916394579099648 AND g.source_id>=4755801206503243776 AND g.source_id<4899916394579099648",
+    "filename": "r_48_33_35edf3bf9d1d.csv.gz"
+  },
+  {
+    "first": 4899916394579099648,
+    "end_exclusive": 5044031582654955520,
+    "count": 867,
+    "sha256": "a20c8b1e82f59cb68880b6ca83f3eac24d3328455279c30fb00c6681e66a8084",
+    "query": "SELECT b.source_id,b.solution_type,b.period,b.period_error,b.eccentricity,b.semi_amplitude_primary,b.center_of_mass_velocity,b.center_of_mass_velocity_error,b.rv_n_obs_primary,g.ra,g.dec,g.parallax,g.parallax_error,g.pmra,g.pmdec,g.pmra_error,g.pmdec_error,g.phot_g_mean_mag,g.bp_rp,g.ruwe\nFROM gaiadr4.nss_two_body_orbit b JOIN gaiadr4.gaia_source g ON b.source_id=g.source_id\nWHERE b.solution_type IN ('SB1','SB2') AND b.period BETWEEN 0.3 AND 1200\nAND b.period_error>0 AND b.period_error<0.01*b.period AND b.rv_n_obs_primary>=12\nAND b.semi_amplitude_primary>=5 AND b.center_of_mass_velocity_error>0\nAND b.center_of_mass_velocity_error<5 AND g.parallax>0.35 AND g.parallax_over_error>=12\nAND g.ruwe<2 AND g.pm>1 AND g.phot_g_mean_mag<15 AND b.source_id>=4899916394579099648 AND b.source_id<5044031582654955520 AND g.source_id>=4899916394579099648 AND g.source_id<5044031582654955520",
+    "filename": "r_48_34_eb46ac192259.csv.gz"
+  },
+  {
+    "first": 5044031582654955520,
+    "end_exclusive": 5188146770730811392,
+    "count": 893,
+    "sha256": "2845b49b029a3fe29ce76a8a0a6cfcf46d7180bd1df4269dcb181ab6ff5d6bec",
+    "query": "SELECT b.source_id,b.solution_type,b.period,b.period_error,b.eccentricity,b.semi_amplitude_primary,b.center_of_mass_velocity,b.center_of_mass_velocity_error,b.rv_n_obs_primary,g.ra,g.dec,g.parallax,g.parallax_error,g.pmra,g.pmdec,g.pmra_error,g.pmdec_error,g.phot_g_mean_mag,g.bp_rp,g.ruwe\nFROM gaiadr4.nss_two_body_orbit b JOIN gaiadr4.gaia_source g ON b.source_id=g.source_id\nWHERE b.solution_type IN ('SB1','SB2') AND b.period BETWEEN 0.3 AND 1200\nAND b.period_error>0 AND b.period_error<0.01*b.period AND b.rv_n_obs_primary>=12\nAND b.semi_amplitude_primary>=5 AND b.center_of_mass_velocity_error>0\nAND b.center_of_mass_velocity_error<5 AND g.parallax>0.35 AND g.parallax_over_error>=12\nAND g.ruwe<2 AND g.pm>1 AND g.phot_g_mean_mag<15 AND b.source_id>=5044031582654955520 AND b.source_id<5188146770730811392 AND g.source_id>=5044031582654955520 AND g.source_id<5188146770730811392",
+    "filename": "r_48_35_b06f5ccfc435.csv.gz"
+  },
+  {
+    "first": 5188146770730811392,
+    "end_exclusive": 5332261958806667264,
+    "count": 4732,
+    "sha256": "d6fa2ea627b14b97ca3e6109a451cc2ebfc40618196c210b5fac00395c56ac0e",
+    "query": "SELECT b.source_id,b.solution_type,b.period,b.period_error,b.eccentricity,b.semi_amplitude_primary,b.center_of_mass_velocity,b.center_of_mass_velocity_error,b.rv_n_obs_primary,g.ra,g.dec,g.parallax,g.parallax_error,g.pmra,g.pmdec,g.pmra_error,g.pmdec_error,g.phot_g_mean_mag,g.bp_rp,g.ruwe\nFROM gaiadr4.nss_two_body_orbit b JOIN gaiadr4.gaia_source g ON b.source_id=g.source_id\nWHERE b.solution_type IN ('SB1','SB2') AND b.period BETWEEN 0.3 AND 1200\nAND b.period_error>0 AND b.period_error<0.01*b.period AND b.rv_n_obs_primary>=12\nAND b.semi_amplitude_primary>=5 AND b.center_of_mass_velocity_error>0\nAND b.center_of_mass_velocity_error<5 AND g.parallax>0.35 AND g.parallax_over_error>=12\nAND g.ruwe<2 AND g.pm>1 AND g.phot_g_mean_mag<15 AND b.source_id>=5188146770730811392 AND b.source_id<5332261958806667264 AND g.source_id>=5188146770730811392 AND g.source_id<5332261958806667264",
+    "filename": "r_48_36_db8068f9354e.csv.gz"
+  },
+  {
+    "first": 5332261958806667264,
+    "end_exclusive": 5476377146882523136,
+    "count": 4854,
+    "sha256": "0c955596b13501e7a4db2b67c0e59871b63b8fb22f1ab512c3c57589320a7551",
+    "query": "SELECT b.source_id,b.solution_type,b.period,b.period_error,b.eccentricity,b.semi_amplitude_primary,b.center_of_mass_velocity,b.center_of_mass_velocity_error,b.rv_n_obs_primary,g.ra,g.dec,g.parallax,g.parallax_error,g.pmra,g.pmdec,g.pmra_error,g.pmdec_error,g.phot_g_mean_mag,g.bp_rp,g.ruwe\nFROM gaiadr4.nss_two_body_orbit b JOIN gaiadr4.gaia_source g ON b.source_id=g.source_id\nWHERE b.solution_type IN ('SB1','SB2') AND b.period BETWEEN 0.3 AND 1200\nAND b.period_error>0 AND b.period_error<0.01*b.period AND b.rv_n_obs_primary>=12\nAND b.semi_amplitude_primary>=5 AND b.center_of_mass_velocity_error>0\nAND b.center_of_mass_velocity_error<5 AND g.parallax>0.35 AND g.parallax_over_error>=12\nAND g.ruwe<2 AND g.pm>1 AND g.phot_g_mean_mag<15 AND b.source_id>=5332261958806667264 AND b.source_id<5476377146882523136 AND g.source_id>=5332261958806667264 AND g.source_id<5476377146882523136",
+    "filename": "r_48_37_074bab05b6b7.csv.gz"
+  },
+  {
+    "first": 5476377146882523136,
+    "end_exclusive": 5620492334958379008,
+    "count": 4766,
+    "sha256": "58a7367262246e715776b8f2ba6811b6de05b7e9cbc366bf6750ec4b368f25f7",
+    "query": "SELECT b.source_id,b.solution_type,b.period,b.period_error,b.eccentricity,b.semi_amplitude_primary,b.center_of_mass_velocity,b.center_of_mass_velocity_error,b.rv_n_obs_primary,g.ra,g.dec,g.parallax,g.parallax_error,g.pmra,g.pmdec,g.pmra_error,g.pmdec_error,g.phot_g_mean_mag,g.bp_rp,g.ruwe\nFROM gaiadr4.nss_two_body_orbit b JOIN gaiadr4.gaia_source g ON b.source_id=g.source_id\nWHERE b.solution_type IN ('SB1','SB2') AND b.period BETWEEN 0.3 AND 1200\nAND b.period_error>0 AND b.period_error<0.01*b.period AND b.rv_n_obs_primary>=12\nAND b.semi_amplitude_primary>=5 AND b.center_of_mass_velocity_error>0\nAND b.center_of_mass_velocity_error<5 AND g.parallax>0.35 AND g.parallax_over_error>=12\nAND g.ruwe<2 AND g.pm>1 AND g.phot_g_mean_mag<15 AND b.source_id>=5476377146882523136 AND b.source_id<5620492334958379008 AND g.source_id>=5476377146882523136 AND g.source_id<5620492334958379008",
+    "filename": "r_48_38_bb4b7839e91e.csv.gz"
+  },
+  {
+    "first": 5620492334958379008,
+    "end_exclusive": 5764607523034234880,
+    "count": 3911,
+    "sha256": "fef7d44e54b3eb8eb620a5e109cb0faf05884617301490dfbdfc6d6832c17d2e",
+    "query": "SELECT b.source_id,b.solution_type,b.period,b.period_error,b.eccentricity,b.semi_amplitude_primary,b.center_of_mass_velocity,b.center_of_mass_velocity_error,b.rv_n_obs_primary,g.ra,g.dec,g.parallax,g.parallax_error,g.pmra,g.pmdec,g.pmra_error,g.pmdec_error,g.phot_g_mean_mag,g.bp_rp,g.ruwe\nFROM gaiadr4.nss_two_body_orbit b JOIN gaiadr4.gaia_source g ON b.source_id=g.source_id\nWHERE b.solution_type IN ('SB1','SB2') AND b.period BETWEEN 0.3 AND 1200\nAND b.period_error>0 AND b.period_error<0.01*b.period AND b.rv_n_obs_primary>=12\nAND b.semi_amplitude_primary>=5 AND b.center_of_mass_velocity_error>0\nAND b.center_of_mass_velocity_error<5 AND g.parallax>0.35 AND g.parallax_over_error>=12\nAND g.ruwe<2 AND g.pm>1 AND g.phot_g_mean_mag<15 AND b.source_id>=5620492334958379008 AND b.source_id<5764607523034234880 AND g.source_id>=5620492334958379008 AND g.source_id<5764607523034234880",
+    "filename": "r_48_39_04e48360f1c1.csv.gz"
+  },
+  {
+    "first": 5764607523034234880,
+    "end_exclusive": 5908722711110090752,
+    "count": 6725,
+    "sha256": "1cf17c90594e02ee399dac0d00d2327964de2ecce6e5a3df2ed9c6a68fe21ab0",
+    "query": "SELECT b.source_id,b.solution_type,b.period,b.period_error,b.eccentricity,b.semi_amplitude_primary,b.center_of_mass_velocity,b.center_of_mass_velocity_error,b.rv_n_obs_primary,g.ra,g.dec,g.parallax,g.parallax_error,g.pmra,g.pmdec,g.pmra_error,g.pmdec_error,g.phot_g_mean_mag,g.bp_rp,g.ruwe\nFROM gaiadr4.nss_two_body_orbit b JOIN gaiadr4.gaia_source g ON b.source_id=g.source_id\nWHERE b.solution_type IN ('SB1','SB2') AND b.period BETWEEN 0.3 AND 1200\nAND b.period_error>0 AND b.period_error<0.01*b.period AND b.rv_n_obs_primary>=12\nAND b.semi_amplitude_primary>=5 AND b.center_of_mass_velocity_error>0\nAND b.center_of_mass_velocity_error<5 AND g.parallax>0.35 AND g.parallax_over_error>=12\nAND g.ruwe<2 AND g.pm>1 AND g.phot_g_mean_mag<15 AND b.source_id>=5764607523034234880 AND b.source_id<5908722711110090752 AND g.source_id>=5764607523034234880 AND g.source_id<5908722711110090752",
+    "filename": "r_48_40_d9a67eeedd47.csv.gz"
+  },
+  {
+    "first": 5908722711110090752,
+    "end_exclusive": 6052837899185946624,
+    "count": 5406,
+    "sha256": "fe91ecccfbf0de3853c1509ec4199ae9e407b05c77fe74ff87778996ca8bbf1e",
+    "query": "SELECT b.source_id,b.solution_type,b.period,b.period_error,b.eccentricity,b.semi_amplitude_primary,b.center_of_mass_velocity,b.center_of_mass_velocity_error,b.rv_n_obs_primary,g.ra,g.dec,g.parallax,g.parallax_error,g.pmra,g.pmdec,g.pmra_error,g.pmdec_error,g.phot_g_mean_mag,g.bp_rp,g.ruwe\nFROM gaiadr4.nss_two_body_orbit b JOIN gaiadr4.gaia_source g ON b.source_id=g.source_id\nWHERE b.solution_type IN ('SB1','SB2') AND b.period BETWEEN 0.3 AND 1200\nAND b.period_error>0 AND b.period_error<0.01*b.period AND b.rv_n_obs_primary>=12\nAND b.semi_amplitude_primary>=5 AND b.center_of_mass_velocity_error>0\nAND b.center_of_mass_velocity_error<5 AND g.parallax>0.35 AND g.parallax_over_error>=12\nAND g.ruwe<2 AND g.pm>1 AND g.phot_g_mean_mag<15 AND b.source_id>=5908722711110090752 AND b.source_id<6052837899185946624 AND g.source_id>=5908722711110090752 AND g.source_id<6052837899185946624",
+    "filename": "r_48_41_ecdbb5a6396e.csv.gz"
+  },
+  {
+    "first": 6052837899185946624,
+    "end_exclusive": 6196953087261802496,
+    "count": 3990,
+    "sha256": "9f1113b6bc6d2336796cabefaeb7a819f68253bc89f0e43e6942f1f479c7ef3d",
+    "query": "SELECT b.source_id,b.solution_type,b.period,b.period_error,b.eccentricity,b.semi_amplitude_primary,b.center_of_mass_velocity,b.center_of_mass_velocity_error,b.rv_n_obs_primary,g.ra,g.dec,g.parallax,g.parallax_error,g.pmra,g.pmdec,g.pmra_error,g.pmdec_error,g.phot_g_mean_mag,g.bp_rp,g.ruwe\nFROM gaiadr4.nss_two_body_orbit b JOIN gaiadr4.gaia_source g ON b.source_id=g.source_id\nWHERE b.solution_type IN ('SB1','SB2') AND b.period BETWEEN 0.3 AND 1200\nAND b.period_error>0 AND b.period_error<0.01*b.period AND b.rv_n_obs_primary>=12\nAND b.semi_amplitude_primary>=5 AND b.center_of_mass_velocity_error>0\nAND b.center_of_mass_velocity_error<5 AND g.parallax>0.35 AND g.parallax_over_error>=12\nAND g.ruwe<2 AND g.pm>1 AND g.phot_g_mean_mag<15 AND b.source_id>=6052837899185946624 AND b.source_id<6196953087261802496 AND g.source_id>=6052837899185946624 AND g.source_id<6196953087261802496",
+    "filename": "r_48_42_b88888635b8a.csv.gz"
+  },
+  {
+    "first": 6196953087261802496,
+    "end_exclusive": 6341068275337658368,
+    "count": 2458,
+    "sha256": "dfe5fca1219a03359445f39f6912ab9fa52995e52226422d5d1d80b2859ca67f",
+    "query": "SELECT b.source_id,b.solution_type,b.period,b.period_error,b.eccentricity,b.semi_amplitude_primary,b.center_of_mass_velocity,b.center_of_mass_velocity_error,b.rv_n_obs_primary,g.ra,g.dec,g.parallax,g.parallax_error,g.pmra,g.pmdec,g.pmra_error,g.pmdec_error,g.phot_g_mean_mag,g.bp_rp,g.ruwe\nFROM gaiadr4.nss_two_body_orbit b JOIN gaiadr4.gaia_source g ON b.source_id=g.source_id\nWHERE b.solution_type IN ('SB1','SB2') AND b.period BETWEEN 0.3 AND 1200\nAND b.period_error>0 AND b.period_error<0.01*b.period AND b.rv_n_obs_primary>=12\nAND b.semi_amplitude_primary>=5 AND b.center_of_mass_velocity_error>0\nAND b.center_of_mass_velocity_error<5 AND g.parallax>0.35 AND g.parallax_over_error>=12\nAND g.ruwe<2 AND g.pm>1 AND g.phot_g_mean_mag<15 AND b.source_id>=6196953087261802496 AND b.source_id<6341068275337658368 AND g.source_id>=6196953087261802496 AND g.source_id<6341068275337658368",
+    "filename": "r_48_43_0dbe2cbd5238.csv.gz"
+  },
+  {
+    "first": 6341068275337658368,
+    "end_exclusive": 6485183463413514240,
+    "count": 1929,
+    "sha256": "80a3bd367615776fe0a6a76a7e3e6b1b0971b7d615c882e6c299d64e21bea896",
+    "query": "SELECT b.source_id,b.solution_type,b.period,b.period_error,b.eccentricity,b.semi_amplitude_primary,b.center_of_mass_velocity,b.center_of_mass_velocity_error,b.rv_n_obs_primary,g.ra,g.dec,g.parallax,g.parallax_error,g.pmra,g.pmdec,g.pmra_error,g.pmdec_error,g.phot_g_mean_mag,g.bp_rp,g.ruwe\nFROM gaiadr4.nss_two_body_orbit b JOIN gaiadr4.gaia_source g ON b.source_id=g.source_id\nWHERE b.solution_type IN ('SB1','SB2') AND b.period BETWEEN 0.3 AND 1200\nAND b.period_error>0 AND b.period_error<0.01*b.period AND b.rv_n_obs_primary>=12\nAND b.semi_amplitude_primary>=5 AND b.center_of_mass_velocity_error>0\nAND b.center_of_mass_velocity_error<5 AND g.parallax>0.35 AND g.parallax_over_error>=12\nAND g.ruwe<2 AND g.pm>1 AND g.phot_g_mean_mag<15 AND b.source_id>=6341068275337658368 AND b.source_id<6485183463413514240 AND g.source_id>=6341068275337658368 AND g.source_id<6485183463413514240",
+    "filename": "r_48_44_b85c731f0f89.csv.gz"
+  },
+  {
+    "first": 6485183463413514240,
+    "end_exclusive": 6629298651489370112,
+    "count": 1208,
+    "sha256": "139801690653af4804112287ec12a58c0f8540fea85ed4871a24ad77df722a5c",
+    "query": "SELECT b.source_id,b.solution_type,b.period,b.period_error,b.eccentricity,b.semi_amplitude_primary,b.center_of_mass_velocity,b.center_of_mass_velocity_error,b.rv_n_obs_primary,g.ra,g.dec,g.parallax,g.parallax_error,g.pmra,g.pmdec,g.pmra_error,g.pmdec_error,g.phot_g_mean_mag,g.bp_rp,g.ruwe\nFROM gaiadr4.nss_two_body_orbit b JOIN gaiadr4.gaia_source g ON b.source_id=g.source_id\nWHERE b.solution_type IN ('SB1','SB2') AND b.period BETWEEN 0.3 AND 1200\nAND b.period_error>0 AND b.period_error<0.01*b.period AND b.rv_n_obs_primary>=12\nAND b.semi_amplitude_primary>=5 AND b.center_of_mass_velocity_error>0\nAND b.center_of_mass_velocity_error<5 AND g.parallax>0.35 AND g.parallax_over_error>=12\nAND g.ruwe<2 AND g.pm>1 AND g.phot_g_mean_mag<15 AND b.source_id>=6485183463413514240 AND b.source_id<6629298651489370112 AND g.source_id>=6485183463413514240 AND g.source_id<6629298651489370112",
+    "filename": "r_48_45_f71af0cd6901.csv.gz"
+  },
+  {
+    "first": 6629298651489370112,
+    "end_exclusive": 6773413839565225984,
+    "count": 4050,
+    "sha256": "e19e951811f5921fc9f7731c325e9133ae7b66f5827a6b8db48b6d58075494a1",
+    "query": "SELECT b.source_id,b.solution_type,b.period,b.period_error,b.eccentricity,b.semi_amplitude_primary,b.center_of_mass_velocity,b.center_of_mass_velocity_error,b.rv_n_obs_primary,g.ra,g.dec,g.parallax,g.parallax_error,g.pmra,g.pmdec,g.pmra_error,g.pmdec_error,g.phot_g_mean_mag,g.bp_rp,g.ruwe\nFROM gaiadr4.nss_two_body_orbit b JOIN gaiadr4.gaia_source g ON b.source_id=g.source_id\nWHERE b.solution_type IN ('SB1','SB2') AND b.period BETWEEN 0.3 AND 1200\nAND b.period_error>0 AND b.period_error<0.01*b.period AND b.rv_n_obs_primary>=12\nAND b.semi_amplitude_primary>=5 AND b.center_of_mass_velocity_error>0\nAND b.center_of_mass_velocity_error<5 AND g.parallax>0.35 AND g.parallax_over_error>=12\nAND g.ruwe<2 AND g.pm>1 AND g.phot_g_mean_mag<15 AND b.source_id>=6629298651489370112 AND b.source_id<6773413839565225984 AND g.source_id>=6629298651489370112 AND g.source_id<6773413839565225984",
+    "filename": "r_48_46_d8695120adf3.csv.gz"
+  },
+  {
+    "first": 6773413839565225984,
+    "end_exclusive": 6917529027641081856,
+    "count": 2379,
+    "sha256": "716ba150488e8536438fd9c5c15e8482b1147f4129604571c751dba904a776ff",
+    "query": "SELECT b.source_id,b.solution_type,b.period,b.period_error,b.eccentricity,b.semi_amplitude_primary,b.center_of_mass_velocity,b.center_of_mass_velocity_error,b.rv_n_obs_primary,g.ra,g.dec,g.parallax,g.parallax_error,g.pmra,g.pmdec,g.pmra_error,g.pmdec_error,g.phot_g_mean_mag,g.bp_rp,g.ruwe\nFROM gaiadr4.nss_two_body_orbit b JOIN gaiadr4.gaia_source g ON b.source_id=g.source_id\nWHERE b.solution_type IN ('SB1','SB2') AND b.period BETWEEN 0.3 AND 1200\nAND b.period_error>0 AND b.period_error<0.01*b.period AND b.rv_n_obs_primary>=12\nAND b.semi_amplitude_primary>=5 AND b.center_of_mass_velocity_error>0\nAND b.center_of_mass_velocity_error<5 AND g.parallax>0.35 AND g.parallax_over_error>=12\nAND g.ruwe<2 AND g.pm>1 AND g.phot_g_mean_mag<15 AND b.source_id>=6773413839565225984 AND b.source_id<6917529027641081856 AND g.source_id>=6773413839565225984 AND g.source_id<6917529027641081856",
+    "filename": "r_48_47_28098264d7b2.csv.gz"
+  }
+]

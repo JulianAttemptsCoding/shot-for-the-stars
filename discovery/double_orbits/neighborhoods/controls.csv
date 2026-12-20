@@ -1,0 +1,4 @@
+row,total,near_others_60,near_others_1deg,near_mean_per_60,near_nonempty,loose_others_60,loose_others_1deg,loose_mean_per_60,loose_nonempty
+12,2198,4,277,0.2833333333333333,40,4,403,0.37777777777777777,52
+28,16,0,0,0.0,0,0,1,0.0,0
+15,40,0,0,0.0,0,1,1,0.0,0

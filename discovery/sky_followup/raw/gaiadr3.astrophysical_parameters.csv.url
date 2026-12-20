@@ -1,0 +1,1 @@
+https://gea.esac.esa.int/tap-server/tap/sync?REQUEST=doQuery&LANG=ADQL&format=csv&query=select+%2A+from+gaiadr3.astrophysical_parameters+where+source_id%3D2046699324131310976

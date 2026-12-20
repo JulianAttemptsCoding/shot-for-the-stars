@@ -1,0 +1,7 @@
+#N Three NAND gates, data 1011
+#C Input at tick 0. Read at tick 195. AB OR CD = 1.
+x = 51, y = 90, rule = MAPBCleWGEkSjNgEeiBhDCAJEijSDKxzDLJFECBsDBAJJAohOiAAyKBJJIIgAJAoBBIBiKBJAgIooIA4BJAqAAIoA
+34b4o$34bo2bo$34bob3o$35b4o4$12bo2bo$12bo3bo$12b4o$12bo16$12b2o11b2o
+$bobo8b2o11b2o$b2o$o2bo$3o11$49b2o$49b2o12$49b2o$49b2o11$3o$o2bo$b2o
+$bobo8b2o11b2o$12b2o11b2o16$12bo13bo$12b4o7b4o$12bo3bo5bo3bo$12bo2bo
+7bo2bo!

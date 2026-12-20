@@ -1,0 +1,37 @@
+C.D.S.  -  SIMBAD4 rel 1.8  -  2026.12.20CET14:54:23
+
+Gaia DR3 258295592269399808
+---------------------------
+
+Object TYC 3337-368-1  ---  SB*  ---  OID=@6851301   (@@-1,255)  ---  coobox=2958
+
+Coordinates(ICRS,ep=J2000,eq=2000): 04 26 30.8778723192  +48 48 39.207117708 (Opt ) A [0.0233 0.0162 90] 2020yCat.1350....0G
+Coordinates(FK4,ep=B1950,eq=1950): 04 22 47.4127651751  +48 41 54.988849531
+Coordinates(Gal,ep=J2000,eq=2000): 155.0194664823599  -00.1868607402388
+hierarchy counts: #parents=0, #children=0, #siblings=0
+Proper motions: 6.298 -14.356 [0.031 0.025 90] A 2020yCat.1350....0G
+Parallax: 4.0205 [0.0307] A 2020yCat.1350....0G
+Radial Velocity: -4.35 [8.97] D 2018yCat.1345....0G
+Redshift: -0.000015 [0.000030] D 2018yCat.1345....0G
+cz: -4.35 [8.97] D 2018yCat.1345....0G
+Flux B : 12.27 [0.16] D 2000A&A...355L..27H
+Flux V : 11.66 [0.13] D 2000A&A...355L..27H
+Flux G : 11.390636 [0.002824] C 2020yCat.1350....0G
+Spectral type: kA8hF2mF1 D 2023ApJS..266...14T
+Morphological type: ~ ~ ~
+Angular size:     ~     ~   ~ (~)  ~ ~
+
+Identifiers (5):
+   LAMOST J042630.88+484839.2           Gaia DR3 258295592269399808          TYC 3337-368-1                     
+   Gaia DR1 258295587971890944          Gaia DR2 258295592269399808                                             
+
+Bibcodes  1850-2027 () (3):
+  2023A&A...674A..34G  2023ApJS..266...14T  2021ApJ...917...23K            
+
+Measures (distance:2  Fe_H:1  MK:1  PLX:3  PM:2  V*:1  velocities:1  ):
+distance:2Fe_H:1MK:1PLX:3PM:2V*:1velocities:1
+
+Notes (0) :
+
+================================================================================
+

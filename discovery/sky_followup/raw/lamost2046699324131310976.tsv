@@ -1,0 +1,45 @@
+#
+#   VizieR Astronomical Server vizier.cfa.harvard.edu
+#    Date: 2026-12-19T07:36:08 [V7.6.1]
+#   In case of problem, please report to:	cds-question@unistra.fr
+#
+#
+#Coosys	J2000:	eq_FK5 J2000
+#INFO	service_protocol=ASU	  IVOID of the protocol through which the data was retrieved
+#INFO	request_date=2026-12-19T07:36:08	  Query execution date
+#INFO	request=https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=V%2F164%2Fdr5%2CV%2F164%2Fgeneral%2CV%2F164%2Fstellar%2CV%2F173%2Fgeneral%2CV%2F173%2Fstellar&-c=291.27448600+34.27221932&-c.rs=6&-out.add=_r&-sort=_r	  Full request URL
+#INFO	contact=cds-question@unistra.fr	  Email or URL to contact publisher
+#INFO	server_software=VizieR/7.6.1	  Software version
+#INFO	publisher=CDS	  Data centre that produced the VOTable
+#INFO	MaxTuples=50000	
+#INFO	-c=291.274486+34.272219,rs=6.	
+#Constraint -sort=_r
+
+#RESOURCE=yCat_5164
+#Name: V/164
+#Title: LAMOST DR5 catalogs (Luo+, 2019)
+#INFO	ivoid=ivo://cds.vizier/v/164	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/v/164	    IVOID of underlying data collection
+#INFO	creator=Luo A.-L.	    First author or institution
+#INFO	cites=bibcode:2019yCat.5164....0L	    Bibcode of the dataset
+#INFO	journal=yCat	    Journal name
+#INFO	original_date=2019	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/V/164	    Dataset landing page
+#INFO	publication_date=2020-04-22	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	V_164_dr5:
+#Name: V/164/dr5
+#Title: LAMOST DR5 catalog (04/07/2019 version)
+#Column	_r	(F5.3)	Distance from center (291.2744860000+34.2722193200)[FK5/J2000]	[ucd=pos.angDistance]
+#Column	ObsID	(I9)	[101001/585216248] Observation ID	[ucd=meta.id]
+#Column	Target	(A19)	Target Designation (JHHMMSS.ss+DDMMSS.s)	[ucd=meta.id;meta.main]
+#Column	PlanId	(a20)	Plan Name	[ucd=obs.field]
+#Column	RAJ2000	(F14.10)	Fiber pointing right ascension (J2000)	[ucd=pos.eq.ra;meta.main]
+#Column	DEJ2000	(F14.10)	Fiber pointing declination (J2000)	[ucd=pos.eq.dec;meta.main]
+#Column	snru	(F8.2)	? Signal Noise Ratio of u filter	[ucd=stat.snr]
+#Column	snrg	(F8.2)	? Signal Noise Ratio of g filter	[ucd=stat.snr]
+#Column	snrr	(F8.2)	? Signal Noise Ratio of r filter	[ucd=stat.snr]
+#Column	snri	(F8.2)	? Signal Noise Ratio of i filter	[ucd=stat.snr]
+#Column	snrz	(F8.2)	? Signal Noise Ratio of z filter	[ucd=stat.snr]
+#Column	z	(F16.10)	? Redshift	[ucd=src.redshift]
+#Column	magType	(a10)	Target Magnitude Type	[ucd=meta.note]

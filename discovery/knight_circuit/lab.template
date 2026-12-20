@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Julian’s Knight · Pattern lab</title>
+<style>
+:root{color-scheme:dark;--bg:#0b141b;--panel:#101e28;--line:#263b46;--ink:#f0f5ef;--low:#abbdc6;--mint:#73e6c1;--hot:#ffb568;--blue:#93c3ff;--mono:Consolas,"Courier New",monospace}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Segoe UI",system-ui,sans-serif}main{max-width:1296px;margin:auto;padding:26px clamp(12px,3vw,44px)}header,.strip,.buttons,.tags,.time,.foot,.brand{display:flex;align-items:center;gap:12px;flex-wrap:wrap}header,.strip,.time,.foot{justify-content:space-between}.brand{gap:18px}.mark{height:42px;color:var(--mint)}h1{font:normal clamp(30px,3.5vw,48px)/1.1 Georgia,serif;margin:0;letter-spacing:-.04em}h2{font-size:24px;letter-spacing:-.03em;margin:0;line-height:1.25}p{margin:12px 0;color:var(--low)}.kicker,.tiny,.tick,.foot,.stats,.badges{font:12px/1.4 var(--mono);letter-spacing:.07em}.kicker{color:var(--mint);text-transform:uppercase}.tiny,.foot{color:var(--low)}button,select,a{font:inherit;cursor:pointer;color:inherit;background:none;border:1px solid var(--line);padding:8px 14px;border-radius:8px;text-decoration:none}button:focus-visible,a:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid var(--hot);outline-offset:3px}button:hover,a:hover,select:hover{border-color:var(--mint)}select{background:var(--panel);width:100%;max-width:100%;font-size:15px;padding:10px 7px}.on,button[aria-pressed=true]{color:var(--mint);background:#163a36;border-color:#3c796c}nav{display:flex;gap:24px;border-bottom:1px solid var(--line);margin:25px 0 20px;overflow:auto;scrollbar-width:thin}nav button{border:0;border-bottom:3px solid transparent;border-radius:0;flex-shrink:0;padding:10px 0;color:var(--low);font-weight:500}nav button[aria-pressed=true]{border-color:var(--mint);background:none;color:var(--ink)}.body{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:24px}.board,.panel{border:1px solid var(--line);border-radius:15px;overflow:hidden}.board{background:#091119}.panel{padding:24px;background:var(--panel)}.panel>div+div{margin-top:18px}.screen{height:clamp(300px,calc(100vh - 445px),570px);position:relative}canvas{width:100%;height:100%;display:block;touch-action:none;cursor:grab}canvas:active{cursor:grabbing}.strip{padding:13px 18px;gap:5px;border-bottom:1px solid var(--line)}.strip button{padding:2px 10px;font:16px var(--mono);height:29px}.tick{color:var(--mint);font-size:15px}.controls{padding:16px 18px;background:#101d26;border-top:1px solid var(--line)}.buttons{gap:7px}.buttons button{min-width:34px}.go{background:var(--mint);border-color:var(--mint);color:#082720;font-weight:700;width:96px}.go:hover{background:#aaf7dd}#speed{width:auto;font:14px var(--mono)}input[type=range]{width:100%;accent-color:var(--mint);margin:18px 0 10px;cursor:pointer}#marks{display:flex;flex-wrap:wrap;gap:6px}#marks button{font:13px/1.45 var(--mono);padding:5px 8px;color:var(--low)}#marks button.on{color:var(--mint)}.stats{display:flex;gap:20px;border-top:1px solid var(--line);padding:18px 0 0;color:var(--low)}.stats b{display:block;font-size:24px;color:var(--ink);letter-spacing:0;margin-bottom:4px}.mini{color:var(--hot);margin-bottom:5px}.tags{margin-top:10px;gap:5px}#bits button{font:16px var(--mono);flex:1;padding:10px 4px}#truth{font:17px/1.45 var(--mono);color:var(--hot);padding:12px 0 0}.foot{margin-top:20px;font-size:12px;letter-spacing:0}#name{margin-top:8px}#text,#event{font-size:15px}#event{color:var(--ink);margin:5px 0 0}.stage{padding:15px 0 0;border-top:1px solid var(--line)}.foot a{color:var(--mint);border:0;padding:0}.key{color:var(--blue)}[hidden]{display:none!important}#rule{font-size:12px;color:var(--blue)}details{margin-top:18px;color:var(--low);font-size:14px}summary{cursor:pointer}#download{font-size:14px}#menu{margin:5px 0}.legend{display:flex;gap:14px;align-items:center;padding:0 18px 12px;font:12px var(--mono);color:var(--low);flex-wrap:wrap}.legend i{display:inline-block;width:9px;height:9px;vertical-align:0;margin-right:6px;border-radius:2px}
+@media(max-width:900px){.body{grid-template-columns:1fr}.panel{padding:18px}.screen{height:clamp(290px,47vh,490px)}nav{margin:12px 0 14px;gap:17px}.panel>div+div{margin-top:12px}#text{margin:8px 0}.brand{gap:10px}.mark{height:34px}.controls{padding:12px}.strip{padding:9px 12px}.buttons{gap:6px}.buttons button{padding:8px 9px}.go{width:78px}.foot{font-size:11px}#download{padding:6px 9px}.screen{min-height:300px}.panel .stats{padding-top:8px}.panel .stats b{font-size:18px}.body{gap:12px}.foot{margin-top:12px}.panel{display:flex;flex-direction:column}.panel .entry{order:-1;margin:0 0 12px}#rule{display:none}}
+@media(max-width:500px){main{padding-top:14px}.kicker{font-size:10px}.brand{gap:6px}h1{font-size:27px}.mark{height:29px}.tick{font-size:13px}.strip{gap:3px}.strip button{padding:1px 7px;min-width:26px}.strip .tiny{font-size:11px}.legend{font-size:11px;gap:10px}nav{font-size:14px}.screen{height:40vh}#marks button{font-size:12px}.time{gap:5px}.controls button{min-width:27px}}
+</style></head>
+<body><main>
+<header><div class="brand"><svg viewBox="0 0 4 5" class="mark" fill="currentColor" aria-hidden="true"><path d="M0 0h.86v.86H0zM1 0h.86v.86H1zM2 0h.86v.86H2zM3 0h.86v.86H3zM2 1h.86v.86H2zM2 2h.86v.86H2zM2 3h.86v.86H2zM0 3h.86v.86H0zM1 4h.86v.86H1z"/></svg><div><div class="kicker">Pattern lab · 01</div><h1>Julian’s Knight</h1></div></div>
+<div class="group"><a id="calc" href="Knight-Calculator.html">Calculator</a> <a id="download" download>Save RLE ↓</a></div></header>
+<nav aria-label="Experiments" id="tabs"></nav>
+<section class="body"><div class="board">
+<div class="strip"><span class="tick" id="tick"></span><span id="pop" class="tiny"></span><div class="buttons"><button aria-label="Zoom out" id="less">−</button><button id="fit">Fit</button><button aria-label="Zoom in" id="more">+</button></div></div>
+<div class="screen"><canvas id="field" role="img" aria-label="Evolution on an unbounded grid"></canvas></div>
+<div class="legend" id="legend"></div>
+<div class="controls"><div class="time"><div class="buttons"><button id="play" class="go">▶ Play</button><button id="reset" aria-label="Restart">↺</button><button id="back" aria-label="One tick back">‹</button><button id="next" aria-label="One tick forward">›</button></div>
+<select id="speed" aria-label="Ticks per second"><option value="2">2 t/s</option><option value="6">6 t/s</option><option value="12" selected>12 t/s</option><option value="24">24 t/s</option><option value="48">48 t/s</option></select></div>
+<input type="range" id="slider" aria-label="Tick" min="0" max="90" value="0"><div id="marks"></div></div></div>
+<aside class="panel"><div><div class="kicker mini" id="tag"></div><h2 id="name"></h2><p id="text"></p></div>
+<div class="entry"><label class="tiny" for="menu" id="choose">PATTERN</label><select id="menu"></select><div id="bits" class="tags"></div><div id="truth"></div></div>
+<div class="stage"><div id="eventLabel" class="kicker"></div><p id="event"></p></div>
+<div id="stats" class="stats"></div><div id="rule" class="tiny"></div></aside></section>
+<footer class="foot"><span>Offline simulation · Drag to pan · ← → to step · Space to play</span><span>19 Dec 2026 · Research preview</span></footer>
+<details><summary>What does this demonstrate?</summary><p>Every frame is calculated here from the starting pattern and its 512-bit rule. The grid is unbounded. The first three experiments use the same rule. The last changes some local updates while preserving every step of the moving J. Each gate uses fixed 2 × 2 blocks. NAND also needs a preloaded clock pulse. The four-input circuit wires three NAND gates together, with no edits during the run.</p><p>These are mathematical constructions for review. They do not establish priority, autonomous operation or universal computation. The nickname is informal.</p></details>
+</main><script>
+"use strict";
+const data=__RLE__;
+const $=id=>document.getElementById(id),cv=$('field'),ctx=cv.getContext('2d');
+const mint='#73e6c1',hot='#ffb568',blue='#93c3ff',paper='#eef4e9';
+const tabs=['Collision','Logic gates','Three gates','Three cells','Splitter'];
+const menus=[[['coast','Two Knights on approach'],['six','Six-cell trigger'],['axial','Straight-moving ship'],['julian','One Knight']],[['nand','NAND · supplied clock'],['and','AND · no clock']],[['in','(A AND B) OR (C AND D)']],[['trail82','Trail · growing forever'],['loop308','Oscillator · 308 ticks'],['minimum9','J · nine changes'],['fast10','J · ten changes'],['fast12','J · twelve changes'],['tick6','J · isolated cells survive']],[['copy','Two outputs · signal on'],['off','Two outputs · signal off'],['four','Four outputs · signal on'],['four-off','Four outputs · signal off'],['eight','Eight outputs'],['sixteen','Sixteen outputs']]];
+let tab=0,kind='coast',bits='11',id='',time=0,playing=false,frames=[],stops=[],bounds,zoom=1,pan=[0,0],base=new Set(),url=null,ptr=null,anim=0;
+const width=16384,pack=(x,y)=>x+width*y,xy=n=>{let y=Math.round(n/width);return[n-y*width,y]};
+const offsets=[];for(let j=-1;j<=1;j++)for(let i=-1;i<=1;i++)offsets.push([pack(i,j),1<<(4+i+3*j)]);
+function simulate(text,limit){
+ let bytes=atob(text.match(/MAP([a-zA-Z0-9+/]+)/)[1]+'==');
+ const rule=Array.from({length:512},(_,i)=>(bytes.charCodeAt(i>>3)>>(7-i%8))&1);
+ if(bytes.length!==64||rule[0])throw Error('Invalid rule');
+ let body=text.split(/\r?\n/).filter(l=>l&&!l.startsWith('#')&&!l.startsWith('x')).join(''),x=0,y=0,s=new Set();
+ for(let [,n,ch] of body.matchAll(/(\d*)([ob$])/g)){n=+(n||1);if(ch==='$'){y+=n;x=0}else{for(let i=0;i<n;i++,x++)if(ch==='o')s.add(pack(x,y))}}
+ let a=[...s];frames=[a];let xl=Infinity,xr=-Infinity,yt=Infinity,yb=-Infinity;
+ for(let t=0;t<=limit;t++){
+  const d=new Map();for(let p of a){const [x,y]=xy(p);xl=Math.min(xl,x);xr=Math.max(xr,x);yt=Math.min(yt,y);yb=Math.max(yb,y);for(let [k,b] of offsets)d.set(p+k,(d.get(p+k)||0)|b)}
+  if(t<limit){a=[];d.forEach((v,k)=>{if(rule[v])a.push(k)});frames.push(a)}
+ }
+ bounds=[xl,xr,yt,yb];base=new Set(frames[0].filter(v=>frames.at(-1).includes(v)));
+}
+function btn(txt,fn,pressed){let b=document.createElement('button');b.textContent=txt;b.onclick=fn;if(pressed!==undefined)b.setAttribute('aria-pressed',String(pressed));return b}
+function play(on){
+ playing=on;cancelAnimationFrame(anim);$('play').textContent=on?'Ⅱ Pause':'▶ Play';
+ if(!on)return;if(time===frames.length-1)seek(0);
+ let last=performance.now();function frame(now){let dt=1000/+$('speed').value;if(now-last>=dt){let n=Math.max(1,Math.floor((now-last)/dt));last+=n*dt;seek(time+n)}if(time>=frames.length-1)play(false);else anim=requestAnimationFrame(frame)}
+ anim=requestAnimationFrame(frame)
+}
+function choose(n){
+ tab=n;bits=n===2?'1100':'11';$('tabs').replaceChildren(...tabs.map((x,i)=>btn(x,()=>choose(i),n===i)));
+ $('menu').replaceChildren(...menus[n].map(([k,v])=>new Option(v,k)));
+ $('menu').onchange=()=>{kind=$('menu').value;loadCase(0)};
+ kind=menus[n][0][0];loadCase(0)
+}
+function loadCase(t){
+ play(false);zoom=1;pan=[0,0];let gate=tab===1||tab===2;
+ id=gate?kind+'-'+bits:kind;
+ $('bits').replaceChildren();$('truth').textContent='';$('truth').hidden=$('bits').hidden=!gate;
+ let span=90,head='',desc='',stats=[],legend=[[mint,'Live cell']],tag='Original rule';
+ if(gate){
+  $('bits').replaceChildren(...Array.from(bits,(v,i)=>btn('ABCD'[i]+' '+v,()=>{bits=bits.slice(0,i)+(v==='1'?'0':'1')+bits.slice(i+1);loadCase(time);$('bits').children[i].focus()},v==='1')));
+  let result=Number(tab===2?(bits.startsWith('11')||bits.endsWith('11')):kind==='nand'?bits!=='11':bits==='11');
+  let test=tab===2?195:78;
+  span=test+24;
+  head=tab===2?'Three gates, one output':kind==='nand'?'A clocked NAND gate':'An AND gate';
+  desc=tab===2?'The first two gates feed the third. A Knight exits when A and B are both on, or when C and D are both on.':kind==='nand'?'A supplied clock Knight passes unless both data Knights meet. With both inputs on, the collision erases the clock pulse.':'If both Knights enter, a straight-moving ship escapes. The paired blocks absorb either lone input and return to their starting states.';
+  stats=[[tab===2?'192':'80','Ticks per slot'],[tab===2?'3':kind==='nand'?'1':'0','Clock pulses']];
+  stops=[[0,'Launch','Toggle any input and watch the whole pattern recompute.'],[16,'Contact','The input lanes meet at the gate when both pulses are present.']];
+  if(tab===2)stops.push([133,'Final gate','The first-stage signals have reached the last gate.']);
+  stops.push([test,'Readout',result?'A pulse leaves the circuit. All blocks have reset.':'Only the reset blocks remain. There is no output pulse.']);
+  $('truth').textContent='Expected output  '+result;
+  $('truth').dataset.value=String(result);
+  legend=[[mint,'Signals'],[hot,'Block positions']];$('choose').textContent='CHANGE THE INPUTS';
+ }else if(tab===0){
+  $('choose').textContent='PATTERN';stats=[['2 / 5','Axial speed'],['8','Knight period']];
+  if(kind==='coast'){
+   head='Two Knights become one ship';desc='Two mirrored J shapes cross the grid at an angle. Their collision makes a ship that travels straight ahead, leaving no debris.';span=86;
+   stops=[[0,'Approach','Each Knight moves two columns and one row every eight ticks.'],[32,'Contact','The first 3 × 3 neighborhood sees cells from both Knights.'],[45,'New ship','All remaining cells are part of a single straight-moving ship.'],[50,'Repeat','Exactly the same shape returns two columns to the right.']];
+   stats=[['1 / 1,347','Encounters'],['5','New period']];legend=[[mint,'Upper Knight'],[blue,'Lower Knight'],[hot,'Merged pattern']];
+  }else if(kind==='six'){
+   head='A six-cell launch';desc='One six-cell starting shape reaches the straight-moving ship. Five cells cannot do it in this rule.';span=41;stops=[[0,'Seed','The six cells are symmetric about the center row.'],[1,'Launch','The complete ship is already present.'],[6,'Repeat','Five updates move the ship two columns.']];
+  }else if(kind==='axial'){
+   head='Straight ahead';desc='This ship changes shape through five phases, containing 14, 9, 16, 18 and 7 cells.';span=40;stops=[[0,'Start','The first phase has 14 cells.'],[4,'Smallest','Seven cells remain at this phase.'],[5,'Repeat','Two columns of motion in each cycle.']];
+  }else{
+   head='The moving J';desc='The J follows the displacement of a chess knight. It travels two cells right and one down every eight updates.';span=48;stops=[[0,'Start','The original nine-cell J.'],[8,'Repeat','The letter returns at its new location.'],[40,'Five moves','Ten columns right, five rows down.']];
+  }
+ }else if(tab===4){
+  $('choose').textContent='CLOCK PAIRS AND INPUT';
+  const n={copy:2,off:2,four:4,'four-off':4,eight:8,sixteen:16}[kind],ok=!kind.endsWith('off');
+  let read=34+32*(n-2);span=read+24;
+  head='One signal, many copies';desc='Each site uses two clock Knights. When the data Knight arrives, it continues and one clock leaves as a copy. Without data the clocks cancel.';
+  stats=[[String(2*(n-1)),'Clock Knights'],[ok?String(n):'0','Outputs']];
+  stops=[[0,'Approach',ok?'One data Knight enters the row of clock pairs.':'The same clocks approach without an input.'],[21,'First site','The first pair can now respond to the data.'],[read,'Readout',ok?'The original and '+(n-1)+' additional '+(n===2?'Knight are':'Knights are')+' all that remain.':'The entire grid is empty.']];
+ }else{
+  tag='Modified rule';$('choose').textContent='CHANGE THE RULE';
+  if(kind==='trail82'){
+   head='A growing trail';desc='Three cells produce a moving front. Every 82 ticks it leaves two new rectangles behind. A separation proof shows the growth continues forever.';span=370;stats=[['+12','Cells per cycle'],['82','Ticks per cycle']];
+   stops=[[0,'Seed','The same three starting cells also make an oscillator under a different rule.'],[42,'Anchor','Here 14 cells form the reference pattern.'],[124,'One cycle','The pattern repeats seven cells left and seven down, plus 12 new stationary cells.'],[370,'Four cycles','There are now 62 cells. Each completed cycle adds another 12.']];
+  }else if(kind==='loop308'){
+   head='A 308-tick loop';desc='Nine changes turn the same three-cell seed into a stationary oscillator. No earlier phase repeats, even if shifted.';span=310;stats=[['308','Period'],['20','Peak cells']];
+   stops=[[0,'Seed','Isolated cells die in this variant.'],[2,'Anchor','Remember this seven-cell pattern.'],[156,'Halfway','The oscillator is still evolving within a small area.'],[310,'Return','The exact seven cells from tick 2 are back in their original positions.']];
+  }else{
+   let n={minimum9:9,fast10:10,fast12:12,tick6:7}[kind],t0=n===9?33:n===7?6:16;span=t0+28;
+   head=n===9?'The fewest changes':n===7?'The six-tick shortcut':'The fastest route with S0 off';desc=n===7?'Let isolated cells survive. A different three-cell seed can now join the original J orbit in just six ticks.':n===9?'When isolated cells die, exactly one rule with nine changes reaches the J from three cells. No rule with fewer changes succeeds.':'When isolated cells die, just two histories reach the original J in 16 ticks. Compare the ten- and twelve-change routes.';
+   stats=[[String(n),'Rule changes'],[String(t0),'Entry tick']];stops=[[0,'Seed','Every rule here preserves all eight steps of the J.'],[t0,'Entry','The whole pattern has joined a phase of the moving J.'],[t0+4,'Letter J','The J silhouette is visible, possibly rotated or reflected.'],[t0+12,'Repeat','The letter reappears after its eight-tick journey.']];
+  }
+ }
+ $('tag').textContent=tag;$('name').textContent=head;$('text').textContent=desc;
+ $('stats').replaceChildren(...stats.map(([v,l])=>{let x=document.createElement('span'),y=document.createElement('b');y.textContent=v;x.append(y,l);return x}));
+ $('rule').textContent=tab===3?'J orbit preserved · variant '+kind:'Unmodified J rule · 512 MAP bits';
+ $('legend').replaceChildren(...legend.map(([c,l])=>{let a=document.createElement('span'),i=document.createElement('i');i.style.background=c;a.append(i,l);return a}));
+ simulate(data[id],span);$('slider').max=span;
+ if(gate){
+  const n=tab===2?24:8,readAt=tab===2?195:78;
+  if(base.size!==n)throw Error('Incorrect absorber count');
+  let pulse=Number(frames[readAt].length>n);
+  if(String(pulse)!==$('truth').dataset.value)throw Error('Wrong output pulse');
+ }
+ $('marks').replaceChildren(...stops.map(([n,l])=>btn(n+' '+l,()=>{play(false);seek(n)})));
+ if(url)URL.revokeObjectURL(url);url=URL.createObjectURL(new Blob([data[id]],{type:'text/plain'}));$('download').href=url;$('download').download=id+'.rle';
+ $('speed').value=span>110?'24':'6';seek(t)
+}
+function seek(t){
+ time=Math.max(0,Math.min(frames.length-1,t));$('slider').value=time;$('tick').textContent='Tick '+time+' / '+(frames.length-1);
+ $('pop').textContent=frames[time].length+' cells';
+ if(tab===1||tab===2)$('truth').textContent=(time>=(tab===1?78:195)?'Measured output  ':'Expected output  ')+$('truth').dataset.value;let i=stops.findLastIndex(s=>s[0]<=time);
+ $('eventLabel').textContent=stops[i][1]+' · '+stops[i][0];$('event').textContent=stops[i][2];
+ Array.from($('marks').children).forEach((p,n)=>p.classList.toggle('on',n===i));draw()
+}
+function draw(){
+ let box=cv.getBoundingClientRect(),w=box.width,h=box.height,dpr=Math.min(3,window.devicePixelRatio||1);if(!w||!h)return;
+ cv.width=Math.round(w*dpr);cv.height=Math.round(h*dpr);ctx.scale(dpr,dpr);
+ let [l,r,u,b]=bounds,cell=Math.min((w-20)/(r-l+4),(h-18)/(b-u+4),38)*zoom;
+ let ox=w/2-(l+r+1)/2*cell+pan[0],oy=h/2-(u+b+1)/2*cell+pan[1];
+ ctx.lineWidth=1;ctx.strokeStyle='#16252e';ctx.beginPath();let sep=cell*(cell>=9?1:cell>=4?2:5);
+ for(let x=(ox%sep);x<=w;x+=sep){ctx.moveTo(Math.round(x)+.5,0);ctx.lineTo(Math.round(x)+.5,h)}
+ for(let y=(oy%sep);y<=h;y+=sep){ctx.moveTo(0,Math.round(y)+.5);ctx.lineTo(w,Math.round(y)+.5)}ctx.stroke();
+ let gap=Math.min(2,cell*.105),side=cell-gap;
+ for(let p of frames[time]){
+  let [x,y]=xy(p);ctx.fillStyle=kind==='coast'?(time>=33?hot:y<9?mint:blue):tab===1||tab===2?(base.has(p)?hot:mint):mint;
+  ctx.beginPath();ctx.roundRect(ox+x*cell+gap/2,oy+y*cell+gap/2,side,side,Math.min(2,cell*.105));ctx.fill()
+ }
+ cv.setAttribute('aria-label',$('name').textContent+', tick '+time+', '+frames[time].length+' live cells');
+}
+$('play').onclick=()=>play(!playing);$('reset').onclick=()=>{play(false);seek(0)};$('slider').oninput=e=>{play(false);seek(+e.target.value)};
+function jump(by){play(false);seek(time+by)}
+$('next').onclick=()=>jump(1);$('back').onclick=()=>jump(-1);
+$('more').onclick=()=>{zoom=Math.min(8,zoom*1.4);draw()};$('less').onclick=()=>{zoom=Math.max(.5,zoom/1.4);draw()};$('fit').onclick=()=>{zoom=1;pan=[0,0];draw()};
+cv.onpointerdown=e=>{ptr=[e.clientX-pan[0],e.clientY-pan[1]];cv.setPointerCapture(e.pointerId)};
+cv.onpointermove=e=>{if(ptr){pan=[e.clientX-ptr[0],e.clientY-ptr[1]];draw()}};
+cv.onpointerup=cv.onpointercancel=()=>ptr=null;cv.ondblclick=$('fit').onclick;
+window.onkeydown=e=>{if(['INPUT','SELECT'].includes(e.target.tagName)||e.altKey||e.metaKey||e.ctrlKey)return;
+ if(e.code==='Space'&&e.target.tagName!=='BUTTON'){e.preventDefault();play(!playing)}else if(['ArrowLeft','ArrowRight'].includes(e.key)){e.preventDefault();jump(e.key==='ArrowLeft'?-1:1)}};
+choose(0);new ResizeObserver(draw).observe(cv);
+</script></body></html>

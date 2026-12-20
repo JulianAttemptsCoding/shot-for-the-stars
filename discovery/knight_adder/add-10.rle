@@ -1,0 +1,7 @@
+#N add-10
+#C Input 10. Read tick 208, then every 200.
+x = 35, y = 32, rule = MAPBCleWGEkSjNgEeiBhDCAJEijSDKxzDLJFECBsDBAJJAohOiAAyKBJJIIgAJAoBBIBiKBJAgIooIA4BJAqAAIoA
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbo$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbobboo$b
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbboooo$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbo$$
+$$$$$$$$$$$$$$$$$$bo$obo$bboo$boo$boo$bbbbbbbbbbbbobo$bbbbbbbbbbbboo$b
+bbbbbbbbbbobbo$bbbbbbbbbbbooo!

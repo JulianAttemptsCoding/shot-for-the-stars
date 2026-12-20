@@ -1,0 +1,7 @@
+SELECT g.source_id,g.ra,g.dec,g.parallax,g.parallax_error,g.pmra,g.pmdec,g.pmra_error,g.pmdec_error,
+g.phot_g_mean_mag,g.ruwe,g.bp_rp,g.radial_velocity,g.radial_velocity_error
+FROM gaiadr4.gaia_source g WHERE 1=CONTAINS(POINT('ICRS',g.ra,g.dec),CIRCLE('ICRS',193.25301429,-29.06017920,1.0))
+AND g.parallax BETWEEN 2.164373 AND 3.364373 AND g.parallax_over_error>5
+AND g.pmra BETWEEN -7.442264 AND 4.557736
+AND g.pmdec BETWEEN -15.688914 AND -3.688914
+AND g.phot_g_mean_mag<20

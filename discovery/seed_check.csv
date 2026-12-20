@@ -1,0 +1,19 @@
+cells,box,outcome,period,translations_removed_count,latest_detection
+1,1,empty,0,1,1
+2,3,empty,0,8,2
+2,3,fixed site,1,2,2
+2,3,fixed site,2,2,2
+3,5,empty,0,396,4
+3,5,fixed site,1,112,7
+3,5,fixed site,2,72,3
+4,9,empty,0,6807,17
+4,9,fixed site,1,3833,14
+4,9,fixed site,2,3890,7
+4,9,fixed site,3,10,9
+4,9,fixed site,6,4,7
+5,5,empty,0,15764,22
+5,5,fixed site,1,8398,26
+5,5,fixed site,2,2184,21
+5,5,fixed site,3,116,13
+5,5,fixed site,6,20,10
+5,5,moves,8,8,10

@@ -1,0 +1,1 @@
+https://gea.esac.esa.int/tap-server/tap/sync?REQUEST=doQuery&LANG=ADQL&format=csv&query=select+%2A+from+gaiadr4.ap_xp+where+source_id+in+%282046699324131310976%2C5786356760685928704%29

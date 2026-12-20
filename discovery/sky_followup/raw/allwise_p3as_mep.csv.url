@@ -1,0 +1,1 @@
+https://irsa.ipac.caltech.edu/TAP/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=select+ra%2Cdec%2Cmjd%2Cw1mpro%2Cw1sigmpro%2Cw2mpro%2Cw2sigmpro%2Ccc_flags%2Cqual_frame%2Cqi_fact%2Cph_qual+from+allwise_p3as_mep+where+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C291.2744859964088%2C34.272219323007825%2C0.0008%29%29

@@ -1,0 +1,14 @@
+#N sixteen
+#C Input 1, 16 outputs. First read at tick 482, every 1024 ticks thereafter.
+x = 187, y = 183, rule = MAPBCleWGEkSjNgEeiBhDCAJEijSDKxzDLJFECBsDBAJJAohOiAAyKBJJIIgAJAoBBIBiKBJAgIooIA4BJAqAAIoA
+183b2o$183bob2o$183bobo$184bobo$171b2o$171bob2o$171bobo$172bobo$159b
+2o$159bob2o$159bobo$160bobo$147b2o$147bob2o$147bobo$148bobo$135b2o$1
+35bob2o$135bobo$136bobo$123b2o$123bob2o$123bobo$124bobo$111b2o$111bo
+b2o$111bobo$112bobo$99b2o$99bob2o$99bobo$100bobo$87b2o$87bob2o$87bob
+o$88bobo$75b2o$75bob2o$75bobo$76bobo$63b2o$63bob2o$63bobo$64bobo$51b
+2o$51bob2o$51bobo$52bobo$39b2o$39bob2o$39bobo$40bobo$27b2o$27bob2o$2
+7bobo$28bobo$15b2o$15bob2o$15bobo$16bobo6$11b4o$13bo$3o10bo$o2bo7bob
+o$b2o9bo$bobo5$3o$o2bo$b2o$bobo5$3o$o2bo$b2o$bobo5$3o$o2bo$b2o$bobo5
+$3o$o2bo$b2o$bobo5$3o$o2bo$b2o$bobo5$3o$o2bo$b2o$bobo5$3o$o2bo$b2o$b
+obo5$3o$o2bo$b2o$bobo5$3o$o2bo$b2o$bobo5$3o$o2bo$b2o$bobo5$3o$o2bo$b
+2o$bobo5$3o$o2bo$b2o$bobo5$3o$o2bo$b2o$bobo5$3o$o2bo$b2o$bobo!

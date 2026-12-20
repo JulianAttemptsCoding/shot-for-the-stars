@@ -1,0 +1,9 @@
+Question | Can one positive integer spacing preserve the exact union of independent additions at every width? The falsifier is a local rule output that differs from the predicted union, with the last grid separately checked on a real example.
+
+Evidence | [Proof](../knight_adder/LIMIT.md) and [executable check](../knight_adder/stream_limit.py). Every integer spacing fails exact independence for some finite batch in this layout. At periods M ≥ 681 at most three additions of width ≤ 2M/97 suffice. Exact independence at width n therefore requires M > 48.5n in this range. For periods 1 through 680 the complete predicted grids violate the update equation in all 680 tests. The old claim of a sufficient spacing growing by about 156.33 ticks per added digit survives.
+
+Check | Run `python discovery/knight_adder/stream_limit.py`. The P sum and incoming B or G pulse reproduce a differing update in 188 base parity and offset cases. Both parity translations and all eight phases of the exact resonance passed. The five-bit pair 1+0 then 0+16 at 485 ticks diverged at file tick 867, leaving four extra and 23 missing cells at tick 2,866. At 1,063 ticks both results decoded cleanly with no extra cells. All 22 tests passed with `python -m unittest discover -s discovery -v`.
+
+Decision | Verified an obstruction to a width-independent period for exact superposition. Only the five-bit demonstration tests final failure directly here. A transient mismatch could repair itself. No claim about different layouts, universal incorrect readout, priority or external validation. The new proof and verifier are local additions outside the previous release archive. Only cached material and local computation were used.
+
+Next | Test whether incoming U and W lanes force the stronger 469/3 asymptotic slope for complete separation. Include launches well after the first one so that early approach times are actually reachable. Check every residue and report any uncovered classes.

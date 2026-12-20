@@ -1,0 +1,124 @@
+#
+#   VizieR Astronomical Server vizier.cfa.harvard.edu
+#    Date: 2026-12-18T21:13:31 [V7.6.1]
+#   In case of problem, please report to:	cds-question@unistra.fr
+#
+#
+#Coosys	J2000:	eq_FK5 J2000
+#INFO	service_protocol=ASU	  IVOID of the protocol through which the data was retrieved
+#INFO	request_date=2026-12-18T21:13:31	  Query execution date
+#INFO	request=https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=IV%2F39%2Ftic82%2CII%2F246%2Fout&-out.max=60&-c=230.95310994+-78.39596950&-c.rs=8	  Full request URL
+#INFO	contact=cds-question@unistra.fr	  Email or URL to contact publisher
+#INFO	server_software=VizieR/7.6.1	  Software version
+#INFO	publisher=CDS	  Data centre that produced the VOTable
+#INFO	CatalogsExamined=2	
+#  2 catalogues with potential matches were examined.
+#
+#INFO	-c=230.953110-78.395970,rs=8.	
+#Constraint -c.rs=8
+
+#RESOURCE=yCat_4039
+#Name: IV/39
+#Title: TESS Input Catalog version 8.2 (TIC v8.2) (Paegert+, 2021)
+#INFO	ivoid=ivo://cds.vizier/iv/39	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/iv/39	    IVOID of underlying data collection
+#INFO	creator=Paegert M.	    First author or institution
+#INFO	cites=bibcode:2021arXiv210804778P	    Article or Data origin sources
+#INFO	journal=arXi	    Journal name
+#INFO	original_date=2021	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/IV/39	    Dataset landing page
+#INFO	publication_date=2024-02-20	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Coosys	J2000_2000.000:	eq_FK5 J2000
+#Table	IV_39_tic82:
+#Name: IV/39/tic82
+#Title: Transiting Exoplanet Survey Satellite (TESS) Input Catalog - v8.2 (TIC-8.2), outpout (on a total of 1,727,987,580 sources)
+#Column	TIC	(I11)	[1/10005000540] TESS Input Catalog identifier ( ID ) (1)	[ucd=meta.id;meta.main]
+#Column	RAJ2000	(F15.11)	Right Ascension (J2000) (ra) (2)	[ucd=pos.eq.ra;meta.main]
+#Column	DEJ2000	(F15.11)	Declination (J2000) (dec) (2)	[ucd=pos.eq.dec;meta.main]
+#Column	TYC	(a12)	Tycho2 identifier	[ucd=meta.id]
+#Column	UCAC4	(a10)	UCAC4 identifier (UCAC)	[ucd=meta.id]
+#Column	2MASS	(a17)	2MASS identifier (HHMMSSss+DDMMSSs, J2000) (TWOMASS)	[ucd=meta.id]
+#Column	GAIA	(I19)	? GAIA DR2 identifier	[ucd=meta.id]
+#Column	S/G	(a8)	Object Type (stellarity: "STAR" or "EXTENDED") (objType)	[ucd=src.class.starGalaxy]
+#Column	Ref	(a11)	The source of the object in the TIC (typeSrc)	[ucd=meta.bib]
+#Column	pmRA	(F9.3)	[-4411/6766]? Proper motion in Right Ascension	[ucd=pos.pm;pos.eq.ra]
+#Column	e_pmRA	(F7.3)	[0/200]? Uncertainty in pmRA	[ucd=stat.error;pos.pm;pos.eq.ra]
+#Column	pmDE	(F9.3)	[-5818/10363]? Proper motion in Declination (pmDEC)	[ucd=pos.pm;pos.eq.dec]
+#Column	e_pmDE	(F6.3)	[0.01/99]? Uncertainty in pmDE (e_pmDEC)	[ucd=stat.error;pos.pm;pos.eq.dec]
+#Column	r_pm	(a6)	Source of the proper motion (PMflag) (4)	[ucd=meta.ref;pos.frame]
+#Column	Teff	(F7.1)	[2717/79742]? Effective temperature (11)	[ucd=phys.temperature.effective]
+#Column	s_Teff	(F7.1)	[0/27791]? Uncertainty in Teff ( e_Teff ) (12)	[ucd=stat.error;phys.temperature.effective]
+#Column	logg	(F7.4)	[3/6.6]? Log of the surface gravity (13)	[ucd=phys.gravity]
+#Column	s_logg	(F7.4)	[0.0004/4.9]? Uncertainty in logg ( e_logg ) (12)	[ucd=stat.error]
+#Column	[M/H]	(F7.4)	[-4.7/1.4]? Metallicity (MH) (14)	[ucd=phys.abund.Z]
+#Column	e_[M/H]	(F7.4)	[0.001/0.5]? Uncertainty in [M/H] (e_MH) (15)	[ucd=stat.error;phys.abund]
+#Column	Rad	(F8.3)	[0.05/2753]? Radius (rad) (16)	[ucd=phys.size.radius]
+#Column	s_Rad	(F6.3)	[0.001/13]? Uncertainty in Rad ( e_rad ) (12)	[ucd=stat.error]
+#Column	Mass	(F6.3)	[0.08/3.3]? Mass (17)	[ucd=phys.mass]
+#Column	s_Mass	(F6.3)	[0.01/1.7]? Uncertainty in Mass ( e_mass ) (12)	[ucd=stat.error;phys.mass]
+#Column	LClass	(a8)	Luminosity Class (lumclass) (18)	[ucd=src.class.luminosity]
+#Column	Dist	(F12.4)	[1/1567769]? Distance from Bailer-Jones+ (2018, I/347) (d)	[ucd=pos.distance;pos.heliocentric]
+#Column	s_Dist	(F12.4)	[0.0003/1565730]? Uncertainty in Dist (e_d) (12)	[ucd=stat.error]
+#Column	Ncont	(I5)	[6/15080]? Number of contaminants found within 10" of the star, used in the calculation of the contamination ratio (numcont)	[ucd=meta.number]
+#Column	Rcont	(F10.4)	[0/40556]? Contamination ratio (contratio) (20)	[ucd=stat.fit.omc]
+#Column	e_Mass	(F6.3)	[0/2]? Negative error for Mass (eneg_Mass)	[ucd=stat.error;phys.mass;stat.min]
+#Column	E_Mass	(F6.3)	[0.03/2]? Positive error for Mass (epos_Mass)	[ucd=stat.error;phys.mass;stat.max]
+#Column	e_Rad	(F6.3)	[0.008/3.1]? Negative error for Radius (eneg_Rad)	[ucd=stat.error;phys.size.radius;stat.min]
+#Column	E_Rad	(F6.3)	[0.01/24]? Positive error for Radius (epos_Rad)	[ucd=stat.error;phys.size.radius;stat.max]
+#Column	e_logg	(F7.4)	[0.02/1.7]? Negative error for Surface Gravity (eneg_logg)	[ucd=stat.error;phys.gravity;stat.min]
+#Column	E_logg	(F7.4)	[0.01/0.7]? Positive error for Surface Gravity (epos_logg)	[ucd=stat.error;phys.gravity;stat.max]
+#Column	e_Dist	(F10.4)	[0.0003/19098]? Negative Error for Distance (eneg_dist) (24)	[ucd=stat.error;pos.distance;stat.min]
+#Column	E_Dist	(F14.4)	[0.0003/155560992]? Positive Error for Distance (epos_dist) (24)	[ucd=stat.error;pos.distance;stat.max]
+#Column	r_Dist	(a6)	Source of distance (distflag) (4)	[ucd=meta.ref;pos.frame]
+#Column	e_Teff	(F6.1)	[7/6390]? Negative error for effective temperature (eneg_Teff)	[ucd=stat.error;phys.temperature.effective;stat.min]
+#Column	E_Teff	(F6.1)	[10/4809]? Positive error for effective temperature (epos_Teff)	[ucd=stat.error;phys.temperature.effective;stat.max]
+#Column	r_Teff	(a6)	Source of effective Temperature (Tefflag) (4)	[ucd=meta.ref;pos.frame]
+#Column	e_RAJ2000	(F13.6)	[4.6e-5/281160]? Error in RAdeg (e_RA)	[ucd=stat.error;pos.eq.ra]
+#Column	e_DEJ2000	(F13.6)	[4e-5/241060]? Error in DEdeg (e_Dec)	[ucd=stat.error;pos.eq.dec]
+#Column	RAOdeg	(F15.11)	? RA from original catalog (RA_orig)	[ucd=pos.eq.ra]
+#Column	DEOdeg	(F15.11)	? Dec from original catalog (Dec_orig)	[ucd=pos.eq.dec]
+#Column	e_RAOdeg	(F13.6)	[4.6e-5/281160]? RA error as given in original catalog (e_RA_orig)	[ucd=stat.error;pos.eq.ra]
+#Column	e_DEOdeg	(F13.6)	[4e-5/241060]? DEC error as given in original catalog (e_Dec_orig)	[ucd=stat.error;pos.eq.dec]
+#Column	Sloan	(a5)	Display the SDSS data for this object	[ucd=meta.ref.url]
+TIC	RAJ2000	DEJ2000	TYC	UCAC4	2MASS	GAIA	S/G	Ref	pmRA	e_pmRA	pmDE	e_pmDE	r_pm	Teff	s_Teff	logg	s_logg	[M/H]	e_[M/H]	Rad	s_Rad	Mass	s_Mass	LClass	Dist	s_Dist	Ncont	Rcont	e_Mass	E_Mass	e_Rad	E_Rad	e_logg	E_logg	e_Dist	E_Dist	r_Dist	e_Teff	E_Teff	r_Teff	e_RAJ2000	e_DEJ2000	RAOdeg	DEOdeg	e_RAOdeg	e_DEOdeg	Sloan
+ 	deg	deg	 	 	 	 	 	 	mas/yr	mas/yr	mas/yr	mas/yr	 	K	K	[cm/s2]	[cm/s2]	[Sun]	[Sun]	Rsun	Rsun	Msun	Msun	 	pc	pc	 	 	Msun	Msun	Rsun	Rsun	[cm/s2]	[cm/s2]	pc	pc	 	K	K	 	mas	mas	deg	deg	mas	mas	
+-----------	---------------	---------------	------------	----------	-----------------	-------------------	--------	-----------	---------	-------	---------	------	------	-------	-------	-------	-------	-------	-------	--------	------	------	------	--------	------------	------------	-----	----------	------	------	------	------	-------	-------	----------	--------------	------	------	------	------	-------------	-------------	---------------	---------------	-------------	-------------	-----
+  407010196	230.95347576663	-78.39589403367	            	          	15234885-7823452 	5779383451783347328	STAR    	tmgaia2    	  -15.141	  0.215	  -15.537	 0.213	gaia2 	 3187.0	  157.0	 4.9796	 0.0011	       	       	   0.255	 0.013	 0.226	 0.023	DWARF   	    232.7360	      7.6165	     	          	      	      	      	      	       	       	    7.3720	        7.8610	bj2018	      	      	cdwrf 	     4.302247	     3.297914	230.95315167289	-78.39596092969	     0.116490	     0.109185	Sloan
+
+
+#RESOURCE=yCat_2246
+#Name: II/246
+#Title: 2MASS All-Sky Catalog of Point Sources (Cutri+ 2003)
+#INFO	ivoid=ivo://cds.vizier/ii/246	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/ii/246	    IVOID of underlying data collection
+#INFO	creator=Cutri R.M.	    First author or institution
+#INFO	cites=bibcode:2003yCat.2246....0C	    Bibcode of the dataset
+#INFO	journal=yCat	    Journal name
+#INFO	original_date=2003	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/II/246	    Dataset landing page
+#INFO	publication_date=2025-03-11	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	II_246_out:
+#Name: II/246/out
+#Title: 2MASS Point Source Catalogue, output (on a total of 470,992,970 sources)
+#Column	RAJ2000	(F10.6)	(ra) Right ascension (J2000)	[ucd=pos.eq.ra;meta.main]
+#Column	DEJ2000	(F10.6)	(dec) Declination (J2000) (dec)	[ucd=pos.eq.dec;meta.main]
+#Column	2MASS	(a17)	(designation) Source designation (1)	[ucd=meta.id;meta.main]
+#Column	Jmag	(F6.3)	?(j_m) J selected default magnitude (2)	[ucd=phot.mag;em.IR.J]
+#Column	e_Jmag	(F6.3)	?(j_msigcom) J total magnitude uncertainty (4)	[ucd=stat.error;phot.mag]
+#Column	Hmag	(F6.3)	?(h_m) H selected default magnitude (2)	[ucd=phot.mag;em.IR.H]
+#Column	e_Hmag	(F6.3)	?(h_msigcom) H total magnitude uncertainty (4)	[ucd=stat.error;phot.mag]
+#Column	Kmag	(F6.3)	?(k_m) K selected default magnitude (2)	[ucd=phot.mag;em.IR.K]
+#Column	e_Kmag	(F6.3)	?(k_msigcom) K total magnitude uncertainty (4)	[ucd=stat.error;phot.mag]
+#Column	Qflg	(A3)	(ph_qual) JHK Photometric quality flag (5)	[ucd=meta.code.qual;phot]
+#Column	Rflg	(A3)	(rd_flg) Source of JHK default mag (6)	[ucd=meta.ref]
+#Column	Bflg	(A3)	(bl_flg) JHK components fit to source (7)	[ucd=meta.code]
+#Column	Cflg	(A3)	(cc_flg) Artifact contamination, confusion (8)	[ucd=meta.code]
+#Column	Xflg	(I1)	[0,2] (gal_contam) Extended source contamination (10)	[ucd=meta.code]
+#Column	Aflg	(I1)	[0,1] (mp_flg) Association with asteroid or comet (11)	[ucd=meta.code]
+RAJ2000	DEJ2000	2MASS	Jmag	e_Jmag	Hmag	e_Hmag	Kmag	e_Kmag	Qflg	Rflg	Bflg	Cflg	Xflg	Aflg
+deg	deg	 	mag	mag	mag	mag	mag	mag	 	 	 	 	 	
+----------	----------	-----------------	------	------	------	------	------	------	---	---	---	---	-	-
+230.953570	-78.395905	15234885-7823452 	15.378	 0.064	14.567	 0.065	14.349	 0.088	AAA	222	111	000	0	0
+

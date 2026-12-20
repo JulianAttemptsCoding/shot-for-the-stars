@@ -1,0 +1,51 @@
+C.D.S.  -  SIMBAD4 rel 1.8  -  2026.12.20CET14:54:28
+
+Gaia DR3 5448581527292746880
+----------------------------
+
+Object HD 89672  ---  *  ---  OID=@5545129   (@@-1,255)  ---  coobox=15062
+
+Coordinates(ICRS,ep=J2000,eq=2000): 10 20 13.6670271333  -33 07 43.342117283 (Opt ) A [0.0142 0.0185 90] 2020yCat.1350....0G
+Coordinates(FK4,ep=B1950,eq=1950): 10 17 58.5154060188  -32 52 37.103970329
+Coordinates(Gal,ep=J2000,eq=2000): 269.8554940314156  +19.8579901655216
+hierarchy counts: #parents=0, #children=0, #siblings=0
+Proper motions: -24.235 11.235 [0.019 0.022 90] A 2020yCat.1350....0G
+Parallax: 8.0703 [0.0274] A 2020yCat.1350....0G
+Radial Velocity: 9.40 [0.71] A 2022yCat.1355....0G
+Redshift: 0.000031 [0.000002] A 2022yCat.1355....0G
+cz: 9.40 [0.71] A 2022yCat.1355....0G
+Flux B : 7.68 [0.02] D 2002A&A...384..180F
+Flux V : 7.53 [0.01] D 2002A&A...384..180F
+Flux G : 7.520086 [0.002772] C 2022yCat.1355....0G
+Flux R : 8.37 [0.12] E 2012yCat.1322....0Z
+Flux J : 7.227 [0.024] C 2003yCat.2246....0C
+Flux H : 7.233 [0.040] C 2003yCat.2246....0C
+Flux K : 7.169 [0.023] C 2003yCat.2246....0C
+Spectral type: A3III/IV D 1982MSS...C03....0H
+Morphological type: ~ ~ ~
+Angular size: 0.158  0.0  286 (Opt )  D 2001AJ....122.3466M
+
+Identifiers (27):
+   WISEA J102013.61-330743.1            TIC 71406983                         HD 89672A                          
+   CCDM J10202-3308A                    WDS J10202-3308A                     ** HJ 4304A                        
+   TYC 7187-1638-1                      UCAC3 114-128251                     UCAC4 285-058230                   
+   2MASS J10201366-3307432              WISE J102013.63-330743.2             Gaia DR2 5448581527292746880       
+   Gaia DR3 5448581527292746880         IDS 10157-3238 A                     HIC 50602                          
+   HIP 50602                            CD-32 7252                           CPC 17 5021                        
+   CPD-32 2871                          CSI-32 7252 21                       GC 14192                           
+   GSC 07187-01638                      HD 89672                             PPM 287577                         
+   SAO 201293                           SKY# 19856                           Gaia DR1 5448581527292746880       
+
+Bibcodes  1850-2027 () (14):
+  2021ApJS..254...42B  2019A&A...623A..72K  2018A&A...609A.116R  2012A&A...546A..61D
+  2012MNRAS.424.1714M  2012MNRAS.427..343M  2010A&A...523L...1M  2007A&A...472.1055S
+  2007A&A...474..653V  1997A&A...323L..49P  1993yCat.3135....0C  1989BICDS..36....3B
+  1989BICDS..37..109B  1982MSS...C03....0H                        
+
+Measures (distance:2  MK:2  PLX:4  PM:5  velocities:1  ):
+distance:2MK:2PLX:4PM:5velocities:1
+
+Notes (0) :
+
+================================================================================
+

@@ -1,0 +1,9 @@
+Question | Does an earlier three-cell pattern file or the known (2,1)c/8 ship reproduce the six-tick J trajectory?
+
+Evidence | [Lepa](https://conwaylife.com/wiki/User%3AUltimium/LeapWiki/Lepa) already has that speed. Replayed its period-eight displacement (1,2). None of its phases equals a state of our six-tick precursor or the eight J phases after translation and square symmetry. Our seed in Lepa's rule B2n3/S23-q evolves from three to one to zero. [LifeWiki archive copy](https://github.com/thomasdunn/cellular-automata-patterns/tree/da960825fd04aab401d040912d01ce1029172b18) contains 2,382 RLEs, with 2,365 readable binary bodies. Six start with three cells. None of the readable initial bodies matches any of our fourteen shapes from ticks 0–13.
+
+Check | Run `python discovery/knight_three/precedent.py` after caching python-lifelib-2.5.6.tar.gz in search/groups ([source](https://pypi.org/project/python-lifelib/2.5.6/)). Read the neighborhood table without executing external code. The scan recovers blinker, preblock, and rotated seed and J controls. Recovered all 512 outputs of the [shorter Hensel rule](../knight_three/hensel.rle) from each of two equivalent encodings. The seven changes are S0, B2i, S4i, B2n, S4q, S5n, S4e. All 21 tests passed.
+
+Decision | Verified the distinction from a named prior ship. The archive covers very few three-cell inputs and dates to 2019. It does not settle priority for a seed geometry or theorem. [Prior discussion of three-cell searches](https://conwaylife.com/forums/viewtopic.php?p=36833) shows the approach itself has precedent. Direct access to full forum pages failed. Searches for both Hensel forms and the exact MAP prefix yielded no confirmed earlier trajectory.
+
+Next | Prioritize a falsification of the rule-family assumptions and an independent human check of the proof. Treat the conditional optimization and reproducible examples as the contribution. Do not claim the speed or generic seed geometry as new.

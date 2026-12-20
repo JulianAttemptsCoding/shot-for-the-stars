@@ -1,0 +1,13 @@
+type,outcome,period,translation_classes
+connected,empty,0,30454
+connected,fixed site,1,16252
+connected,fixed site,2,4936
+connected,fixed site,3,168
+connected,fixed site,4,2
+connected,fixed site,6,38
+connected,fixed site,8,4
+connected,moves,8,16
+two_plus_three,empty,0,3120
+two_plus_three,fixed site,1,2552
+two_plus_three,fixed site,2,1792
+two_plus_three,fixed site,6,16

@@ -1,0 +1,54 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Julian’s Knight • Timing experiment</title>
+<style>
+*{box-sizing:border-box}body{background:#f6f4ec;color:#172d2a;font:16px/1.5 system-ui;margin:0}main{max-width:960px;margin:auto;padding:4vw 22px}small,b,button{font-weight:650}small{color:#356454;letter-spacing:.13em}h1{font:normal clamp(44px,8vw,77px)/1 Georgia;margin:14px 0}h2{margin:0 0 8px;font:normal 30px Georgia}section{padding:24px 0;border-top:1px solid #a6b8ac}input,button,select{font:inherit;border:1px solid #8ca69c;background:#fffdf7;border-radius:7px;padding:10px;display:block;width:100%;color:inherit}button{background:#174c40;cursor:pointer;color:white;border:0;padding:12px 18px;font-weight:650;width:auto}button:hover{background:#226551}button:disabled{opacity:.4}label{font-size:14px;font-weight:600}input,select{margin-top:6px;font-size:16px;font-weight:400}form{display:grid;grid-template-columns:1fr 1fr 1.5fr 2fr;gap:14px;align-items:end}form button,#why{grid-column:1/-1}aside{background:#183831;color:#fff;padding:22px;border-radius:10px;margin:10px 0 28px}#trail{display:flex;gap:5px;margin:20px 0 8px}#trail span{flex:1;padding:14px 2px;text-align:center;border:1px solid #67877c;border-radius:6px;font-size:clamp(12px,2vw,18px)}#trail span:nth-child(4){background:#f4cd71;color:#162f29}#out{font-weight:500}table{border-collapse:collapse;width:100%;text-align:left;font-size:14px}td,th{border-bottom:1px solid #c0cdc3;padding:10px 5px}p{max-width:76ch}#history{overflow:auto;margin:16px 0}#save{font-size:14px}footer{font-size:14px;color:#486157}@media(max-width:690px){form{grid-template-columns:1fr 1fr}aside{padding:16px}}
+</style>
+<main><small>EXPERIMENT 01 &nbsp; / &nbsp; BINARY ADDITION</small><h1>Julian’s Knight</h1>
+<p>Can five additions share one grid and still finish cleanly? Set the fourth addition and the interval between launches. Make a prediction before you run the rule.</p>
+<section><form id="f">
+<label>First number<input id="a" type="number" required min="0" max="15" value="8"></label>
+<label>Second number<input id="b" type="number" required min="0" max="15" value="0"></label>
+<label>Spacing in ticks<input id="gap" type="number" min="469" max="1200" value="469" required></label>
+<label>Prediction<select id="guess" required><option value="">Choose one</option><option>Clean</option><option>Mismatch</option></select></label>
+<label id="why">Reason or hypothesis<input id="note" placeholder="What do you expect to change, and why?" maxlength="500"></label>
+<button id="go">Run all five additions</button></form></section>
+<aside><h2>Launch order</h2><div id="trail"></div><div role="status" id="out">The grid starts with all data and clock pulses in place.</div></aside>
+<section><h2>Experiment log</h2><p>Change one setting at a time. To check a control, use 1,063 ticks. Compare 0 + 0 with 8 + 0 at a spacing of 557.</p>
+<div id="history"><table><thead><tr><th>Input</th><th>Gap</th><th>Prediction</th><th>Result</th><th>Extra</th><th>Missing</th></tr></thead><tbody id="log"></tbody></table></div>
+<button disabled id="save">Save observations (.json)</button></section>
+<footer>Four bits per input. “Clean” requires the exact expected cells across the grid at readout. It does not test every intermediate state. Runs stay on this device and clear when you close or reload the page. Save the log to keep predictions, notes and results. AI-assisted research tool for Julian.</footer></main>
+<script>
+ENGINE
+const rule=map.join('');
+TILES
+const el=id=>document.getElementById(id),logbook=[];
+function batch(a,b,gap){
+ const seen=new Set(),near=new Set();let touching=false;
+ for(let m=0;m<5;m++){
+  const row=launch(m===3?a:0,m===3?b:0,4,m*gap);
+  for(let p of row)if(near.has(p))touching=true;
+  for(let p of row){seen.add(p);for(let dx=-2;dx<=2;dx++)for(let dy=-2;dy<=2;dy++)near.add(p+pt(dx,dy))}
+ }
+ const ticks=497+3*471+4*gap, start=Array.from(seen,xy);
+ const final=run({start,ticks});
+ const expected=new Set();for(let i=0;i<=4;i++)if(((a+b)>>i)&1)for(let p of lane(i,4,ticks-3*gap))expected.add(p);
+ const extra=final.filter(([x,y])=>!expected.has(pt(x,y))).length,missing=expected.size-final.length+extra;
+ return {ticks,touching,extra,missing,observed:extra||missing?'Mismatch':'Clean'}
+}
+function paint(){
+ el('trail').replaceChildren();for(let i=0;i<5;i++){
+ const e=document.createElement('span');e.textContent=i===3?el('a').value+' + '+el('b').value:'0 + 0';el('trail').append(e)}
+}
+paint();el('f').oninput=()=>{paint();el('out').textContent='Run to evaluate the current settings.'};
+el('f').onsubmit=e=>{
+ e.preventDefault();const a=+el('a').value,b=+el('b').value,gap=+el('gap').value,prediction=el('guess').value;
+ const test={utc:new Date().toISOString(),a,b,gap,prediction,reason:el('note').value};
+ try{
+ const s=batch(a,b,gap);logbook.push({...test,...s});
+ el('out').textContent=s.observed+' at tick '+s.ticks.toLocaleString('en-US')+'. Expected fourth answer '+(a+b)+'. '+s.extra+' extra cells and '+s.missing+' missing. '+(s.touching?'Some words already shared update windows at launch.':'Separate launch windows.');
+ const tr=el('log').insertRow(0);for(let v of [a+' + '+b,gap,prediction,s.observed,s.extra,s.missing])tr.insertCell().textContent=v;
+ el('save').disabled=false;el('guess').value='';el('note').value='';
+ }catch(error){el('out').textContent='No result. '+error.message}
+};
+el('save').onclick=()=>{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify({rule:KEY,width:4,order:'Five zero additions with fourth input varied',trials:logbook},null,2)],{type:'application/json'}));a.download='julian-knight-observations.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),5000)};
+</script></html>

@@ -1,0 +1,3 @@
+table,rows,previous_overlap,exact_pair,any_component,closest_arcsec,position_pairs,control_a,control_b,control_matches
+acceleration,6998,0,False,False,2089.8296740013975,0,2266367900371768192,2266368003453172224,1
+orbital,7820,27,False,False,2777.418195825094,0,5912882958181907200,5912882958181910272,1

@@ -1,0 +1,2 @@
+source_id,grvs_mag,astrometric_excess_noise,ref_epoch,period,t_periastron,arg_periastron,eccentricity,semi_amplitude_primary,center_of_mass_velocity,rv_n_obs_primary,rv_n_good_obs_primary,obj_func_value
+5258142235029970816,12.222509,0.0,2017.5,9.477324194921675,-2.400974677529296,205.91796354285722,0.3606008662871438,79.99966044319041,69.50872030931544,25,16,65.31234

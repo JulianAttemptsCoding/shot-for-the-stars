@@ -1,0 +1,19 @@
+/runs.sqlite*
+
+# Downloaded observations and regenerable intermediate products
+*.fits
+*.npz
+*.log
+/ammonites/*.pdf
+/ammonites/*.jpeg
+/ammonites/fig*.png
+/ammonites/page-*.png
+/ammonites/polar-audit.png
+/double_orbits/chunks/
+/double_orbits/replicate/chunks/
+/double_orbits/input.csv.gz
+/double_orbits/.job_*
+/double_orbits/q7_zenodo_v1.zip
+/double_orbits/scans/*.zip
+/double_orbits/tess/*.zip
+/sky_followup/raw/*.zip

@@ -1,0 +1,5 @@
+# Frozen screening rules, 17 December 2026 UTC
+
+Before inspecting neighbors, select the 2,400 best formal systemic velocity precisions among eligible short-period single-lined binaries in the first 30,000 returned Gaia rows. Exclude previous targets, low latitude (absolute Galactic latitude at most 12 degrees) and parallax at most 1 mas. The unordered capped sample cannot estimate prevalence.
+
+Use identical cuts on target and 120 arcsec displaced cones. Require separation 1 to 17.99 arcsec, G below 19.5, companion RUWE below 1.4, positive parallax with signal to noise above 5 and parallax difference within three combined formal errors. Keep motion differences implying a projected binding mass below 5 solar masses. Prioritize differences below two parallax errors, binding mass below 2 solar masses, projected separation under 10,000 au and missing prior pair links. Report cuts before and after. Recheck with a 0.03 mas parallax floor in quadrature. Controls lack central glare. No individual binding probability follows.

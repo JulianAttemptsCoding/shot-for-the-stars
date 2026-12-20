@@ -1,0 +1,5 @@
+#N copy
+#C Input 1, 2 outputs. First read at tick 34, every 128 ticks thereafter.
+x = 19, y = 15, rule = MAPBCleWGEkSjNgEeiBhDCAJEijSDKxzDLJFECBsDBAJJAohOiAAyKBJJIIgAJAoBBIBiKBJAgIooIA4BJAqAAIoA
+15b2o$15bob2o$15bobo$16bobo6$11b4o$13bo$3o10bo$o2bo7bobo$b2o9bo$bobo
+!

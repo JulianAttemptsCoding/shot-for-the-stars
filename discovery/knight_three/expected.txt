@@ -1,0 +1,10 @@
+entry 6 upright J 10 changes 7 free bits 34
+entry 7 upright J 11 changes 6 free bits 30
+entry 11 upright J 15 changes 5 free bits 29
+pair reach 2 box symmetry classes 88
+changes <= 4 through resolution rules per start 149986 success leaves 0
+changes <= 5 through 11 rules per start 1235994 success leaves 1
+changes <= 6 through 7 rules per start 8295046 success leaves 2
+changes <= 44 through 6 rules per start 17592186044416 success leaves 1
+exact six-tick rules 17179869184
+PASS

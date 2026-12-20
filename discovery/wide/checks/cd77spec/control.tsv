@@ -1,0 +1,69 @@
+#
+#   VizieR Astronomical Server vizier.cfa.harvard.edu
+#    Date: 2026-12-18T21:13:35 [V7.6.1]
+#   In case of problem, please report to:	cds-question@unistra.fr
+#
+#
+#Coosys	J2000:	eq_FK5 J2000
+#INFO	service_protocol=ASU	  IVOID of the protocol through which the data was retrieved
+#INFO	request_date=2026-12-18T21:13:36	  Query execution date
+#INFO	request=https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=III%2F286%2Fallvis&-out.max=60&-c=0.220455+-72.859154&-c.rs=8	  Full request URL
+#INFO	contact=cds-question@unistra.fr	  Email or URL to contact publisher
+#INFO	server_software=VizieR/7.6.1	  Software version
+#INFO	publisher=CDS	  Data centre that produced the VOTable
+#INFO	-c=000.220455-72.859154,rs=8.	
+#Constraint -c.rs=8
+
+#RESOURCE=yCat_3286
+#Name: III/286
+#Title: APOGEE-2 DR17 final allStar catalog (Abdurro'uf+, 2022)
+#INFO	ivoid=ivo://cds.vizier/iii/286	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/iii/286	    IVOID of underlying data collection
+#INFO	creator=Abdurro&apos;uf et al.	    First author or institution
+#INFO	cites=bibcode:2022ApJS..259...35A	    Article or Data origin sources
+#INFO	journal=ApJS	    Journal name
+#INFO	original_date=2022	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/III/286	    Dataset landing page
+#INFO	publication_date=2026-02-17	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	III_286_allvis:
+#Name: III/286/allvis
+#Title: Summary information for every visit of each star in APOGEE-2 DR17
+#Column	APOGEE	(A19)	2MASS-style object name (APOGEE_ID)	[ucd=meta.id;meta.main]
+#Column	Visit	(a56)	Unique apVisit identifier (VISIT_ID) (G1)	[ucd=meta.id]
+#Column	Tel	(A6)	Telescope used for observation (apo25m, lco25m, apo1m) (TELESCOPE)	[ucd=instr.setup]
+#Column	Loc	(I5)	[1/7254]? Field location ID (LOCATION_ID)	[ucd=obs.field]
+#Column	RAJ2000	(F10.6)	? Right ascension (J2000) (RA)	[ucd=pos.eq.ra;meta.main]
+#Column	DEJ2000	(F10.6)	? Declination (J2000) (DEC)	[ucd=pos.eq.dec;meta.main]
+#Column	Ak	(F9.3)	[-4/10.2]? WISE all-sky K-band extinction (AK_WISE)	[ucd=phys.absorption]
+#Column	E(B-V)	(F9.3)	[0.002/62.4]? SFD E(B-V) (SFD_EBV)	[ucd=phot.color.excess]
+#Column	SNR	(F7.2)	[-1.4/1033]? Signal-to-noise ratio (SNR)	[ucd=stat.snr]
+#Column	SFlag	(I8)	[0/61868032] Star-level Flag (STARFLAG) (G2)	[ucd=meta.code]
+#Column	JD	(F11.3)	Julian Date (JD)	[ucd=time.epoch]
+#Column	Chi2	(F9.6)	[0/84] Chi^2^ of fit (CHISQ)	[ucd=stat.fit.chi2]
+#Column	RV	(F11.5)	[-1020/1020]? Derived radial velocity (VREL)	[ucd=phys.veloc;pos.heliocentric]
+#Column	e_RV	(F11.5)	[0/40257]? RV uncertainty (VRELERR)	[ucd=stat.error]
+#Column	VHelio	(F9.3)	[-1045/1050]? Derived barycentric RV (VHELIO)	[ucd=phys.veloc;pos.heliocentric]
+#Column	BC	(F8.4)	[-30.4/30.5]? Barycentric Correction (BC)	[ucd=phys.veloc;pos.barycenter]
+#Column	Teff	(F7.1)	[3500/40000]? Effective temperature (RV_TEFF)	[ucd=phys.temperature]
+#Column	logg	(F6.3)	[0/5]? Log of surface gravity (RV_LOGG)	[ucd=phys.gravity]
+#Column	[Fe/H]	(F6.3)	[-2.5/0.5]? Log of Fe/ abundance (RV_FEH)	[ucd=phys.abund.Fe]
+#Column	Chi2RV	(E11.4)	[0.3/5.7e+12]? Chi^2^ from RV fit (RV_CHI2)	[ucd=stat.fit.chi2]
+#Column	Ncomp	(I2)	[0/4]? Number of components identified from RV cross-correlations (N_COMPONENTS)	[ucd=stat.correlation]
+#Column	FlRV	(I4)	[0/2052] Bitmask for RV determination (RV_FLAG) (G2)	[ucd=meta.code]
+APOGEE	Visit	Tel	Loc	RAJ2000	DEJ2000	Ak	E(B-V)	SNR	SFlag	JD	Chi2	RV	e_RV	VHelio	BC	Teff	logg	[Fe/H]	Chi2RV	Ncomp	FlRV
+ 	 	 	 	deg	deg	 	mag	 	 	d	 	km/s	km/s	km/s	km/s	K	[cm/s2]	[-]	 	 	
+-------------------	--------------------------------------------------------	------	-----	----------	----------	---------	---------	-------	--------	-----------	---------	-----------	-----------	---------	--------	-------	------	------	-----------	--	----
+2M00005290-7251329 	apogee.lco25m.dr17.12776.59162.201                      	lco25m	 7218	  0.220455	-72.859154	    0.123	    0.030	  49.40	       0	2459162.573	 0.000000	   13.95071	    0.04427	   -0.275	-14.2253	 5293.1	 4.600	-0.031	 1.2492e+00	 1	   0
+2M00005290-7251329 	apogee.lco25m.dr17.12776.59157.201                      	lco25m	 7218	  0.220455	-72.859154	    0.123	    0.030	  55.55	       0	2459157.570	 0.000000	   14.15284	    0.03950	   -0.193	-14.3462	 5293.1	 4.600	-0.031	 1.3005e+00	 1	   0
+2M00005290-7251329 	apogee.lco25m.dr17.12776.59165.208                      	lco25m	 7218	  0.220455	-72.859154	    0.123	    0.030	  61.90	       0	2459165.518	 0.000000	   13.92618	    0.03596	   -0.134	-14.0602	 5293.1	 4.600	-0.031	 1.3915e+00	 1	   0
+2M00005290-7251329 	apogee.lco25m.dr17.12776.59158.201                      	lco25m	 7218	  0.220455	-72.859154	    0.123	    0.030	  52.07	       0	2459158.570	 0.000000	   14.11738	    0.03998	   -0.213	-14.3299	 5293.1	 4.600	-0.031	 1.3202e+00	 1	   0
+2M00005290-7251329 	apogee.lco25m.dr17.12776.59160.201                      	lco25m	 7218	  0.220455	-72.859154	    0.123	    0.030	  57.68	       0	2459160.563	 0.000000	   14.12452	    0.03809	   -0.156	-14.2801	 5293.1	 4.600	-0.031	 1.3233e+00	 1	   0
+2M00005290-7251329 	apogee.lco25m.dr17.12776.59155.201                      	lco25m	 7218	  0.220455	-72.859154	    0.123	    0.030	  55.29	       0	2459155.573	 0.000000	   14.32011	    0.03974	   -0.049	-14.3691	 5293.1	 4.600	-0.031	 1.2885e+00	 1	   0
+2M00005290-7251329 	apogee.lco25m.dr17.12776.59156.201                      	lco25m	 7218	  0.220455	-72.859154	    0.123	    0.030	  47.25	       0	2459156.591	 0.000000	   14.11560	    0.04645	   -0.259	-14.3742	 5293.1	 4.600	-0.031	 1.2368e+00	 1	   0
+2M00005290-7251329 	apogee.lco25m.dr17.12776.59166.207                      	lco25m	 7218	  0.220455	-72.859154	    0.123	    0.030	  69.52	       0	2459166.516	 0.000000	   13.87723	    0.03138	   -0.130	-14.0077	 5293.1	 4.600	-0.031	 1.4203e+00	 1	   0
+2M00005290-7251329 	apogee.lco25m.dr17.12776.59159.201                      	lco25m	 7218	  0.220455	-72.859154	    0.123	    0.030	  53.02	       0	2459159.569	 0.000000	   14.07453	    0.04135	   -0.235	-14.3092	 5293.1	 4.600	-0.031	 1.2787e+00	 1	   0
+2M00005290-7251329 	apogee.lco25m.dr17.12776.59154.201                      	lco25m	 7218	  0.220455	-72.859154	    0.123	    0.030	  56.30	       0	2459154.574	 0.000000	   14.28082	    0.03876	   -0.093	-14.3737	 5293.1	 4.600	-0.031	 1.2972e+00	 1	   0
+2M00005290-7251329 	apogee.lco25m.dr17.12776.59147.201                      	lco25m	 7218	  0.220455	-72.859154	    0.123	    0.030	  49.95	       0	2459147.613	 0.000000	   14.42910	    0.04342	    0.111	-14.3178	 5293.1	 4.600	-0.031	 1.2592e+00	 1	   0
+2M00005290-7251329 	apogee.lco25m.dr17.12776.59164.153                      	lco25m	 7218	  0.220455	-72.859154	    0.123	    0.030	  75.10	       0	2459164.526	 0.000000	   14.03625	    0.02864	   -0.076	-14.1120	 5293.1	 4.600	-0.031	 1.5056e+00	 1	   0
+

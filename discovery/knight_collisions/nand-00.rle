@@ -1,0 +1,4 @@
+#N NAND 00
+#C Read after tick 78. A pulse is 1 and no pulse is 0.
+x = 5, y = 27, rule = MAPBCleWGEkSjNgEeiBhDCAJEijSDKxzDLJFECBsDBAJJAohOiAAyKBJJIIgAJAoBBIBiKBJAgIooIA4BJAqAAIoA
+bbboo$boobo$bbobo$bobo$$$$$$$$$oo$oo$$$$$$$$$$$$oo$oo!

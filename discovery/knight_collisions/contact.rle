@@ -1,0 +1,4 @@
+#N Two Knights at first contact
+#C The input pair evolves into an axial ship in 13 ticks.
+x = 4, y = 11, rule = MAPBCleWGEkSjNgEeiBhDCAJEijSDKxzDLJFECBsDBAJJAohOiAAyKBJJIIgAJAoBBIBiKBJAgIooIA4BJAqAAIoA
+oooo$bbo$bbo$obo$bo$$bo$obo$bbo$bbo$oooo!

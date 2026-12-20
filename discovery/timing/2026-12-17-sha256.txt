@@ -1,0 +1,5 @@
+04d9ed4c9468f302f6ed814ca4cde3422f29f9a65fb2de30770a65ff78af8804  2026-12-17-forecast.csv
+4e17863b666a4fa79d68cf0102242aab99edcd16743237b883ca76dcb5db5d08  ../../eclipses/third-body/model.py
+14e0568d9286863235c27d7f36a99907cabd09cf462af0ae4e710afb4aa8edc3  ../../eclipses/third-body/primary_times.csv
+4ddc50fbc2fb6c808632a0a18a39986b464657d170788381f88d5c8acfd39ba5  ../../eclipses/third-body/gaia_offsets.csv
+74d27f870633c4e921ae8d840ecb9797e36f5aa0f3bf0a1072f38902f0298cbf  ../../eclipses/third-body/gaia_epoch.csv

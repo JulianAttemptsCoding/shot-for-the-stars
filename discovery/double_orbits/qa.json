@@ -1,0 +1,12 @@
+{
+  "regions": 24,
+  "unique": 87878,
+  "dupe_rows": 0,
+  "sphere_pairs": 1145,
+  "max_difference_arcsec": 1.54557255882537e-10,
+  "relaxed": 31,
+  "nominal": 29,
+  "prior_targets": 6,
+  "in925": 0,
+  "any_component925": 0
+}

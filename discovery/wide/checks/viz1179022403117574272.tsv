@@ -1,0 +1,100 @@
+#
+#   VizieR Astronomical Server vizier.cfa.harvard.edu
+#    Date: 2026-12-17T06:46:48 [V7.6.1]
+#   In case of problem, please report to:	cds-question@unistra.fr
+#
+#
+#Coosys	J2000:	eq_FK5 J2000
+#INFO	service_protocol=ASU	  IVOID of the protocol through which the data was retrieved
+#INFO	request_date=2026-12-17T06:46:48	  Query execution date
+#INFO	request=https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FMNRAS%2F506%2F2269%2Fcatalog%2CB%2Fwds%2Fwds%2CII%2F246%2Fout&-c=219.17638685+%2B12.16962502&-c.rs=35&-out.max=100&-out.add=_r&-out=Source1%2CSource2%2CWDS%2CDisc%2C2MASS%2CRAJ2000%2CDEJ2000%2CJmag%2CQflg%2CCflg	  Full request URL
+#INFO	contact=cds-question@unistra.fr	  Email or URL to contact publisher
+#INFO	server_software=VizieR/7.6.1	  Software version
+#INFO	publisher=CDS	  Data centre that produced the VOTable
+#INFO	CatalogsExamined=3	
+#  3 catalogues with potential matches were examined.
+#
+#INFO	-c=219.176387+12.169625,rs=35.	
+#Constraint -out=Source1,Source2,WDS,Disc,2MASS,RAJ2000,DEJ2000,Jmag,Qflg,Cflg
+
+#RESOURCE=yCat_75062269
+#Name: J/MNRAS/506/2269
+#Title: Validation of Gaia EDR3 parallaxes (El-Badry+, 2021)
+#INFO	ivoid=ivo://cds.vizier/j/mnras/506/2269	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/j/mnras/506/2269	    IVOID of underlying data collection
+#INFO	creator=El-Badry K.	    First author or institution
+#INFO	cites=bibcode:2021MNRAS.506.2269E	    Article or Data origin sources
+#INFO	journal=MNRA	    Journal name
+#INFO	original_date=2021	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/J/MNRAS/506/2269	    Dataset landing page
+#INFO	publication_date=2026-08-07	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Coosys	H_2016.000:	ICRS
+#Table	J_MNRAS_506_2269_catalog:
+#Name: J/MNRAS/506/2269/catalog
+#Title: *Full binary catalogue
+#Column	_r	(F6.3)	Distance from center (219.1763868500000000950+12.1696250199999980168)[ICRS], at Epoch=J2016.0	[ucd=pos.angDistance]
+#Column	Source1	(I19)	Unique source identifier from Gaia EDR3 (I/350) (source_id1)	[ucd=meta.id;meta.main]
+#Column	Source2	(I19)	Unique source identifier from Gaia EDR3 (I/350) (source_id2)	[ucd=meta.id.assoc]
+_r	Source1	Source2
+arcsec	 	
+------	-------------------	-------------------
+ 0.048	1179022403117574272	1179022398821921664
+
+
+#RESOURCE=yCat_102026
+#Name: B/wds
+#Title: The Washington Visual Double Star Catalog (Mason+ 2001-) Supersedes {\bf I/237}
+#INFO	ivoid=ivo://cds.vizier/b/wds	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/b/wds	    IVOID of underlying data collection
+#INFO	creator=Mason B.D.	    First author or institution
+#INFO	cites=bibcode:2001AJ....122.3466M	    Article or Data origin sources
+#INFO	journal=AJ	    Journal name
+#INFO	original_date=2001	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/B/wds	    Dataset landing page
+#INFO	publication_date=2026-10-19	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Coosys	J2000_2000.000:	eq_FK5 J2000
+#Table	B_wds_wds:
+#Name: B/wds/wds
+#Title: The Washington Double Star Catalog (main part)
+#Column	_r	(F5.2)	Distance from center (14 36 42.33+12 10 10.7)[FK5/J2000], at Epoch=J2000.0	[ucd=pos.angDistance]
+#Column	WDS	(A10)	WDS name (based on J2000 position)	[ucd=meta.id;meta.main]
+#Column	Disc	(A7)	Discoverer Code (1 to 4 letters) and Number (5)	[ucd=meta.id]
+#Column	RAJ2000	(A11)	? Right Ascension J2000 (Ep=J2000, hours)	[ucd=pos.eq.ra;meta.main]
+#Column	DEJ2000	(A11)	Declination J2000 (Ep=J2000, sign)	[ucd=pos.eq.dec;meta.main]
+_r	WDS	Disc	RAJ2000	DEJ2000
+arcsec	 	 	"h:m:s"	"d:m:s"
+-----	----------	-------	-----------	-----------
+ 0.84	14367+1210	STF1861	14 36 42.39	+12 10 10.5
+ 0.84	14367+1210	STF1861	14 36 42.39	+12 10 10.5
+
+
+#RESOURCE=yCat_2246
+#Name: II/246
+#Title: 2MASS All-Sky Catalog of Point Sources (Cutri+ 2003)
+#INFO	ivoid=ivo://cds.vizier/ii/246	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/ii/246	    IVOID of underlying data collection
+#INFO	creator=Cutri R.M.	    First author or institution
+#INFO	cites=bibcode:2003yCat.2246....0C	    Bibcode of the dataset
+#INFO	journal=yCat	    Journal name
+#INFO	original_date=2003	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/II/246	    Dataset landing page
+#INFO	publication_date=2025-03-11	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	II_246_out:
+#Name: II/246/out
+#Title: 2MASS Point Source Catalogue, output (on a total of 470,992,970 sources)
+#Column	_r	(F6.3)	Distance from center (219.176387+12.169625)[FK5/J2000]	[ucd=pos.angDistance]
+#Column	2MASS	(a17)	(designation) Source designation (1)	[ucd=meta.id;meta.main]
+#Column	RAJ2000	(F10.6)	(ra) Right ascension (J2000)	[ucd=pos.eq.ra;meta.main]
+#Column	DEJ2000	(F10.6)	(dec) Declination (J2000) (dec)	[ucd=pos.eq.dec;meta.main]
+#Column	Jmag	(F6.3)	?(j_m) J selected default magnitude (2)	[ucd=phot.mag;em.IR.J]
+#Column	Qflg	(A3)	(ph_qual) JHK Photometric quality flag (5)	[ucd=meta.code.qual;phot]
+#Column	Cflg	(A3)	(cc_flg) Artifact contamination, confusion (8)	[ucd=meta.code]
+_r	2MASS	RAJ2000	DEJ2000	Jmag	Qflg	Cflg
+arcsec	 	deg	deg	mag	 	
+------	-----------------	----------	----------	------	---	---
+14.441	14364248+1209563 	219.177036	+12.165664	 9.178	AAA	d00
+ 0.645	14364237+1210104 	219.176562	+12.169572	 8.653	AAA	ddd
+

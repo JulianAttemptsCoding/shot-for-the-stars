@@ -1,0 +1,18 @@
+#N stream
+#C Input 10110, 4 outputs. First read at tick 98, every 256 ticks thereafter.
+x = 427, y = 423, rule = MAPBCleWGEkSjNgEeiBhDCAJEijSDKxzDLJFECBsDBAJJAohOiAAyKBJJIIgAJAoBBIBiKBJAgIooIA4BJAqAAIoA
+423b2o$423bob2o$423bobo$424bobo$411b2o$411bob2o$411bobo$412bobo$399b
+2o$399bob2o$399bobo$400bobo53$391b2o$391bob2o$391bobo$392bobo$379b2o
+$379bob2o$379bobo$380bobo$367b2o$367bob2o$367bobo$368bobo53$359b2o$3
+59bob2o$359bobo$360bobo$347b2o$347bob2o$347bobo$348bobo$335b2o$335bo
+b2o$335bobo$336bobo38$75b4o$77bo$77bo$75bobo$76bo11$327b2o$327bob2o$
+327bobo$328bobo$315b2o$315bob2o$315bobo$316bobo$303b2o$303bob2o$303b
+obo$304bobo6$139b4o$141bo$141bo$139bobo$140bo43$295b2o$295bob2o$295b
+obo$296bobo$283b2o$283bob2o$283bobo$284bobo$271b2o$271bob2o$271bobo$
+272bobo6$267b4o$269bo$256b3o10bo$256bo2bo7bobo$257b2o9bo$257bobo5$25
+6b3o$256bo2bo$257b2o$257bobo5$256b3o$256bo2bo$257b2o$257bobo13$192b3
+o$192bo2bo$193b2o$193bobo5$192b3o$192bo2bo$193b2o$193bobo5$192b3o$19
+2bo2bo$193b2o$193bobo13$128b3o$128bo2bo$129b2o$129bobo5$128b3o$128bo
+2bo$129b2o$129bobo5$128b3o$128bo2bo$129b2o$129bobo13$64b3o$64bo2bo$6
+5b2o$65bobo5$64b3o$64bo2bo$65b2o$65bobo5$64b3o$64bo2bo$65b2o$65bobo1
+3$3o$o2bo$b2o$bobo5$3o$o2bo$b2o$bobo5$3o$o2bo$b2o$bobo!

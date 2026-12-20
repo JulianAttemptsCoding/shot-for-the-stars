@@ -1,0 +1,13 @@
+table_name
+gaiadr4.ap_emission
+gaiadr4.ap_chem
+gaiadr4.ap_class
+gaiadr4.ap_class_ir
+gaiadr4.ap_hot
+gaiadr4.ap_rvs
+gaiadr4.ap_rvs_epoch
+gaiadr4.ap_xp
+gaiadr4.ap_xp_epoch
+gaiadr4.ap_xp_supp
+gaiadr4.synthetic_photometry_gspc
+gaiadr4.total_galactic_extinction_map_opt

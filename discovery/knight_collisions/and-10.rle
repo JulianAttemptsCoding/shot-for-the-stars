@@ -1,0 +1,5 @@
+#N AND 10
+#C Read after tick 78. A pulse is 1 and no pulse is 0.
+x = 21, y = 15, rule = MAPBCleWGEkSjNgEeiBhDCAJEijSDKxzDLJFECBsDBAJJAohOiAAyKBJJIIgAJAoBBIBiKBJAgIooIA4BJAqAAIoA
+oooobbbbbbbbbbbbbbboo$bbobbbbbbbbbbbbbbbboo$bbo$obo$bo$$$$$$$$$b
+bbbbbbbbbbbbbbbbbboo$bbbbbbbbbbbbbbbbbbboo!

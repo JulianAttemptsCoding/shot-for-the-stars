@@ -1,0 +1,6 @@
+#N four-off
+#C Input 0, 4 outputs. First read at tick 98, every 256 ticks thereafter.
+x = 43, y = 39, rule = MAPBCleWGEkSjNgEeiBhDCAJEijSDKxzDLJFECBsDBAJJAohOiAAyKBJJIIgAJAoBBIBiKBJAgIooIA4BJAqAAIoA
+39b2o$39bob2o$39bobo$40bobo$27b2o$27bob2o$27bobo$28bobo$15b2o$15bob2
+o$15bobo$16bobo8$3o$o2bo$b2o$bobo5$3o$o2bo$b2o$bobo5$3o$o2bo$b2o$bob
+o!

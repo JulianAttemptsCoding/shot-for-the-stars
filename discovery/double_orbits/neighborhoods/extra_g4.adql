@@ -1,0 +1,1 @@
+SELECT source_id,ra,dec,parallax,parallax_error,pmra,pmdec,pmra_error,pmdec_error,ruwe,radial_velocity,radial_velocity_error,phot_g_mean_mag,bp_rp FROM gaiadr4.gaia_source WHERE source_id IN (2019084161908732544,2019084161912601216,258295587972796672,258295592269399808,6185430896893625472,6185430995676754816,6185430931253573376,258295592268832384)

@@ -1,0 +1,13 @@
+#N Three NAND gates, xor
+#C Read at ticks 195 + 192n. Outputs 0110.
+x = 243, y = 378, rule = MAPBCleWGEkSjNgEeiBhDCAJEijSDKxzDLJFECBsDBAJJAohOiAAyKBJJIIgAJAoBBIBiKBJAgIooIA4BJAqAAIoA
+106b4o$106bo2bo$106bob3o$107b4o4$84bo2bo$84bo3bo$84b4o$84bo38$130b4o
+$130bo2bo$130bob3o$131b4o4$108bo2bo103bo2bo$108bo3bo101bo3bo$108b4o1
+03b4o$108bo109bo38$154b4o$154bo2bo$154bob3o$bobo151b4o$b2o$o2bo$3o21
+$49bobo$49b2o$48bo2bo$48b3o18$178b4o$178bo2bo$178bob3o$97bobo79b4o$9
+7b2o$96bo2bo$96b3o$167bo2bo$166bo3bo$167b4o$170bo16$156b2o11b2o$145b
+obo8b2o11b2o$145b2o$144bo2bo$144b3o11$193b2o$193b2o12$193b2o$193b2o1
+1$144b3o$144bo2bo$145b2o$145bobo8b2o11b2o$156b2o11b2o16$156bo$156b4o
+$156bo3bo$156bo2bo$96b3o$96bo2bo$97b2o$97bobo21$48b3o$48bo2bo$49b2o$
+49bobo17$132bo61bo$132b4o55b4o$132bo3bo53bo3bo$132bo2bo55bo2bo$3o$o2
+bo$b2o$bobo89$242bo$239b4o$238bo3bo$239bo2bo!

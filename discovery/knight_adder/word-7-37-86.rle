@@ -1,0 +1,25 @@
+#N Knight addition
+#C 7 bits. 37 + 86. Read after 3323 ticks.
+x = 1433, y = 1251, rule = MAPBCleWGEkSjNgEeiBhDCAJEijSDKxzDLJFECBsDBAJJAohOiAAyKBJJIIgAJAoBBIBiKBJAgIooIA4BJAqAAIoA
+1429b2o$1429bob2o$1429bobo$1430bobo39$555b2o$553b2obo$554bobo$553bobo2
+4$544b2o$541b2ob2o$543b3o$542b2o70$1228b2o$1228b2ob2o$1228b3o$1230b2o3
+9$472b2o$469b2ob2o$471b3o$470b2o24$461b2o$459bob2o$458bo2b2o$458b2o70$
+1027b2o$1027b2obo$1027b2o2bo$1030b2o39$389b2o$387bob2o$386bo2b2o$386b2
+o24$375bo2bo$375bo3bo$375b4o$375bo70$827bo2bo$826bo3bo$827b4o$830bo14$
+146bobo$146b2o$145bo2bo$145b3o10bo$158bobo$159b2o$157b3o$157b3o18$303b
+o2bo$303bo3bo$303b4o$303bo24$294b2o$291bob2o$291bob3o28$122bo$122bobo$
+123b2o$121b3o$121b3o11b2o$134bobo2$133b3o$133b3o9b4o$147bo$147bo$145bo
+bo$146bo31$626b2o$627b2obo$626b3obo38$99b2o$98bobo$222b2o$97b3o119bob2
+o$97b3o9b4o106bob3o$111bo$111bo$109bobo$110bo20$208b4o$208bo2bo$208bob
+3o$209b4o52$73b4o$75bo$75bo$73bobo10b2o$74bo$86b2o$85b3o$85bobo11$426b
+4o$426bo2bo$425b3obo$425b4o39$136b4o$136bo2bo$136bob3o$137b4o19$50b2o2
+$50b2o$49b3o$49bobo8b3o$60bo2bo61b3o$60bob2o61b2o2bo$60b4o61bobobo$62b
+2o8b3o53bo$72b2o$72bobo$75bo$73b2o66$226b3o$224bo2b2o$224bobobo$225bo2
+$24b3o$24bo2bo$24bob2o$24b4o$26b2o8b3o$36b2o$36bobo$39bo$37b2o29$53b3o
+$53b2o2bo$53bobobo$56bo24$43bo$42bo2b2o$43b4o$44bo16$3o$2o$obo$3bo$b2o
+10bo$12bobo$14b2o$13b2o$13b2o$24bobo$24b2o$23bo2bo$23b3o45$49b2o$49b2o
+$50b2o$48bobo$49bo31$73b2o$75bo$72bobo$72b2o$72b3o3$37b2o$39bo$36bobo$
+36b2o$36b3o31$62b2o$60b4o$60bob2o$60bo2bo$60b3o24$121bobo$121b3o$122b2
+o2$122b2o3$85bobo$85b3o$86b2o2$86b2o30$110bo$109bobo$111bo$111bo$109b4
+o24$169b3o$169b3o2$170bobo$171b2o3$133b3o$133b3o2$134bobo$135b2o31$157
+b3o$157b3o$159b2o$158bobo$158bo31$181b3o$181bo2bo$182b2o$182bobo!

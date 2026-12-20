@@ -1,0 +1,243 @@
+#
+#   VizieR Astronomical Server vizier.cfa.harvard.edu
+#    Date: 2026-12-19T07:33:59 [V7.6.1]
+#   In case of problem, please report to:	cds-question@unistra.fr
+#
+#
+#Coosys	J2000:	eq_FK5 J2000
+#INFO	service_protocol=ASU	  IVOID of the protocol through which the data was retrieved
+#INFO	request_date=2026-12-19T07:33:59	  Query execution date
+#INFO	request=https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=II%2F246%2Fout%2CII%2F328%2Fallwise%2CII%2F363%2Funwise%2CII%2F349%2Fps1%2CII%2F366%2Fcatalog%2CV%2F154%2Fsdss16&-c=291.27448600+34.27221932&-c.rs=4&-out.add=_r&-sort=_r	  Full request URL
+#INFO	contact=cds-question@unistra.fr	  Email or URL to contact publisher
+#INFO	server_software=VizieR/7.6.1	  Software version
+#INFO	publisher=CDS	  Data centre that produced the VOTable
+#INFO	MaxTuples=50000	
+#INFO	CatalogsExamined=5	
+#  5 catalogues with potential matches were examined.
+#
+#INFO	-c=291.274486+34.272219,rs=4.	
+#Constraint -sort=_r
+
+#RESOURCE=yCat_2246
+#Name: II/246
+#Title: 2MASS All-Sky Catalog of Point Sources (Cutri+ 2003)
+#INFO	ivoid=ivo://cds.vizier/ii/246	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/ii/246	    IVOID of underlying data collection
+#INFO	creator=Cutri R.M.	    First author or institution
+#INFO	cites=bibcode:2003yCat.2246....0C	    Bibcode of the dataset
+#INFO	journal=yCat	    Journal name
+#INFO	original_date=2003	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/II/246	    Dataset landing page
+#INFO	publication_date=2025-03-11	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	II_246_out:
+#Name: II/246/out
+#Title: 2MASS Point Source Catalogue, output (on a total of 470,992,970 sources)
+#Column	_r	(F5.3)	Distance from center (291.274486+34.272219)[FK5/J2000]	[ucd=pos.angDistance]
+#Column	RAJ2000	(F10.6)	(ra) Right ascension (J2000)	[ucd=pos.eq.ra;meta.main]
+#Column	DEJ2000	(F10.6)	(dec) Declination (J2000) (dec)	[ucd=pos.eq.dec;meta.main]
+#Column	2MASS	(a17)	(designation) Source designation (1)	[ucd=meta.id;meta.main]
+#Column	Jmag	(F6.3)	?(j_m) J selected default magnitude (2)	[ucd=phot.mag;em.IR.J]
+#Column	e_Jmag	(F6.3)	?(j_msigcom) J total magnitude uncertainty (4)	[ucd=stat.error;phot.mag]
+#Column	Hmag	(F6.3)	?(h_m) H selected default magnitude (2)	[ucd=phot.mag;em.IR.H]
+#Column	e_Hmag	(F6.3)	?(h_msigcom) H total magnitude uncertainty (4)	[ucd=stat.error;phot.mag]
+#Column	Kmag	(F6.3)	?(k_m) K selected default magnitude (2)	[ucd=phot.mag;em.IR.K]
+#Column	e_Kmag	(F6.3)	?(k_msigcom) K total magnitude uncertainty (4)	[ucd=stat.error;phot.mag]
+#Column	Qflg	(A3)	(ph_qual) JHK Photometric quality flag (5)	[ucd=meta.code.qual;phot]
+#Column	Rflg	(A3)	(rd_flg) Source of JHK default mag (6)	[ucd=meta.ref]
+#Column	Bflg	(A3)	(bl_flg) JHK components fit to source (7)	[ucd=meta.code]
+#Column	Cflg	(A3)	(cc_flg) Artifact contamination, confusion (8)	[ucd=meta.code]
+#Column	Xflg	(I1)	[0,2] (gal_contam) Extended source contamination (10)	[ucd=meta.code]
+#Column	Aflg	(I1)	[0,1] (mp_flg) Association with asteroid or comet (11)	[ucd=meta.code]
+_r	RAJ2000	DEJ2000	2MASS	Jmag	e_Jmag	Hmag	e_Hmag	Kmag	e_Kmag	Qflg	Rflg	Bflg	Cflg	Xflg	Aflg
+arcsec	deg	deg	 	mag	mag	mag	mag	mag	mag	 	 	 	 	 	
+-----	----------	----------	-----------------	------	------	------	------	------	------	---	---	---	---	-	-
+0.163	291.274501	+34.272263	19250588+3416201 	11.638	 0.027	11.035	 0.030	10.909	 0.018	AAA	222	111	000	0	0
+
+
+#RESOURCE=yCat_2328
+#Name: II/328
+#Title: AllWISE Data Release (Cutri+ 2013)
+#INFO	ivoid=ivo://cds.vizier/ii/328	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/ii/328	    IVOID of underlying data collection
+#INFO	creator=Cutri R.M.	    First author or institution
+#INFO	cites=bibcode:2014yCat.2328....0C	    Bibcode of the dataset
+#INFO	journal=yCat	    Journal name
+#INFO	original_date=2014	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/II/328	    Dataset landing page
+#INFO	publication_date=2024-07-15	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	II_328_allwise:
+#Name: II/328/allwise
+#Title: *the AllWISE data release (among 747,634,026 sources) (updated version, 16-Feb-2021)
+#Column	_r	(F5.3)	Distance from center (291.2744860+34.2722193)[FK5/J2000]	[ucd=pos.angDistance]
+#Column	AllWISE	(a19)	WISE All-Sky Release Catalog name, based on J2000 position, <WISEA JHHMMSS.ss+DDMMSS.s> (designation)	[ucd=meta.id;meta.main]
+#Column	RAJ2000	(F11.7)	Right ascension (J2000)	[ucd=pos.eq.ra;meta.main]
+#Column	DEJ2000	(F11.7)	Declination (J2000)	[ucd=pos.eq.dec;meta.main]
+#Column	Im	(A2)	Image of the 4 bands from the IRSA server (IPAC)	[ucd=meta.ref.url]
+#Column	W1mag	(F6.3)	? W1 magnitude (3.35um)	[ucd=phot.mag;em.IR.3-4um]
+#Column	e_W1mag	(F6.3)	? Mean error on W1 magnitude	[ucd=stat.error;phot.mag]
+#Column	W2mag	(F6.3)	? W2 magnitude (4.6um)	[ucd=phot.mag;em.IR.4-8um]
+#Column	e_W2mag	(F6.3)	? Mean error on W2 magnitude	[ucd=stat.error;phot.mag]
+#Column	W3mag	(F6.3)	? W3 magnitude (11.6um)	[ucd=phot.flux.density;em.IR.8-15um]
+#Column	e_W3mag	(F6.3)	? Mean error on W3 magnitude	[ucd=stat.error;phot.mag]
+#Column	W4mag	(F6.3)	? W4 magnitude (22.1um)	[ucd=phot.flux.density;em.IR.15-30um]
+#Column	e_W4mag	(F6.3)	? Mean error on W4 magnitude	[ucd=stat.error;phot.mag]
+#Column	Jmag	(F6.3)	? 2MASS J magnitude (1.25um)	[ucd=phot.mag;em.IR.J]
+#Column	e_Jmag	(F6.3)	? Mean error on J magnitude	[ucd=stat.error;phot.mag]
+#Column	Hmag	(F6.3)	? 2MASS H magnitude (1.65um)	[ucd=phot.mag;em.IR.H]
+#Column	e_Hmag	(F6.3)	? Mean error on H magnitude	[ucd=stat.error;phot.mag]
+#Column	Kmag	(F6.3)	? 2MASS Ks magnitude (2.17um)	[ucd=phot.mag;em.IR.K]
+#Column	e_Kmag	(F6.3)	? Mean error on Ks magnitude	[ucd=stat.error;phot.mag]
+#Column	ccf	(A4)	[0DHOPdhop] Contamination and confusion flag, one per band (cc_flags) (2)	[ucd=meta.code]
+#Column	ex	(I1)	[0-5] Extended source flag (ext_flg) (3)	[ucd=meta.code]
+#Column	var	(A4)	Variability flag, one per band (var_flg) (4)	[ucd=meta.code;src.var]
+#Column	pmRA	(I7)	? Apparent motion in RA (9)	[ucd=pos.pm]
+#Column	e_pmRA	(I7)	? Mean error on pmRA (9)	[ucd=stat.error;pos.pm;pos.eq.ra]
+#Column	pmDE	(I7)	? Apparent motion in DE (9)	[ucd=pos.pm]
+#Column	e_pmDE	(I7)	? Mean error on pmDE (9)	[ucd=stat.error;pos.pm;pos.eq.dec]
+#Column	qph	(A4)	[ABCUXZ] Photometric quality flag (8)	[ucd=meta.code.qual;phot]
+#Column	d2M	(F6.3)	? Distance separating the positions of the WISE source and associated 2MASS PSC source	[ucd=pos;arith.diff]
+#Column	2M	(A2)	Display the 2MASS data (Cutri et al. 2003, Cat. II/246)	[ucd=meta.ref.url]
+_r	AllWISE	RAJ2000	DEJ2000	Im	W1mag	e_W1mag	W2mag	e_W2mag	W3mag	e_W3mag	W4mag	e_W4mag	Jmag	e_Jmag	Hmag	e_Hmag	Kmag	e_Kmag	ccf	ex	var	pmRA	e_pmRA	pmDE	e_pmDE	qph	d2M	2M
+arcsec	 	deg	deg	 	mag	mag	mag	mag	mag	mag	mag	mag	mag	mag	mag	mag	mag	mag	 	 	 	mas/yr	mas/yr	mas/yr	mas/yr	 	arcsec	
+-----	-------------------	-----------	-----------	--	------	------	------	------	------	------	------	------	------	------	------	------	------	------	----	-	----	-------	-------	-------	-------	----	------	--
+0.088	J192505.87+341620.0	291.2744834	+34.2722438	Im	10.764	 0.022	10.835	 0.020	10.605	 0.073	 9.186	      	11.638	 0.027	11.035	 0.030	10.909	 0.018	0h00	0	991n	      0	     36	      0	     36	AAAU	 0.087	2M
+
+
+#RESOURCE=yCat_2363
+#Name: II/363
+#Title: The band-merged unWISE Catalog (Schlafly+, 2019)
+#INFO	ivoid=ivo://cds.vizier/ii/363	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/ii/363	    IVOID of underlying data collection
+#INFO	creator=Schlafly E.F.	    First author or institution
+#INFO	cites=bibcode:2019ApJS..240...30S	    Article or Data origin sources
+#INFO	journal=ApJS	    Journal name
+#INFO	original_date=2019	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/II/363	    Dataset landing page
+#INFO	publication_date=2023-12-20	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	II_363_unwise:
+#Name: II/363/unwise
+#Title: the band-merged unWISE catalog (among 2,214,734,224 sources)
+#Column	_r	(F5.3)	Distance from center (291.2744860+34.2722193)[FK5/J2000]	[ucd=pos.angDistance]
+#Column	objID	(a16)	Unique object identifier (unwise_objid)	[ucd=meta.id;meta.main]
+#Column	RAJ2000	(F11.7)	W1 right ascension, if available; otherwise W2 right ascension (J2000) (ra)	[ucd=pos.eq.ra;meta.main]
+#Column	DEJ2000	(F11.7)	W1 declination, if available; otherwise W2 declination (J2000) (dec)	[ucd=pos.eq.dec;meta.main]
+#Column	FW1	(E11.4)	[-1337840/5.3E10] Flux in the W1 (3.4um) band in "Vega nMgy" (fluxW1) (1)	[ucd=phot.flux;em.IR.3-4um]
+#Column	FW2	(E11.4)	[-4367380/7E10] Flux in the W2 (4.6um) band in "Vega nMgy" (fluxW2) (1)	[ucd=phot.flux;em.IR.4-8um]
+#Column	e_FW1	(E11.4)	[0/1E10] Uncertainty in FW1 (statistical only) (dfluxW1) (1)	[ucd=stat.error;phot.flux;em.IR.3-4um]
+#Column	e_FW2	(E11.4)	[0/1E10] Uncertainty in FW2 (statistical only) (dflxW2) (1)	[ucd=stat.error;phot.flux;em.IR.4-8um]
+#Column	q_W1	(F8.5)	[0/1] Quality factor on W1 (1=good detection) (qfW1) (2)	[ucd=meta.code.qual]
+#Column	q_W2	(F8.5)	[0/1] Quality factor on W2 (1=good detection) (qfW2) (2)	[ucd=meta.code.qual]
+#Column	fFW1	(F8.4)	[-64/564] Fraction of W1 flux in this object's PSF that comes from this object (fracfluxW1)	[ucd=meta.number]
+#Column	fFW2	(F8.4)	[-29.1/156.5] Fraction of W2 flux in this object's PSF that comes from this object (fracfluxW2)	[ucd=meta.number]
+_r	objID	RAJ2000	DEJ2000	FW1	FW2	e_FW1	e_FW2	q_W1	q_W2	fFW1	fFW2
+arcsec	 	deg	deg	309.05nJy	167.66nJy	309.05nJy	167.66nJy	 	 	 	
+-----	----------------	-----------	-----------	-----------	-----------	-----------	-----------	--------	--------	--------	--------
+0.053	2905p348o0007544	291.2744885	+34.2722339	 4.8850e+04	 4.5636e+04	 3.5567e+01	 7.2628e+01	 1.00000	 1.00000	  0.9964	  0.9967
+
+
+#RESOURCE=yCat_2349
+#Name: II/349
+#Title: The Pan-STARRS release 1 (PS1) Survey - DR1 (Chambers+, 2016)
+#INFO	ivoid=ivo://cds.vizier/ii/349	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/ii/349	    IVOID of underlying data collection
+#INFO	creator=Chambers K.C. et al.	    First author or institution
+#INFO	cites=bibcode:2016arXiv161205560C	    Article or Data origin sources
+#INFO	journal=arXi	    Journal name
+#INFO	original_date=2016	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/II/349	    Dataset landing page
+#INFO	publication_date=2024-06-25	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	II_349_ps1:
+#Name: II/349/ps1
+#Title: Pan-STARRS DR1 catalogue, output (on a total of 1,919,106,885 sources)
+#Column	_r	(F5.3)	Distance from center (291.274486000+34.272219320)[FK5/J2000], at Epoch of catalog (Epoch)	[ucd=pos.angDistance]
+#Column	RAJ2000	(F13.9)	Right ascension (J2000) (weighted mean) at epoch "Epoch" (raMean) (1)	[ucd=pos.eq.ra;meta.main]
+#Column	DEJ2000	(F13.9)	Declination (J2000) (weighted mean) at epoch "Epoch" (decMean) (1)	[ucd=pos.eq.dec;meta.main]
+#Column	objID	(I18)	Unique object identifier (objID)	[ucd=meta.id;meta.main]
+#Column	f_objID	(I10)	Information flag bitmask indicating details of the photometry (objInfoFlag) (2)	[ucd=meta.code]
+#Column	Qual	(I3)	Subset of objInfoFlag denoting whether this object is real or a likely false positive (qualityFlag) (3)	[ucd=meta.code.qual]
+#Column	e_RAJ2000	(F12.4)	? Right ascension standard deviation from single epoch detections (raMeanErr)	[ucd=stat.error;pos.eq.ra]
+#Column	e_DEJ2000	(F12.4)	? Declination standard deviation from single epoch detections (decMeanErr)	[ucd=stat.error;pos.eq.dec]
+#Column	Epoch	(F15.9)	? Modified Julian Date (MJD) of the mean epoch (epochMean)	[ucd=time.epoch]
+#Column	Ns	(I2)	[0/50] Number of stack detections (nStackDetections)	[ucd=meta.number]
+#Column	Nd	(I3)	[3/369] Number of single epoch detections in all filters (nDetections)	[ucd=meta.number]
+#Column	gmag	(F8.4)	[-33/33]? Mean PSF AB magnitude from g filter (4866{AA}) detections (gMeanPSFMag)	[ucd=phot.mag;em.opt.B]
+#Column	e_gmag	(F7.4)	[0/0.5]? Error in gmag (gMeanPSFMagErr)	[ucd=stat.error;phot.mag]
+#Column	gKmag	(F7.4)	? Mean Kron (1980) AB magnitude from g filter detections (gMeanKronMag)	[ucd=phot.mag;em.opt.B]
+#Column	e_gKmag	(F7.4)	? Error in gKmag (gMeanKronMagErr)	[ucd=stat.error;phot.mag]
+#Column	gFlags	(I8)	Information flag bitmask for mean object from g filter detections (gFlags) (4)	[ucd=meta.code]
+#Column	rmag	(F7.4)	[-6/30]? Mean PSF AB magnitude from r filter (6215{AA}) detections (rMeanPSFMag)	[ucd=phot.mag;em.opt.R]
+#Column	e_rmag	(F7.4)	[0/0.5]? Error in rmag (rMeanPSFMagErr)	[ucd=stat.error;phot.mag]
+#Column	rKmag	(F7.4)	? Mean Kron (1980) AB magnitude from r filter detections (rMeanKronMag)	[ucd=phot.mag;em.opt.R]
+#Column	e_rKmag	(F7.4)	? Error in rKmag (rMeanKronMagErr)	[ucd=stat.error;phot.mag]
+#Column	rFlags	(I8)	Information flag bitmask for mean object from r filter detections (rFlags) (4)	[ucd=meta.code]
+#Column	imag	(F7.4)	[-5/30]? Mean PSF AB magnitude from i filter (7545{AA}) detections (iMeanPSFMag)	[ucd=phot.mag;em.opt.I]
+#Column	e_imag	(F7.4)	[0/0.5]? Error in imag (iMeanPSFMagErr)	[ucd=stat.error;phot.mag]
+#Column	iKmag	(F7.4)	? Mean Kron (1980) AB magnitude from i filter detections (iMeanKronMag)	[ucd=phot.mag;em.opt.I]
+#Column	e_iKmag	(F7.4)	? Error in iKmag (iMeanKronMagErr)	[ucd=stat.error;phot.mag]
+#Column	iFlags	(I8)	Information flag bitmask for mean object from i filter detections (iFlags) (4)	[ucd=meta.code]
+#Column	zmag	(F7.4)	[-5/29]? Mean PSF AB magnitude from z filter (8679{AA}) detections (zMeanPSFMag)	[ucd=phot.mag;em.opt.I]
+#Column	e_zmag	(F7.4)	[0/0.5]? Error in zmag (zMeanPSFMagErr)	[ucd=stat.error;phot.mag]
+#Column	zKmag	(F7.4)	? Mean Kron (1980) AB magnitude from z filter detections (zMeanKronMag)	[ucd=phot.mag;em.opt.I]
+#Column	e_zKmag	(F7.4)	? Error in zKmag (zMeanKronMagErr)	[ucd=stat.error;phot.mag]
+#Column	zFlags	(I8)	Information flag bitmask for mean object from z filter detections (zFlags) (4)	[ucd=meta.code]
+#Column	ymag	(F7.4)	[-5/29]? Mean PSF AB magnitude from y filter (9633{AA}) detections (yMeanPSFMag)	[ucd=phot.mag;em.IR.J]
+#Column	e_ymag	(F7.4)	[0/0.5]? Error in ymag (yMeanPSFMagErr)	[ucd=stat.error;phot.mag;em.IR.J]
+#Column	yKmag	(F7.4)	? Mean Kron (1980) AB magnitude from y filter detections (yMeanKronMag)	[ucd=phot.mag;em.IR.J]
+#Column	e_yKmag	(F7.4)	? Error in yKmag (yMeanKronMagErr)	[ucd=stat.error;phot.mag]
+#Column	yFlags	(I8)	Information flag bitmask for mean object from y filter detections (yFlags) (4)	[ucd=meta.code]
+_r	RAJ2000	DEJ2000	objID	f_objID	Qual	e_RAJ2000	e_DEJ2000	Epoch	Ns	Nd	gmag	e_gmag	gKmag	e_gKmag	gFlags	rmag	e_rmag	rKmag	e_rKmag	rFlags	imag	e_imag	iKmag	e_iKmag	iFlags	zmag	e_zmag	zKmag	e_zKmag	zFlags	ymag	e_ymag	yKmag	e_yKmag	yFlags
+arcsec	deg	deg	 	 	 	arcsec	arcsec	d	 	 	mag	mag	mag	mag	 	mag	mag	mag	mag	 	mag	mag	mag	mag	 	mag	mag	mag	mag	 	mag	mag	mag	mag	
+-----	-------------	-------------	------------------	----------	---	------------	------------	---------------	--	---	--------	-------	-------	-------	--------	-------	-------	-------	-------	--------	-------	-------	-------	-------	--------	-------	-------	-------	-------	--------	-------	-------	-------	-------	--------
+0.037	291.274490720	+34.272228910	149122912744987306	 235200512	 28	      0.0191	      0.0114	55754.612546300	10	 81	 14.0359	 0.0111	14.0820	 0.0122	  115000	13.2740	       	       	       	  114724	12.9680	       	       	       	  114724	12.8120	       	       	       	   98340	12.7148	 0.0128	12.7110	 0.0130	  115000
+3.509	291.274125090	+34.273147340	149122912741268384	 310534144	 37	      0.0092	      0.0092	55869.937303240	 0	  6	        	       	       	       	       0	17.8691	 0.0083	16.5495	 0.0122	16777752	       	       	       	       	       0	17.7757	 0.1717	15.8188	 0.0086	     280	17.4818	 0.0049	15.5781	 0.0000	16777496
+
+
+#RESOURCE=yCat_5154
+#Name: V/154
+#Title: Sloan Digital Sky Surveys (SDSS), Release 16 (DR16) (Ahumada+, 2020)
+#INFO	ivoid=ivo://cds.vizier/v/154	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/v/154	    IVOID of underlying data collection
+#INFO	creator=Ahumada R.	    First author or institution
+#INFO	cites=bibcode:2020ApJS..249....3A	    Article or Data origin sources
+#INFO	journal=ApJS	    Journal name
+#INFO	original_date=2020	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/V/154	    Dataset landing page
+#INFO	publication_date=2026-03-18	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Coosys	H_0.000:	ICRS
+#Table	V_154_sdss16:
+#Name: V/154/sdss16
+#Title: * output of the SDSS photometric catalog
+#Column	_r	(F5.3)	Distance from center (291.274486+34.272219)[ICRS], at Epoch of catalog (MJD)	[ucd=pos.angDistance]
+#Column	objID	(I19)	SDSS unique object identifier (1)	[ucd=meta.id;meta.main]
+#Column	RA_ICRS	(F10.6)	Right Ascension of the object (ICRS) at Epoch="MJD" (ra)	[ucd=pos.eq.ra;meta.main]
+#Column	DE_ICRS	(F10.6)	Declination of the object (ICRS) at Epoch="MJD" (dec)	[ucd=pos.eq.dec;meta.main]
+#Column	mode	(I1)	[1/4] PhotoMode (1=primary, 2=secondary, 3=family, 4=outside)	[ucd=meta.code.class]
+#Column	class	(I1)	[0/8]? Type of object (3=galaxy, 6=star) (type) (2)	[ucd=src.class]
+#Column	clean	(I1)	[0/1] Clean photometry flag (1=clean; 0=unclean)	[ucd=meta.code]
+#Column	e_RA_ICRS	(F9.3)	[0/51703] Mean error on RAdeg (raErr)	[ucd=stat.error;pos.eq.ra]
+#Column	e_DE_ICRS	(F9.3)	[0/22795] Mean error on DEdeg (decErr)	[ucd=stat.error;pos.eq.dec]
+#Column	umag	(F6.3)	[4/37.3]? Model magnitude in u filter AB scale (u) (7)	[ucd=phot.mag;em.opt.U]
+#Column	gmag	(F6.3)	[3.7/39.6]? Model magnitude in g filter AB scale (g) (7)	[ucd=phot.mag;em.opt.B]
+#Column	rmag	(F6.3)	[3.8/40.4]? Model magnitude in r filter AB scale (r) (7)	[ucd=phot.mag;em.opt.R]
+#Column	imag	(F6.3)	[2.6/39.5]? Model magnitude in i filter AB scale (i) (7)	[ucd=phot.mag;em.opt.I]
+#Column	zmag	(F6.3)	[3.5/37.2]? Model magnitude in z filter AB scale (z) (7)	[ucd=phot.mag;em.opt.I]
+#Column	e_umag	(F8.3)	[8.9e-8/3444]? Mean error on umag (err_u)	[ucd=stat.error;phot.mag]
+#Column	e_gmag	(F8.3)	[3.8e-8/5955]? Mean error on gmag (err_g)	[ucd=stat.error;phot.mag]
+#Column	e_rmag	(F7.3)	[5.2e-8/915]? Mean error on rmag (err_r)	[ucd=stat.error;phot.mag]
+#Column	e_imag	(F7.3)	[0/634]? Mean error on imag (err_i)	[ucd=stat.error;phot.mag]
+#Column	e_zmag	(F8.3)	[9.4e-8/3529]? Mean error on zmag (err_z)	[ucd=stat.error;phot.mag]
+#Column	zsp	(F8.5)	[-0.012/7.06]? Spectroscopic final redshift (when SpObjID>0) (spec_z) (6)	[ucd=src.redshift]
+#Column	e_zsp	(F11.5)	[-6/30689]? Mean error on zsp (negative for bad fit) (spec_zErr) (6)	[ucd=stat.error]
+#Column	f_zsp	(I3)	[0/902]? Zwarning flag (spec_zWarning) (6)(9)	[ucd=meta.code]
+#Column	zph	(F7.4)	[5e-4/1]? Photometric redshift estimated by robust fit to nearest neighbors in a reference set (photoz_z) (12)	[ucd=src.redshift]
+#Column	e_zph	(F7.4)	[0.003/0.3]? Estimated error of the photometric redshift (photoz_zErr) (12)	[ucd=stat.error]
+#Column	<zph>	(F7.4)	[0.009/0.9]? Average redshift of the nearest neighbors; if significantly different from zph this might be a better estimate than zph (photoz_nnAvgZ) (12)	[ucd=src.redshift.phot]
+#Column	Q	(I1)	[1/3] Quality of the observation: 1=bad; 2=barely acceptable; 3=good (field_quality) (13)	[ucd=meta.code.qual;obs.param;obs]
+#Column	SDSS16	(a24)	SDSS-DR16 name based on J2000 position; provided by CDS	[ucd=meta.id]
+#Column	Sp-ID	(a16)	? Spectroscopic Plate-MJD-Fiber identifier (plate-mjd-fiberID)	[ucd=meta.id]
+#Column	MJD	(F10.4)	Mean observation date (average calculated by CDS from the uMJD, gMJD, rMJD, iMJD, zMJD)	[ucd=time.epoch]

@@ -1,0 +1,82 @@
+#
+#   VizieR Astronomical Server vizier.cfa.harvard.edu
+#    Date: 2026-12-19T07:36:02 [V7.6.1]
+#   In case of problem, please report to:	cds-question@unistra.fr
+#
+#
+#Coosys	J2000:	eq_FK5 J2000
+#INFO	service_protocol=ASU	  IVOID of the protocol through which the data was retrieved
+#INFO	request_date=2026-12-19T07:36:03	  Query execution date
+#INFO	request=https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=II%2F335%2Fgalex_ais%2CII%2F312%2Fais%2CI%2F358%2Fvega&-c=291.27448600+34.27221932&-c.rs=6&-out.add=_r&-sort=_r	  Full request URL
+#INFO	contact=cds-question@unistra.fr	  Email or URL to contact publisher
+#INFO	server_software=VizieR/7.6.1	  Software version
+#INFO	publisher=CDS	  Data centre that produced the VOTable
+#INFO	MaxTuples=50000	
+#INFO	CatalogsExamined=2	
+#  2 catalogues with potential matches were examined.
+#
+#INFO	-c=291.274486+34.272219,rs=6.	
+#Constraint -sort=_r
+
+#RESOURCE=yCat_2335
+#Name: II/335
+#Title: Revised catalog of GALEX UV sources (GUVcat_AIS GR6+7) (Bianchi+ 2017)
+#INFO	ivoid=ivo://cds.vizier/ii/335	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/ii/335	    IVOID of underlying data collection
+#INFO	creator=Bianchi L.	    First author or institution
+#INFO	cites=bibcode:2017ApJS..230...24B	    Article or Data origin sources
+#INFO	journal=ApJS	    Journal name
+#INFO	original_date=2017	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/II/335	    Dataset landing page
+#INFO	publication_date=2023-12-20	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	II_335_galex_ais:
+#Name: II/335/galex_ais
+#Title: the revised GALEX catalog of UV sources (GUVcat_AIS) from GR6+7 (82,992,086 sources)
+#Column	_r	(F5.3)	Distance from center (291.274486+34.272219)[FK5/J2000]	[ucd=pos.angDistance]
+#Column	RAJ2000	(F10.6)	Source's right ascension (J2000) (RA)	[ucd=pos.eq.ra;meta.main]
+#Column	DEJ2000	(F10.6)	Source's declination (J2000) (DEC)	[ucd=pos.eq.dec;meta.main]
+#Column	Name	(a22)	GALEX identifier in JHHMMSS.s+DDMMSS format; column added by CDS	[ucd=meta.id]
+#Column	r.fov	(F9.6)	[/0.6] Distance of source from center of the field (fov_radius)	[ucd=pos.angDistance]
+#Column	b	(I1)	[1/3] bands: 1=NUV, 2=FUV, 3=both (band)	[ucd=meta.code]
+#Column	FUVmag	(F7.4)	[10.6/23.8]? GALEX FUV calibrated magnitude in AB system (fuv_mag)	[ucd=phot.mag;em.UV.100-200nm]
+#Column	e_FUVmag	(F7.4)	[0.001/0.6]? FUV mag error (fuv_magerr)	[ucd=stat.error;phot.mag;em.UV.100-200nm]
+#Column	NUVmag	(F7.4)	[9.6/24.5] GALEX NUV calibrated magnitude in AB system (nuv_mag)	[ucd=phot.mag;em.UV.200-300nm]
+#Column	e_NUVmag	(F7.4)	[0.0007/0.5] NUV mag error (nuv_magerr)	[ucd=stat.error;phot.mag]
+#Column	Fafl	(I3)	[0/416]? FUV artifact flag (logical OR near source) (fuv_artifact)	[ucd=meta.code]
+#Column	Nafl	(I3)	[0/913] NUV artifact flag (logical OR near source) (nuv_artifact)	[ucd=meta.code]
+#Column	Fexf	(I2)	[0/19]? Extraction flags for FUV band (fuv_flags)	[ucd=meta.code]
+#Column	Nexf	(I2)	[0/51] Extraction flags for NUV band (nuv_flags)	[ucd=meta.code]
+#Column	Fr	(F9.6)	[-0.2/0.3]? Source FWHM in FUV assuming a gaussian core (fuv_fwhm_world)	[ucd=phys.angSize]
+#Column	Nr	(F9.6)	[-0.1/0.5] Source FWHM in NUV assuming a gaussian core (nuv_fwhm_world)	[ucd=phys.angSize]
+
+#RESOURCE=yCat_2312
+#Name: II/312
+#Title: GALEX-DR5 (GR5) sources from AIS and MIS (Bianchi+ 2011)
+#INFO	ivoid=ivo://cds.vizier/ii/312	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/ii/312	    IVOID of underlying data collection
+#INFO	creator=Bianchi L.	    First author or institution
+#INFO	cites=bibcode:2011Ap&SS.335..161B	    Article or Data origin sources
+#INFO	journal=Ap&S	    Journal name
+#INFO	original_date=2011	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/II/312	    Dataset landing page
+#INFO	publication_date=2025-03-11	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	II_312_ais:
+#Name: II/312/ais
+#Title: the AIS (All-sky Imaging Survey) (out of 65,266,291 sources)
+#Column	_r	(F5.3)	Distance from center (291.274486+34.272219)[FK5/J2000]	[ucd=pos.angDistance]
+#Column	RAJ2000	(F10.6)	Right ascension (J2000) {\fg{DarkGreen}(alpha\_j2000)} (G1)	[ucd=pos.eq.ra;meta.main]
+#Column	DEJ2000	(F10.6)	Declination (J2000) {\fg{DarkGreen}(delta\_j2000)} (G1)	[ucd=pos.eq.dec;meta.main]
+#Column	FUV	(F6.3)	? GALEX/FUV calibrated AB magnitude {\fg{DarkGreen}(fuv\_mag)}	[ucd=phot.mag;em.UV.100-200nm]
+#Column	e_FUV	(F6.3)	? Mean error on FUV {\fg{DarkGreen}(fuv\_magerr)}	[ucd=stat.error]
+#Column	NUV	(F6.3)	? GALEX/NUV calibrated AB magnitude {\fg{DarkGreen}(nuv\_mag)}	[ucd=phot.mag;em.UV]
+#Column	e_NUV	(F6.3)	? Mean error on NUV {\fg{DarkGreen}(nuv\_magerr)}	[ucd=stat.error]
+#Column	r.fov	(F9.6)	distance from center of field {\fg{DarkGreen}(fov\_radius)}	[ucd=pos.angDistance]
+#Column	b	(I1)	[1/3] bands: 1=NUV, 2=FUV, 3=both	[ucd=meta.code]
+#Column	Fafl	(I3)	? FUV artifact flag {\fg{DarkGreen}(fuv\_artifact)} (G3)	[ucd=meta.code]
+#Column	Nafl	(I3)	? NUV artifact flag {\fg{DarkGreen}(nuv\_artifact)} (G3)	[ucd=meta.code]
+#Column	Fexf	(I2)	SExtractor extraction flags {\fg{DarkGreen}(fuv\_flags)} (G5)	[ucd=meta.code]
+#Column	Nexf	(I2)	SExtractor extraction flags {\fg{DarkGreen}(nuv\_flags)} (G5)	[ucd=meta.code]
+#Column	Fr	(F7.2)	? Size of FUV source {\fg{DarkGreen}(fuv\_fwhm\_world)}	[ucd=phys.angSize]
+#Column	Nr	(F7.2)	? Size of NUV source {\fg{DarkGreen}(nuv\_fwhm\_world)}	[ucd=phys.angSize]

@@ -1,0 +1,9 @@
+field,contrast,centers,broad,preferred,broad_floor,preferred_floor
+offset,all,160,0,0,0,0
+offset,below6,160,0,0,0,0
+offset,5to6,160,0,0,0,0
+offset,6plus,160,0,0,0,0
+target,all,160,7,6,8,8
+target,below6,160,5,4,6,6
+target,5to6,160,3,3,3,3
+target,6plus,160,2,2,2,2

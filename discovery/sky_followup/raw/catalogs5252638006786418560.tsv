@@ -1,0 +1,168 @@
+#
+#   VizieR Astronomical Server vizier.cfa.harvard.edu
+#    Date: 2026-12-19T07:31:47 [V7.6.1]
+#   In case of problem, please report to:	cds-question@unistra.fr
+#
+#
+#Coosys	J2000:	eq_FK5 J2000
+#INFO	service_protocol=ASU	  IVOID of the protocol through which the data was retrieved
+#INFO	request_date=2026-12-19T07:31:47	  Query execution date
+#INFO	request=https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=IV%2F38%2Ftic%2CB%2Fvsx%2Fvsx%2CV%2F133%2Fkic&-c=151.29449895+-63.56941599&-c.rs=12&-out.add=_r&-sort=_r	  Full request URL
+#INFO	contact=cds-question@unistra.fr	  Email or URL to contact publisher
+#INFO	server_software=VizieR/7.6.1	  Software version
+#INFO	publisher=CDS	  Data centre that produced the VOTable
+#INFO	MaxTuples=50000	
+#INFO	CatalogsExamined=3	
+#  3 catalogues with potential matches were examined.
+#
+#INFO	-c=151.294499-63.569416,rs=12.	
+#Constraint -sort=_r
+
+#RESOURCE=yCat_4038
+#Name: IV/38
+#Title: TESS Input Catalog - v8.0 (TIC-8) (Stassun+, 2019)
+#INFO	ivoid=ivo://cds.vizier/iv/38	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/iv/38	    IVOID of underlying data collection
+#INFO	creator=Stassun K.G.	    First author or institution
+#INFO	cites=bibcode:2019AJ....158..138S	    Article or Data origin sources
+#INFO	journal=AJ	    Journal name
+#INFO	original_date=2019	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/IV/38	    Dataset landing page
+#INFO	publication_date=2023-12-19	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Coosys	J2000_2000.000:	eq_FK5 J2000
+#Table	IV_38_tic:
+#Name: IV/38/tic
+#Title: Transiting Exoplanet Survey Satellite (TESS) Input Catalog - v8.0 (TIC-8), outpout (on a total of 1,727,987,580 sources)
+#Column	_r	(F6.3)	Distance from center (151.29449895000-63.56941599000)[FK5/J2000], at Epoch=J2000.0	[ucd=pos.angDistance]
+#Column	TIC	(I11)	[1/10005000540] TESS Input Catalog identifier	[ucd=meta.id;meta.main]
+#Column	RAJ2000	(F15.11)	Right Ascension (J2000) (RA) (1)	[ucd=pos.eq.ra;meta.main]
+#Column	DEJ2000	(F15.11)	Declination (J2000) (Dec) (1)	[ucd=pos.eq.dec;meta.main]
+#Column	TYC	(a12)	? Tycho2 Identifier	[ucd=meta.id]
+#Column	UCAC4	(a10)	? UCAC4 Identifier (UCAC)	[ucd=meta.id]
+#Column	2MASS	(a17)	? 2MASS Identifier (HHMMSSss+DDMMSSs, J2000) (TWOMASS)	[ucd=meta.id]
+#Column	GAIA	(I19)	? GAIA DR2 Identifier	[ucd=meta.id]
+#Column	S/G	(a8)	Object Type ("STAR" or "EXTENDED") (ObjType)	[ucd=src.class.starGalaxy]
+#Column	Ref	(a11)	? The source of the object in the TIC (Typesrc) (3)	[ucd=meta.bib]
+#Column	pmRA	(F9.3)	[-4411/6766]? Proper Motion in Right Ascension	[ucd=pos.pm;pos.eq.ra]
+#Column	e_pmRA	(F7.3)	[0.01/200]? Uncertainty in pmRA	[ucd=stat.error;pos.pm;pos.eq.ra]
+#Column	pmDE	(F9.3)	[-5818/10363]? Proper Motion in Declination (pmDec)	[ucd=pos.pm;pos.eq.dec]
+#Column	e_pmDE	(F6.3)	[0.01/99]? Uncertainty in pmDE (e_pmDEC)	[ucd=stat.error;pos.pm;pos.eq.dec]
+#Column	r_pm	(a6)	? Source of the Proper Motion (PMflag) (3)	[ucd=meta.ref;pos.frame]
+#Column	Teff	(F7.1)	[2717/79742]? Effective Temperature (18)	[ucd=phys.temperature.effective]
+#Column	s_Teff	(F7.1)	[1/27791]? Uncertainty in Teff (13)	[ucd=stat.error;phys.temperature.effective]
+#Column	logg	(F7.4)	[3/6.6]? log of the Surface Gravity (19)	[ucd=phys.gravity]
+#Column	s_logg	(F7.4)	[0.0004/5]? Uncertainty in logg (13)	[ucd=stat.error]
+#Column	[M/H]	(F7.4)	[-4.7/1.4]? Metallicity (M/H) (17)	[ucd=phys.abund.Z]
+#Column	e_[M/H]	(F7.4)	[0.001/0.5]? Uncertainty in [M/H] (e_M/H)	[ucd=stat.error;phys.abund]
+#Column	Rad	(F8.3)	[0.05/2753]? Radius (21)	[ucd=phys.size.radius]
+#Column	s_Rad	(F6.3)	[0.001/13]? Uncertainty in Rad (13)	[ucd=stat.error]
+#Column	Mass	(F6.3)	[0.08/3.3]? Mass (20)	[ucd=phys.mass]
+#Column	s_Mass	(F6.3)	[0.01/4.6]? Uncertainty in Mass (13)	[ucd=stat.error;phys.mass]
+#Column	LClass	(a5)	? Luminosity Class (LumClass) (9)	[ucd=src.class.luminosity]
+#Column	Dist	(F12.4)	[1/1567769]? Distance (d)	[ucd=pos.distance;pos.heliocentric]
+#Column	s_Dist	(F12.4)	[0.0003/1565730]? Uncertainty in Dist (e_d) (13)	[ucd=stat.error]
+#Column	Ncont	(I5)	[6/15080]? Number of contaminants found within 10" of the star, used in the calculation of the contamination ratio (numcont)	[ucd=meta.number]
+#Column	Rcont	(F10.4)	[0/40556]? Contamination Ratio (contratio) (10)	[ucd=stat.fit.omc]
+#Column	e_Mass	(F6.3)	[0.01/2]? Negative error for Mass (eneg_Mass)	[ucd=stat.error;phys.mass;stat.min]
+#Column	E_Mass	(F6.3)	[0.03/2]? Positive error for Mass (epos_Mass)	[ucd=stat.error;phys.mass;stat.max]
+#Column	e_Rad	(F6.3)	[0.008/3.1]? Negative error for Rad (eneg_Rad)	[ucd=stat.error;phys.size.radius;stat.min]
+#Column	E_Rad	(F6.3)	[0.01/24]? Positive error for Rad (epos_Rad)	[ucd=stat.error;phys.size.radius;stat.max]
+#Column	e_logg	(F7.4)	[0.02/1.7]? Negative error for Surface Gravity (eneg_logg)	[ucd=stat.error;phys.gravity;stat.min]
+#Column	E_logg	(F7.4)	[0.01/0.7]? Positive error for Surface Gravity (epos_logg)	[ucd=stat.error;phys.gravity;stat.max]
+#Column	e_Dist	(F10.4)	[0.0003/19098]? Negative Error for Dist (eneg_dist) (22)	[ucd=stat.error;pos.distance;stat.min]
+#Column	E_Dist	(F14.4)	[0.0003/155560992]? Positive Error for Dist (epos_dist) (22)	[ucd=stat.error;pos.distance;stat.max]
+#Column	r_Dist	(a6)	? Source of distance (distflag) (3)	[ucd=meta.ref;pos.frame]
+#Column	e_Teff	(F6.1)	[23/6390]? Negative error for Teff (eneg_Teff)	[ucd=stat.error;phys.temperature.effective;stat.min]
+#Column	E_Teff	(F6.1)	[29/4809]? Positive error for Teff (epos_Teff)	[ucd=stat.error;phys.temperature.effective;stat.max]
+#Column	r_Teff	(a6)	? Source of Teff (Tefflag) (3)	[ucd=meta.ref;pos.frame]
+#Column	e_RAJ2000	(F21.11)	[0/101165816] Error in RAdeg (e_RA)	[ucd=stat.error;pos.eq.ra]
+#Column	e_DEJ2000	(F21.11)	[0/101165816] Error in DEdeg (e_Dec)	[ucd=stat.error;pos.eq.dec]
+#Column	RAOdeg	(F15.11)	RA from original catalog (RA_orig)	[ucd=pos.eq.ra]
+#Column	DEOdeg	(F15.11)	Dec from original catalog (Dec_orig)	[ucd=pos.eq.dec]
+#Column	e_RAOdeg	(F21.11)	[0/101165816] RA error as given in original catalog (e_RA_orig)	[ucd=stat.error;pos.eq.ra]
+#Column	e_DEOdeg	(F21.11)	[0/101165816] DEC error as given in original catalog (e_Dec_orig)	[ucd=stat.error;pos.eq.dec]
+#Column	Sloan	(a5)	Display the SDSS data for this object	[ucd=meta.ref.url]
+_r	TIC	RAJ2000	DEJ2000	TYC	UCAC4	2MASS	GAIA	S/G	Ref	pmRA	e_pmRA	pmDE	e_pmDE	r_pm	Teff	s_Teff	logg	s_logg	[M/H]	e_[M/H]	Rad	s_Rad	Mass	s_Mass	LClass	Dist	s_Dist	Ncont	Rcont	e_Mass	E_Mass	e_Rad	E_Rad	e_logg	E_logg	e_Dist	E_Dist	r_Dist	e_Teff	E_Teff	r_Teff	e_RAJ2000	e_DEJ2000	RAOdeg	DEOdeg	e_RAOdeg	e_DEOdeg	Sloan
+arcsec	 	deg	deg	 	 	 	 	 	 	mas/yr	mas/yr	mas/yr	mas/yr	 	K	K	[cm/s2]	[cm/s2]	[Sun]	[Sun]	Rsun	Rsun	Msun	Msun	 	pc	pc	 	 	Msun	Msun	Rsun	Rsun	[cm/s2]	[cm/s2]	pc	pc	 	K	K	 	mas	mas	deg	deg	mas	mas	
+------	-----------	---------------	---------------	------------	----------	-----------------	-------------------	--------	-----------	---------	-------	---------	------	------	-------	-------	-------	-------	-------	-------	--------	------	------	------	-----	------------	------------	-----	----------	------	------	------	------	-------	-------	----------	--------------	------	------	------	------	---------------------	---------------------	---------------	---------------	---------------------	---------------------	-----
+ 0.094	  374934684	151.29451516210	-63.56944114362	            	133-030957	10051068-6334100 	5252638006786418560	STAR    	tmgaia2    	   -1.481	  0.026	    5.178	 0.027	gaia2 	 5897.0	  127.9	 4.1072	 0.0768	       	       	   1.514	 0.072	 1.070	 0.134	DWARF	    697.6520	      6.6000	 1822	    1.1543	 0.112	 0.155	 0.067	 0.076	 0.0794	 0.0742	    6.5390	        6.6610	bj2018	 130.1	 125.8	dered 	        0.47755418147	        0.41104790745	151.29450083752	-63.56941884838	        0.01278055801	        0.01302632644	Sloan
+ 3.413	  849001529	151.29335999198	-63.56861480259	            	          	                 	5252638011081540992	STAR    	gaia2      	   -4.324	  0.469	    3.146	 0.421	gaia2 	       	       	       	       	       	       	        	      	      	      	     	   3501.2900	   2687.5800	     	          	      	      	      	      	       	       	 1604.7800	     3770.3900	bj2018	      	      	      	        8.55693817999	        6.52785945697	151.29331816376	-63.56860125762	        0.23677626820	        0.21107695984	Sloan
+ 5.291	  849001538	151.29177241481	-63.56858722908	            	          	                 	5252638011103280512	STAR    	gaia2      	   -1.862	  0.687	    4.104	 0.595	gaia2 	       	       	       	       	       	       	        	      	      	      	     	   5187.7400	   3210.6000	     	          	      	      	      	      	       	       	 2364.7400	     4056.4600	bj2018	      	      	      	       12.52920136842	        9.22946359816	151.29175440237	-63.56856955852	        0.31249144451	        0.27232859141	Sloan
+ 6.098	  849001439	151.29094831553	-63.57002583263	            	          	                 	5252637908002332288	STAR    	gaia2      	   -4.424	  2.139	    3.937	 2.011	gaia2 	       	       	       	       	       	       	        	      	      	      	     	   3063.8500	   3063.8500	     	          	      	      	      	      	       	       	 2331.7600	     3959.7600	bj2018	      	      	      	       39.01561689468	       31.18433329287	151.29090552151	-63.57000888158	        0.88180735301	        0.79413494587	Sloan
+ 6.230	  849001438	151.29127888231	-63.57038567709	            	          	                 	5252637908002332160	STAR    	gaia2      	   -8.345	  1.150	    4.522	 1.121	gaia2 	       	       	       	       	       	       	        	      	      	      	     	   5175.1100	   3339.7600	     	          	      	      	      	      	       	       	 2511.4700	     4168.0500	bj2018	      	      	      	       20.97404001630	       17.38792897517	151.29119816148	-63.57036620628	        0.55812160464	        0.49890705827	Sloan
+ 7.242	  374934692	151.29520551827	-63.56742903379	            	          	10051086-6334026 	5252638006786418688	STAR    	tmgaia2    	   -8.457	  0.200	    5.214	 0.189	gaia2 	 5377.0	  131.0	 4.4782	       	       	       	   0.921	      	 0.930	      	DWARF	   1868.7200	    429.8400	     	          	      	      	      	      	       	       	  337.6600	      522.0200	bj2018	      	      	dered 	        3.64794720541	        2.92725640909	151.29512372124	-63.56740658443	        0.09623471522	        0.09295954048	Sloan
+11.434	  849001514	151.29963800405	-63.56721268030	            	          	                 	5252638011078353280	STAR    	gaia2      	   -3.587	  0.819	    1.733	 0.707	gaia2 	       	       	       	       	       	       	        	      	      	      	     	   3662.3800	   2988.4900	     	          	      	      	      	      	       	       	 1937.1800	     4039.7900	bj2018	      	      	      	       14.93894252594	       10.96985532846	151.29960330669	-63.56720521938	        0.36993519253	        0.32548688411	Sloan
+
+
+#RESOURCE=yCat_102027
+#Name: B/vsx
+#Title: AAVSO International Variable Star Index VSX (Watson+, 2006-)
+#INFO	ivoid=ivo://cds.vizier/b/vsx	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/b/vsx	    IVOID of underlying data collection
+#INFO	creator=Watson C.	    First author or institution
+#INFO	cites=bibcode:2006SASS...25...47W	    Article or Data origin sources
+#INFO	journal=SASS	    Journal name
+#INFO	original_date=2006	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/B/vsx	    Dataset landing page
+#INFO	publication_date=2026-10-19	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	B_vsx_vsx:
+#Name: B/vsx/vsx
+#Title: Variable Star indeX, Version 2026-10-18 (\originalcolumnnames)
+#Column	_r	(F5.2)	Distance from center (151.29450-63.56942)[FK5/J2000]	[ucd=pos.angDistance]
+#Column	OID	(I8)	Internal identifier, can be used to link out to the VSX database (1)	[ucd=meta.id]
+#Column	Name	(A30)	Variable star identifier	[ucd=meta.id;meta.main]
+#Column	V	(I1)	Variability flag (2) (VarFlag)	[ucd=src.var]
+#Column	RAJ2000	(F9.5)	Right ascension (J2000)	[ucd=pos.eq.ra;meta.main]
+#Column	DEJ2000	(F9.5)	Declination (J2000)	[ucd=pos.eq.dec;meta.main]
+#Column	Type	(A30)	? Variability type, ariability type, as in GCVS catalog Variability type (see details of VSX type list)	[ucd=src.class]
+#Column	l_max	(A1)	? Limit flag on max (LimitFlagOnMax)	[ucd=meta.code.error;src.var.amplitude]
+#Column	max	(F7.3)	[-6.0/25.2]? Magnitude at maximum, or amplitude (MagMax)	[ucd=src.var.amplitude]
+#Column	u_max	(A1)	? Uncertainty flag on max (MaxUncertaintyFlag)	[ucd=meta.code.error;src.var.amplitude]
+#Column	n_max	(A10)	? Passband on max magnitude (4) (MaxPassband)	[ucd=meta.note;src.var.amplitude]
+#Column	f_min	(A1)	? Flag to indicate an amplitude (MinIsAmplitude)	[ucd=meta.code;src.var.amplitude]
+#Column	l_min	(A1)	? Limit flag on min (LimitFlagOnMin)	[ucd=meta.code.error;src.var.amplitude]
+#Column	min	(F7.3)	[-0.02/28.0]? Magnitude at minimum, or amplitude (MagMin)	[ucd=src.var.amplitude]
+#Column	u_min	(A1)	? Uncertainty flag on min (MinUncertaintyFlag)	[ucd=meta.code.error;src.var.amplitude]
+#Column	n_min	(A8)	? Passband on min magnitude (MinPassband)	[ucd=meta.note;src.var.amplitude]
+#Column	l_Period	(A1)	? Limit flag on period (3) (LimitFlagOnPeriod)	[ucd=time.period]
+#Column	Period	(F19.12)	[0.0/27400.0]? Period of the variable in days	[ucd=time.period]
+#Column	u_Period	(A1)	? Uncertainty flag on Period (3) (PeriodUncertaintyFlag)	[ucd=meta.code.error]
+#Column	Sp	(A29)	? Spectral type (SpectralType)	[ucd=src.spType]
+_r	OID	Name	V	RAJ2000	DEJ2000	Type	l_max	max	u_max	n_max	f_min	l_min	min	u_min	n_min	l_Period	Period	u_Period	Sp
+arcsec	 	 	 	deg	deg	 	 	mag	 	 	 	 	mag	 	 	 	d	 	
+-----	--------	------------------------------	-	---------	---------	------------------------------	-	-------	-	----------	-	-	-------	-	--------	-	-------------------	-	-----------------------------
+ 0.09	 4170407	Gaia DR3 5252638006786418560  	0	151.29453	-63.56944	ROT                           	 	 13.170	 	G         	 	 	 13.200	 	G       	 	                   	 	G
+
+
+#RESOURCE=yCat_5133
+#Name: V/133
+#Title: Kepler Input Catalog (Kepler Mission Team, 2009)
+#INFO	ivoid=ivo://cds.vizier/v/133	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/v/133	    IVOID of underlying data collection
+#INFO	creator=Kepler Mission Team	    First author or institution
+#INFO	cites=bibcode:2009yCat.5133....0K	    Bibcode of the dataset
+#INFO	journal=yCat	    Journal name
+#INFO	original_date=2009	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/V/133	    Dataset landing page
+#INFO	publication_date=2024-09-25	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	V_133_kic:
+#Name: V/133/kic
+#Title: the Kepler Input Catalog
+#Column	_r	(F6.3)	Distance from center (151.294499-63.569416)[FK5/J2000]	[ucd=pos.angDistance]
+#Column	KIC	(I8)	[1,13161029] KIC identifier (running number)	[ucd=meta.id;meta.main]
+#Column	RAJ2000	(F10.6)	Right Ascension (J2000)	[ucd=pos.eq.ra;meta.main]
+#Column	DEJ2000	(F10.6)	Declination (J2000)	[ucd=pos.eq.dec;meta.main]
+#Column	umag	(F6.3)	? Estimated magnitude in SDSS-u band (2)	[ucd=phot.mag;em.opt.U]
+#Column	gmag	(F6.3)	? Estimated magnitude in SDSS-g band (2)	[ucd=phot.mag;em.opt.B]
+#Column	rmag	(F6.3)	? Estimated magnitude in SDSS-r band (2)	[ucd=phot.mag;em.opt.R]
+#Column	imag	(F6.3)	? Estimated magnitude in SDSS-i band (2)	[ucd=phot.mag;em.opt.I]
+#Column	Jmag	(F6.3)	? Magnitude in 2MASS J band	[ucd=phot.mag;em.IR.J]
+#Column	Kmag	(F6.3)	? Magnitude in 2MASS K band	[ucd=phot.mag;em.IR.K]
+#Column	kepmag	(F6.3)	? Estimated magnitude in Kepler band	[ucd=phot.mag;em.opt]
+#Column	sg	(I1)	[0,1] flags galaxy(1)/star(0) class	[ucd=src.class.starGalaxy]
+#Column	v	(I1)	[0,1] flag variable (1)	[ucd=meta.code;src.var]
+#Column	aq	(I1)	[0,6] Number of astrophysical parameters	[ucd=meta.number]
+#Column	fv	(I1)	[0,2] outside (0) or inside (1,2) Kepler field of view (2 = Kepler Target)	[ucd=meta.note]

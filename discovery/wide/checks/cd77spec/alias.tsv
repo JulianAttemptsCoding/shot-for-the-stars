@@ -1,0 +1,51 @@
+#
+#   VizieR Astronomical Server vizier.cfa.harvard.edu
+#    Date: 2026-12-18T21:13:33 [V7.6.1]
+#   In case of problem, please report to:	cds-question@unistra.fr
+#
+#
+#Coosys	J2000:	eq_FK5 J2000
+#INFO	service_protocol=ASU	  IVOID of the protocol through which the data was retrieved
+#INFO	request_date=2026-12-18T21:13:33	  Query execution date
+#INFO	request=https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=III%2F286%2Fallvis&-out.max=60&APOGEE=2M15234885-7823452	  Full request URL
+#INFO	contact=cds-question@unistra.fr	  Email or URL to contact publisher
+#INFO	server_software=VizieR/7.6.1	  Software version
+#INFO	publisher=CDS	  Data centre that produced the VOTable
+
+#RESOURCE=yCat_3286
+#Name: III/286
+#Title: APOGEE-2 DR17 final allStar catalog (Abdurro'uf+, 2022)
+#INFO	ivoid=ivo://cds.vizier/iii/286	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/iii/286	    IVOID of underlying data collection
+#INFO	creator=Abdurro&apos;uf et al.	    First author or institution
+#INFO	cites=bibcode:2022ApJS..259...35A	    Article or Data origin sources
+#INFO	journal=ApJS	    Journal name
+#INFO	original_date=2022	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/III/286	    Dataset landing page
+#INFO	publication_date=2026-02-17	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	III_286_allvis:
+#Name: III/286/allvis
+#Title: Summary information for every visit of each star in APOGEE-2 DR17
+#Column	APOGEE	(A19)	2MASS-style object name (APOGEE_ID)	[ucd=meta.id;meta.main]
+#Column	Visit	(a56)	Unique apVisit identifier (VISIT_ID) (G1)	[ucd=meta.id]
+#Column	Tel	(A6)	Telescope used for observation (apo25m, lco25m, apo1m) (TELESCOPE)	[ucd=instr.setup]
+#Column	Loc	(I5)	[1/7254]? Field location ID (LOCATION_ID)	[ucd=obs.field]
+#Column	RAJ2000	(F10.6)	? Right ascension (J2000) (RA)	[ucd=pos.eq.ra;meta.main]
+#Column	DEJ2000	(F10.6)	? Declination (J2000) (DEC)	[ucd=pos.eq.dec;meta.main]
+#Column	Ak	(F9.3)	[-4/10.2]? WISE all-sky K-band extinction (AK_WISE)	[ucd=phys.absorption]
+#Column	E(B-V)	(F9.3)	[0.002/62.4]? SFD E(B-V) (SFD_EBV)	[ucd=phot.color.excess]
+#Column	SNR	(F7.2)	[-1.4/1033]? Signal-to-noise ratio (SNR)	[ucd=stat.snr]
+#Column	SFlag	(I8)	[0/61868032] Star-level Flag (STARFLAG) (G2)	[ucd=meta.code]
+#Column	JD	(F11.3)	Julian Date (JD)	[ucd=time.epoch]
+#Column	Chi2	(F9.6)	[0/84] Chi^2^ of fit (CHISQ)	[ucd=stat.fit.chi2]
+#Column	RV	(F11.5)	[-1020/1020]? Derived radial velocity (VREL)	[ucd=phys.veloc;pos.heliocentric]
+#Column	e_RV	(F11.5)	[0/40257]? RV uncertainty (VRELERR)	[ucd=stat.error]
+#Column	VHelio	(F9.3)	[-1045/1050]? Derived barycentric RV (VHELIO)	[ucd=phys.veloc;pos.heliocentric]
+#Column	BC	(F8.4)	[-30.4/30.5]? Barycentric Correction (BC)	[ucd=phys.veloc;pos.barycenter]
+#Column	Teff	(F7.1)	[3500/40000]? Effective temperature (RV_TEFF)	[ucd=phys.temperature]
+#Column	logg	(F6.3)	[0/5]? Log of surface gravity (RV_LOGG)	[ucd=phys.gravity]
+#Column	[Fe/H]	(F6.3)	[-2.5/0.5]? Log of Fe/ abundance (RV_FEH)	[ucd=phys.abund.Fe]
+#Column	Chi2RV	(E11.4)	[0.3/5.7e+12]? Chi^2^ from RV fit (RV_CHI2)	[ucd=stat.fit.chi2]
+#Column	Ncomp	(I2)	[0/4]? Number of components identified from RV cross-correlations (N_COMPONENTS)	[ucd=stat.correlation]
+#Column	FlRV	(I4)	[0/2052] Bitmask for RV determination (RV_FLAG) (G2)	[ucd=meta.code]

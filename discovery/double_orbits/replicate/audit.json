@@ -1,0 +1,12 @@
+{
+  "all_rows": 133325,
+  "duplicate_rows": 0,
+  "original": 87878,
+  "excluded": 2250,
+  "tested": 131075,
+  "within180": 1649,
+  "before_disjoint": 10,
+  "disjoint": 10,
+  "nominal_controls": 1,
+  "plan": "28611a2bbb2739e93cf5a637aef404757f674b334aff3a2e50200a10ee2e8cf1"
+}

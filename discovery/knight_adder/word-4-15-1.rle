@@ -1,0 +1,16 @@
+#N Knight addition
+#C 4 bits. 15 + 1. Read after 1910 ticks.
+x = 831, y = 721, rule = MAPBCleWGEkSjNgEeiBhDCAJEijSDKxzDLJFECBsDBAJJAohOiAAyKBJJIIgAJAoBBIBiKBJAgIooIA4BJAqAAIoA
+827bo2bo$826bo3bo$827b4o$830bo39$303bo2bo$303bo3bo$303b4o$303bo24$294b
+2o$291bob2o$291bob3o71$626b2o$627b2obo$626b3obo40$222b2o$219bob2o$219b
+ob3o24$208b4o$208bo2bo$208bob3o$209b4o52$73b4o$75bo$75bo$73bobo10b2o$7
+4bo$86b2o$85b3o$85bobo8b3o$96bo2bo$96bob2o$96b4o$98b2o7$426b4o$426bo2b
+o$425b3obo$425b4o39$136b4o$136bo2bo$136bob3o$137b4o19$50b2o2$50b2o$49b
+3o$49bobo8b3o$60bo2bo61b3o$60bob2o61b2o2bo$60b4o61bobobo$62b2o8b3o53bo
+$72b2o$72bobo$75bo$73b2o66$226b3o$224bo2b2o$224bobobo$225bo2$24b3o$24b
+o2bo$24bob2o$24b4o$26b2o8b3o$36b2o$36bobo$39bo$37b2o10bo$48bobo$50b2o$
+49b2o$49b2o25$53b3o$53b2o2bo$53bobobo$56bo24$43bo$42bo2b2o$43b4o$44bo1
+6$3o$2o$obo$3bo$b2o10bo$12bobo$14b2o$13b2o$13b2o$24bobo$24b2o$23bo2bo$
+23b3o10$23b3o$23bo2bo$24b2o$24bobo74$37b2o$39bo$36bobo$36b2o$36b3o31$6
+2b2o$60b4o$60bob2o$60bo2bo$60b3o31$85bobo$85b3o$86b2o2$86b2o30$110bo$1
+09bobo$111bo$111bo$109b4o!

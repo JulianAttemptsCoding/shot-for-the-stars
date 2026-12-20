@@ -1,0 +1,30 @@
+id,stated,initial,minimum,flags,lower_flips,upper_flips
+680,14,14,14,unneeded_lower unneeded_upper,B2e B2i B2k B2n B5a B5c B5e B5i B5j B5k B5n B5q B5y S1c S3c S3e S3i S3j S3k S3n S3q S3r S3y S5a S5c S5e S5j S5k S5n S5q S5y,B3c B3e B3j B3k B4a B4c B4e B4j B4k B4q B4r B4t B4w B4y B4z B6c B6e B6i B6k B6n B7c B7e B8 S2c S2e S2i S2k S2n S4c S4e S4i S4j S4k S4n S4q S4t S4w S4y S4z S6e S6i S6k S6n S7c S8
+2254,72,72,72,unneeded_lower unneeded_upper,B2i B6i B6k B6n S3c S3k S3q S3y S7c,B3c B3e B4c B4e B4j B4q B5i B5k B5n B5y B7c B8 S2n S4c S4e S5r S5y S6c S6e S6i S6n S8
+2499,811,811,811,unneeded_lower unneeded_upper,S4q S5k S6n,B8 S8
+2926,1500,1500,1500,unneeded_upper,,B8 S8
+3097,224,224,224,unneeded_lower unneeded_upper,B6c B6e B6i B6k B7c,B4c B4e B5c B8 S4c S4n S4w S4z S5y S6e S6i S6n S7c S8
+3703,118,118,118,unneeded_lower unneeded_upper,S3y S6c S6e S6i S6k S6n S7e,B3e B4c B4k B4t B4z B5c B5e B5j B5k B6c B6e B7c B7e B8 S2n S4c S4e S4t S5a S5c S5k S5n S5y
+3918,152,152,152,unneeded_lower unneeded_upper,B5i B5j B5k B6c B6e B6i B6k,B4c B7c B7e B8 S3e S4c S4n S5c S5e S5k S5r S5y S6a S6c S6e S6i S6k S6n S7c S7e S8
+4461,88,88,88,unneeded_lower unneeded_upper,S4c S4i S4q S4z,B3e B3q B3y B4c B4q B5c B5j B5k B5y B6n B8 S3e S3j S5e S5i S5k S6n S8
+4816,1276,1276,1276,unneeded_lower unneeded_upper,S5a,B5i B6n B7c B8 S6k S6n
+5403,150,150,150,unneeded_lower unneeded_upper,S3k S6i S6n,B4e B5y B6c B6e B6n B8 S2n S4c S4e S4w S5c S5e S5k S5y S8
+5705,748,748,748,unneeded_lower unneeded_upper,B2n S4c S4e,B4q
+6073,38,38,38,unneeded_lower unneeded_upper,B2i B2n B4a B4j B4k B4y B4z S2n S3c S3e S3q S3y,B3c B3e B3k B3r B5c B5e B5i B5k B5n B5q B5r B5y B6c B6e B6i B6n B7c B8 S4c S4e S4j S4k S4n S4t S4y S4z S5c S5e S5k S5n S5r S5y S6e S6i
+6385,190,190,190,unneeded_lower unneeded_upper,B4c B4i S6a S6c S6e S6i S6n,B5c B5j B5n B5r B5y B6a B6c B6e B6i B6k B6n B7c B7e B8 S4c S4e S4j S4k S4n S4q S4y S4z S5e S5j S5r S5y S7e S8
+6558,542,542,542,unneeded_upper,,B4c
+6664,108,108,108,unneeded_lower unneeded_upper,B2n B6c B6e B6i B6k S3c S3y S6c S6e S6i,B3c B3e B3k B4e B4q B4r B5a B5c B5e B5k B5n B5q B5y B7c B7e B8 S4c S4j S4k S4q S5c S5e S5j S5k S5q S5y S7c S7e S8
+7622,8,10,10,population unneeded_lower unneeded_upper,B4a B4c B4e B4i B4j B4k B4q B4r B4w B4y B4z,B3e B3k B5a B5c B5e B5j B5k B5n B5q B5r B5y B6a B6c B6e B6i B6k B6n B7c B7e B8 S1e S2c S2e S2i S2n S3a S3c S3k S3n S3q S3r S3y S4c S4i S4j S4k S4n S4q S4t S4y S4z S5c S5e S5j S5k S5n S5q S5r S6a S6e S6i S6n S7c S7e S8
+7976,134,134,134,unneeded_lower unneeded_upper,B6a B6c B6e B6i B6n S2n S5a S5c S5e S5k S5r S5y S6a S6e S6i S6k S6n,B3k B4c B4e B4j B5c B5i B5k B7c B7e B8 S3c S3e S3k S4c S4i S4y S4z S7c S7e S8
+8407,616,616,616,unneeded_lower unneeded_upper,S5a S5c S5n S5q S6e S6k S6n S7c,B5k S8
+8530,66,80,80,population unneeded_lower unneeded_upper,S2c,B3c B4c B4e B4k B5c B5e B5k B5q B5r B6c B6e B6i B6k B7c B8 S3c S3k S4c S4e S4y S5e S5n S5y S6c S6e S6i S6k S6n S7e S8
+8645,268,268,268,unneeded_lower unneeded_upper,S4c S4q S4r S4w S5a S5j S5k S5n S5q S6k S6n,B4e B4w B5j B7c S7e S8
+10686,36,36,36,unneeded_lower unneeded_upper,B2n S3c S3e S3i S3j S3k S3n S3q S3r S3y,B3c B3e B3k B3y B4c B4e B4j B4k B4q B4r B4w B5a B5c B5e B5j B5k B5n B5q B5y B6a B6c B6n B7c B7e B8 S2c S2n S4c S4e S4k S4t S4w S4y S4z S5a S5c S5e S5j S5k S5r S5y S6c S6e S6i S6k S6n S7c S7e S8
+11060,28,28,28,unneeded_lower unneeded_upper,B2i B2n B5a B5c B5e B5i B5j B5k B5r B5y B6c B6e B6i B6n S3c S3e S3i S3y,B3c B3e B3k B3q B3r B3y B4c B4e B4j B4k B4q B4r B4t B7c B7e B8 S2c S2i S2n S4a S4c S4e S4i S4j S4k S4n S4t S4w S4y S4z S5a S5c S5e S5k S5r S5y S6c S6e S6i S6n S7c S7e S8
+11735,456,456,456,unneeded_lower unneeded_upper,B7c S4e,B6n S5a S5c S6c S6e S6i S6k S6n S7e S8
+11777,296,296,296,unneeded_lower unneeded_upper,S7c,B3e B4c B4e B8 S4c S4e S5i S5k S5y S6c S6i S8
+14214,468,498,498,population upper_fails,,S5i
+14270,112,112,112,unneeded_upper,,S2c
+15480,132,156,156,population,,
+18221,390,432,432,population lower_fails unneeded_lower unneeded_upper,B5i B6c B6n,S3i S5c S5y
+19336,118,126,126,population,,
