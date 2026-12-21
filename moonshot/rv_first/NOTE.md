@@ -78,9 +78,12 @@ most DR4 SB1 brown-dwarf orbits with P < 2 d are spurious.
 
 ## Caveats
 
-- **TOI completeness:** a TOI requires a pipeline detection. Brown-dwarf transits of 0.5–3% on G < 13.5 dwarfs with
-  P < 2 d give dozens of events per sector, so the SPOC and QLP searches should detect
-  nearly all of them.
+- **TOI completeness, measured:** the same cross-match recovers 53 of the 54 known transiting giant planets
+  (R > 0.7 R_J) with P < 2 d around G < 13.5 FGK stars as TOIs or CTOIs at their period (98%; NASA Exoplanet
+  Archive). At 3–10 d it recovers 330 of 337 (98%). So TESS would not miss brown-dwarf transits at these periods.
+- **Deep stellar eclipses are different:** they are often vetted out before becoming TOIs, so the test only works for
+  planet-like depths. Stellar-mass SB1 orbits at P < 2 d match TOIs only 2% of the time, against an eclipse
+  probability of about 1.
 - **Grazing transits:** these are shallower and V-shaped, and could be labelled EB. We count TOIs of any disposition,
   so those are included.
 - **Deconvolution assumptions:** it assumes equal detectability at fixed m₂ sin i. Selection on K would reduce the
@@ -97,6 +100,7 @@ checked the results.
 - Damerdji, Y., Gosset, E., et al. 2026, A&A, Gaia DR4: Single-lined spectroscopic binaries and multiple systems
   (arXiv:2612.07386)
 - Guerrero, N. M., et al. 2021, ApJS, 254, 39
+- NASA Exoplanet Archive 2026, Planetary Systems Composite Parameters, doi:10.26133/NEA13
 - Burke, C. J., et al. 2020, tess-point, ASCL:2003.001
 - Lucy, L. B. 1974, AJ, 79, 745
 - Richardson, W. H. 1972, JOSA, 62, 55

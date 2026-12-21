@@ -39,6 +39,9 @@ DATAMODEL_STANDARD zips of 50 stars each; `gaia_search.py`), with TESS confirmin
   seen.
 - **Eccentricity control:** among P < 2 d orbits, 41% of stellar-mass SB1s have e < 0.05, against 3% of the
   brown-dwarf-range ones (median e 0.06 vs 0.31).
+- **TOI completeness:** the same cross-match recovers 53 of 54 (98%) known transiting giants with P < 2 d,
+  G < 13.5, FGK (`known_hj.csv`). The all-mass control (`control_match.py`) shows deep stellar eclipses at P < 2 d rarely
+  become TOIs, so the test applies to planet-like depths only.
 - **TESS coverage:** 98% of the targets are observed (median 3 sectors; tess-point).
 - **Prior art:**
   - Gaia SB1 paper (arXiv:2612.07386): notes "numerous spurious solutions … at short orbital periods and small
