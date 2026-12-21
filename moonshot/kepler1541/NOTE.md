@@ -24,7 +24,7 @@ TOI-5761.01 (TIC 428703516, T = 11.7) is a K1 V star (5,220 K, 0.79 R☉) at 193
 
 In the TESS 2-min and 200-s data the dip lasts 3.6 h, matching a point-like body crossing behind the star. Its ingress is ≤ 10 min: 45–80 min is disfavoured by Δχ² = 15–24, and a 0.58 M☉ M dwarf would need ≳ 75 min. At phase 0.5 the flux dips by 519 ± 414 ppm (empirical error), whereas an M-dwarf companion in this nearly circular orbit would produce a transit of ≥ 10,000 ppm.
 
-The companion is therefore a white dwarf. Its TESS-band flux share implies T_WD ≈ 15,000 K. Self-lensing should make the white dwarf's transit a net ~300 ppm brightening at phase 0.5. The data lie 2σ below this, so the lensing signal is not yet tested. Ultraviolet photometry (the white dwarf should be NUV ≈ 16) or a blue spectrum would confirm it.
+The companion is therefore a white dwarf. Its TESS-band flux share implies T_WD ≈ 15,000 K. Self-lensing should make the white dwarf's transit a net ~300 ppm brightening at phase 0.5. The data lie 2σ below this, but the phase-0.5 flux is limited by systematics: single events differ by up to 1.5 ppt between TESS pipelines. So the lensing signal is not yet tested. Ultraviolet photometry (the white dwarf should be NUV ≈ 16) or a blue spectrum would confirm it.
 
 **Figure 1.** Rows: Kepler-1541 (top) and TOI-5761.01 (bottom). (a) Gaia DR4 RVS velocities folded on the photometric ephemeris (phase 0 = observed dip), with a circular fit. (b) Photometry at the dip, in 30-minute bins. (c) The same at phase 0.5. The grey band marks the dip duration.
 

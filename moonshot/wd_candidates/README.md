@@ -28,7 +28,7 @@ Search: TOI PC/APC with K_lock < −5σ, |quad| < 3, χ²_red < 3 and ephemeris 
 **Simplest test for Julian or a collaborator:** a Swift/UVOT or other UV image, or a blue spectrum showing
 WD Balmer lines. Either would confirm the white dwarf.
 
-## TOI-5269.01 (TIC 359321688): weaker candidate
+## TOI-5269.01 (TIC 359321688): rejected (22 Dec), see the end of this file
 
 The host is an A star (Teff 8,524 K, R 2.25 R☉). P = 2.734 d, and the Gaia SB1 orbit has K₁ = 29.7 ± 2.6 km/s
 (significance 11). K_lock = −28.7 ± 2.8, so the dip is again in antiphase. The implied mass is 0.29–0.34 M☉,
@@ -65,3 +65,24 @@ variation at 2.7 d distorts the detrending. Needs a dedicated light-curve model.
   natural there.
 - **Lesson:** a Gaia DR4 transit candidate can be the secondary eclipse of an EB whose primary eclipse Gaia's sampling
   missed. Always check TESS at both conjunctions.
+
+## TOI-5269.01 rejected: V-shaped dip (22 Dec 2026, `ingress_masked.py`)
+- **Method:** per-sector orbital harmonics (k = 1–3) fitted with both conjunctions masked, then a trapezoid on the
+  residuals. SPOC 2-min S81 and QLP S40, 41 and 54.
+- **Dip:** depth 3,330 ± 300 ppm, T14 4.45 h, fully V-shaped. A compact occulter (ingress ≤ 10 min) is disfavoured by
+  Δχ² ≥ 47; an M-dwarf-like ingress of 60 min only by 15.
+- **Phase 0.5:** a 297 ± 83 ppm dip (3.6σ).
+- **Modulation:** the cos 2πφ term is +240 to +1,320 ppm in all four sectors, i.e. brightest at the dip. That is an
+  irradiated companion seen behind the star, which a compact white dwarf can't produce.
+- **Verdict:** a grazing EB with an extended (M-dwarf) companion, not an EL CVn pre-He white dwarf.
+- **Prior art:** not in the TESS EL CVn catalogue (arXiv:2412.08877; checked against its LaTeX source).
+- **Positive control:** the same script on TOI-5761.01 gives a box-shaped dip, ingress 1.0 ± 6.5 min (45 min
+  disfavoured by Δχ² = 20), matching the earlier analysis.
+
+## TOI-5761.01 phase 0.5: systematics-limited (robustness check)
+- The harmonic method gives a 757 ± 254 ppm dip at phase 0.5. With P = 19.5 d the harmonics are degenerate with the
+  per-sector trends, so this number is not reliable.
+- Per-event local baselines (`local_events.py`) give −535 to +1,884 ppm, depending on the event, the pipeline (the same
+  S73 event is +357 ppm in SPOC 2-min and +1,884 in TESS-SPOC 200-s) and the baseline order.
+- The transit conjunction sits at phase 0.5014 (e cos ω = −0.002), +0.6 h [−2.7, +4.1] from phase 0.5.
+- **Conclusion:** phase 0.5 can't currently be measured better than about ±500 ppm. The note says so.
