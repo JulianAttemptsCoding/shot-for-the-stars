@@ -18,7 +18,7 @@
 
 ## Results
 
-**Validation.** Gaia vs published masses (M_J): TOI-5882 b 21 vs 22.0; KELT-1 b 32 vs 27.2; TOI-852 b 48 vs 53.7; TOI-2119 b 64 vs 64.4; TOI-2533 b 77 vs 74.9; TOI-2521 b 79 vs 77.5; TOI-2336 b 83 vs 69.9; TOI-1608 b 85 vs 90.7. The median ratio is 1.00 with about 10% scatter. Phase-locked K matches the SB1 K₁ for 241 TOIs: median ratio 0.98, robust scatter 4%. Against 69 published RV semi-amplitudes (NASA Exoplanet Archive) the pulls have median −0.07 and robust σ 0.89; the two >3σ outliers, HAT-P-2 b and TOI-2005 b, are eccentric (e ≈ 0.5), where the circular model fails.
+**Validation.** Gaia vs published masses (M_J): TOI-5882 b 21 vs 22.0; KELT-1 b 32 vs 27.2; TOI-852 b 48 vs 53.7; TOI-2119 b 64 vs 64.4; TOI-2533 b 77 vs 74.9; TOI-2521 b 79 vs 77.5; TOI-2336 b 83 vs 69.9; TOI-1608 b 85 vs 90.7. The median ratio is 1.00 with about 10% scatter. Phase-locked K matches the SB1 K₁ for 241 TOIs: median ratio 0.98, robust scatter 4%. The sign of the phase-locked K agrees with the conjunction predicted by the Gaia SB1 elements (t_periastron, ω) for all 292 TOIs where both are decisive. Against 69 published RV semi-amplitudes (NASA Exoplanet Archive) the pulls have median −0.07 and robust σ 0.89; the two >3σ outliers, HAT-P-2 b and TOI-2005 b, are eccentric (e ≈ 0.5), where the circular model fails.
 
 **Brown-dwarf-mass companions to TOIs** (planet candidates plus published controls). The flags are: chi2 (χ²_red > 2), few (< 20 RVs), sec (secondary > 3σ), oe (|odd − even| > 3σ) and lc-sparse (< 3 transits measured). "Radius (soft)" marks a catalog R_p outside 0.65–1.6 R_J. Catalog radii are unreliable (TOI-852 b: 0.57 vs 0.83 R_J published).
 
