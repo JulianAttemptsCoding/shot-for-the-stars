@@ -1,0 +1,116 @@
+accession,species,family,n_genomes,any_registered,binomials_in_cluster,date,category,submitter,level,contigs,size_mb,gc,source,placeholder_genus,cluster_in_r214
+GB_GCA_963692915.1,s__JAHRAL01 sp963692915,f__Nitrosopumilaceae,1,False,,2023-12-06,derived from metagenome,WELLCOME SANGER INSTITUTE,Complete Genome,1,1.64,59.4,none,True,False
+GB_GCA_003584625.1,s__Methanothermobacter_A sp003584625,f__DSM-23052,8,False,,2016-12-07,derived from metagenome,Tokyo University of Pharmacy and Life Sciences,Complete Genome,1,1.52,39.8,thermophilic anaerobic digester,False,True
+GB_GCA_965216075.1,s__Nitrosopumilus sp965216075,f__Nitrosopumilaceae,3,False,,2025-03-20,derived from metagenome,WELLCOME SANGER INSTITUTE,Complete Genome,1,1.89,53.5,none,False,False
+GB_GCA_965209085.1,s__JAJIZT01 sp965209085,f__Nitrosopumilaceae,1,False,,2025-03-14,derived from metagenome,WELLCOME SANGER INSTITUTE,Complete Genome,1,1.69,41.2,none,True,False
+GB_GCA_965238195.1,s__Nitrosopumilus sp965238195,f__Nitrosopumilaceae,2,False,,2025-04-09,derived from metagenome,WELLCOME SANGER INSTITUTE,Complete Genome,1,1.7,33.0,none,False,False
+RS_GCF_003351865.1,s__Methanofervidicoccus sp003351865,f__Methanococcaceae,1,False,,2018-08-01,none,The Third Institute of State Oceanic Administration (SOA),Complete Genome,1,1.5,35.1,sediment,False,True
+GB_GCA_026625165.1,s__MVRE01 sp026625165,f__Methanospirillaceae,1,False,,2022-12-04,derived from metagenome,University of Toronto,Complete Genome,1,2.17,52.0,Contaminated sediments from an oil refinery in Oklahoma; USA,True,False
+RS_GCF_018128925.1,s__HKST03 sp018128925,f__Nitrosopumilaceae,1,False,,2021-04-22,none,Korea Institute of Geoscience and Mineral Resources,Complete Genome,1,1.65,34.9,Beach,True,True
+GB_GCA_965206845.1,s__CAYGAM01 sp965206845,f__Nitrosopumilaceae,7,False,,2025-03-14,derived from metagenome,WELLCOME SANGER INSTITUTE,Complete Genome,1,1.65,57.1,none,True,False
+RS_GCF_965262695.1,s__Nitrosopumilus sp965262695,f__Nitrosopumilaceae,1,False,,2025-05-15,derived from metagenome,WELLCOME SANGER INSTITUTE,Complete Genome,1,1.59,33.9,none,False,False
+GB_GCA_965212015.1,s__Cenarchaeum sp965212015,f__Nitrosopumilaceae,1,False,,2025-03-17,derived from metagenome,WELLCOME SANGER INSTITUTE,Complete Genome,1,1.76,51.1,none,False,False
+GB_GCA_965215075.1,s__Nitrosopumilus sp965215075,f__Nitrosopumilaceae,1,False,,2025-03-20,derived from metagenome,WELLCOME SANGER INSTITUTE,Complete Genome,1,1.61,34.0,none,False,False
+RS_GCF_038446525.1,s__Methanolobus sp038446525,f__Methanosarcinaceae,2,False,,2024-04-26,none,Institute of oceanology,Complete Genome,1,3.05,40.1,none,False,False
+RS_GCF_018623055.1,s__Halorubrum sp018623055,f__Haloferacaceae,1,False,,2021-06-02,none,"Institute of Oceanology, Chinese Academy of Sciences",Complete Genome,1,3.06,68.7,Yuncheng Salt Lake,False,True
+RS_GCF_006740685.1,s__Nitrosopumilus sp006740685,f__Nitrosopumilaceae,1,False,,2019-07-08,none,Korea Institute of Geoscience and Mineral Resources,Complete Genome,1,1.5,33.8,Marine water column,False,True
+GB_GCA_951812655.1,s__Nitrosopumilus sp951812655,f__Nitrosopumilaceae,1,False,,2023-06-13,derived from metagenome,WELLCOME SANGER INSTITUTE,Complete Genome,1,1.67,38.0,Sponge: Oscarella lobularis,False,False
+RS_GCF_000151205.2,s__Thermococcus sp000151205,f__Thermococcaceae,1,False,,2011-09-08,none,Moore Foundation,Complete Genome,1,2.09,54.8,2600 m depth,False,True
+GB_GCA_965223805.1,s__HKST03 sp965223805,f__Nitrosopumilaceae,1,False,,2025-03-22,derived from metagenome,WELLCOME SANGER INSTITUTE,Complete Genome,1,2.16,34.0,none,True,False
+RS_GCF_038022665.1,s__Methanolobus sp038022665,f__Methanosarcinaceae,1,False,,2024-04-09,none,Institute of oceanology,Complete Genome,1,2.85,44.1,none,False,False
+GB_GCA_000499765.1,s__Methanobacterium sp000499765,f__Methanobacteriaceae,4,False,,2013-11-14,none,irena.maus,Complete Genome,1,2.03,39.7,none,False,True
+GB_GCA_942493015.1,s__Methanosarcina sp942493015,f__Methanosarcinaceae,5,False,,2022-10-28,derived from metagenome,Center for Microbial Communities,Complete Genome,1,3.69,40.4,none,False,False
+GB_GCA_003491285.1,s__UBA117 sp002494785,f__Methanobacteriaceae,3,False,,2018-09-07,derived from metagenome,Japan Agency for Marine-Earth Science and technology,Complete Genome,1,2.17,33.4,Brine-fed electro-methanogenic bioreactor BR12,True,True
+RS_GCF_000263735.1,s__Pyrococcus sp000263735,f__Thermococcaceae,1,False,,2012-05-22,none,Kyung Hee University,Complete Genome,1,1.74,42.3,none,False,True
+GB_GCA_965205675.1,s__Nitrosopumilus sp965205675,f__Nitrosopumilaceae,1,False,,2025-03-14,derived from metagenome,WELLCOME SANGER INSTITUTE,Complete Genome,1,2.01,33.7,none,False,False
+GB_GCA_963675495.1,s__Methanolobus sp963675495,f__Methanosarcinaceae,1,False,,2023-11-18,derived from metagenome,WELLCOME SANGER INSTITUTE,Complete Genome,1,2.87,40.5,none,False,False
+GB_GCA_028279745.1,s__JANQNC01 sp028279745,f__JANQNC01,1,False,,2023-01-30,derived from metagenome,The University of Melbourne,Contig,1,1.3,35.6,Coral skeleton,True,False
+RS_GCF_023016325.1,s__Methanonatronarchaeum sp004212035,f__Methanonatronarchaeaceae,3,False,,2022-04-17,none,Research Center of Biotechnology RAS,Complete Genome,1,1.4,42.2,hypersaline soda lakes in Kulunda Steppe (Altai; Russia).,False,True
+RS_GCF_035621495.1,s__Thermococcus_B sp035621495,f__Thermococcaceae,1,False,,2024-01-14,none,"Institute of Deep-Sea Science and Engineering, CAS",Complete Genome,1,2.03,41.7,none,False,False
+RS_GCF_003491305.1,s__Methanobacterium sp003491305,f__Methanobacteriaceae,1,False,,2018-09-07,derived from metagenome,Japan Agency for Marine-Earth Science and technology,Complete Genome,1,2.42,41.4,Brine-fed electro-methanogenic bioreactor BA12,False,True
+RS_GCF_013407275.1,s__Nitrosotenuis sp013407275,f__Nitrosopumilaceae,1,False,,2020-07-13,none,University of Washington,Complete Genome,1,1.83,41.3,sediment,False,True
+RS_GCF_051933805.1,s__Thermogladius sp051933805,f__Desulfurococcaceae,1,False,,2025-08-13,none,Research Center of Biotechnology RAS,Chromosome,1,1.33,45.2,none,False,False
+RS_GCF_003268005.1,s__Methanosphaera sp003268005,f__Methanobacteriaceae,3,False,,2018-06-26,none,University of Queensland,Complete Genome,1,2.87,32.9,rumen fluid,False,True
+GB_GCA_000830275.1,s__GW2011-AR10 sp000830275,f__GW2011-AR10,3,False,,2015-01-29,derived from metagenome,"Banfield Lab, University of California, Berkeley",Complete Genome,1,1.24,43.1,groundwater,True,True
+RS_GCF_045291275.1,s__Methanolobus sp045291275,f__Methanosarcinaceae,1,False,,2024-11-26,none,Institute of oceanology,Complete Genome,1,2.75,42.2,none,False,False
+RS_GCF_000211475.1,s__Pyrococcus sp000211475,f__Thermococcaceae,1,False,,2011-04-29,none,Korea Ocean Research and Development Institute,Complete Genome,1,1.86,42.7,hydrothermal vent area; 1650 m depth,False,True
+GB_GCA_965203395.1,s__VYCS01 sp965203395,f__Nitrosopumilaceae,1,False,,2025-03-14,derived from metagenome,WELLCOME SANGER INSTITUTE,Complete Genome,1,2.74,60.7,none,True,False
+RS_GCF_000327505.1,s__Aciduliprofundum sp000327505,f__Aciduliprofundaceae,2,False,,2012-12-21,none,JGI,Complete Genome,1,1.44,44.1,none,False,False
+GB_GCA_963667555.1,s__Methanolobus sp963667555,f__Methanosarcinaceae,1,False,,2023-11-17,derived from metagenome,WELLCOME SANGER INSTITUTE,Complete Genome,1,3.29,41.1,none,False,False
+GB_GCA_038874135.1,s__0-14-0-80-44-23 sp038874135,f__0-14-0-80-44-23,7,False,,2024-04-30,derived from metagenome,The University of Texas at Austin,Contig,1,0.91,40.8,none,True,False
+RS_GCF_000970045.1,s__MTP4 sp000970045,f__Methanosarcinaceae,3,False,,2015-04-07,none,University of Illinois at Urbana-Champaign,Complete Genome,1,4.21,45.9,none,True,True
+GB_GCA_963676045.1,s__Methanogranum sp963676045,f__Methanomethylophilaceae,2,False,,2023-11-18,derived from metagenome,WELLCOME SANGER INSTITUTE,Complete Genome,1,1.59,46.0,none,False,False
+GB_GCA_965262905.1,s__Nitrosopumilus sp965262905,f__Nitrosopumilaceae,1,False,,2025-04-26,derived from metagenome,WELLCOME SANGER INSTITUTE,Complete Genome,1,2.17,32.9,none,False,False
+GB_GCA_965197525.1,s__Nitrosopumilus sp965197525,f__Nitrosopumilaceae,1,False,,2025-03-10,derived from metagenome,WELLCOME SANGER INSTITUTE,Complete Genome,1,2.21,39.6,none,False,False
+GB_GCA_014075315.1,s__Nitrosopumilus sp014075315,f__Nitrosopumilaceae,3,False,,2020-08-05,derived from metagenome,VICTORIA UNIVERSITY WELLINGTON,Chromosome,1,1.92,36.9,marine sponge,False,True
+GB_GCA_965238275.1,s__Nitrosopumilus sp965238275,f__Nitrosopumilaceae,5,False,,2025-04-09,derived from metagenome,WELLCOME SANGER INSTITUTE,Complete Genome,1,2.22,52.7,none,False,False
+RS_GCF_002214525.1,s__Thermococcus sp002214525,f__Thermococcaceae,1,False,,2017-07-05,none,Ecole Normale Superieure de Lyon,Complete Genome,1,1.52,54.9,hydrothermal sediment,False,True
+RS_GCF_001484685.1,s__Thermococcus_A sp001484685,f__Thermococcaceae,2,False,,2016-01-04,none,Hotzyme,Complete Genome,1,1.96,44.6,hot spring,False,True
+GB_GCA_963662625.1,s__JAPOPJ01 sp963662625,f__Nitrosopumilaceae,1,False,,2023-11-17,derived from metagenome,WELLCOME SANGER INSTITUTE,Complete Genome,1,1.86,63.4,none,True,False
+GB_GCA_963667985.1,s__Methanocorpusculum sp963667985,f__Methanocorpusculaceae,1,False,,2023-11-17,derived from metagenome,WELLCOME SANGER INSTITUTE,Complete Genome,1,1.76,50.0,none,False,False
+GB_GCA_001560915.1,s__Methanomethylophilus sp001560915,f__Methanomethylophilaceae,6,False,,2016-02-12,none,AgResearch Ltd.,Complete Genome,1,1.94,54.0,rumen fluid,False,True
+GB_GCA_963666025.1,s__Methanobacterium sp963666025,f__Methanobacteriaceae,1,False,,2023-11-17,derived from metagenome,WELLCOME SANGER INSTITUTE,Complete Genome,1,2.95,38.3,none,False,False
+GB_GCA_001563305.1,s__Methanoprimaticola sp001563305,f__Methanomethylophilaceae,1,False,,2016-02-18,derived from metagenome,"AgResearch, Grasslands Research Institute",Complete Genome,1,1.59,55.5,Ovine rumen,False,True
+RS_GCF_000221185.1,s__Thermococcus sp000221185,f__Thermococcaceae,1,False,,2011-07-22,none,"Key Laboratory of Marine Biogenetic Resources, Third Institute of Oceanography, State Oceanic Administration (SOA),PR China",Complete Genome,1,2.01,56.1,none,False,True
+GB_GCA_963676235.1,s__JALNYB01 sp963676235,f__Methanomethylophilaceae,2,False,,2023-11-18,derived from metagenome,WELLCOME SANGER INSTITUTE,Complete Genome,1,1.66,42.5,none,True,False
+RS_GCF_051131135.1,s__Thermogladius sp023256015,f__Desulfurococcaceae,4,False,,2025-06-29,none,Research Center of Biotechnology RAS,Complete Genome,1,1.33,56.6,none,False,True
+GB_GCA_030168595.1,s__Methanomethylophilus sp001481295,f__Methanomethylophilaceae,18,False,Methanomethylophilus alvi,2023-06-05,none,Nanjing Agricultural University,Complete Genome,1,1.77,60.3,abomasum digesta,False,True
+GB_GCA_001761425.1,s__JBDGSM01 sp001761425,f__Nanosalinaceae,1,False,,2016-10-12,derived from metagenome,University of Maryland,Complete Genome,1,1.12,46.4,Halite rock,True,True
+RS_GCF_000969965.1,s__Methanosarcina sp000969965,f__Methanosarcinaceae,2,False,,2015-04-07,none,University of Illinois at Urbana-Champaign,Complete Genome,1,4.14,41.7,none,False,True
+GB_GCA_030168575.1,s__Methanoprimaticola sp015063125,f__Methanomethylophilaceae,4,False,,2023-06-05,none,Nanjing Agricultural University,Complete Genome,1,1.66,53.5,rumen digesta,False,True
+GB_GCA_965248185.1,s__Nitrosopumilus sp965248185,f__Nitrosopumilaceae,1,False,,2025-04-17,derived from metagenome,WELLCOME SANGER INSTITUTE,Complete Genome,1,1.89,36.8,none,False,False
+RS_GCF_029229925.1,s__Halorhabdus sp029229925,f__Haloarculaceae,2,False,,2023-03-17,none,Consiglio nazionale delle ricerche,Complete Genome,1,2.83,63.4,ENVO:01001050,False,False
+RS_GCF_019693215.1,s__IM2453 sp019693215,f__Salinarchaeaceae,1,False,,2021-08-19,none,Chinese academy of science,Complete Genome,1,2.66,47.4,soda lake,True,True
+RS_GCF_052056915.1,s__MTP4 sp052056915,f__Methanosarcinaceae,1,False,,2025-08-16,none,Shenzhen University,Complete Genome,1,4.15,46.2,none,True,False
+RS_GCF_052057775.1,s__Methanococcoides sp052057775,f__Methanosarcinaceae,1,False,,2025-08-16,none,Shenzhen University,Complete Genome,1,2.47,44.4,none,False,False
+RS_GCF_052057765.1,s__Methanosarcina sp052057765,f__Methanosarcinaceae,1,False,,2025-08-16,none,Shenzhen University,Complete Genome,1,5.08,43.3,none,False,False
+GB_GCA_009911715.1,s__Methanoprimaticola sp006954425,f__Methanomethylophilaceae,57,False,,2020-01-22,none,CSIRO,Complete Genome,1,1.89,59.5,Chicken caecum,False,True
+GB_GCA_000350305.1,s__Methanomethylophilus sp000350305,f__Methanomethylophilaceae,1,False,,2013-04-02,none,CSIRO Livestock Industries,Complete Genome,1,1.46,58.3,digesta samples from rumen,False,True
+GB_GCA_963703015.1,s__Methanobacterium_B sp963703015,f__Methanobacteriaceae,1,False,,2024-12-29,derived from metagenome,Center for Microbial Communities,Complete Genome,1,2.72,35.2,none,False,False
+GB_GCA_013415865.1,s__MVRC01 sp013415865,f__UBA472,1,False,,2020-07-15,derived from metagenome,Research Center of Biotechnology RAS,Chromosome,1,1.82,52.3,2.8-km deep subsurface aquifer,True,True
+RS_GCF_000403645.1,s__Salinarchaeum sp000403645,f__Salinarchaeaceae,1,False,,2013-05-30,none,Baltic Federal University,Complete Genome,1,3.26,66.6,none,False,True
+GB_GCA_965208905.1,s__VYCS01 sp009843815,f__Nitrosopumilaceae,7,True,,2025-03-14,derived from metagenome,WELLCOME SANGER INSTITUTE,Complete Genome,1,2.21,45.6,none,True,True
+GB_GCA_963682135.1,s__Methanothrix sp963682135,f__Methanotrichaceae,2,False,,2023-12-05,derived from metagenome,WELLCOME SANGER INSTITUTE,Complete Genome,1,3.04,50.1,none,False,False
+GB_GCA_963666555.1,s__Methanothrix sp028682845,f__Methanotrichaceae,3,False,,2023-11-17,derived from metagenome,WELLCOME SANGER INSTITUTE,Complete Genome,1,3.6,50.9,none,False,False
+GB_GCA_963662735.1,s__Methanoregula sp963662735,f__Methanospirillaceae,1,False,,2023-11-17,derived from metagenome,WELLCOME SANGER INSTITUTE,Complete Genome,1,2.82,53.1,none,False,False
+RS_GCF_009690625.1,s__Halorhabdus sp009690625,f__Haloarculaceae,2,False,,2019-11-22,none,World Institute of Kimchi,Complete Genome,1,2.63,62.3,solar salt,False,True
+RS_GCF_029633965.1,s__Methanogenium sp029633965,f__Methanomicrobiaceae,1,False,,2023-04-10,none,National Chung Hsing University,Complete Genome,1,2.51,51.9,piston core of marine sediment,False,False
+RS_GCF_049676595.1,s__Methanocella_A sp049676595,f__Methanocellaceae,1,True,,2025-04-20,none,Institute of Soil Biology and Biochemistry,Complete Genome,1,3.61,54.7,none,False,False
+RS_GCF_049075655.1,s__Methanofervidicoccus sp049075655,f__Methanococcaceae,1,False,,2025-04-03,none,University of Massachusetts Amherst,Complete Genome,2,1.67,31.8,none,False,False
+GB_GCA_049852185.1,s__Methanocaldococcus sp049852185,f__Methanocaldococcaceae,1,False,,2025-04-22,none,University of Alberta,Complete Genome,2,1.56,29.7,none,False,False
+GB_GCA_965231065.1,s__UBA10107 sp965231065,f__UBA10107,1,False,,2025-03-27,derived from metagenome,Centre for Microbiome Research,Chromosome,2,0.77,42.2,none,True,False
+GB_GCA_000230955.3,s__Halobacterium sp000230955,f__Halobacteriaceae,1,False,,2014-01-13,none,JGI,Complete Genome,2,3.16,66.4,none,False,True
+RS_GCF_000828575.1,s__Methanothermobacter sp000828575,f__Methanothermobacteraceae,1,False,,2012-12-03,none,National Institute of Genetics,Complete Genome,2,1.73,49.3,none,False,True
+GB_GCA_965216345.1,s__Nitrosopumilus sp965216345,f__Nitrosopumilaceae,1,False,,2025-03-21,derived from metagenome,WELLCOME SANGER INSTITUTE,Chromosome,2,1.95,34.7,none,False,False
+RS_GCF_003990725.2,s__Halorubrum sp003990725,f__Haloferacaceae,2,False,Halorubrum halophilum,2019-08-05,none,University of Helsinki,Complete Genome,2,3.04,66.6,water sample,False,True
+RS_GCF_000025525.1,s__Methanocaldococcus sp000025525,f__Methanocaldococcaceae,1,False,,2010-02-17,none,US DOE Joint Genome Institute,Complete Genome,2,1.77,32.0,none,False,True
+RS_GCF_007833275.1,s__Salarchaeum sp007833275,f__Halobacteriaceae,1,False,,2019-08-05,none,University of Maryland,Complete Genome,2,2.52,66.2,Brine,False,True
+GB_GCA_050950505.1,s__VadinCA11 sp050950505,f__Methanomethylophilaceae,2,False,,2025-06-17,derived from metagenome,University of British Columbia,Contig,2,1.33,48.8,none,True,False
+RS_GCF_009617995.1,s__Halomicrobium sp009617995,f__Haloarculaceae,4,False,Halomicrobium mukohataei,2019-11-07,none,C.N.R. - Institute for Biological Resources and Marine Biotechnology (IRBIM),Complete Genome,2,3.33,65.5,ENVO:01001050,False,True
+GB_GCA_963825335.1,s__Methanobacterium_B sp963825335,f__Methanobacteriaceae,1,False,,2025-01-18,derived from metagenome,Center for Microbial Communities,Contig,2,2.82,34.2,none,False,False
+GB_GCA_965219765.1,s__VYCS01 sp965219765,f__Nitrosopumilaceae,1,False,,2025-03-24,derived from metagenome,WELLCOME SANGER INSTITUTE,Contig,2,2.22,45.5,none,True,False
+GB_GCA_963422575.2,s__Nitrosopumilus sp963422575,f__Nitrosopumilaceae,1,False,,2024-10-10,derived from metagenome,WELLCOME SANGER INSTITUTE,Contig,2,2.21,36.6,none,False,False
+GB_GCA_965206745.1,s__Nitrosopumilus sp965206745,f__Nitrosopumilaceae,1,False,,2025-03-15,derived from metagenome,WELLCOME SANGER INSTITUTE,Chromosome,2,1.86,41.2,none,False,False
+RS_GCF_017875325.1,s__Methanofollis sp017875325,f__Methanofollaceae,1,False,,2021-04-08,none,DOE Joint Genome Institute,Contig,2,2.91,59.1,none,False,True
+GB_GCA_965248045.1,s__Nitrosopumilus sp965248045,f__Nitrosopumilaceae,2,False,,2025-04-18,derived from metagenome,WELLCOME SANGER INSTITUTE,Contig,2,2.08,34.8,none,False,False
+GB_GCA_049860595.1,s__Methanocaldococcus sp049860595,f__Methanocaldococcaceae,2,False,,2025-04-23,none,University of Alberta,Complete Genome,3,1.62,30.3,none,False,False
+RS_GCF_965263415.1,s__Nitrosopumilus sp965263415,f__Nitrosopumilaceae,1,False,,2025-04-26,derived from metagenome,WELLCOME SANGER INSTITUTE,Chromosome,3,1.72,33.8,none,False,False
+RS_GCF_031432215.1,s__Halodesulfurarchaeum sp031432215,f__Halobacteriaceae,2,False,,2023-09-12,none,Research Center of Biotechnology RAS,Contig,3,2.25,62.8,none,False,False
+GB_GCA_018675975.1,s__JABGXB01 sp018675975,f__JABGXB01,9,False,,2021-06-02,derived from metagenome,The University of Melbourne,Contig,3,1.03,23.4,hypoxic seawater,True,True
+RS_GCF_030273315.1,s__Tc-Br11-E2g1 sp030273315,f__Natrialbaceae,1,False,,2023-06-15,none,Research Center of Biotechnology RAS,Complete Genome,3,3.36,63.4,sediments from hypersaline soda lakes,True,False
+RS_GCF_001989615.1,s__Halorientalis sp001989615,f__Haloarculaceae,1,False,,2017-02-07,none,"Institute of Microbiology, Chinese Academy of Sciences",Complete Genome,3,3.78,65.6,saltern,False,True
+GB_GCA_965217945.1,s__Nitrosopumilus sp965217945,f__Nitrosopumilaceae,1,False,,2025-03-23,derived from metagenome,WELLCOME SANGER INSTITUTE,Chromosome,3,2.37,39.3,none,False,False
+GB_GCA_000224475.1,s__Halolamina sp000224475,f__Haloferacaceae,2,False,,2011-08-26,none,DOE Joint Genome Institute,Complete Genome,3,3.64,62.4,none,False,True
+GB_GCA_041891055.1,s__Afararchaeum sp041891055,f__Afararchaeaceae,1,False,,2024-09-10,none,Research Center of Biotechnology RAS,Complete Genome,4,2.06,55.0,none,False,False
+GB_GCA_965207375.1,s__JAWVZS01 sp965207375,f__Nitrosopumilaceae,1,False,,2025-03-15,derived from metagenome,WELLCOME SANGER INSTITUTE,Chromosome,4,4.3,37.5,none,True,False
+GB_GCA_025699025.1,s__HKST03 sp025699025,f__Nitrosopumilaceae,2,False,,2022-10-13,derived from metagenome,Shanghai Jiao Tong University (SJTU),Contig,4,1.71,37.8,enrichment culture inoculated with surface estuarine sedimen,True,False
+RS_GCF_012027645.1,s__Thermococcus sp012027645,f__Thermococcaceae,1,False,,2020-04-03,none,Western Washington University,Contig,4,1.99,55.4,Hydrothermal vent,False,True
+RS_GCF_001485535.1,s__Halobacterium sp001485535,f__Halobacteriaceae,2,False,Halobacterium noricense,2015-12-19,none,Korea Basic Science Institute,Contig,4,3.01,66.0,none,False,True
+RS_GCF_021431925.1,s__Halobaculum sp021431925,f__Haloferacaceae,1,False,,2022-01-11,none,World Institute of Kimchi,Complete Genome,4,3.32,68.7,solar salt,False,True
+RS_GCF_002025255.2,s__Halolamina sp002025255,f__Haloferacaceae,1,False,,2020-06-24,none,Korea Basic Science Institute,Complete Genome,4,3.47,66.8,solar salt,False,True
+GB_GCA_965223865.1,s__HKST03 sp965223865,f__Nitrosopumilaceae,1,False,,2025-03-23,derived from metagenome,WELLCOME SANGER INSTITUTE,Chromosome,4,2.01,34.1,none,True,False
+GB_GCA_963739415.1,s__Methanobacterium_A sp963739415,f__Methanobacteriaceae,1,False,,2025-01-18,derived from metagenome,Center for Microbial Communities,Contig,4,2.56,32.7,none,False,False
+RS_GCF_037081775.1,s__QDMS2 sp037081775,f__Halococcaceae,2,False,,2024-03-08,none,Jiangsu University,Contig,4,3.23,60.3,none,True,False
+GB_GCA_003352285.1,s__PXYB01 sp003352285,f__Nitrosopumilaceae,5,False,,2018-08-01,derived from metagenome,King Abdullah University of Science and Technology,Contig,5,1.69,35.5,biofilm from MA_RO membrane6,True,True
+RS_GCF_011734195.1,s__Halobacterium sp011734195,f__Halobacteriaceae,1,False,,2020-03-24,none,UJS,Contig,5,2.98,67.9,salted radish,False,True
+RS_GCF_008729015.1,s__Haloarcula sp008729015,f__Haloarculaceae,2,False,,2019-09-30,none,World Institute of Kimchi,Contig,5,4.05,61.6,none,False,True

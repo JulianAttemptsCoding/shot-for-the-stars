@@ -1,0 +1,27 @@
+species,host,top_hit,top_ani,top_af,closest_named,named_ani
+s__JAHRAL01 sp963692915,Axinella damicornis,none (<~80%),,,none (<~80%),
+s__Nitrosopumilus sp965216075,Stryphnus fortis,none (<~80%),,,none (<~80%),
+s__JAJIZT01 sp965209085,Asconema megaatrialia,none (<~80%),,,none (<~80%),
+s__Nitrosopumilus sp965238195,Bolosoma cyanae,Nitrosopumilus sp965248045 [cand],93.7,65.8,Nitrosopumilus oxyclinae,82.77
+s__CAYGAM01 sp965206845,Geodia macandrewii,none (<~80%),,,none (<~80%),
+s__Nitrosopumilus sp965262695,Cotylorhiza tuberculata,Nitrosopumilus sp965263415 [cand],90.93,71.2,Nitrosopumilus maritimus,89.27
+s__Cenarchaeum sp965212015,Phakellia robusta,none (<~80%),,,none (<~80%),
+s__Nitrosopumilus sp965215075,Cinachyrella kuekenthali,Nitrosopumilus sp965248045 [cand],82.19,16.0,none (<~80%),
+s__Nitrosopumilus sp951812655,Oscarella lobularis,Nitrosopumilus sp965248185 [cand],82.21,19.8,none (<~80%),
+s__HKST03 sp965223805,Themiste lageniformis,HKST03 sp965223865 [cand],90.93,59.8,none (<~80%),
+s__Nitrosopumilus sp965205675,Lycopodina hypogea,Nitrosopumilus cobalaminigenes,83.55,17.2,Nitrosopumilus cobalaminigenes,83.55
+s__VYCS01 sp965203395,Aiolochroia crassa,none (<~80%),,,none (<~80%),
+s__Nitrosopumilus sp965262905,Chondrocladia robertballardi,Nitrosopumilus oxyclinae,88.67,38.5,Nitrosopumilus oxyclinae,88.67
+s__Nitrosopumilus sp965197525,Pachastrella ovisternata,none (<~80%),,,none (<~80%),
+s__Nitrosopumilus sp965238275,Penares turmericolor,none (<~80%),,,none (<~80%),
+s__JAPOPJ01 sp963662625,Xestospongia bergquistia,none (<~80%),,,none (<~80%),
+s__Nitrosopumilus sp965248185,Aphrodita longipalpa,Nitrosopumilus sp951812655 [cand],82.21,17.5,none (<~80%),
+s__Nitrosopumilus sp965216345,Stryphnus fortis,Nitrosopumilus oxyclinae,85.65,31.3,Nitrosopumilus oxyclinae,85.65
+s__VYCS01 sp965219765,Ircinia felix,none (<~80%),,,none (<~80%),
+s__Nitrosopumilus sp963422575,Corticium candelabrum,Nitrosopumilus sp965238195 [cand],82.09,13.2,none (<~80%),
+s__Nitrosopumilus sp965206745,Phakellia ventilabrum,none (<~80%),,,none (<~80%),
+s__Nitrosopumilus sp965248045,Petrosia crassa,Nitrosopumilus sp965238195 [cand],93.7,53.7,Nitrosopumilus oxyclinae,82.19
+s__Nitrosopumilus sp965263415,Cotylorhiza tuberculata,Nitrosopumilus sp965262695 [cand],90.93,65.6,Nitrosopumilus maritimus,90.68
+s__Nitrosopumilus sp965217945,Axinella infundibuliformis,none (<~80%),,,none (<~80%),
+s__JAWVZS01 sp965207375,Spongia officinalis,none (<~80%),,,none (<~80%),
+s__HKST03 sp965223865,Themiste lageniformis,HKST03 sp965223805 [cand],90.93,64.2,none (<~80%),
