@@ -62,7 +62,9 @@ most DR4 SB1 brown-dwarf orbits with P < 2 d are spurious.
 - **Expectation:** tides circularize real binaries with P < 2 d. Gaia's stellar-mass SB1 orbits there show this: 41%
   have e < 0.05 (median e = 0.06).
 - **Brown-dwarf range:** only 3% have e < 0.05 (median e = 0.31).
-- **80–150 M_J:** median e = 0.29, so this range looks affected too.
+- **80–150 M_J:** median e = 0.29, so this range looks affected too. Transits confirm it: low-mass stellar companions
+  of 80–150 M_J give planet-like dips, and at 3–10 d 28% of Σ R⋆/a transit (29 of 104.5). At P < 2 d, only 1 of the
+  35 transits expected at that rate is seen (`control_match.py`).
 - **Consistency:** this agrees with the Gaia team's remark that "numerous spurious solutions remain evident at short
   orbital periods and small velocity amplitudes" (Damerdji et al. 2026).
 - **What's new here:** the transit test measures the effect independently, and it fails even after the quality cut
