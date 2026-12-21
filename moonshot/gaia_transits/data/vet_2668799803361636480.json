@@ -1,0 +1,41 @@
+{
+ "source_id": "2668799803361636480",
+ "P": 2.86360642593282,
+ "depth": 0.006534269865860476,
+ "dilution_total_flux_rel_target": 1.0023240164011877,
+ "neighbours": [
+  {
+   "source_id": "2668799906441281152",
+   "sep": 50.0734,
+   "phot_g_mean_mag": 15.8531,
+   "flux_ratio": 0.0499,
+   "needed_depth": 0.1314
+  },
+  {
+   "source_id": "2668799906440851328",
+   "sep": 69.8003,
+   "phot_g_mean_mag": 14.9118,
+   "flux_ratio": 0.1187,
+   "needed_depth": 0.0552
+  },
+  {
+   "source_id": "2668799567139424512",
+   "sep": 70.3179,
+   "phot_g_mean_mag": 17.5917,
+   "flux_ratio": 0.0101,
+   "needed_depth": 0.6514
+  },
+  {
+   "source_id": "2668802831314275200",
+   "sep": 95.6763,
+   "phot_g_mean_mag": 15.3148,
+   "flux_ratio": 0.0819,
+   "needed_depth": 0.08
+  }
+ ],
+ "gaia_ebs": [],
+ "vsx": [],
+ "tic": "241010085",
+ "spoc_2min_obs": 0,
+ "spoc_dv_reports": 0
+}

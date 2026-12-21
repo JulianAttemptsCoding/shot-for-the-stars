@@ -1,0 +1,34 @@
+{
+ "source_id": "4716738242723971840",
+ "P": 1.203094358690552,
+ "depth": 0.008448902432776961,
+ "dilution_total_flux_rel_target": 1.0,
+ "neighbours": [
+  {
+   "source_id": "4716738861199375232",
+   "sep": 74.9111,
+   "phot_g_mean_mag": 16.4134,
+   "flux_ratio": 0.0237,
+   "needed_depth": 0.3568
+  },
+  {
+   "source_id": "4716738002205804672",
+   "sep": 106.43,
+   "phot_g_mean_mag": 15.7492,
+   "flux_ratio": 0.0437,
+   "needed_depth": 0.1935
+  },
+  {
+   "source_id": "4716738002205804032",
+   "sep": 115.8998,
+   "phot_g_mean_mag": 16.5909,
+   "flux_ratio": 0.0201,
+   "needed_depth": 0.4201
+  }
+ ],
+ "gaia_ebs": [],
+ "vsx": [],
+ "tic": "369988687",
+ "spoc_2min_obs": 6,
+ "spoc_dv_reports": 6
+}

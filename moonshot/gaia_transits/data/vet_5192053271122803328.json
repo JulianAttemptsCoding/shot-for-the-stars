@@ -1,0 +1,165 @@
+{
+ "source_id": "5192053271122803328",
+ "P": 2.125353339992774,
+ "depth": 0.010693123029134277,
+ "dilution_total_flux_rel_target": 1.6257963969404061,
+ "neighbours": [
+  {
+   "source_id": "5192053305482542336",
+   "sep": 33.0571,
+   "phot_g_mean_mag": 14.2856,
+   "flux_ratio": 0.604,
+   "needed_depth": 0.0288
+  },
+  {
+   "source_id": "5192054027037046144",
+   "sep": 45.237,
+   "phot_g_mean_mag": 14.1215,
+   "flux_ratio": 0.7026,
+   "needed_depth": 0.0247
+  },
+  {
+   "source_id": "5192053236763849472",
+   "sep": 53.3295,
+   "phot_g_mean_mag": 14.1734,
+   "flux_ratio": 0.6698,
+   "needed_depth": 0.026
+  },
+  {
+   "source_id": "5192053301185375104",
+   "sep": 54.7464,
+   "phot_g_mean_mag": 16.5545,
+   "flux_ratio": 0.0747,
+   "needed_depth": 0.2326
+  },
+  {
+   "source_id": "5192053232466748928",
+   "sep": 62.0597,
+   "phot_g_mean_mag": 17.7576,
+   "flux_ratio": 0.0247,
+   "needed_depth": 0.7045
+  },
+  {
+   "source_id": "5192053305482542208",
+   "sep": 66.2383,
+   "phot_g_mean_mag": 15.4246,
+   "flux_ratio": 0.2116,
+   "needed_depth": 0.0822
+  },
+  {
+   "source_id": "5192053923957830400",
+   "sep": 69.7519,
+   "phot_g_mean_mag": 13.6535,
+   "flux_ratio": 1.0812,
+   "needed_depth": 0.0161
+  },
+  {
+   "source_id": "5192053232465889408",
+   "sep": 73.5922,
+   "phot_g_mean_mag": 16.5818,
+   "flux_ratio": 0.0729,
+   "needed_depth": 0.2385
+  },
+  {
+   "source_id": "5192053198106147328",
+   "sep": 79.4511,
+   "phot_g_mean_mag": 18.0975,
+   "flux_ratio": 0.018,
+   "needed_depth": 0.9635
+  },
+  {
+   "source_id": "5192053202403155840",
+   "sep": 82.4164,
+   "phot_g_mean_mag": 15.1241,
+   "flux_ratio": 0.279,
+   "needed_depth": 0.0623
+  },
+  {
+   "source_id": "5192053236762900480",
+   "sep": 83.4026,
+   "phot_g_mean_mag": 17.6774,
+   "flux_ratio": 0.0266,
+   "needed_depth": 0.6544
+  },
+  {
+   "source_id": "5192053133683848192",
+   "sep": 88.6377,
+   "phot_g_mean_mag": 18.0305,
+   "flux_ratio": 0.0192,
+   "needed_depth": 0.9059
+  },
+  {
+   "source_id": "5192053198106145024",
+   "sep": 89.6029,
+   "phot_g_mean_mag": 17.9806,
+   "flux_ratio": 0.0201,
+   "needed_depth": 0.8652
+  },
+  {
+   "source_id": "5192053958317568000",
+   "sep": 102.4107,
+   "phot_g_mean_mag": 17.0978,
+   "flux_ratio": 0.0453,
+   "needed_depth": 0.3837
+  },
+  {
+   "source_id": "5192054714231654400",
+   "sep": 103.4514,
+   "phot_g_mean_mag": 16.486,
+   "flux_ratio": 0.0796,
+   "needed_depth": 0.2184
+  },
+  {
+   "source_id": "5192054061396785408",
+   "sep": 105.0269,
+   "phot_g_mean_mag": 17.5332,
+   "flux_ratio": 0.0303,
+   "needed_depth": 0.573
+  },
+  {
+   "source_id": "5192052996244728064",
+   "sep": 105.128,
+   "phot_g_mean_mag": 12.852,
+   "flux_ratio": 2.262,
+   "needed_depth": 0.0077
+  },
+  {
+   "source_id": "5192052991948565504",
+   "sep": 114.2192,
+   "phot_g_mean_mag": 18.0375,
+   "flux_ratio": 0.0191,
+   "needed_depth": 0.9117
+  }
+ ],
+ "gaia_ebs": [
+  {
+   "source_id": "5192053958317568000",
+   "period": 0.32183,
+   "derived_primary_ecl_depth": 0.16554,
+   "g_median": 17.07515,
+   "model_type": "TWOGAUSSIANS",
+   "sep": 102.41067,
+   "ratio": 0.15142,
+   "match": false
+  }
+ ],
+ "vsx": [
+  [
+   "Gaia DR3 5192053958317568000",
+   "E",
+   "0.32183",
+   "144.79416",
+   "-83.30329"
+  ],
+  [
+   "Gaia DR3 5192053271122803328",
+   "DSCT|GDOR|SXPHE",
+   null,
+   "145.03737",
+   "-83.30159"
+  ]
+ ],
+ "tic": "323979120",
+ "spoc_2min_obs": 0,
+ "spoc_dv_reports": 0
+}

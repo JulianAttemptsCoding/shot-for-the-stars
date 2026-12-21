@@ -1,0 +1,112 @@
+{
+ "source_id": "1994406413668647936",
+ "P": 10.451505016722408,
+ "depth": 0.0089076106047703,
+ "dilution_total_flux_rel_target": 1.3168876024049812,
+ "neighbours": [
+  {
+   "source_id": "1994406413668647040",
+   "sep": 15.867,
+   "phot_g_mean_mag": 14.5385,
+   "flux_ratio": 0.0592,
+   "needed_depth": 0.198
+  },
+  {
+   "source_id": "1994406619827135616",
+   "sep": 29.7612,
+   "phot_g_mean_mag": 13.2311,
+   "flux_ratio": 0.1975,
+   "needed_depth": 0.0594
+  },
+  {
+   "source_id": "1994406448028388096",
+   "sep": 55.7952,
+   "phot_g_mean_mag": 16.0793,
+   "flux_ratio": 0.0143,
+   "needed_depth": 0.8186
+  },
+  {
+   "source_id": "1994406688546547072",
+   "sep": 80.6621,
+   "phot_g_mean_mag": 15.7427,
+   "flux_ratio": 0.0195,
+   "needed_depth": 0.6004
+  },
+  {
+   "source_id": "1994405211077799296",
+   "sep": 95.8094,
+   "phot_g_mean_mag": 16.0886,
+   "flux_ratio": 0.0142,
+   "needed_depth": 0.8256
+  },
+  {
+   "source_id": "1994406551107598592",
+   "sep": 101.6174,
+   "phot_g_mean_mag": 15.5099,
+   "flux_ratio": 0.0242,
+   "needed_depth": 0.4845
+  },
+  {
+   "source_id": "1994406722906285312",
+   "sep": 105.2039,
+   "phot_g_mean_mag": 15.1816,
+   "flux_ratio": 0.0328,
+   "needed_depth": 0.3581
+  },
+  {
+   "source_id": "1994406722906285824",
+   "sep": 105.3245,
+   "phot_g_mean_mag": 15.1604,
+   "flux_ratio": 0.0334,
+   "needed_depth": 0.3511
+  },
+  {
+   "source_id": "1994404936199901824",
+   "sep": 106.2617,
+   "phot_g_mean_mag": 15.2144,
+   "flux_ratio": 0.0318,
+   "needed_depth": 0.3691
+  },
+  {
+   "source_id": "1994404936199899776",
+   "sep": 111.0085,
+   "phot_g_mean_mag": 14.4125,
+   "flux_ratio": 0.0665,
+   "needed_depth": 0.1763
+  },
+  {
+   "source_id": "1994407440160891008",
+   "sep": 111.0587,
+   "phot_g_mean_mag": 16.1064,
+   "flux_ratio": 0.014,
+   "needed_depth": 0.8393
+  },
+  {
+   "source_id": "1994405962694091776",
+   "sep": 112.7978,
+   "phot_g_mean_mag": 11.93,
+   "flux_ratio": 0.6546,
+   "needed_depth": 0.0179
+  },
+  {
+   "source_id": "1994406035711515264",
+   "sep": 118.5642,
+   "phot_g_mean_mag": 9.7866,
+   "flux_ratio": 4.7136,
+   "needed_depth": 0.0025
+  }
+ ],
+ "gaia_ebs": [],
+ "vsx": [
+  [
+   "Gaia DR3 1994405211077799296",
+   "ROT",
+   null,
+   "354.99664",
+   "54.76154"
+  ]
+ ],
+ "tic": "344947332",
+ "spoc_2min_obs": 0,
+ "spoc_dv_reports": 0
+}

@@ -37,6 +37,7 @@ def photometry(tpf, coord):
     r = np.hypot(xx - x0, yy - y0)
     F = np.asarray(tpf.flux.value, float)
     ok = (tpf.quality == 0) & np.isfinite(F).all(axis=(1, 2))
+    ok &= np.nanmedian(F.reshape(len(F), -1), axis=1) > 0  # drop empty (zero-filled) frames
     F, t = F[ok], np.asarray(tpf.time.value, float)[ok]
     med = np.nanmedian(F, axis=0)
     bmask = (r > 4) & (med < np.nanpercentile(med[r > 4], 60))
@@ -68,7 +69,9 @@ def main():
         T, F, S, info = [], [], [], []
         for s in sectors:
             try:
-                tpf = lk.search_tesscut(coord, sector=s)[0].download(cutout_size=13, download_dir=CACHE)
+                import glob
+                hit = glob.glob(os.path.join(CACHE, 'tesscut', f'tess-s{s:04d}-*_{c.ra:.6f}_{c.dec:.6f}_13x13_astrocut.fits'))
+                tpf = lk.read(hit[0]) if hit else lk.search_tesscut(coord, sector=s)[0].download(cutout_size=13, download_dir=CACHE)
                 res = photometry(tpf, coord)
             except Exception as e:
                 print(sid, s, 'failed', str(e)[:80]); continue

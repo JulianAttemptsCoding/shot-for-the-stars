@@ -71,7 +71,12 @@ def main(only=None):
         c = g.loc[sid]; Pg, D = float(c.transit_period), float(c.transit_duration)
         T0 = float(c.transit_reference_time) - 1802.5
         D = max(D, 0.02)
-        flat = flatten(t, f, method='biweight', window_length=max(0.5, 3 * D), break_tolerance=0.5)
+        if len(t) < 200:
+            continue
+        try:
+            flat = flatten(t, f, method='biweight', window_length=max(0.5, 3 * D), break_tolerance=0.5)
+        except Exception:
+            continue
         m = np.isfinite(flat); t, flat = t[m], flat[m]
         m = flat < 1 + 5 * rstd(flat); t, flat = bin10(t[m], flat[m])
         sig = rstd(flat)
@@ -92,6 +97,8 @@ def main(only=None):
             rec[f'p_{r:.3f}'] = (1 + np.sum(null >= obs)) / (1 + len(null))
             rec[f'nullmax_{r:.3f}'] = np.max(null)
         rows.append(rec)
+        if len(rows) % 25 == 0 and not only:
+            pd.DataFrame(rows).to_csv('data/ephem.csv', index=False)
         print(sid, {k: round(v, 3) for k, v in rec.items() if k.startswith('p_')}, flush=True)
     pd.DataFrame(rows).to_csv('data/ephem.csv' if not only else 'data/ephem_only.csv', index=False)
 

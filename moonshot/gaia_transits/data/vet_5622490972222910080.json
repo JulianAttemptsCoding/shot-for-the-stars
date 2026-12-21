@@ -1,0 +1,189 @@
+{
+ "source_id": "5622490972222910080",
+ "P": 6.3267113754270525,
+ "depth": 0.011000481860968025,
+ "dilution_total_flux_rel_target": 1.3817691840753636,
+ "neighbours": [
+  {
+   "source_id": "5622490976522319744",
+   "sep": 23.8306,
+   "phot_g_mean_mag": 14.1711,
+   "flux_ratio": 0.2138,
+   "needed_depth": 0.0711
+  },
+  {
+   "source_id": "5622490598565202944",
+   "sep": 34.7565,
+   "phot_g_mean_mag": 16.9436,
+   "flux_ratio": 0.0166,
+   "needed_depth": 0.9137
+  },
+  {
+   "source_id": "5622490804723626752",
+   "sep": 41.9847,
+   "phot_g_mean_mag": 14.8782,
+   "flux_ratio": 0.1115,
+   "needed_depth": 0.1363
+  },
+  {
+   "source_id": "5622491010882056576",
+   "sep": 42.2394,
+   "phot_g_mean_mag": 14.9196,
+   "flux_ratio": 0.1073,
+   "needed_depth": 0.1416
+  },
+  {
+   "source_id": "5622491079601533824",
+   "sep": 44.5343,
+   "phot_g_mean_mag": 15.5672,
+   "flux_ratio": 0.0591,
+   "needed_depth": 0.2572
+  },
+  {
+   "source_id": "5622490598565204992",
+   "sep": 52.4575,
+   "phot_g_mean_mag": 16.9489,
+   "flux_ratio": 0.0166,
+   "needed_depth": 0.9182
+  },
+  {
+   "source_id": "5622491010882055168",
+   "sep": 57.7021,
+   "phot_g_mean_mag": 14.5716,
+   "flux_ratio": 0.1479,
+   "needed_depth": 0.1028
+  },
+  {
+   "source_id": "5622490804723624576",
+   "sep": 62.0904,
+   "phot_g_mean_mag": 16.534,
+   "flux_ratio": 0.0243,
+   "needed_depth": 0.6265
+  },
+  {
+   "source_id": "5622490770363890432",
+   "sep": 65.0074,
+   "phot_g_mean_mag": 15.2342,
+   "flux_ratio": 0.0803,
+   "needed_depth": 0.1893
+  },
+  {
+   "source_id": "5622491079601532928",
+   "sep": 66.1608,
+   "phot_g_mean_mag": 16.1927,
+   "flux_ratio": 0.0332,
+   "needed_depth": 0.4575
+  },
+  {
+   "source_id": "5622490667284681600",
+   "sep": 76.6296,
+   "phot_g_mean_mag": 16.8151,
+   "flux_ratio": 0.0187,
+   "needed_depth": 0.8117
+  },
+  {
+   "source_id": "5622491079601531008",
+   "sep": 84.2282,
+   "phot_g_mean_mag": 17.0058,
+   "flux_ratio": 0.0157,
+   "needed_depth": 0.9676
+  },
+  {
+   "source_id": "5622490392406774528",
+   "sep": 85.5807,
+   "phot_g_mean_mag": 15.9743,
+   "flux_ratio": 0.0406,
+   "needed_depth": 0.3742
+  },
+  {
+   "source_id": "5622490392406772992",
+   "sep": 93.943,
+   "phot_g_mean_mag": 15.9315,
+   "flux_ratio": 0.0423,
+   "needed_depth": 0.3597
+  },
+  {
+   "source_id": "5622490392406774400",
+   "sep": 97.0427,
+   "phot_g_mean_mag": 14.8986,
+   "flux_ratio": 0.1094,
+   "needed_depth": 0.1389
+  },
+  {
+   "source_id": "5622490701644415488",
+   "sep": 102.0179,
+   "phot_g_mean_mag": 13.7518,
+   "flux_ratio": 0.3146,
+   "needed_depth": 0.0483
+  },
+  {
+   "source_id": "5622490632924948608",
+   "sep": 102.1438,
+   "phot_g_mean_mag": 16.6281,
+   "flux_ratio": 0.0222,
+   "needed_depth": 0.6833
+  },
+  {
+   "source_id": "5622490392406775936",
+   "sep": 103.2816,
+   "phot_g_mean_mag": 16.5056,
+   "flux_ratio": 0.0249,
+   "needed_depth": 0.6103
+  },
+  {
+   "source_id": "5622494034541580288",
+   "sep": 103.4827,
+   "phot_g_mean_mag": 12.6667,
+   "flux_ratio": 0.8547,
+   "needed_depth": 0.0178
+  },
+  {
+   "source_id": "5622491113961264512",
+   "sep": 103.9454,
+   "phot_g_mean_mag": 16.0884,
+   "flux_ratio": 0.0366,
+   "needed_depth": 0.4156
+  },
+  {
+   "source_id": "5622490358047040000",
+   "sep": 112.881,
+   "phot_g_mean_mag": 16.8499,
+   "flux_ratio": 0.0181,
+   "needed_depth": 0.8381
+  },
+  {
+   "source_id": "5622493587862447104",
+   "sep": 113.4684,
+   "phot_g_mean_mag": 16.4725,
+   "flux_ratio": 0.0257,
+   "needed_depth": 0.592
+  },
+  {
+   "source_id": "5622490907802833792",
+   "sep": 116.1765,
+   "phot_g_mean_mag": 14.2648,
+   "flux_ratio": 0.1962,
+   "needed_depth": 0.0775
+  },
+  {
+   "source_id": "5622490839083359488",
+   "sep": 118.3641,
+   "phot_g_mean_mag": 13.482,
+   "flux_ratio": 0.4033,
+   "needed_depth": 0.0377
+  }
+ ],
+ "gaia_ebs": [],
+ "vsx": [
+  [
+   "Gaia DR3 5622490972224805632",
+   "S",
+   null,
+   "134.27603",
+   "-37.40915"
+  ]
+ ],
+ "tic": "190943559",
+ "spoc_2min_obs": 0,
+ "spoc_dv_reports": 0
+}
