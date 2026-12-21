@@ -52,3 +52,5 @@ variation at 2.7 d distorts the detrending. Needs a dedicated light-curve model.
 
 - Kepler-1541 (K04024.01) is recovered independently.
 - EPIC 211897272.01: P = 11.24 d, K_lock = −14.3 ± 1.2 km/s, R_p = 2.25 R⊕. The Gaia SB1 orbit has e = 0.33, and with that much eccentricity a single occultation by a main-sequence companion is possible (the other conjunction can miss). Keplerian fit at the K2 ephemeris: e = 0.41 [0.31, 0.55], ω = 288°, M₂ ≈ 0.19 M☉, occultation at the dip in 98% of bootstraps, transit at phase 0.43. The orbital separation at transit is about twice that at occultation, so the transit misses. This is an eccentric EB with an M dwarf (a K2 false positive), not a WD.
+
+- **EPIC 212535959.01** (K2, P 17.73 d, 23 R⊕ dip): antiphase K −36 ± 4 km/s, but Keplerian e 0.18 [0.14, 0.79] and M₂ ≈ 0.8 M☉. A 3.7% dip cannot come from occulting a white dwarf, so this is an eccentric eclipsing binary. Gaia DR4 has no parallax for it (2-parameter solution), so it may be a close double.
