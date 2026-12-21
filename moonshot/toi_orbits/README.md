@@ -4,13 +4,13 @@
 
 Gaia DR4 (Dec 2026) publishes 274,792 spectroscopic two-body orbits with P < 100 d (`gaiadr4.nss_two_body_orbit`; SB1, SB2, AstroSpectro, EclipsingSpectro and ScanAngle types). Each was matched to the ExoFOP TOI list (8,183 TOIs). A match needs the Gaia source within 6″ of the TOI position, propagated to J2017.5, and an orbital period within 1% of the TOI period or of 2× or 0.5× it. Because the object transits, i ≈ 90°. The companion mass then follows from the mass function, using the TOI stellar mass.
 
-**399 TOIs have a Gaia orbit at the transit period.**
+**394 TOIs have a Gaia orbit at the transit period.** Draft research note: [NOTE.md](NOTE.md); figure: [toi_orbits.png](toi_orbits.png).
 
 | companion mass (sin i = 1) | APC | CP | FP | KP | PC |
 |---|---|---|---|---|---|
 | planet (< 13 M_J) | 1 | 1 | 0 | 1 | 1 |
-| brown dwarf (13–80 M_J) | 1 | 7 | 2 | 3 | 14 |
-| star (> 80 M_J) | 96 | 3 | 128 | 0 | 129 |
+| brown dwarf (13–80 M_J) | 1 | 7 | 1 | 3 | 14 |
+| star (> 80 M_J) | 96 | 3 | 126 | 0 | 127 |
 | SB2 (two-lined, stellar) | 5 | 0 | 4 | 0 | 3 |
 
 ## Validation against published masses
@@ -25,12 +25,12 @@ Gaia DR4 (Dec 2026) publishes 274,792 spectroscopic two-body orbits with P < 100
 ## Results
 
 - **Unconfirmed TOIs (PC/APC) whose Gaia orbit gives a brown-dwarf mass.** TOI-4775.01 (36.7 M_J), 1818.01 (51), 299.01 (54), 6974.01 (59), 1139.01 (63), 6218.01 (66), 6887.01 (68), 2473.01 (68), 6285.01 (71), 2817.01 (72), 6117.01 (75), 2836.01 (78) and 2521.01 (79). TOI-852.01 and TOI-2533.01 are already described as brown dwarfs. Each needs a literature check before it is called new.
-- **Unconfirmed TOIs whose Gaia orbit gives a stellar-mass companion.** These are 129 PC and 96 APC TOIs. At the transit period, these are most likely eclipsing binaries, or EBLMs, rather than planets.
+- **Unconfirmed TOIs whose Gaia orbit gives a stellar-mass companion.** There are 231 PC/APC TOIs with stellar-mass or SB2 companions (`data/unconfirmed_stellar_companions.csv`). At the transit period, these are most likely eclipsing binaries, or EBLMs, rather than planets.
 - **Tentative planet-mass orbits.** TOI-1719.01 (5.0 ± 0.8 M_J) and TOI-138.01 (9.6 M_J; the ExoFOP comment says "TFOP SB2/APC"). Both use `SB1ScanAngleK1` solutions. The Gaia DR4 SB1 paper (arXiv:2612.07386, Sec. 4.1, 6.3.1) lists the ScanAngle categories among those excluded from publication. Their period recovery is also lower, 72% against 92% for plain SB1. Treat both as unreliable.
 
 ## Prior art
 
-The Gaia DR4 brown-dwarf-desert paper (arXiv:2612.06171) and SB1 paper (arXiv:2612.07386) do not cross-match SB1 orbits with TOIs. A separate "Gaia DR4 candidate exoplanet catalogue" paper exists and is not yet checked.
+The Gaia DR4 brown-dwarf-desert paper (arXiv:2612.06171) and SB1 paper (arXiv:2612.07386) do not cross-match SB1 orbits with TOIs. The Gaia DR4 transit paper (arXiv:2612.03385, Table 1) fits Gaia epoch RVs for six TOIs among its own transit detections, including TOI-2836 with K = 8.44 ± 0.66 km/s (ours 8.61 ± 0.70). Only 12 of the 394 matches here are Gaia transit candidates. The exoplanet catalogue (arXiv:2612.15775) labels 10 SB1 companions under 20 M_J as Gaia-RVOI and names WASP-18 b, HIP 65 A b, KELT-1 b and TOI-5882 b as known SB1 systems. None of our 15 unconfirmed brown-dwarf TOIs appear in it.
 
 ## Reproduce
 

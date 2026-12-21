@@ -3,7 +3,7 @@ SB1/SB2/AstroSpectro/EclipsingSpectro/ScanAngle solutions with P < 100 d).
 
 A match needs (i) the Gaia source within 6 arcsec of the TOI position propagated to J2017.5 with the
 TOI proper motion, and (ii) the Gaia orbital period equal to the TOI period, or 2x / 0.5x it, within
-1% (an eclipsing binary flagged at half its true period shows up as 2x). With the transit fixing
+0.2% (an eclipsing binary flagged at half its true period shows up as 2x). With the transit fixing
 i ~ 90 deg, the companion mass m2 comes from the mass function and the TOI stellar mass
 (1 Msun if missing). sigma_m2 propagates the K1 error only.
 
@@ -44,7 +44,7 @@ for i, j, s in cand:
                      planet=toi['Planet Name'].iloc[j], P_toi=P, depth_ppm=num('Depth (ppm)').iloc[j], rp_re=num('Planet Radius (R_Earth)').iloc[j],
                      mstar=num('Stellar Mass (M_Sun)').iloc[j], rstar=num('Stellar Radius (R_Sun)').iloc[j], teff=num('Stellar Eff Temp (K)').iloc[j],
                      tmag=num('TESS Mag').iloc[j], comments=toi['Comments'].iloc[j], sep=s, source_id=o.source_id, solution_type=o.solution_type,
-                     P_gaia=o.period, ratio=r, ratio_q=best, match=abs(r - best) / best < 0.01, e=o.eccentricity, k1=o.k1, k1_err=o.k1_err,
+                     P_gaia=o.period, ratio=r, ratio_q=best, match=abs(r - best) / best < 0.002, e=o.eccentricity, k1=o.k1, k1_err=o.k1_err,
                      k2=o.k2, significance=o.significance, gmag=o.gmag))
 m = pd.DataFrame(rows)
 M1 = m.mstar.where(m.mstar > 0, 1.0)
