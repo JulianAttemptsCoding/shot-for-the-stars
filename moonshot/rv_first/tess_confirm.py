@@ -23,7 +23,7 @@ for sid in map(int, sys.argv[1].split(',')):
                 col = 'pdcsap_flux' if 'pdcsap_flux' in lc.colnames and np.isfinite(lc.pdcsap_flux.value).sum() > 100 else 'flux'
                 t = np.asarray(lc.time.value, float); f = np.asarray(lc[col].value, float); ok = np.isfinite(t) & np.isfinite(f)
                 tt.append(t[ok]); ff.append(flatten(t[ok], f[ok] / np.nanmedian(f[ok]), method='biweight', window_length=0.5))
-                if len(seen) >= 4: break
+                if len(seen) >= 2: break
             np.save(fn, np.vstack([np.concatenate(tt), np.concatenate(ff)]) if tt else np.zeros((2, 0)))
         except Exception as ex: print(sid, 'fetch failed', str(ex)[:80], flush=True); continue
     t, F = np.load(fn)

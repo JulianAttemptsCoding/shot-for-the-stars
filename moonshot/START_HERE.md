@@ -6,6 +6,8 @@ account, and your own read-through. Journals and the AAS ask you to disclose AI 
 ## Ready to submit after your review
 | # | What | Where | Route | Your action |
 |---|---|---|---|---|
+> **Upload-ready:** each note folder now also has `note.tex` + `note.pdf` (AASTeX v7). See `PUBLISHING.md` → "Upload-ready LaTeX".
+
 | 1 | **Kepler-1541 b is not a planet:** the dip is a cool white dwarf passing behind its star. TOI-5761.01 is a second, hotter case. | `kepler1541/NOTE.md`, figure `kepler1541/kepler1541.png` | RNAAS (free, citable DOI) | Add your surname, read and check the numbers, submit through the AAS journals portal |
 | 2 | **15 TESS planet candidates are really brown dwarfs**, weighed with Gaia DR4 velocities (checked against 95 published masses) | `toi_orbits/NOTE.md` | RNAAS | Same as above |
 | 2b | **Most short-period brown-dwarf orbits in Gaia DR4 are spurious:** TESS shows 0 transits where 32–115 are expected; the orbits also aren't circular as tides require. A quality check, not a discovery, but useful to anyone using DR4 | `rv_first/NOTE.md` | RNAAS (lower priority than 1–2) | Same as above |
