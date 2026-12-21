@@ -1,0 +1,24 @@
+# Start here, Julian (moonshot branch, 21 Dec 2026)
+
+Everything below is a draft or candidate. **Nothing has been submitted anywhere.** Every route needs your name, your
+account, and your own read-through. Journals and the AAS ask you to disclose AI assistance.
+
+## Ready to submit after your review
+| # | What | Where | Route | Your action |
+|---|---|---|---|---|
+| 1 | **Kepler-1541 b is not a planet:** the dip is a cool white dwarf passing behind its star. TOI-5761.01 is a second, hotter case. | `kepler1541/NOTE.md`, figure `kepler1541/kepler1541.png` | RNAAS (free, citable DOI) | Add your surname, read and check the numbers, submit through the AAS journals portal |
+| 2 | **15 TESS planet candidates are really brown dwarfs**, weighed with Gaia DR4 velocities (checked against 95 published masses) | `toi_orbits/NOTE.md` | RNAAS | Same as above |
+| 3 | **Planet candidates that are binary stars:** ExoFOP notes for TOIs, community TOIs and Kepler/K2 | `toi_orbits/exofop_notes.csv`, `ctoi_rv/exofop_notes_ctoi.csv`, `kepler_rv/exofop_notes_kepler.csv` | ExoFOP comments | Make an ExoFOP account, paste the notes |
+| 4 | **A new community planet candidate:** TIC 190943559 | `ctoi/TIC190943559.md` | ExoFOP CTOI | Submit from your ExoFOP account |
+
+## Needs an expert partner
+| # | What | Where | Next step |
+|---|---|---|---|
+| 5 | **Two new archaea species** from a jellyfish: *Nitrosopumilus cotylorhizae* and *N. medusicola*, plus 33 more unnamed species with complete genomes | `new_species/README.md`, `new_species/PROTOLOGUE.md` | Courtesy email to the Darwin Tree of Life team; a microbiologist checks the Latin names; peer-reviewed paper; SeqCode Registry |
+| 6 | **Dark 1.27 M☉ companion** (white dwarf or neutron star) to a spotted K dwarf on a 2.75-day orbit, Gaia DR4 5996887295822366976 | `hidden_wd/README.md` | Needs spectra; literature check still pending (CDS was down) |
+
+## Side results
+- Julian's Knight cannot exist in any Life-like rule (`knight/README.md`). Your other agent owns the main Knight work.
+- XP spectra cannot detect TOI-5761's white dwarf (`xp_excess/README.md`). A UV observation is the real test.
+
+Full running log and queue: `STATE.md`. Publishing details and links: `PUBLISHING.md`.
