@@ -8,7 +8,7 @@ account, and your own read-through. Journals and the AAS ask you to disclose AI 
 |---|---|---|---|---|
 | 1 | **Kepler-1541 b is not a planet:** the dip is a cool white dwarf passing behind its star. TOI-5761.01 is a second, hotter case. | `kepler1541/NOTE.md`, figure `kepler1541/kepler1541.png` | RNAAS (free, citable DOI) | Add your surname, read and check the numbers, submit through the AAS journals portal |
 | 2 | **15 TESS planet candidates are really brown dwarfs**, weighed with Gaia DR4 velocities (checked against 95 published masses) | `toi_orbits/NOTE.md` | RNAAS | Same as above |
-| 3 | **Planet candidates that are binary stars:** ExoFOP notes for TOIs, community TOIs and Kepler/K2 | `toi_orbits/exofop_notes.csv`, `ctoi_rv/exofop_notes_ctoi.csv`, `kepler_rv/exofop_notes_kepler.csv` | ExoFOP comments | Make an ExoFOP account, paste the notes |
+| 3 | **Planet candidates that are binary stars:** ExoFOP notes for TOIs, community TOIs and Kepler/K2 | `toi_orbits/exofop_notes.csv`, `ctoi_rv/exofop_notes_ctoi.csv`, `kepler_rv/exofop_notes_kepler.csv` | ExoFOP comments | Make an ExoFOP account, paste the notes. Skip the 6 rows marked "tentative (SB1ScanAngleK1, low reliability)" in `toi_orbits/exofop_notes.csv`. Duplicates and empty notes were checked: none |
 | 4 | **New community planet candidates:** TIC 190943559 (strong) and TIC 388560514 (second tier, hot-Jupiter size, one caveat) | `ctoi/TIC190943559.md`, `ctoi/TIC388560514.md` | ExoFOP CTOI | Submit from your ExoFOP account; read the caveat in the second packet first |
 
 ## Needs an expert partner
