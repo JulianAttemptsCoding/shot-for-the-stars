@@ -39,3 +39,26 @@ Each route needs Julian's own account and a final human check. Nothing here has 
 - Same route: an RNAAS research note (~800 words, one figure). Independent of the TOI brown-dwarf note; the two can be submitted separately.
 - The claim corrects the interpretation in Gaia Collaboration 2026 (arXiv:2612.06171, Sect. 6.2): the Kepler dip is the white dwarf occultation, not its transit. Optional courtesy (Julian's call): tell the paper's Sect. 6.2 authors before or when submitting.
 - After publication the NASA Exoplanet Archive can be asked to update Kepler-1541 b's status (their helpdesk takes literature-based disposition changes).
+
+## New species: naming archaea under the SeqCode (moonshot/new_species)
+- **What can be named:** prokaryotes described from a genome sequence alone (no culture) under the SeqCode. Names count
+  once they are effectively published in a peer-reviewed journal and registered at registry.seqco.de, which is free.
+  Priority dates from registration, once the DOI is entered.
+- **Ready:** draft protologues for *Nitrosopumilus cotylorhizae* and *N. medusicola*, two new species from Sanger ASG genomes
+  from the jellyfish *Cotylorhiza tuberculata* (`new_species/PROTOLOGUE.md`). 33 more unnamed species are listed with
+  their checks.
+- **Julian's steps:**
+  1. Courtesy email to contact@darwintreeoflife.org about the planned description, offering co-authorship.
+  2. Ask a microbiologist or SeqCode curator to check the Latin names and the protologue.
+  3. Submit a short description paper; check each journal's fees and SeqCode stance.
+  4. Register the names and type genomes, then enter the DOI.
+- **Don'ts:**
+  - Do not name a species after yourself.
+  - Do not name cultured isolates, which belong to the labs that grew them.
+  - Do not claim the organisms are symbionts without evidence; the draft says "recovered from".
+- **Disclosure:** journals and SeqCode curators may require stating that AI tools were used.
+
+## Third lead: dark companions in Gaia DR4 SB1 orbits (moonshot/hidden_wd)
+- This is a candidate list only. Gaia DPAC already publishes the masses (`nss_masses`); the open contribution is
+  identifying and testing them.
+- Not ready to publish until SIMBAD and literature checks are done (CDS was down) and the TESS photometry is clean.
