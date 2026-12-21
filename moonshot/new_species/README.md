@@ -53,3 +53,21 @@ and name them under the SeqCode (the code for prokaryotes named from genome sequ
    Leeuwenhoek*; check each journal's fees and SeqCode policy.
 4. Register the names and type genomes at registry.seqco.de, which gives priority when the DOI is entered.
    A SeqCode curator checks the grammar of the Latin names; ask a microbiologist to review first.
+
+## Prior-art re-check (21 Dec 2026, second pass)
+- **GTDB R232:** both type genomes are singleton species clusters (`s__Nitrosopumilus sp965262695`,
+  `s__Nitrosopumilus sp965263415`). No other genome is in either cluster, and the NCBI organism name is
+  "Nitrosopumilus sp.".
+- **LPSN** (`lpsn.dsmz.de/genus/nitrosopumilus`): 7 child species (adriaticus, cobalaminigenes, maritimus, oxyclinae,
+  piranensis, ureiphilus, zosterae). Neither *cotylorhizae* nor *medusicola* appears.
+- **Literature:** the only *Cotylorhiza tuberculata* microbiome names are bacterial (Viver et al. 2017:
+  *Ca.* Syngnamydia medusae, *Ca.* Medusoplasma mediterranei, *Ca.* Tenacibaculum medusae). No jellyfish
+  *Nitrosopumilus* has been named.
+- **SeqCode Registry** names in *Nitrosopumilus*: adriaticus, brisbanensis, cobalaminigenes, maritimus, oxyclinae,
+  piranensis, salarius, ureiphilus, zosterae, "koreensis", "sediminis" and "catalinensis". "Catalinensis" is
+  *Ca.* Nitrosomarinus catalinensis, GCA_002156965.1, a pelagic strain in another genus. All of these have genomes in
+  GTDB, so the skani check already compared against them (< 95% ANI).
+- **One open flag:** a private draft "*Nitrosopumilus chromitolerans*" (registry ID 49894, beside two other private IDs
+  49892–49893) is being prepared by another group. Its type genome and publication are hidden. The epithet suggests a
+  chromium-tolerant culture rather than a jellyfish metagenome, but it can't be verified. **Before submitting, sign in
+  to the registry or ask the curators whether its type genome is at ≥ 95% ANI to GCA_965262695.1 or GCA_965263415.1.**
