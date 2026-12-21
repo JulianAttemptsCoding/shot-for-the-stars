@@ -7,6 +7,7 @@ Local-only helpers live in `.moonshot-local/` (git-excluded): `usage.py` (usage 
 Stop when five-hour usage is 85% or higher, or weekly usage is 75% or higher (`python .moonshot-local/usage.py`).
 
 ## Headline results (21 Dec)
+0. **New-species route opened** ([new_species/README.md](new_species/README.md)): 35 genome-complete unnamed archaea, draft protologues for two jellyfish *Nitrosopumilus*.
 1. **Gaia DR4 spectroscopic orbits weigh 394 TOIs** ([toi_orbits/README.md](toi_orbits/README.md), draft RNAAS note [toi_orbits/NOTE.md](toi_orbits/NOTE.md)).
    - Validated on published masses: HIP 65 A b, WASP-18 b, TOI-5882 b, KELT-1 b and TOI-2119 b.
    - 15 unconfirmed TOIs have brown-dwarf masses of 37–79 M_J. 231 unconfirmed TOIs have stellar-mass companions, i.e. they are probably eclipsing binaries.
@@ -56,11 +57,13 @@ OEIS: AI submissions forbidden. LJCR covering designs: frozen. Gordon AI Results
 ## Queue
 - **NEW (21 Dec ~18:15 UTC):** `wd_candidates/`. Antiphase-RV TOIs with no eclipse at phase 0.5 point to hidden white dwarfs. **TOI-5761.01** (K1V at 193 pc; Gaia SB1 K1 = 35.98 ± 0.39, significance 92) has a 0.59 Msun companion, a flat-bottomed 3.7 ppt dip with ingress ≤ 10 min and no phase-0.5 eclipse, so T_wd ≈ 15,000 K. No prior art. Test: UV/blue spectrum. TOI-5269.01 (A star, 0.3 Msun) is weaker. Next: run the same antiphase + phase-0.5 screen on the CTOI and Kepler/K2 fits.
 - **NEW HEADLINE (21 Dec ~17:45 UTC):** `kepler1541/`. Kepler-1541 b (a validated "planet") is the occultation of a cool white dwarf. The Gaia DR4 RVs give M2 = 0.55 [0.49, 0.64] Msun and put the star in front of its companion at the Kepler event (97% of bootstraps; the SB1 catalogue elements agree independently). The Kepler light curve is flat at phase 0.5 (−23 ± 16 ppm), as self-lensing cancellation predicts; T_wd ≈ 4,700 K. The Gaia DR4 BD paper (2612.06171 §6.2) used astrometry only and called it a transit. Draft RNAAS note at kepler1541/NOTE.md (~800 words).
-0. [ ] **Running (background):** CTOI epoch-RV fetch (`ctoi_rv/ctoi_rv.py fetch`, 188 batches, log `.moonshot-local/ctoi_fetch.log`) and Kepler/K2 fetch (`kepler_rv/kepler_rv.py fetch`, 106 batches, log `.moonshot-local/kepler_fetch.log`). Both resume from their zips. When each finishes, run `fit`, then vet BD-mass hits (K_sig > 5, |quad| < 3, chi2 < 2, n >= 20, ephem < 0.1, m2 < 90 MJ): light curve, arXiv, ExoFOP, FLAME.
-1. [ ] Kepler/K2: validate on the known BDs in the sample (EPIC 212036875 b recovered at 45 MJ in the interim fit; published 51 MJ, Persson et al. 2019 "Greening of the Brown Dwarf Desert"). Check EPIC 220397060.01 (93 MJ, boundary) at full download.
-2. [ ] Stellar-mass detections among CTOIs and K2 candidates: list them as likely EB false positives (ExoFOP note list).
+0. [x] CTOI and Kepler/K2 fetches done. Fits and screens recorded (`ctoi_rv/`, `kepler_rv/README.md`): Kepler/K2 has 22 clean flags, 6 of them beyond the Gaia SB catalogue. EPIC 212535959.01 is an eccentric EB, not a WD. ExoFOP notes in `kepler_rv/exofop_notes_kepler.csv`.
+1. [x] Kepler/K2 validation: EPIC 212036875 recovered (45 vs 51 MJ). EPIC 220397060.01 is 93 ± 14 MJ (boundary), no prior art found.
+2. [x] Stellar-mass detections listed as EB false positives (TOI, CTOI and Kepler ExoFOP note CSVs).
 3. [ ] CTOI packet for TIC 388560514 if the S57/S77 problem resolves (try TGLC). Otherwise drop it.
-4. [ ] New-species / Julian's Knight side tracks only if the astro tracks stall. Never touch the main checkout.
+4. [x] Julian's Knight side check (`knight/`): the J orbit is impossible in any Life-like rule (10/12 neighbourhood groups inconsistent). Codex owns the rest.
+5. [ ] **New species (`new_species/`):** 35 unnamed archaea with complete genomes from Sanger ASG hosts, all clear of Pallen r202/r214, the SeqCode Registry and the literature; ANI < 95% to every named relative. Draft protologues: *Nitrosopumilus cotylorhizae* and *N. medusicola* (jellyfish). Next: phylogenomic tree, AAI, 16S identity, read coverage, then a packet for Julian (ASG courtesy email, journal, registry).
+6. [ ] Optional: protologues for the peanut-worm (HKST03), sea-mouse and ciliate-methanogen candidates.
 Done: published-K validation (toi_orbits/validate_published_K.py, 21 Dec ~16:30 UTC); NOTE.md (RNAAS draft); PUBLISHING.md.
 
 ## Log
@@ -80,3 +83,4 @@ Done: published-K validation (toi_orbits/validate_published_K.py, 21 Dec ~16:30 
 - 21 Dec ~05:00 UTC: phase check withdraws TOI-1139. TOI-1818 and 6285 pass. TOI-2597 and 7697 are new phase-locked brown-dwarf candidates. The brown-dwarf RV fetch is running (`fetch_bd_rv.py`). NOTE.md still lists TOI-1139 and must be updated once all brown-dwarf TOIs are checked.
 - 21 Dec ~04:00 UTC: 219 CTOIs with Gaia orbits (1 SB1 brown dwarf, CTOI 397510904.01). exofop_notes.csv (248 notes ready to paste). Epoch-RV pipeline validated on WASP-18; download running.
 - 21 Dec ~03:00 UTC: fetch complete (512). Ran ephem/analyze/rank. Gaia DR4 SB1 check. TOI × Gaia orbit catalogue (394). Draft note. CTOI packet for TIC 190943559. Commits e41c9a5, 0ed70a3.
+- 21 Dec ~20:30 UTC: Knight side check committed. Kepler/K2 final fit (2,304) done: EPIC 212535959 is an eccentric EB. New-species funnel built: GTDB R232 → 63 → 35, Pallen r214 check (GW2011-AR10 already *Ca.* Lagufarcha urafana), SeqCode Registry, Sci Adv 2026, genome notes and DToL policy checked; skani ANI QA passed; protologue draft written.
