@@ -54,3 +54,14 @@ variation at 2.7 d distorts the detrending. Needs a dedicated light-curve model.
 - EPIC 211897272.01: P = 11.24 d, K_lock = −14.3 ± 1.2 km/s, R_p = 2.25 R⊕. The Gaia SB1 orbit has e = 0.33, and with that much eccentricity a single occultation by a main-sequence companion is possible (the other conjunction can miss). Keplerian fit at the K2 ephemeris: e = 0.41 [0.31, 0.55], ω = 288°, M₂ ≈ 0.19 M☉, occultation at the dip in 98% of bootstraps, transit at phase 0.43. The orbital separation at transit is about twice that at occultation, so the transit misses. This is an eccentric EB with an M dwarf (a K2 false positive), not a WD.
 
 - **EPIC 212535959.01** (K2, P 17.73 d, 23 R⊕ dip): antiphase K −36 ± 4 km/s, but Keplerian e 0.18 [0.14, 0.79] and M₂ ≈ 0.8 M☉. A 3.7% dip cannot come from occulting a white dwarf, so this is an eccentric eclipsing binary. Gaia DR4 has no parallax for it (2-parameter solution), so it may be a close double.
+
+## Gaia DR4 transit candidates with SB1 orbits (null)
+- **Sample:** 22 of the 26 Gaia `vari_planetary_transit` candidates with a Gaia SB1 orbit at the same period.
+  20 are in phase. 2 are antiphase, confirmed with epoch RVs (`gaia_transits/data/nss_conjunction.csv`).
+- **Gaia DR4 2114337156290682752 (TIC 198614722):** circular, K = −63.3 ± 1.5 km/s, M_G 3.4.
+  - TESS SPOC shows an 18% eclipse at Gaia phase 0.52, the conjunction where the companion is in front.
+  - So Gaia's 1.5% "transit" is the 3.5% secondary eclipse of an ordinary EB.
+- **Gaia DR4 988866230781262336:** eccentric (e = 0.17) with an evolved primary (M_G 3.3). A single occultation is
+  natural there.
+- **Lesson:** a Gaia DR4 transit candidate can be the secondary eclipse of an EB whose primary eclipse Gaia's sampling
+  missed. Always check TESS at both conjunctions.
