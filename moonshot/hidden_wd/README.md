@@ -59,3 +59,9 @@ This folder looks for heavy, dark companions directly in the Gaia DR4 velocity o
 
 These look like massive white dwarfs with M dwarfs (post-common-envelope binaries). The other 13 have SB1-only lower
 limits of M₂ ≈ 1.0–1.27 M☉ around F/G primaries; for those, an unresolved SB2 twin must be excluded.
+
+## GALEX (CfA VizieR mirror, 6″ cones)
+- No GUVcat or AIS source within 6″ for 5996887295822366976, 430834633398558848 or 2182678091799138688.
+- 616271285206385280 has NUV = 19.82 ± 0.13 with no FUV, about what its K5 photosphere predicts, so no hot white dwarf
+  shows. Old, cool massive white dwarfs would be UV-invisible.
+- These systems need spectroscopy. The track is parked as a candidate list.
