@@ -100,3 +100,4 @@ Done: published-K validation (toi_orbits/validate_published_K.py, 21 Dec ~16:30 
 - 22 Dec ~02:30 UTC: Kepler-1541 beaming test consistent but not significant (701 ppm at 175° vs predicted 650 ppm at 180°, red-noise-limited). OUTREACH.md drafted (3 courtesy emails, unsent). OEIS route checked and rejected (frontier prime searches; easy ones are being edited by others).
 
 - 22 Dec: rv_first/ RV-first BD search -> transit-rate test: DR4 SB1 BD-mass orbits at P<2 d are mostly spurious (0 TOIs vs 32-115 expected; e control 3% vs 41% circular). Draft RNAAS #3 in rv_first/NOTE.md. TESS check of 256 clean P>=3 d targets running.
+- 22 Dec: dark companion 5996887295822366976: astrometric and SB1 orbits consistent (a1 0.149 vs 0.145 mas), inner binary ruled out, but probably in the Shahaf+2026 triage living catalog (AMRF ~0.8); low priority. LaTeX manuscripts for the 3 notes committed.

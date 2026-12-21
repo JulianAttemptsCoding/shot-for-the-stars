@@ -82,3 +82,22 @@ limits of M₂ ≈ 1.0–1.27 M☉ around F/G primaries; for those, an unresolve
   - Gaia's astrometric inclination (92 ± 3°, from the non-preferred OrbitalAlternative solution) allows i ≲ 86°, where
     b > 1 and no pulse occurs. So this does not test the compact-object hypothesis.
   - A ground-RV ephemeris (timing to ~5 min) and 2-min TESS data would.
+
+## Prior-art and consistency check (22 Dec)
+
+- **Self-consistency:** for M₁ = 0.83 and M₂ = 1.27 M☉ at 200 pc, the primary's orbit is a₁ = 0.0298 AU =
+  0.149 mas. Gaia's astrometric OrbitalAlternative solution gives 0.145 mas. The SB1 orbit gives
+  a₁ sin i = 0.0297 AU. So the spectroscopic and astrometric orbits agree with an edge-on, dark ~1.27 M☉ companion,
+  and a luminous companion would shrink the photocentre orbit.
+- **Hidden inner binary ruled out:** an inner pair of two ~0.64 M☉ stars at i ≈ 92° would transit the K dwarf every
+  2.75 d with ~50% depth. The TESS conjunction boxes are within about 2 ppt of zero.
+- **Remaining options:** a massive (O/Ne) white dwarf of 1.22–1.32 M☉, below the Chandrasekhar mass, or a neutron star.
+- **Checked papers, none listing the star:**
+  - Zhao et al. 2026 (arXiv:2612.09075, 33 new SB1 compact-object candidates);
+  - arXiv:2612.21716, 2612.22381, 2612.25937, 2612.27051, 2612.15148 and 2610.00454.
+  - The Table S1 of 2612.21716 (1,211 systems) is supplementary and was not checked.
+- **Probably already catalogued:** Shahaf et al. 2026 (arXiv:2612.15890) triage every DR4 orbital solution. This star's
+  AMRF ≈ 0.80 would place it in their likely-compact class, so it is probably in their living catalog. That
+  catalog's DOI (10.5281/zenodo.25026068) was not yet registered on 22 Dec, so this can't be confirmed.
+- **Status:** a strong candidate, probably not a new identification. What remains open is the nature of the companion
+  (white dwarf or neutron star), which needs UV or X-ray data or spectra. Low priority for Julian.
