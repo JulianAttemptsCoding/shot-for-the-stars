@@ -33,3 +33,9 @@ Each route needs Julian's own account and a final human check. Nothing here has 
 
 ## Citable record
 * A public GitHub repository with a `CITATION.cff`, optionally archived on Zenodo for a DOI. Keep AI disclosure and exact data provenance.
+
+## Second note: Kepler-1541 (moonshot/kepler1541/NOTE.md)
+
+- Same route: an RNAAS research note (~800 words, one figure). Independent of the TOI brown-dwarf note; the two can be submitted separately.
+- The claim corrects the interpretation in Gaia Collaboration 2026 (arXiv:2612.06171, Sect. 6.2): the Kepler dip is the white dwarf occultation, not its transit. Optional courtesy (Julian's call): tell the paper's Sect. 6.2 authors before or when submitting.
+- After publication the NASA Exoplanet Archive can be asked to update Kepler-1541 b's status (their helpdesk takes literature-based disposition changes).
