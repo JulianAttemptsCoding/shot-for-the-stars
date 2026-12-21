@@ -71,8 +71,17 @@ elif cmd == 'fetch':
 elif cmd == 'fit':
     ids = pd.read_csv('data/ctoi_gaia_rvs.csv', dtype={'tic': str, 'gaia': str})[['tic', 'gaia', 'mass']]
     C = C.merge(ids, on='tic', how='left')
-    e = pd.concat([pd.read_csv(f, dtype={'source_id': str}, low_memory=False) for f in
-                   ['../toi_orbits/data/epoch_rv.csv.gz', 'data/epoch_rv_ctoi.csv.gz'] if os.path.exists(f)])
+    frames = [pd.read_csv('../toi_orbits/data/epoch_rv.csv.gz', dtype={'source_id': str}, low_memory=False)]
+    if os.path.exists('data/epoch_rv_ctoi.csv.gz') and '--zips' not in sys.argv:
+        frames.append(pd.read_csv('data/epoch_rv_ctoi.csv.gz', dtype={'source_id': str}, low_memory=False))
+    else:  # interim: read the downloaded zips directly
+        for fn in sorted(os.listdir(D)):
+            try:
+                with zipfile.ZipFile(f'{D}/{fn}') as z:
+                    frames += [pd.read_csv(io.BytesIO(z.read(n)), dtype={'source_id': str}) for n in z.namelist()]
+            except Exception:
+                pass
+    e = pd.concat(frames)
     ok = (e.rv_validity_flag.astype(str).str.lower() == 'true') & np.isfinite(e.radial_velocity) & np.isfinite(e.radial_velocity_error) \
          & (e.rv_outlier_condition.fillna(0) == 0) & (e.radial_velocity_error > 0)
     G = {k: g for k, g in e[ok].drop_duplicates(['source_id', 'obs_time_rv']).groupby('source_id')}
