@@ -8,12 +8,12 @@ Gaia DR4 lists single-lined spectroscopic (SB1) orbits for about 1,030 bright FG
 is 13–80 M_J with P < 10 d. A real companion transits with probability R⋆/a, whatever its true mass, and a brown dwarf
 would give a ~1% dip that TESS turns into a TOI. Across the 537 TESS-observed systems with P < 2 d, R⋆/a sums to 158,
 but none has a TOI or CTOI at the Gaia period. At 3–10 d, 6 of 30.7 transit (20%), consistent with contamination by
-stars seen at low inclination. Short-period orbits also lack the circular orbits expected from tides. We conclude that
+stars seen at low inclination. Short-period orbits also lack the circular orbits expected from tides. I conclude that
 most DR4 SB1 brown-dwarf orbits with P < 2 d are spurious.
 
 ## Sample and test
 
-- **Orbits:** we selected Gaia DR4 `nss_two_body_orbit` SB1 and AstroSpectroSB1 solutions with 0.5 < P < 10 d and
+- **Orbits:** I selected Gaia DR4 `nss_two_body_orbit` SB1 and AstroSpectroSB1 solutions with 0.5 < P < 10 d and
   significance > 10, for stars with G < 13.5, 0.4 < BP−RP < 1.6, M_G > 3 and R_FLAME < 1.6 R☉. Of these, 1,030 have
   m₂ sin i = 13–80 M_J, computed with the FLAME mass (1 M☉ if missing).
 - **TESS coverage:** 1,007 of the 1,030 fall on TESS cameras in Sectors 1–96 (median 3 sectors; `tess-point`).
@@ -22,7 +22,7 @@ most DR4 SB1 brown-dwarf orbits with P < 2 d are spurious.
 - **What counts as a transit:** a TOI or CTOI of any disposition (including false positives) within 15″ whose period
   matches the Gaia period within 1% (or a factor of 2 or 3).
 - **Stars at low inclination:** a stellar companion seen at low inclination can also have m₂ sin i in the brown-dwarf
-  range, and it never transits. We estimated this contamination by deconvolving the m₂ sin i distribution of all
+  range, and it never transits. I estimated this contamination by deconvolving the m₂ sin i distribution of all
   21,221 dwarf SB1 orbits in the same sample into true masses, assuming isotropic orbits (Richardson 1972; Lucy 1974).
 
 ## Results
@@ -86,7 +86,7 @@ most DR4 SB1 brown-dwarf orbits with P < 2 d are spurious.
 - **Deep stellar eclipses are different:** they are often vetted out before becoming TOIs, so the test only works for
   planet-like depths. Stellar-mass SB1 orbits at P < 2 d match TOIs only 2% of the time, against an eclipse
   probability of about 1.
-- **Grazing transits:** these are shallower and V-shaped, and could be labelled EB. We count TOIs of any disposition,
+- **Grazing transits:** these are shallower and V-shaped, and could be labelled EB. I count TOIs of any disposition,
   so those are included.
 - **Deconvolution assumptions:** it assumes equal detectability at fixed m₂ sin i. Selection on K would reduce the
   contamination estimate, which only strengthens the short-period result.

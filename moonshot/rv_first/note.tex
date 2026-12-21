@@ -1,0 +1,107 @@
+\documentclass{aastex701}
+% RNAAS: <= 1,500 words incl. title, headers, captions, references; abstract <= 150 words;
+% one figure OR one table; single-author notes use "I". Submit at https://aas.msubmit.net (no fee).
+
+\begin{document}
+\title{A TESS Transit Test Shows That Most Short-period Brown-dwarf Orbits in Gaia DR4 Are Spurious}
+
+\author{Julian [Surname]}
+\affiliation{[Affiliation, or Independent Researcher, City, Country]}
+\email{[your e-mail]}
+
+\begin{abstract}
+Gaia DR4 lists single-lined spectroscopic (SB1) orbits for about 1,030 bright FGK dwarfs whose minimum companion mass is 13--80 $M_{J}$ with P $<$ 10 d. A real companion transits with probability R$_\star$/a, whatever its true mass, and a brown dwarf would give a \textasciitilde{}1\% dip that TESS turns into a TOI. Across the 537 TESS-observed systems with P $<$ 2 d, R$_\star$/a sums to 158, but none has a TOI or CTOI at the Gaia period. At 3--10 d, 6 of 30.7 transit (20\%), consistent with contamination by stars seen at low inclination. Short-period orbits also lack the circular orbits expected from tides. I conclude that most DR4 SB1 brown-dwarf orbits with P $<$ 2 d are spurious.
+\end{abstract}
+
+\keywords{[UAT concepts are chosen during submission]}
+
+\section{Sample and test}
+\textbf{Orbits:} I selected Gaia DR4 \texttt{nss\_two\_body\_orbit} SB1 and AstroSpectroSB1 solutions with 0.5 $<$ P $<$ 10 d and significance $>$ 10, for stars with G $<$ 13.5, 0.4 $<$ BP$-$RP $<$ 1.6, $M_{G}$ $>$ 3 and $R_{\rm FLAME}$ $<$ 1.6 R$_\odot$. Of these, 1,030 have m$_{2}$ sin i = 13--80 $M_{J}$, computed with the FLAME mass (1 M$_\odot$ if missing).
+
+\textbf{TESS coverage:} 1,007 of the 1,030 fall on TESS cameras in Sectors 1--96 (median 3 sectors; \texttt{tess-point}).
+
+\textbf{Transit test:} a transit needs |cos i| $<$ R$_\star$/a, independent of the companion's true mass. So if an orbit is real and the companion is a brown dwarf (sin i $\approx$ 1), it transits with probability R$_\star$/a.
+
+\textbf{What counts as a transit:} a TOI or CTOI of any disposition (including false positives) within 15$''$ whose period matches the Gaia period within 1\% (or a factor of 2 or 3).
+
+\textbf{Stars at low inclination:} a stellar companion seen at low inclination can also have m$_{2}$ sin i in the brown-dwarf range, and it never transits. I estimated this contamination by deconvolving the m$_{2}$ sin i distribution of all 21,221 dwarf SB1 orbits in the same sample into true masses, assuming isotropic orbits (Richardson 1972; Lucy 1974).
+
+\section{Results}
+\begin{table*}
+\centering
+\tiny
+\resizebox{\textwidth}{!}{\begin{tabular}{llllll}
+\hline
+P (d) & N & $\Sigma$ R$_\star$/a & stellar contamination (deconvolution) & transits observed & Gaia e $<$ 0.05: brown-dwarf range / m$_{2}$ sin i $>$ 150 $M_{J}$ \\
+\hline
+0.5--2 & 537 & 158.3 & 32\% & \textbf{0} & 3\% / 41\% \\
+2--3 & 122 & 18.7 & 77\% & 0 & 7\% / 51\% \\
+3--10 & 348 & 30.7 & $\geq$ 100\% & 6 & 12\% / 44\% \\
+\hline
+\end{tabular}}
+\end{table*}
+\subsection{3--10 d: as expected}
+\textbf{Transits:} six systems transit: TOI-569, TOI-239, TOI-7154, TOI-6218, TOI-2836 and TOI-2533 (CTOI 418012030.01). All have m$_{2}$ sin i = 57--80 $M_{J}$.
+
+\textbf{Rate:} that is 20\% of $\Sigma$ R$_\star$/a.
+
+\textbf{Interpretation:} the deconvolution shows that stars at low inclination can supply all of the brown-dwarf-range orbits at these periods. So a low transit rate is expected here, and it is the brown-dwarf desert at work rather than a sign of bad orbits.
+
+\subsection{P $<$ 2 d: the orbits fail}
+\textbf{Transits:} none of 537 systems transits.
+
+\textbf{Expected count:} if these orbits were as reliable as the 3--10 d ones, 0.20 $\times$ 158 = 32 transits would be expected (Poisson probability of zero, 2 $\times$ 10$^{-14}$).
+
+\textbf{Contamination can't explain it:} stars at low inclination account for only 32\% of the short-period brown-dwarf-range orbits, so the deconvolution predicts more transits, about 115, not fewer.
+
+\textbf{Quality cuts don't rescue them:}
+
+\begin{itemize}
+\item Requiring rv\_n\_good\_obs\_primary $\geq$ 20 leaves 141 systems: 28 transits expected with the deconvolution estimate, or 8 with the 3--10 d rate; 0 observed.
+\item The 29 systems with significance $>$ 20 give 6 expected (or 1.7); 0 observed.
+\end{itemize}
+\textbf{Period distribution:} the number of orbits rises toward the shortest periods (190 at 0.5--0.75 d), where real brown dwarfs are rarest.
+
+\subsection{Eccentricity check}
+\textbf{Expectation:} tides circularize real binaries with P $<$ 2 d. Gaia's stellar-mass SB1 orbits there show this: 41\% have e $<$ 0.05 (median e = 0.06).
+
+\textbf{Brown-dwarf range:} only 3\% have e $<$ 0.05 (median e = 0.31).
+
+\textbf{80--150 $M_{J}$:} median e = 0.29, so this range looks affected too. Transits confirm it: low-mass stellar companions of 80--150 $M_{J}$ give planet-like dips, and at 3--10 d 28\% of $\Sigma$ R$_\star$/a transit (29 of 104.5). At P $<$ 2 d, only 1 of the 35 transits expected at that rate is seen (\texttt{control\_match.py}).
+
+\textbf{Consistency:} this agrees with the Gaia team's remark that "numerous spurious solutions remain evident at short orbital periods and small velocity amplitudes" (Damerdji et al. 2026).
+
+\textbf{What's new here:} the transit test measures the effect independently, and it fails even after the quality cut above.
+
+\section{Recommendation}
+\textbf{P $<$ 2 d:} treat Gaia DR4 SB1 orbits with P $<$ 2 d and m$_{2}$ sin i $\lesssim$ 150 $M_{J}$ as unconfirmed, whatever their significance, unless TESS shows a transit or eclipse at the Gaia period.
+
+\textbf{3--10 d:} brown-dwarf-range SB1 orbits are mostly genuine binaries, and many are stars seen at low inclination.
+
+\textbf{Small untested subset:} 23 short-period systems with rv\_n\_good\_obs\_primary $\geq$ 25 and gof $>$ $-$1 predict 4.3 transits (1.2 with the 3--10 d rate), and 0 are seen. This subset is too small to judge on its own.
+
+\section{Caveats}
+\textbf{TOI completeness, measured:} the same cross-match recovers 53 of the 54 known transiting giant planets (R $>$ 0.7 $R_{J}$) with P $<$ 2 d around G $<$ 13.5 FGK stars as TOIs or CTOIs at their period (98\%; NASA Exoplanet Archive). At 3--10 d it recovers 330 of 337 (98\%). So TESS would not miss brown-dwarf transits at these periods.
+
+\textbf{Deep stellar eclipses are different:} they are often vetted out before becoming TOIs, so the test only works for planet-like depths. Stellar-mass SB1 orbits at P $<$ 2 d match TOIs only 2\% of the time, against an eclipse probability of about 1.
+
+\textbf{Grazing transits:} these are shallower and V-shaped, and could be labelled EB. I count TOIs of any disposition, so those are included.
+
+\textbf{Deconvolution assumptions:} it assumes equal detectability at fixed m$_{2}$ sin i. Selection on K would reduce the contamination estimate, which only strengthens the short-period result.
+
+\textbf{Data and code:} \url{https://github.com/JulianAttemptsCoding/shot-for-the-stars/tree/claude/moonshot/moonshot/rv_first} (\texttt{transit\_rate.py}, \texttt{purity.py}, \texttt{summary.py}).
+
+\textbf{AI disclosure:} the analysis code and this draft were produced with an AI assistant (Claude, Anthropic). The author checked the results.
+
+(arXiv:2612.07386)
+
+\begin{thebibliography}{}
+\bibitem[Damerdji et al.(2026)]{r0} Damerdji, Y., Gosset, E., et al. 2026, A\&A, Gaia DR4: Single-lined spectroscopic binaries and multiple systems
+\bibitem[Guerrero et al.(2021)]{r1} Guerrero, N. M., et al. 2021, ApJS, 254, 39
+\bibitem[NASA Exoplanet Archive(2026)]{r2} NASA Exoplanet Archive 2026, Planetary Systems Composite Parameters, doi:10.26133/NEA13
+\bibitem[Burke et al.(2020)]{r3} Burke, C. J., et al. 2020, tess-point, ASCL:2003.001
+\bibitem[Lucy(1974)]{r4} Lucy, L. B. 1974, AJ, 79, 745
+\bibitem[Richardson(1972)]{r5} Richardson, W. H. 1972, JOSA, 62, 55
+\end{thebibliography}
+
+\end{document}

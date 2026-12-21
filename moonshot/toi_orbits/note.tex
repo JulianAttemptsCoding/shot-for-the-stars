@@ -1,0 +1,101 @@
+\documentclass{aastex701}
+% RNAAS: <= 1,500 words incl. title, headers, captions, references; abstract <= 150 words;
+% one figure OR one table; single-author notes use "I". Submit at https://aas.msubmit.net (no fee).
+
+\begin{document}
+\title{Gaia DR4 Radial Velocities Weigh TESS Objects of Interest: Fifteen New Transiting Brown-Dwarf Candidates}
+
+\author{Julian [Surname]}
+\affiliation{[Affiliation, or Independent Researcher, City, Country]}
+\email{[your e-mail]}
+
+\begin{abstract}
+I matched Gaia DR4 spectroscopic orbits (P $<$ 100 d) and Gaia DR4 epoch radial velocities (RVs) to the TESS Objects of Interest (TOIs). 394 TOIs have a Gaia orbit at the transit period, against about three expected by chance. Fits of the epoch RVs locked to the TESS ephemeris measure an RV amplitude for 6,672 TOIs; they agree with the orbital amplitudes to 2\% (241 TOIs). Gaia masses of ten published transiting companions agree with the literature to about 10\%. Fifteen planet candidates have transiting companions of 30--80 $M_{J}$: their RV phasing matches the transit, TESS shows no odd--even or secondary-eclipse signal, and they have no published mass. Seven have no ground-based spectroscopy recorded on ExoFOP. Another 231 candidates have stellar-mass companions in Gaia orbits, and 88 more show stellar-mass RV signals at the transit phase, so they are likely eclipsing binaries.
+\end{abstract}
+
+\keywords{[UAT concepts are chosen during submission]}
+
+\section{Method}
+\textbf{Orbits.} All 274,792 Gaia DR4 \texttt{nss\_two\_body\_orbit} solutions with spectroscopic content and P $<$ 100 d were used. TOIs (ExoFOP, December 2026) were propagated to J2017.5 and matched within 6$''$ (median separation 0.26$''$). A match requires |$P_{\rm Gaia}$/(q$\cdot P_{\rm TOI}$) $-$ 1| $<$ 0.002 for q $\in$ {0.5, 1, 2}: 394 of 518 positional pairs pass. Pairing each Gaia period with a random TOI period gives 2.6 $\pm$ 1.6 chance matches. With sin i $\approx$ 1 for a transiting companion, m$_{2}$ solves m$_{2} ^{3}$/(M$_{1}$ + m$_{2}$)$^{2}$ = 1.036 $\times$ 10$^{-7}$ K$_{1} ^{3}$ P (1 $-$ e$^{2}$)$^{3/2}$ $M_\odot$, with K$_{1}$ in km s$^{-1}$, P in days and M$_{1}$ the TOI-catalog stellar mass.
+
+\textbf{Epoch RVs locked to the transit.} For 6,850 TOI hosts the Gaia DR4 epoch RVs (valid, non-outlier) were fitted as v = $\gamma$ $-$ K sin 2$\pi \phi$ + B cos 2$\pi \phi$, with $\phi$ = 0 at the TESS mid-transit. Errors are scaled by $\surd \chi ^2_{\rm red}$ when $\chi ^2_{\rm red}$ $>$ 1. A transiting companion must give K $>$ 0 and B $\approx$ 0. Fits where the TOI ephemeris, projected back to the Gaia epochs, is uncertain by more than 0.1 in phase (median 0.002) are labelled "open". The noise is well calibrated: among 3,709 clean fits ($\chi ^2_{\rm red}$ $<$ 2, n $\geq$ 20), only 3 show a quadrature term above 5$\sigma$ with |K| $<$ 3$\sigma$. Refitting every host at a randomly chosen other TOI's ephemeris gives 0.2 false brown-dwarf-mass detections per trial, against 41 at the true ephemerides.
+
+\textbf{Light curves.} SPOC, TESS-SPOC or QLP light curves were detrended (biweight, window 3$\times$ the duration). Each transit and each phase-0.5 window was measured against a local baseline; odd, even and secondary depths are medians of these per-event depths. Four published brown dwarfs (TOI-852 b, 2521 b, 2533 b, 6285 b) show no odd--even or secondary signal above 1$\sigma$.
+
+\textbf{Selection.} Brown-dwarf candidates are PC/APC TOIs with either a single-lined Gaia orbit giving 13 $<$ m$_{2}$ $<$ 80 $M_{J}$, or a phase-locked K $>$ 5$\sigma$ with |B| $<$ 3$\sigma$ and m$_{2}$ $<$ 90 $M_{J}$. The rules are applied by \texttt{select\_bd.py}.
+
+\section{Results}
+\textbf{Validation.} Gaia vs published masses ($M_{J}$): TOI-5882 b 21 vs 22.0; KELT-1 b 32 vs 27.2; TOI-852 b 48 vs 53.7; TOI-2119 b 64 vs 64.4; TOI-2533 b 77 vs 74.9; TOI-2521 b 79 vs 77.5; TOI-2336 b 83 vs 69.9; TOI-1608 b 85 vs 90.7. The median ratio is 1.00 with about 10\% scatter. Phase-locked K matches the SB1 K$_{1}$ for 241 TOIs: median ratio 0.98, robust scatter 4\%. The sign of the phase-locked K agrees with the conjunction predicted by the Gaia SB1 elements ($t_{\rm periastron}$, $\omega$) for all 292 TOIs where both are decisive. Against 69 published RV semi-amplitudes (NASA Exoplanet Archive) the pulls have median $-$0.07 and robust $\sigma$ 0.89; the two $>$3$\sigma$ outliers, HAT-P-2 b and TOI-2005 b, are eccentric (e $\approx$ 0.5), where the circular model fails.
+
+\textbf{Brown-dwarf-mass companions to TOIs} (planet candidates plus published controls). The flags are: chi2 ($\chi ^2_{\rm red}$ $>$ 2), few ($<$ 20 RVs), sec (secondary $>$ 3$\sigma$), oe (|odd $-$ even| $>$ 3$\sigma$) and lc-sparse ($<$ 3 transits measured). "Radius (soft)" marks a catalog $R_{p}$ outside 0.65--1.6 $R_{J}$. Catalog radii are unreliable (TOI-852 b: 0.57 vs 0.83 $R_{J}$ published).
+
+\begin{table*}
+\centering
+\tiny
+\resizebox{\textwidth}{!}{\begin{tabular}{lllllllllll}
+\hline
+TOI & P (d) & K (km/s) & m$_{2}$ ($M_{J}$) & m$_{2}$, FLAME M$_{1}$ & $R_{p}$ ($R_{J}$) & RV phase vs transit & odd$-$even / secondary ($\sigma$) & flags & ExoFOP spectra & literature \\
+\hline
+2597.01 & 3.6039 & 2.95 $\pm$ 0.56 (epoch) & 30 $\pm$ 6 & 31 & 0.82 & pass & -1.0 / +2.1 & --- & 13 & --- \\
+7728.01 & 4.3740 & 4.26 $\pm$ 0.70 (epoch) & 35 $\pm$ 6 & 35 & 0.56 & pass & -1.0 / +1.4 & radius (soft) & --- & --- \\
+3232.01 & 3.3898 & 4.36 $\pm$ 0.67 (epoch) & 36 $\pm$ 6 & 46 & 1.34 & pass & +0.9 / +0.7 & --- & --- & --- \\
+4775.01 & 2.4732 & 4.36 $\pm$ 0.56 (SB1) & 37 $\pm$ 5 & 35 & 1.38 & pass & -1.3 / +0.0 & --- & 14 & --- \\
+7584.01 & 18.6883 & 3.33 $\pm$ 0.46 (epoch) & 44 $\pm$ 6 & 45 & 0.78 & pass & +1.0 / +1.8 & --- & --- & --- \\
+5613.01 & 12.7830 & 3.84 $\pm$ 0.72 (epoch) & 45 $\pm$ 9 & 47 & 0.81 & pass & --- & lc-sparse & 12 & --- \\
+852.01 & 4.9433 & 5.70 $\pm$ 0.60 (SB1) & 48 $\pm$ 5 & 53 & 0.57 & pass & -0.1 / -0.1 & radius (soft) & --- & publ. (53.7 $M_{J}$) \\
+7697.01 & 2.5355 & 5.13 $\pm$ 0.94 (epoch) & 50 $\pm$ 9 & 56 & 1.69 & pass & -0.2 / +4.7 & few,sec, radius (soft) & 1 & --- \\
+6244.01 & 2.5553 & 7.23 $\pm$ 0.90 (epoch) & 51 $\pm$ 7 & 52 & 1.38 & pass & -0.0 / +4.4 & chi2,sec & 2 & --- \\
+1818.01 & 5.5115 & 5.16 $\pm$ 0.63 (SB1) & 51 $\pm$ 6 & 53 & 0.90 & pass & +0.4 / -0.5 & --- & 11 & --- \\
+299.01 & 5.7217 & 6.55 $\pm$ 0.94 (SB1) & 54 $\pm$ 8 & 56 & 0.81 & pass & -0.8 / +0.7 & --- & 1 & --- \\
+6974.01 & 7.7518 & 5.82 $\pm$ 0.67 (SB1) & 59 $\pm$ 7 & 63 & 0.65 & pass & -1.9 / -0.7 & radius (soft) & 11 & --- \\
+6852.01 & 16.7382 & 5.65 $\pm$ 1.13 (epoch) & 60 $\pm$ 13 & 64 & 0.81 & pass & +0.1 / -2.2 & chi2 & --- & --- \\
+305.01 & 9.9491 & 5.29 $\pm$ 1.03 (epoch) & 60 $\pm$ 12 & 61 & 2.19 & pass & -1.0 / -1.1 & radius (soft) & --- & --- \\
+1139.01 & 4.4781 & 5.68 $\pm$ 0.43 (SB1) & 63 $\pm$ 5 & 57 & 1.01 & fails (antiphase) & +0.6 / +0.5 & chi2 & --- & --- \\
+6218.01 & 5.1570 & 9.40 $\pm$ 0.76 (SB1) & 66 $\pm$ 6 & 75 & 1.08 & pass & +1.6 / +1.7 & --- & 12 & --- \\
+6887.01 & 6.5883 & 6.61 $\pm$ 0.82 (SB1) & 68 $\pm$ 9 & 65 & 0.85 & open (ephemeris) & +2.4 / -0.4 & --- & 9 & --- \\
+2473.01 & 1.2312 & 10.16 $\pm$ 1.25 (SB1) & 68 $\pm$ 9 & --- & 1.57 & no epoch RVs & +0.7 / +12.1 & sec & 19 & --- \\
+5946.01 & 5.7549 & 5.89 $\pm$ 1.00 (epoch) & 68 $\pm$ 12 & 86 & 1.12 & pass & +0.5 / +1.7 & --- & 11 & --- \\
+7891.01 & 19.8562 & 5.22 $\pm$ 0.98 (epoch) & 71 $\pm$ 14 & 77 & 0.87 & pass & +0.8 / -0.0 & --- & 1 & --- \\
+6285.01 & 6.8581 & 6.00 $\pm$ 0.30 (SB1) & 71 $\pm$ 4 & 75 & 0.98 & pass & -0.3 / -0.1 & --- & --- & thesis (87 $M_{J}$) \\
+2817.01 & 6.2804 & 7.35 $\pm$ 0.82 (SB1) & 72 $\pm$ 8 & 69 & 0.89 & pass & -1.0 / -1.6 & --- & --- & --- \\
+6117.01 & 9.8663 & 6.11 $\pm$ 0.62 (SB1) & 75 $\pm$ 8 & 80 & 1.03 & marginal (quadrature) & --- & --- & 14 & --- \\
+2533.01 & 6.6858 & 7.39 $\pm$ 0.60 (SB1) & 77 $\pm$ 7 & 73 & 0.86 & pass & --- & --- & --- & publ. (74.9 $M_{J}$) \\
+2836.01 & 3.2379 & 8.61 $\pm$ 0.70 (SB1) & 78 $\pm$ 7 & --- & 1.00 & no epoch RVs & -2.2 / +3.3 & sec & --- & Gaia DR4 transit paper \\
+2521.01 & 5.5631 & 8.49 $\pm$ 0.47 (SB1) & 79 $\pm$ 5 & 81 & 0.81 & pass & -0.6 / +0.4 & --- & --- & publ. (77.5 $M_{J}$) \\
+4820.01 & 27.1359 & 4.45 $\pm$ 0.82 (epoch) & 79 $\pm$ 15 & 79 & 0.97 & pass & +0.6 / -0.3 & --- & 6 & --- \\
+3529.01 & 2.5850 & 11.33 $\pm$ 2.11 (epoch) & 80 $\pm$ 16 & 82 & 1.27 & pass & -0.2 / +0.8 & --- & --- & --- \\
+3276.01 & 7.0327 & 9.41 $\pm$ 1.65 (epoch) & 83 $\pm$ 15 & 86 & 1.02 & pass & +1.5 / +2.0 & chi2 & --- & --- \\
+5478.01 & 8.3027 & 8.45 $\pm$ 1.08 (epoch) & 89 $\pm$ 12 & 98 & 1.31 & pass & -0.9 / +0.4 & chi2 & --- & --- \\
+\hline
+\end{tabular}}
+\end{table*}
+Fifteen candidates have no literature mass, pass the phase test, and carry no hard flag: TOI-2597, 7728, 3232, 4775, 7584, 1818, 299, 6974, 305, 6218, 5946, 7891, 2817, 4820 and 3529. Of these, 3232, 7728, 7584, 305, 2817 and 3529 have no spectra on ExoFOP, and 299 and 7891 have one each. Several others have 11--14 TRES spectra, so unpublished ground-based orbits likely exist. TOI-4820 and 3529 (79--80 $M_{J}$) sit at the hydrogen-burning limit. Replacing the catalog host masses with Gaia DR4 FLAME masses changes m$_{2}$ by $-$8\% to +29\%. TOI-5946 (68 $\rightarrow$ 86 $M_{J}$) and TOI-6218 (66 $\rightarrow$ 75 $M_{J}$) then also reach the limit, and TOI-3232, a subgiant host, rises from 36 to 46 $M_{J}$. For the controls, the FLAME masses give 53 (TOI-852 b, published 53.7), 73 (TOI-2533 b, 74.9) and 81 $M_{J}$ (TOI-2521 b, 77.5).
+
+TOI-1139.01 is withdrawn: its RV signal is in antiphase with the transit (K = $-$4.9 $\pm$ 0.6 km s$^{-1}$). TOI-2473.01 shows a 690 $\pm$ 60 ppm secondary eclipse, deep for a 68 $M_{J}$ companion. TOI-7697.01, around an A7 star, has a 410 $\pm$ 90 ppm secondary, which is compatible with a strongly irradiated brown dwarf.
+
+\textbf{Likely eclipsing binaries.} 231 PC/APC TOIs have Gaia orbits with m$_{2}$ $>$ 80 $M_{J}$ or a two-lined solution. 88 more PC/APC TOIs without an orbit show in-phase phase-locked RV signals implying m$_{2}$ $\geq$ 90 $M_{J}$, and 9 show antiphase signals (\texttt{unconfirmed\_stellar\_companions.csv}, \texttt{epoch\_rv\_eb\_flags.csv}).
+
+\section{Caveats}
+Masses scale as M$_{1} ^{2/3}$ with the catalog stellar mass.
+
+Low-significance orbits tend to overestimate K$_{1}$.
+
+An unresolved twin binary blending the RVS lines would dilute K and could imitate a brown-dwarf mass. A secondary eclipse would be expected, and none is seen for the fifteen.
+
+The literature search covered arXiv titles and abstracts only.
+
+\section{Data}
+Code and tables: \url{https://github.com/JulianAttemptsCoding/shot-for-the-stars/tree/claude/moonshot/moonshot/toi_orbits} (\texttt{toi\_orbits.csv}, \texttt{toi\_epoch\_rv\_fits.csv}, \texttt{bd\_candidates.csv}, \texttt{lc\_vet.csv}). The figures \texttt{toi\_orbits.png} (companion mass vs period) and \texttt{bd\_rv\_phase.png} (Gaia epoch RVs of the 15 candidates folded on the TESS ephemeris) are in the repository, because RNAAS allows one table or one figure.
+
+\textbf{AI disclosure:} Data queries, analysis code and a first draft of this note were produced with an AI assistant (Claude, Anthropic). The author checked the results and is responsible for the content.
+
+\begin{thebibliography}{}
+\bibitem[Gaia Collaboration(2026)]{r0} Gaia Collaboration 2026 (arXiv:2612.03385, 2612.07386, 2612.15775)
+\bibitem[Guerrero et al.(2021)]{r1} Guerrero et al. 2021, ApJS 254, 39
+\bibitem[Carmichael et al.(2020)]{r2} Carmichael et al. 2020 (TOI-852 b
+\bibitem[arXiv:(2009)]{r3} arXiv:2009.13515)
+\bibitem[Lin et al.(2022)]{r4} Lin et al. 2022 (TOI-1608 b, TOI-2336 b, TOI-2521 b
+\bibitem[arXiv:2210.13939).()]{r5} arXiv:2210.13939).
+\end{thebibliography}
+
+\end{document}
