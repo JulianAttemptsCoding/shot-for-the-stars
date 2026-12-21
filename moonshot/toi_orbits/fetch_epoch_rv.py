@@ -38,6 +38,6 @@ def get(job):
             print(k, 'err', ex, flush=True)
         time.sleep(20)
 print('sources', len(ids), 'unconfirmed first:', (m.pri == 0).sum(), 'batches', len(batches), flush=True)
-with ThreadPoolExecutor(4) as ex:
+with ThreadPoolExecutor(3) as ex:
     list(ex.map(get, batches))
 concat()
