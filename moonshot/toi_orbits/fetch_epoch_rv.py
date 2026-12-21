@@ -9,8 +9,11 @@ URL = 'https://gea.esac.esa.int/data-server/data'
 def concat():
     frames = []
     for f in sorted(os.listdir(D)):
-        z = zipfile.ZipFile(f'{D}/{f}')
-        frames += [pd.read_csv(io.BytesIO(z.read(n)), dtype={'source_id': str}) for n in z.namelist()]
+        try:
+            z = zipfile.ZipFile(f'{D}/{f}')
+            frames += [pd.read_csv(io.BytesIO(z.read(n)), dtype={'source_id': str}) for n in z.namelist()]
+        except Exception as ex:  # a zip still being written
+            print('skip', f, ex)
     e = pd.concat(frames, ignore_index=True); e.to_csv('data/epoch_rv.csv.gz', index=False)
     print('sources', e.source_id.nunique(), 'epochs', len(e), flush=True)
 if '--concat' in sys.argv:
