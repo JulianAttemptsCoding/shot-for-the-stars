@@ -9,6 +9,15 @@ Each route needs Julian's own account and a final human check. Nothing here has 
 * **Needed:** an ExoFOP login, plus per candidate: TIC, period, epoch (BJD), depth (ppm), duration, the evidence, and a note. The candidate must not already be a TOI or CTOI.
 * **Disclosure:** state in the notes that the search was AI-assisted.
 
+## 1b. Research Notes of the AAS (RNAAS): route for the TOI × Gaia-orbit result
+- **The journal.** It is open access, has no publication charges, and is not peer reviewed; the editors only moderate notes. It is indexed in ADS with a DOI.
+- **Format.** At most 1,500 words including the title, headers, captions and references. That includes an abstract of up to 150 words. One figure *or* one table.
+- **AI disclosure.** The AAS LLM guidelines require one. AI-generated content must never be presented as original data, and the author must verify all results and references.
+- **Sources:** https://journals.aas.org/research-note-preparation-guidelines , https://journals.aas.org/article-charges-and-copyright , https://journals.aas.org/author-llm-guidelines
+- **Draft:** [toi_orbits/NOTE.md](toi_orbits/NOTE.md). Julian must be the author, check every number, add an affiliation (or "independent researcher") and submit through the AAS system.
+- **Speed.** Gaia DR4 came out in December 2026, so TFOP teams will run the same cross-match soon.
+- **ExoFOP.** A registered user can also upload a per-TOI note or file giving the Gaia mass for each brown-dwarf and EB TOI. That puts the information where TFOP observers look.
+
 ## 2. Dan Gordon's AI Results page (combinatorics)
 * [dmgordon.org/AI_Results](https://dmgordon.org/AI_Results/) lists new AI-assisted results on circulant weighing matrices, difference sets and covering designs, credited by name. To be listed, email the result with a GitHub or paper link.
 * Crowded in December 2026. GSI, kzwrx and FRONTIER have released results for most of the open table cases, so new entries need genuinely new arguments.

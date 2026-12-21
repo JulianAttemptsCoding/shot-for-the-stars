@@ -6,7 +6,32 @@ Local-only helpers live in `.moonshot-local/` (git-excluded): `usage.py` (usage 
 ## Stop rule
 Stop when five-hour usage is 85% or higher, or weekly usage is 75% or higher (`python .moonshot-local/usage.py`).
 
-## Current main track: Gaia DR4 planetary-transit candidates tested in TESS → CTOI packets
+## Headline results (21 Dec)
+1. **Gaia DR4 spectroscopic orbits weigh 394 TOIs** ([toi_orbits/README.md](toi_orbits/README.md), draft RNAAS note [toi_orbits/NOTE.md](toi_orbits/NOTE.md)).
+   - Validated on published masses: HIP 65 A b, WASP-18 b, TOI-5882 b, KELT-1 b and TOI-2119 b.
+   - 15 unconfirmed TOIs have brown-dwarf masses of 37–79 M_J. 231 unconfirmed TOIs have stellar-mass companions, i.e. they are probably eclipsing binaries.
+   - Prior art checked: the Gaia DR4 transit paper covers only 12 of the 394, including TOI-2836. The exoplanet catalogue covers none of the brown-dwarf TOIs.
+   - Publishing route: RNAAS (free, not peer reviewed, 1,500 words, AI disclosure required). This is Julian's call.
+2. **CTOI packet: TIC 190943559** ([ctoi/TIC190943559.md](ctoi/TIC190943559.md)).
+   - A Gaia DR4 transit candidate on an A star, P = 6.326552 d, 10.7 ppt, Rp ≈ 1.6 R_J.
+   - Clean: centroid on target, ρ★ consistent with Gaia, no Gaia orbit.
+   - Not yet submitted; Julian needs an ExoFOP account.
+
+## Gaia DR4 transit track: findings
+- The Gaia team already checked TESS for its candidates (arXiv:2612.03385: 155 of 362 new candidates show repeated dips). Only a CTOI route remains, for candidates that have none.
+- `gaia_transits/nss_check.py`: 26 of the 1,007 candidates have a Gaia SB1 orbit at the transit period.
+  - Two are known: WASP-18 and KELT-1.
+  - TOI-2836 comes out at about 74–78 M_J.
+  - The other 21 are EBLMs. One is TIC 344947332, at 0.16 M⊙.
+- Leads killed:
+  - TIC 344947332: SB1 orbit, K = 11.7 km/s.
+  - TIC 241010085: true period 2.82590 d, not Gaia's 2.8636 d. Transits last only 1.4 h, so it is grazing, and its Gaia RV goodness-of-fit is 23, so it is probably an EB.
+  - TIC 110107016 and TIC 263104481: the Gaia paper excludes them via Gaia RVs.
+- Still open:
+  - TIC 388560514 (K dwarf, depth discrepancy).
+  - TIC 415090456 (weak, one sector).
+
+## Current main track (older notes): Gaia DR4 planetary-transit candidates tested in TESS → CTOI packets
 Why: Gaia DR4 (Dec 2026) published 1,007 transit candidates (`gaiadr4.vari_planetary_transit`). 482 have no TOI or CTOI within 21". A TESS-confirmed one that was never vetted is a candidate for Julian to submit as a CTOI. See [PUBLISHING.md](PUBLISHING.md).
 Pipeline (`moonshot/gaia_transits/`, run from that dir with `../../.moonshot-local/venv/Scripts/python`):
 1. `crossmatch.py`: Gaia × TOI/CTOI, plus a Kepler/K2 planet-host cross-match column `pl_name`.
@@ -29,11 +54,13 @@ Lessons: (1) if SPOC already produced a TCE but no TOI exists, assume the TOI te
 OEIS: AI submissions forbidden. LJCR covering designs: frozen. Gordon AI Results: open but crowded (GSI, kzwrx, FRONTIER). VSX: Gaia DR4 classifies about 315 million variables, so few stars still qualify as new. CTOI: open, with a TFOP co-authorship norm. Details in [PUBLISHING.md](PUBLISHING.md).
 
 ## Queue
-1. [ ] Finish the fetch (512 stars), run `analyze.py` and `ephem_test.py` on all, and list p ≤ 0.01 targets with planet-like depth and radius.
-2. [ ] For each lead: check for SPOC DV or TCE (MAST), cutout photometry of extra sectors, prediction at the Gaia/TESS ephemeris, odd/even, secondary, a transit-model fit giving Rp and b, Gaia RUWE and neighbours (dilution, nearby EBs), and VSX/SIMBAD.
-3. [ ] Write a CTOI packet (`moonshot/ctoi/<TIC>.md`) per surviving candidate, with the ExoFOP fields.
-4. [ ] Re-fetch stars with no LC (`none`) using TGLC, T16 or cutouts. The fainter stars are less searched.
+1. [ ] TOI orbits: check the literature for each of the 15 brown-dwarf TOIs (arXiv and ADS by TOI/TIC). Extend the matching to CTOIs and to Gaia DR4 `EclipsingBinary` photometric orbits vs TOI periods; P_EB = 2·P_TOI or P_TOI flags EBs. Also extend to astrometric `Orbital` solutions.
+2. [ ] TOI orbits: build a validation table against the published brown-dwarf catalogue (Grieves/Carmichael/Vowell lists), comparing K and mass.
+3. [ ] CTOI packet for TIC 388560514 if the S57/S77 problem resolves (try TGLC). Otherwise drop it.
+4. [ ] New-species / Julian's Knight side tracks, if the astro tracks stall. The user suggested both on 21 Dec. Never touch the main checkout; work in moonshot/ only.
+5. [ ] Update PUBLISHING.md with the RNAAS route.
 
 ## Log
 - 21 Dec 00:40 UTC: worktree set up and credit routes checked.
 - 21 Dec 01:20 UTC: Gaia DR4 transit pipeline built and validated on controls. Candidate 1 demoted (SPOC DV says grazing and 2.2 RJ); candidate 2 is the lead.
+- 21 Dec ~03:00 UTC: fetch complete (512). Ran ephem/analyze/rank. Gaia DR4 SB1 check. TOI × Gaia orbit catalogue (394). Draft note. CTOI packet for TIC 190943559. Commits e41c9a5, 0ed70a3.
