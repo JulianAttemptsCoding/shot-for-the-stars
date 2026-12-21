@@ -28,7 +28,7 @@ The companion is therefore a white dwarf. Its TESS-band flux share implies T_WD 
 
 **Figure 1.** Rows: Kepler-1541 (top) and TOI-5761.01 (bottom). (a) Gaia DR4 RVS velocities folded on the photometric ephemeris (phase 0 = observed dip), with a circular fit. (b) Photometry at the dip, in 30-minute bins. (c) The same at phase 0.5. The grey band marks the dip duration.
 
-**Data and code:** Gaia DR4 (nss_two_body_orbit, epoch RVS), Kepler and TESS light curves via lightkurve. Scripts: github.com/[repo]/moonshot/kepler1541 and moonshot/wd_candidates.
+**Data and code:** Gaia DR4 (nss_two_body_orbit, epoch RVS), Kepler and TESS light curves via lightkurve. Scripts: https://github.com/JulianAttemptsCoding/shot-for-the-stars/tree/claude/moonshot/moonshot/kepler1541 and https://github.com/JulianAttemptsCoding/shot-for-the-stars/tree/claude/moonshot/moonshot/wd_candidates.
 
 **AI disclosure:** Data queries, analysis code and a first draft of this note were produced with an AI assistant (Claude, Anthropic). The author checked the results and is responsible for the content.
 

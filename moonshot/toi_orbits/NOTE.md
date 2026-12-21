@@ -70,7 +70,7 @@ TOI-1139.01 is withdrawn: its RV signal is in antiphase with the transit (K = âˆ
 
 ## Data
 
-Code and tables: https://github.com/[Julian's account]/[repo]/tree/claude/moonshot/moonshot/toi_orbits (`toi_orbits.csv`, `toi_epoch_rv_fits.csv`, `bd_candidates.csv`, `lc_vet.csv`). The figures `toi_orbits.png` (companion mass vs period) and `bd_rv_phase.png` (Gaia epoch RVs of the 15 candidates folded on the TESS ephemeris) are in the repository, because RNAAS allows one table or one figure.
+Code and tables: https://github.com/JulianAttemptsCoding/shot-for-the-stars/tree/claude/moonshot/moonshot/toi_orbits (`toi_orbits.csv`, `toi_epoch_rv_fits.csv`, `bd_candidates.csv`, `lc_vet.csv`). The figures `toi_orbits.png` (companion mass vs period) and `bd_rv_phase.png` (Gaia epoch RVs of the 15 candidates folded on the TESS ephemeris) are in the repository, because RNAAS allows one table or one figure.
 
 **AI disclosure:** Data queries, analysis code and a first draft of this note were produced with an AI assistant (Claude, Anthropic). The author checked the results and is responsible for the content.
 
