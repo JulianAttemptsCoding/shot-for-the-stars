@@ -28,6 +28,18 @@ Gaia DR4 (Dec 2026) publishes 274,792 spectroscopic two-body orbits with P < 100
 - **Unconfirmed TOIs whose Gaia orbit gives a stellar-mass companion.** There are 231 PC/APC TOIs with stellar-mass or SB2 companions (`data/unconfirmed_stellar_companions.csv`). At the transit period, these are most likely eclipsing binaries, or EBLMs, rather than planets.
 - **Tentative planet-mass orbits.** TOI-1719.01 (5.0 ± 0.8 M_J) and TOI-138.01 (9.6 M_J; the ExoFOP comment says "TFOP SB2/APC"). Both use `SB1ScanAngleK1` solutions. The Gaia DR4 SB1 paper (arXiv:2612.07386, Sec. 4.1, 6.3.1) lists the ScanAngle categories among those excluded from publication. Their period recovery is also lower, 72% against 92% for plain SB1. Treat both as unreliable.
 
+## Community TOIs (CTOIs) never promoted to TOIs
+`match_ctoi.py` runs the same test on 4,315 CTOIs that were never promoted to TOIs. 219 have a Gaia DR4 orbit at the CTOI period (`data/ctoi_orbits.csv`; masses assume M★ = 1 M⊙):
+
+- **CTOI 397510904.01:** plain SB1, K = 9.0 ± 1.1 km/s, about 67 M_J. A brown-dwarf candidate.
+- Two more brown-dwarf-mass orbits rest on unreliable ScanAngle solutions.
+- 216 have stellar-mass companions, so they are most likely eclipsing binaries carried as planet candidates.
+
+## Next: phase-locked Gaia epoch RVs for every TOI
+- `fit_epoch_rv.py` fits K at each TOI's TESS ephemeris using Gaia DR4 epoch RVs, much as the Gaia transit paper did for its own sample.
+- Validation on WASP-18: K = 1.78 ± 0.13 km/s (published 1.82), quadrature term −0.01 ± 0.12.
+- The download (`fetch_epoch_rv.py`) takes about 10 s per source, for 6,890 hosts; unconfirmed hosts go first.
+
 ## Prior art
 
 The Gaia DR4 brown-dwarf-desert paper (arXiv:2612.06171) and SB1 paper (arXiv:2612.07386) do not cross-match SB1 orbits with TOIs. The Gaia DR4 transit paper (arXiv:2612.03385, Table 1) fits Gaia epoch RVs for six TOIs among its own transit detections, including TOI-2836 with K = 8.44 ± 0.66 km/s (ours 8.61 ± 0.70). Only 12 of the 394 matches here are Gaia transit candidates. The exoplanet catalogue (arXiv:2612.15775) labels 10 SB1 companions under 20 M_J as Gaia-RVOI and names WASP-18 b, HIP 65 A b, KELT-1 b and TOI-5882 b as known SB1 systems. None of our 15 unconfirmed brown-dwarf TOIs appear in it.
