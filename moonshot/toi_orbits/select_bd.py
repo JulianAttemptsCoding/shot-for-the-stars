@@ -7,7 +7,7 @@ Sources of a mass:
 Phase test (epoch RVs vs TESS transit), in order:
   no epoch RVs | open (ephemeris error > 0.1 in phase) | fails (K_lock < -3 sigma) | marginal (|quad| >= 3 sigma) | pass
 Flags (do not remove a candidate, are printed):  chi2 (chi2_red > 2), few (n_rv < 20), oe (|odd-even| > 3 sigma),
-  sec (secondary > 3 sigma), radius (R_p < 0.65 or > 1.6 R_J)
+  sec (secondary > 3 sigma), lc-sparse (< 3 transits measured). Soft flag: radius (catalogue R_p < 0.65 or > 1.6 R_J).
 Writes data/bd_candidates.csv and bd_candidates.md.
 """
 import numpy as np, pandas as pd, os
@@ -43,10 +43,12 @@ def flags(r):
     if r.n_rv < 20: fl.append('few')
     if abs(r.oe_sig) > 3: fl.append('oe')
     if r.sec_sig > 3: fl.append('sec')
-    rj = r.rp_re / 11.209
-    if rj < 0.65 or rj > 1.6: fl.append('radius')
+    if not (r.n_events >= 3): fl.append('lc-sparse')
     return ','.join(fl)
-c['phase'] = c.apply(phase, axis=1); c['flag'] = c.apply(flags, axis=1)
+def soft(r):  # informational only: catalogue R_p is unreliable (TOI-852 b: catalogue 0.57 R_J, published 0.83 R_J)
+    rj = r.rp_re / 11.209
+    return 'radius' if (rj < 0.65 or rj > 1.6) else ''
+c['phase'] = c.apply(phase, axis=1); c['flag'] = c.apply(flags, axis=1); c['soft'] = c.apply(soft, axis=1)
 c['lit'] = c.toi.map(PUBLISHED).fillna('none found')
 c['new'] = (c.lit == 'none found') & (c.phase != 'fails (antiphase)')
 c = c.sort_values('m2')
@@ -56,10 +58,10 @@ def row(r):
     sp = '—' if not np.isfinite(r.n_spec) or r.n_spec == 0 else f'{int(r.n_spec)}'
     oe = '—' if not np.isfinite(r.oe_sig) else f'{r.oe_sig:+.1f} / {r.sec_sig:+.1f}'
     return (f'| {r.toi} | {r.tic} | {r.tfop} | {r.P:.4f} | {r.K:.2f} ± {r.K_err:.2f} ({r.source}) | {r.m2:.0f} ± {r.m2_err:.0f} | '
-            f'{r.rp_re / 11.209:.2f} | {r.phase} | {oe} | {r.flag or "—"} | {sp} | {r.lit} |')
+            f'{r.rp_re / 11.209:.2f} | {r.phase} | {oe} | {", ".join(x for x in [r.flag, r.soft + " (soft)" if r.soft else ""] if x) or "—"} | {sp} | {r.lit} |')
 hdr = ('| TOI | TIC | TFOP | P (d) | K (km/s) | m₂ (M_J) | R_p (R_J) | RV phase vs transit | odd−even / secondary (σ) | flags | ExoFOP spectra | literature |\n'
        '|---|---|---|---|---|---|---|---|---|---|---|---|')
 open('bd_candidates.md', 'w', encoding='utf-8').write(hdr + '\n' + '\n'.join(row(r) for r in c.itertuples()) + '\n')
 good = c[c.new & (c.phase == 'pass') & (c.flag == '')]
 print(f'candidates {len(c)} | new (no literature, not antiphase) {c.new.sum()} | new + phase pass + no flags {len(good)}')
-print(c[['toi', 'source', 'm2', 'phase', 'flag', 'n_spec', 'lit']].to_string(index=False))
+print(c[['toi', 'source', 'm2', 'phase', 'flag', 'soft', 'n_spec', 'lit']].to_string(index=False))

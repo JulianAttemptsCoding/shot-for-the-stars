@@ -56,14 +56,21 @@ for t in sys.argv[1:]:
                 if inn.sum() >= 3 and loc.sum() >= 6:
                     d.append((k, 1e6 * (np.median(F[loc]) - F[inn].mean())))
             return np.array(d).reshape(-1, 2)
-        def wmean(d):
-            if len(d) < 2: return np.nan, np.nan
-            return d.mean(), d.std(ddof=1) / np.sqrt(len(d))
+        def wmean(d):  # robust: median of per-event depths, error from the MAD (1.2533 = efficiency of the median)
+            if len(d) < 3: return np.nan, np.nan
+            return np.median(d), 1.2533 * 1.4826 * np.median(np.abs(d - np.median(d))) / np.sqrt(len(d))
+        # choose between the catalogue ephemeris and the BLS refinement: keep the one with the more significant primary
+        best = None
+        for (PP, TT, lab) in [(r.P, r.T0 + np.round((np.median(T) - r.T0) / r.P) * r.P, 'catalogue'), (P, T0, 'bls')]:
+            P, T0 = PP, TT; pe_ = events(0.0); dd, de_ = wmean(pe_[:, 1]) if len(pe_) else (np.nan, np.nan)
+            snr = dd / de_ if np.isfinite(dd) and de_ > 0 else -np.inf
+            if best is None or snr > best[0]: best = (snr, PP, TT, lab)
+        _, P, T0, eph_src = best
         pe, se = events(0.0), events(0.5)
         dp, ep = wmean(pe[:, 1]); do, eo = wmean(pe[pe[:, 0] % 2 == 1, 1]); de, ee = wmean(pe[pe[:, 0] % 2 == 0, 1]); ds, es = wmean(se[:, 1])
         rows.append(dict(toi=t, tic=r.tic, n_sectors=len(lcs), n_events=len(pe), n_sec_events=len(se), authors=','.join(sorted(set(tab.loc[keep, 'author']))),
-                         P_toi=r.P, P_lc=P, T0_lc=T0, depth_toi=r.depth, depth=dp, depth_err=ep, depth_odd=do, err_odd=eo, depth_even=de, err_even=ee,
-                         oe_sig=(do - de) / np.hypot(eo, ee), depth_sec=ds, err_sec=es, sec_sig=ds / es, note=''))
+                         P_toi=r.P, P_lc=P, T0_lc=T0, ephem=eph_src, depth_toi=r.depth, depth=dp, depth_err=ep, depth_odd=do, err_odd=eo, depth_even=de, err_even=ee,
+                         oe_sig=(do - de) / np.hypot(eo, ee), depth_sec=ds, depth_sec_mean=se[:, 1].mean() if len(se) else np.nan, err_sec=es, sec_sig=ds / es, note=''))
     except Exception as ex:
         rows.append(dict(toi=t, tic=r.tic, note=f'error: {type(ex).__name__}: {str(ex)[:80]}'))
     print({k: (round(v, 1) if isinstance(v, float) else v) for k, v in rows[-1].items()}, flush=True)
