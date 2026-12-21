@@ -91,3 +91,5 @@ Done: published-K validation (toi_orbits/validate_published_K.py, 21 Dec ~16:30 
 - 21 Dec ~23:20 UTC: TIC 388560514 resolved into a second-tier CTOI packet (hot-Jupiter size, P 2.75550 d). Caveat: 3.6σ phase-0.5 dip in one sector. The WD note sign conventions were also tightened.
 - 21 Dec ~23:45 UTC: second-pass species prior-art check. GTDB singleton clusters, LPSN, literature and registry are clean, except a private draft 'Nitrosopumilus chromitolerans' (registry 49894) whose type genome can't be seen. Flagged in new_species/README.md.
 - 21 Dec ~23:55 UTC: antiphase test on Gaia DR4 transit candidates with SB1 orbits: 2 of 22 antiphase, both mundane (Gaia caught an EB secondary eclipse; eccentric/evolved). Recorded in wd_candidates/README.md.
+- QA: all 30 rows of the BD note table match data/bd_candidates.csv (P, K, m2). The 15-candidate list equals new ∧ phase pass ∧ no hard flag.
+- 22 Dec ~00:20 UTC: self-lensing search for Gaia DR4 5996887295822366976: no detection, red-noise-limited, not robust to the detrending window. Recorded in hidden_wd/README.md. The dark-companion track stays parked (needs spectra).

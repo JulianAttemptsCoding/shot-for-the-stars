@@ -65,3 +65,20 @@ limits of M₂ ≈ 1.0–1.27 M☉ around F/G primaries; for those, an unresolve
 - 616271285206385280 has NUV = 19.82 ± 0.13 with no FUV, about what its K5 photosphere predicts, so no hot white dwarf
   shows. Old, cool massive white dwarfs would be UV-invisible.
 - These systems need spectroscopy. The track is parked as a candidate list.
+
+### Self-lensing search (`lensing_test.py`, `lensing_profile.py`): no detection
+- **Ephemeris** from the 32 Gaia epoch RVs (circular fit, K = 118 km/s, χ²_red 2.0): companion in front at
+  BJD 2457939.2286 ± 0.0083, P = 2.7512766 ± 0.0000394 d. That gives a 1.2-h timing error at the TESS epochs.
+- **Method:** short-window biweight detrending to remove starspots, then a 1.58-h box at that conjunction, compared with
+  250 random phases (red noise included).
+- **Expected:** for M₂ = 1.27 M☉, R★ ≈ 0.75 R☉ and b ≈ 0, the pulse is ≈ +400 ppm.
+- **Own FFI cutouts (S12, S39, S103):**
+  - At the predicted time the box is −480 to −940 ppm (z −1.4 to −2.6, depending on the 0.3–1.0 d detrending window).
+  - The maximum within ±2σ of the timing is +435 to +800 ppm, with p = 0.004–0.37 depending on the window. So it is
+    not robust.
+- **QLP:** +302 ± 355 ppm at the predicted time.
+- **Conclusion:** no self-lensing detection.
+  - The data are limited by red noise (null sd 260–530 ppm) and only mildly disfavour a +400 ppm pulse.
+  - Gaia's astrometric inclination (92 ± 3°, from the non-preferred OrbitalAlternative solution) allows i ≲ 86°, where
+    b > 1 and no pulse occurs. So this does not test the compact-object hypothesis.
+  - A ground-RV ephemeris (timing to ~5 min) and 2-min TESS data would.
