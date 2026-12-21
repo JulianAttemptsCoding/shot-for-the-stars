@@ -30,6 +30,8 @@ c = c.merge(f[['toi', 'n_rv', 'K_lock', 'K_err', 'K_sig', 'quad_sig', 'chi2_red'
             on='toi', how='left')
 c = c.merge(lc.reindex(columns=['toi', 'oe_sig', 'sec_sig', 'n_events', 'note']).rename(columns={'note': 'lc_note'}), on='toi', how='left')
 c = c.merge(xf.reindex(columns=['toi', 'n_spec', 'instruments']), on='toi', how='left')
+fl = pd.read_csv('data/bd_host_flame.csv', dtype={'toi': str}) if os.path.exists('data/bd_host_flame.csv') else pd.DataFrame(columns=['toi'])
+c = c.merge(fl.reindex(columns=['toi', 'mass_flame', 'm2_flame']), on='toi', how='left')
 
 def phase(r):
     if not np.isfinite(r.K_lock): return 'no epoch RVs'
@@ -58,9 +60,9 @@ def row(r):
     sp = '—' if not np.isfinite(r.n_spec) or r.n_spec == 0 else f'{int(r.n_spec)}'
     oe = '—' if not np.isfinite(r.oe_sig) else f'{r.oe_sig:+.1f} / {r.sec_sig:+.1f}'
     return (f'| {r.toi} | {r.tic} | {r.tfop} | {r.P:.4f} | {r.K:.2f} ± {r.K_err:.2f} ({r.source}) | {r.m2:.0f} ± {r.m2_err:.0f} | '
-            f'{r.rp_re / 11.209:.2f} | {r.phase} | {oe} | {", ".join(x for x in [r.flag, r.soft + " (soft)" if r.soft else ""] if x) or "—"} | {sp} | {r.lit} |')
-hdr = ('| TOI | TIC | TFOP | P (d) | K (km/s) | m₂ (M_J) | R_p (R_J) | RV phase vs transit | odd−even / secondary (σ) | flags | ExoFOP spectra | literature |\n'
-       '|---|---|---|---|---|---|---|---|---|---|---|---|')
+            f'{"—" if not np.isfinite(r.m2_flame) else f"{r.m2_flame:.0f}"} | {r.rp_re / 11.209:.2f} | {r.phase} | {oe} | {", ".join(x for x in [r.flag, r.soft + " (soft)" if r.soft else ""] if x) or "—"} | {sp} | {r.lit} |')
+hdr = ('| TOI | TIC | TFOP | P (d) | K (km/s) | m₂ (M_J) | m₂, FLAME M₁ | R_p (R_J) | RV phase vs transit | odd−even / secondary (σ) | flags | ExoFOP spectra | literature |\n'
+       '|---|---|---|---|---|---|---|---|---|---|---|---|---|')
 open('bd_candidates.md', 'w', encoding='utf-8').write(hdr + '\n' + '\n'.join(row(r) for r in c.itertuples()) + '\n')
 good = c[c.new & (c.phase == 'pass') & (c.flag == '')]
 print(f'candidates {len(c)} | new (no literature, not antiphase) {c.new.sum()} | new + phase pass + no flags {len(good)}')
