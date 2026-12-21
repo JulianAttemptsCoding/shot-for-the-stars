@@ -54,14 +54,15 @@ Lessons: (1) if SPOC already produced a TCE but no TOI exists, assume the TOI te
 OEIS: AI submissions forbidden. LJCR covering designs: frozen. Gordon AI Results: open but crowded (GSI, kzwrx, FRONTIER). VSX: Gaia DR4 classifies about 315 million variables, so few stars still qualify as new. CTOI: open, with a TFOP co-authorship norm. Details in [PUBLISHING.md](PUBLISHING.md).
 
 ## Queue
-0. [ ] **Running:** `toi_orbits/fetch_epoch_rv.py` in the background, about 3 h for unconfirmed TOIs and 5 h for all; log in `.moonshot-local/fetch_epoch_rv.log`, resumable. When it finishes: `python fetch_epoch_rv.py --concat`, then `python fit_epoch_rv.py`. QA on known planets (WASP-18 K = 1.78 vs 1.82) and on the SB1 matches (same K?). List PC/APC with K_sig > 5, |quad_sig| < 3 and m2 > 13 M_J. Add the result to README and NOTE.
-1. [ ] TOI orbits: check the literature for each of the 15 brown-dwarf TOIs (arXiv and ADS by TOI/TIC). Extend the matching to CTOIs and to Gaia DR4 `EclipsingBinary` photometric orbits vs TOI periods; P_EB = 2·P_TOI or P_TOI flags EBs. Also extend to astrometric `Orbital` solutions.
-2. [ ] TOI orbits: build a validation table against the published brown-dwarf catalogue (Grieves/Carmichael/Vowell lists), comparing K and mass.
+0. [ ] **Running (background):** CTOI epoch-RV fetch (`ctoi_rv/ctoi_rv.py fetch`, 188 batches, log `.moonshot-local/ctoi_fetch.log`) and Kepler/K2 fetch (`kepler_rv/kepler_rv.py fetch`, 106 batches, log `.moonshot-local/kepler_fetch.log`). Both resume from their zips. When each finishes, run `fit`, then vet BD-mass hits (K_sig > 5, |quad| < 3, chi2 < 2, n >= 20, ephem < 0.1, m2 < 90 MJ): light curve, arXiv, ExoFOP, FLAME.
+1. [ ] Kepler/K2: validate on the known BDs in the sample (EPIC 212036875 b recovered at 45 MJ in the interim fit; published ~52). Check EPIC 220397060.01 (93 MJ, boundary) at full download.
+2. [ ] Stellar-mass detections among CTOIs and K2 candidates: list them as likely EB false positives (ExoFOP note list).
 3. [ ] CTOI packet for TIC 388560514 if the S57/S77 problem resolves (try TGLC). Otherwise drop it.
-4. [ ] New-species / Julian's Knight side tracks, if the astro tracks stall. The user suggested both on 21 Dec. Never touch the main checkout; work in moonshot/ only.
-5. [ ] Update PUBLISHING.md with the RNAAS route.
+4. [ ] New-species / Julian's Knight side tracks only if the astro tracks stall. Never touch the main checkout.
+Done: published-K validation (toi_orbits/validate_published_K.py, 21 Dec ~11 UTC); NOTE.md (RNAAS draft); PUBLISHING.md.
 
 ## Log
+- 21 Dec ~11:00 UTC: published-K validation. 95 TOIs with an archive pl_rvamp > 300 m/s, 69 clean fits: pull median −0.07, robust σ 0.89; 11 with K_pub > 3σ_Gaia give K ratio 1.04 ± 0.14. Both >3σ outliers are eccentric (HAT-P-2 b, TOI-2005 b), where the circular phase-locked model fails. Sentence added to NOTE.md (~1,468 alphanumeric tokens incl. draft header). Interim fits: CTOI 1,641 fitted, 40 clean stellar-mass detections, 0 BD-mass; Kepler/K2 945 fitted, EPIC 212036875 b (published BD) recovered at 45 MJ, the other 28 clean detections are stellar (>93 MJ).
 - 21 Dec 00:40 UTC: worktree set up and credit routes checked.
 - 21 Dec 01:20 UTC: Gaia DR4 transit pipeline built and validated on controls. Candidate 1 demoted (SPOC DV says grazing and 2.2 RJ); candidate 2 is the lead.
 - 21 Dec ~09:40 UTC: NOTE.md trimmed to 1,483 words counting the table (TIC/TFOP columns dropped); bd_rv_phase.png figure added; PUBLISHING.md updated (optional courtesy contact with the TRES team). TIC 190943559 is still unclaimed on ExoFOP. Kepler/K2 extension started (moonshot/kepler_rv): 1,683 KOIs (Kp < 14, CANDIDATE or CONFIRMED) and 975 K2 candidates. The Gaia DR4 positional match (async TAP upload, 6", magnitude check) gives 2,631 matched and 2,570 with >= 6 RVS transits. Lesson: sync TAP-upload jobs truncate at 2,000 rows. Epoch-RV download running alongside the CTOI one (33/188 batches).
