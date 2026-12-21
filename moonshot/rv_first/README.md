@@ -1,4 +1,4 @@
-# RV-first transit search for Gaia DR4 brown dwarfs (in progress)
+# RV-first transit search for Gaia DR4 brown dwarfs, and a transit test of the orbits
 
 **Idea:** Gaia DR4 SB1 orbits give a brown-dwarf minimum mass and the time of conjunction. A transit at the
 Gaia-predicted conjunction proves sin i ≈ 1, so the companion's mass is a true brown-dwarf mass. A search at a fixed
@@ -25,3 +25,29 @@ DATAMODEL_STANDARD zips of 50 stars each; `gaia_search.py`), with TESS confirmin
   predicted conjunction (SNR 15).
 - TESS QLP S92 shows nothing above about 0.2 ppt at any phase, so it was a false alarm.
 - Candidates now need ≥ 4 in-transit epochs and TESS confirmation.
+
+## Result (22 Dec): most short-period brown-dwarf SB1 orbits in DR4 are spurious (draft note: `NOTE.md`)
+
+- **Transit-rate test** (`transit_rate.py`, `summary.csv`): of 537 TESS-observed dwarfs with P < 2 d and m₂ sin i
+  13–80 M_J, R⋆/a sums to 158.3, yet **0** have a TOI or CTOI (any disposition) at the Gaia period. At 3–10 d, 6 of
+  30.7 transit (20%): TOI-569, 239, 7154, 6218, 2836, 2533.
+- **Contamination by stars at low inclination** (`purity.py`, Richardson–Lucy deconvolution of 21,221 dwarf SB1 orbits):
+  - At 3–10 d, stars can supply all of the brown-dwarf-range orbits, so the low rate there is the brown-dwarf desert.
+  - At P < 2 d, stars supply only 32%, so about 115 transits would be expected from the rest; 0 are seen
+    (p ~ 1e-50). Using the empirical 3–10 d rate instead gives 32 expected (p ~ 2e-14).
+- **Quality cuts don't help:** with rv_n_good_obs ≥ 20, 28 transits are expected (8 with the empirical rate) and 0 are
+  seen.
+- **Eccentricity control:** among P < 2 d orbits, 41% of stellar-mass SB1s have e < 0.05, against 3% of the
+  brown-dwarf-range ones (median e 0.06 vs 0.31).
+- **TESS coverage:** 98% of the targets are observed (median 3 sectors; tess-point).
+- **Prior art:**
+  - Gaia SB1 paper (arXiv:2612.07386): notes "numerous spurious solutions … at short orbital periods and small
+    velocity amplitudes" only qualitatively, and does not mention TESS.
+  - Brown-dwarf desert paper (arXiv:2612.06171): astrometric orbits with P 300–3000 d only.
+  - github.com/munimtechnologies/gaia-orbit-transits: DR3 astrometric orbits; mentions spurious short-period SB1
+    eccentricities but has no transit-rate test.
+- **Gaia-photometry search** (`gaia_search.py`, 13 of 21 batches): after the TESS check, the top hits are all false
+  alarms (TESS null at the predicted phase for 5 stars). Gaia's sparse photometry catches only about 2 in-transit
+  epochs, so it is too weak for this.
+- **Running:** TESS check of the 256 clean targets (P ≥ 3 d, rv_n_good_obs ≥ 20, no TOI) for transits the TOI
+  process missed (`tess_confirm.py`; log in `.moonshot-local/rvfirst_confirm.log`).
