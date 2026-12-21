@@ -33,6 +33,15 @@ This folder looks for heavy, dark companions directly in the Gaia DR4 velocity o
     (b ≈ +9°).
   - The harmonics change between sectors, consistent with starspots on a tidally locked K dwarf.
   - The flare box is +2,352 ± 2,126 ppm (null sd 1,231); the phase-0.5 eclipse box is −840 ± 2,159.
+- **Own FFI photometry (`tess_cut.py`, 1–1.5 px aperture; sector 65 dropped as bad):**
+  - The 1-h scatter is 1.1 ppt, so the 45″ G = 12.46 neighbour is no longer the problem.
+  - The harmonics are still unstable (sin 2πφ = 5,546 ± 446 ppm; cos 2πφ changes sign between reductions), and the
+    conjunction boxes are −504 / −296 ± ~2,100 ppm.
+- **Gaia DR4 epoch photometry (`gaia_phot_fold.py`, 57 epochs):**
+  - The residual rms is 3.1% against 0.06% errors. The K dwarf is intrinsically variable at the 3% level, a heavily
+    spotted active star, as expected for a tidally locked 2.75-d rotator.
+  - Spots dominate the TESS and Gaia light curves. Ellipsoidal and lensing tests need spot modelling, or
+    spectroscopy (an SB2 search for an M-dwarf pair, which Gaia's flux ratio of 0.02 already disfavours).
 - **Prior art:** no web hits for the source ID. It is not among the 10 objects in Zenodo 24905796. SIMBAD was not checked
   (CDS unreachable; the CfA SIMBAD mirror returned nothing).
 - **Next:**

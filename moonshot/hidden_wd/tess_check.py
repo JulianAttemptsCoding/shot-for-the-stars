@@ -7,22 +7,29 @@ warnings.filterwarnings('ignore')
 sid, ra, dec, P, tp, om, e, dur = sys.argv[1], *map(float, sys.argv[2:9])
 f = np.radians(90 - om); E = 2 * np.arctan(np.sqrt((1 - e) / (1 + e)) * np.tan(f / 2)); M = E - e * np.sin(E)
 T0 = 2457936.875 + tp + (M % (2 * np.pi)) / (2 * np.pi) * P          # companion-in-front conjunction (BJD)
-sr = lk.search_lightcurve(f'{ra} {dec}', radius=10, author=['SPOC', 'TESS-SPOC', 'QLP'])
-print(sr.table['mission', 'author', 'exptime'].to_pandas().groupby(['author']).size().to_dict() if len(sr) else 'no TESS light curves')
-best = {}
-for r in sr:
-    s = r.mission[0]; a = r.author[0]; rank = {'SPOC': 0, 'TESS-SPOC': 1, 'QLP': 2}[a]
-    if s not in best or rank < best[s][0]: best[s] = (rank, r)
-T, F, S = [], [], []
-for s, (rank, r) in sorted(best.items()):
-    try: lc = r.download(quality_bitmask='hard')
-    except Exception as ex: print('skip', s, ex); continue
-    col = 'pdcsap_flux' if 'pdcsap_flux' in lc.colnames and np.isfinite(np.asarray(lc['pdcsap_flux'].value, float)).sum() > 100 else 'flux'
-    t = np.asarray(lc.time.value, float) + 2457000; fl = np.asarray(lc[col].value, float); ok = np.isfinite(t) & np.isfinite(fl)
-    t, fl = t[ok], fl[ok] / np.nanmedian(fl[ok]); ok = np.abs(fl - np.median(fl)) < 5 * 1.4826 * np.median(np.abs(fl - np.median(fl)))
-    T.append(t[ok]); F.append(fl[ok]); S.append(np.full(ok.sum(), len(T) - 1)); print(s, r.author[0], ok.sum(), 'pts')
-t, fl, sec = np.concatenate(T), np.concatenate(F), np.concatenate(S)
-np.save(f'../../.moonshot-local/tess_{sid}.npy', np.vstack([t, fl, sec]))
+if len(sys.argv) > 9:   # optional: precomputed photometry (.npy rows t, flux, sector), e.g. from tess_cut.py; optional sectors to drop
+    t, fl, sec = np.load(sys.argv[9]); drop = [int(x) for x in sys.argv[10].split(',')] if len(sys.argv) > 10 else []
+    k = ~np.isin(sec, drop); t, fl, sec = t[k], fl[k], sec[k]
+    for q in np.unique(sec):
+        m = sec == q; med = np.median(fl[m]); mad = 1.4826 * np.median(np.abs(fl[m] - med)); bad = m & (np.abs(fl - med) > 5 * mad); fl[m] = fl[m] / med
+        keep = ~bad; t, fl, sec = t[keep], fl[keep], sec[keep]
+else:
+    sr = lk.search_lightcurve(f'{ra} {dec}', radius=10, author=['SPOC', 'TESS-SPOC', 'QLP'])
+    print(sr.table['mission', 'author', 'exptime'].to_pandas().groupby(['author']).size().to_dict() if len(sr) else 'no TESS light curves')
+    best = {}
+    for r in sr:
+        s = r.mission[0]; a = r.author[0]; rank = {'SPOC': 0, 'TESS-SPOC': 1, 'QLP': 2}[a]
+        if s not in best or rank < best[s][0]: best[s] = (rank, r)
+    T, F, S = [], [], []
+    for s, (rank, r) in sorted(best.items()):
+        try: lc = r.download(quality_bitmask='hard')
+        except Exception as ex: print('skip', s, ex); continue
+        col = 'pdcsap_flux' if 'pdcsap_flux' in lc.colnames and np.isfinite(np.asarray(lc['pdcsap_flux'].value, float)).sum() > 100 else 'flux'
+        t = np.asarray(lc.time.value, float) + 2457000; fl = np.asarray(lc[col].value, float); ok = np.isfinite(t) & np.isfinite(fl)
+        t, fl = t[ok], fl[ok] / np.nanmedian(fl[ok]); ok = np.abs(fl - np.median(fl)) < 5 * 1.4826 * np.median(np.abs(fl - np.median(fl)))
+        T.append(t[ok]); F.append(fl[ok]); S.append(np.full(ok.sum(), len(T) - 1)); print(s, r.author[0], ok.sum(), 'pts')
+    t, fl, sec = np.concatenate(T), np.concatenate(F), np.concatenate(S)
+    np.save(f'../../.moonshot-local/tess_{sid}.npy', np.vstack([t, fl, sec]))
 ph = ((t - T0) / P) % 1
 def design(t, ph, sec, box=None):
     cols = []
