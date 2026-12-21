@@ -63,7 +63,8 @@ OEIS: AI submissions forbidden. LJCR covering designs: frozen. Gordon AI Results
 3. [ ] CTOI packet for TIC 388560514 if the S57/S77 problem resolves (try TGLC). Otherwise drop it.
 4. [x] Julian's Knight side check (`knight/`): the J orbit is impossible in any Life-like rule (10/12 neighbourhood groups inconsistent). Codex owns the rest.
 5. [ ] **New species (`new_species/`):** 35 unnamed archaea with complete genomes from Sanger ASG hosts, all clear of Pallen r202/r214, the SeqCode Registry and the literature; ANI < 95% to every named relative. Draft protologues: *Nitrosopumilus cotylorhizae* and *N. medusicola* (jellyfish). Next: phylogenomic tree, AAI, 16S identity, read coverage, then a packet for Julian (ASG courtesy email, journal, registry).
-6. [ ] Optional: protologues for the peanut-worm (HKST03), sea-mouse and ciliate-methanogen candidates.
+6. [ ] **Dark companions (`hidden_wd/`):** 17 circular Gaia SB1s with M2,min > M1. Top: Gaia DR4 5996887295822366976 (K dwarf, P 2.75 d, DPAC M2 1.27 [1.22, 1.32], astrometric i = 92 ± 3°). Star is 3% spotted-variable, so TESS tests are inconclusive. Next: SIMBAD/literature when CDS is back (cdsxmatch/tapvizier timed out 21 Dec ~19:20 UTC); vet the 3 M-dwarf + massive-WD combined solutions; GALEX UV screen of the 10,153 via the CfA VizieR mirror (single positions, background).
+7. [ ] Optional: protologues for the peanut-worm (HKST03), sea-mouse and ciliate-methanogen candidates.
 Done: published-K validation (toi_orbits/validate_published_K.py, 21 Dec ~16:30 UTC); NOTE.md (RNAAS draft); PUBLISHING.md.
 
 ## Log
@@ -84,3 +85,4 @@ Done: published-K validation (toi_orbits/validate_published_K.py, 21 Dec ~16:30 
 - 21 Dec ~04:00 UTC: 219 CTOIs with Gaia orbits (1 SB1 brown dwarf, CTOI 397510904.01). exofop_notes.csv (248 notes ready to paste). Epoch-RV pipeline validated on WASP-18; download running.
 - 21 Dec ~03:00 UTC: fetch complete (512). Ran ephem/analyze/rank. Gaia DR4 SB1 check. TOI × Gaia orbit catalogue (394). Draft note. CTOI packet for TIC 190943559. Commits e41c9a5, 0ed70a3.
 - 21 Dec ~20:30 UTC: Knight side check committed. Kepler/K2 final fit (2,304) done: EPIC 212535959 is an eccentric EB. New-species funnel built: GTDB R232 → 63 → 35, Pallen r214 check (GW2011-AR10 already *Ca.* Lagufarcha urafana), SeqCode Registry, Sci Adv 2026, genome notes and DToL policy checked; skani ANI QA passed; protologue draft written.
+- 21 Dec ~21:00 UTC: jellyfish protologue got GTDB tree placement and 16S. New track `hidden_wd/`: async Gaia TAP gives 29,159 circular SB1s, narrowed to 17 dark-heavy. Top K dwarf + 1.27 Msun dark companion (edge-on), but the star is spotted (Gaia epoch phot rms 3%). PUBLISHING.md: SeqCode route added.
