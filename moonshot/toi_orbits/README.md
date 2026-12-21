@@ -63,3 +63,13 @@ The Gaia DR4 brown-dwarf-desert paper (arXiv:2612.06171) and SB1 paper (arXiv:26
 python fetch_orbits.py   # 24 async TAP jobs, about 10 min, writes data/orb_XX.csv (git-ignored)
 python match.py          # writes data/toi_orbits.csv
 ```
+
+## Final status (21 Dec 2026, full epoch-RV download)
+
+- Epoch RVs: 6,850 hosts, 260,709 epochs; 6,672 TOIs fitted (`data/toi_epoch_rv_fits.csv`). Phase-locked K vs SB1 K₁: median ratio 0.98, robust scatter 4% (241 TOIs).
+- Controls: shuffled ephemerides give 0.2 false BD-mass detections per trial vs 41 real (`shuffle_control.py`). Only 3 of 3,709 clean fits show a quadrature-only signal above 5σ.
+- Light curves: `lc_vet.py` (robust per-event odd/even and secondary depths). Published brown dwarfs TOI-852/2521/2533/6285 pass.
+- `select_bd.py` → `bd_candidates.csv` / `bd_candidates.md`: **15 new phase-consistent, unflagged brown-dwarf-mass TOIs** (2597, 7728, 3232, 4775, 7584, 1818, 299, 6974, 305, 6218, 5946, 7891, 2817, 4820, 3529). Withdrawn: 1139 (antiphase). Flagged: 2473 (12σ secondary), 6244, 7697, 6852, 5613.
+- Likely EBs from epoch RVs: 88 in-phase stellar-mass + 9 antiphase PC/APC TOIs without NSS orbits (`data/epoch_rv_eb_flags.csv`).
+- ExoFOP follow-up census: `data/exofop_followup.csv`. Ready-to-paste notes: `exofop_notes.csv` (NSS orbits) and `exofop_notes_epoch.csv` (epoch-RV results).
+- Draft note: `NOTE.md` (about 1,000 words plus table).
