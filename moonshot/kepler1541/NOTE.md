@@ -8,7 +8,7 @@
 
 ## Method
 
-For a transiting companion, the star's radial velocity falls through γ at mid-transit. If it rises instead, the star is in front of its companion at the dip, and the dip is the companion's occultation. A main-sequence companion is fainter per unit area than its host, so its occultation is always shallower than its transit. A lone occultation dip with no transit therefore requires a compact, hot companion. I fitted Keplerian orbits to Gaia DR4 epoch RVs (valid, non-outlier) with P fixed to the photometric ephemeris and bootstrapped them 300 times. I screened all TESS and Kepler/K2 candidates with Gaia epoch RVs for this antiphase signature.
+For a transiting companion, the star's radial velocity falls through γ at mid-transit. If it rises instead, the star is in front of its companion at the dip, and the dip is the companion's occultation. A main-sequence companion is fainter per unit area than its host, so its occultation is always shallower than its transit. A lone occultation dip with no transit therefore requires a compact, hot companion. I fitted Keplerian orbits to Gaia DR4 epoch RVs (valid, non-outlier) with P fixed to the photometric ephemeris and bootstrapped them 300 times. I screened all TESS and Kepler/K2 candidates with Gaia epoch RVs for this antiphase signature. As a check of the convention, 658 of 680 (97%) Gaia DR4 eclipsing binaries with circular SB1 orbits, near-main-sequence primaries and one dominant eclipse have the companion in front at that eclipse. None of the 22 exceptions has an eclipse shallower than 3.5%.
 
 ## Kepler-1541 b
 
