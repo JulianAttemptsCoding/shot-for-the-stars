@@ -14,7 +14,7 @@ import numpy as np, pandas as pd
 toi = pd.read_csv('../gaia_transits/data/toi.txt', sep='|', dtype=str)
 num = lambda c: pd.to_numeric(toi[c], errors='coerce')
 toi = pd.DataFrame(dict(toi=toi['TOI'], tic=toi['TIC ID'], tfop=toi['TFOPWG Disposition'], tess=toi['TESS Disposition'],
-                        P=num('Period (days)'), T0=num('Epoch (BJD)'), mstar=num('Stellar Mass (M_Sun)'), rp_re=num('Planet Radius (R_Earth)'),
+                        P=num('Period (days)'), T0=num('Epoch (BJD)'), eP=num('Period (days) err'), eT0=num('Epoch (BJD) err'), mstar=num('Stellar Mass (M_Sun)'), rp_re=num('Planet Radius (R_Earth)'),
                         depth=num('Depth (ppm)'), comments=toi['Comments']))
 ids = pd.read_csv('data/toi_gaia_rvs.csv', dtype={'tic': str, 'gaia': str})[['tic', 'gaia', 'rv_nb_transits', 'rv_chisq_pvalue', 'rv_amplitude_robust']]
 toi = toi.merge(ids, on='tic', how='left')
@@ -36,10 +36,11 @@ for r in toi.itertuples():
     scale = max(1.0, chi2 / dof) if dof > 0 else np.nan
     cov = cov * scale
     c0 = np.sum(W * v) / np.sum(W); chi2_0 = np.sum(W * (v - c0) ** 2)
+    N = np.median(t - r.T0) / r.P; eph = np.hypot(r.eT0 if np.isfinite(r.eT0) else 0, N * (r.eP if np.isfinite(r.eP) else 0)) / r.P
     K = -c[1]; eK = np.sqrt(cov[1, 1]); B = c[2]; eB = np.sqrt(cov[2, 2])
     rows.append(dict(toi=r.toi, tic=r.tic, gaia=r.gaia, tfop=r.tfop, tess=r.tess, P=r.P, n_rv=len(t), K_lock=K, K_err=eK, K_sig=K / eK,
                      quad=B, quad_err=eB, quad_sig=B / eB, chi2_red=chi2 / dof if dof > 0 else np.nan, dchi2=chi2_0 - chi2, mstar=r.mstar,
-                     rp_re=r.rp_re, depth=r.depth, comments=r.comments))
+                     rp_re=r.rp_re, depth=r.depth, ephem_phase_err=eph, comments=r.comments))
 f = pd.DataFrame(rows)
 M1 = f.mstar.where(f.mstar > 0, 1.0)
 def m2_of(K):
