@@ -124,6 +124,7 @@ for fn in files:
     sd = robust_std(flat[m])
     m &= flat < 1 + 5 * sd  # clip upward outliers only
     t, flat, e = t[m], flat[m], e[m]
+    t, flat, e = binned(t, flat, e)  # 10-min bins for all period searches
     rec.update(tic=str(d['tic']), author=str(d['author']), dist=float(d['dist']), npts=len(t),
                nsect=len(np.unique(d['sector'])), base=t.max() - t.min(), sigma=robust_std(flat),
                P_gaia=P_g, depth_gaia=depth_g, dur_gaia=dur_g, G=float(c.phot_g_mean_mag))

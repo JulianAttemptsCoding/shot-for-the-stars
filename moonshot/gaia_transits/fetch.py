@@ -76,5 +76,9 @@ def one(row):
 with ThreadPoolExecutor(a.workers) as ex:
     futs = [ex.submit(one, r) for r in todo.itertuples()]
     for i, f in enumerate(as_completed(futs)):
-        sid, msg = f.result()
-        print(i, sid, msg, flush=True)
+        try:
+            sid, msg = f.result()
+        except Exception as ex:
+            sid, msg = '?', f'error {ex}'[:120]
+        with open('fetch_progress.log', 'a') as fh:
+            fh.write(f'{i} {sid} {msg}\n')
