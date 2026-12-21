@@ -16,7 +16,7 @@ Kepler-1541 b (KOI-4024.01) was validated statistically (Morton et al. 2016). Ga
 
 The 20 Gaia RVS epochs give K₁ = 47 [43, 53] km/s and e ≈ 0.04. In 97% of bootstraps, the companion is behind the star within 0.1 in phase of the Kepler event, and in front of it in none. The catalog SB1 solution agrees independently. With sin i ≈ 1 and M₁ = 0.81 M☉, M₂ = 0.55 [0.49, 0.64] M☉. The star's implied orbit, a₁ = 85 µas, matches the astrometric a₀ = 81 [66, 107] µas.
 
-The 17-quarter Kepler photometry, folded on the Gajdoš et al. (2019) ephemeris, gives 153 ± 16 ppm at the event and −23 ± 16 ppm at phase 0.5. A white dwarf crossing the star blocks (R_WD/R⋆)² of its light while its gravitational lens adds 2(R_E/R⋆)² (Agol 2003), where R_E is the Einstein radius. Using the Nauenberg (1972) radius, the net signal is +45, −15 and −72 ppm for 0.50, 0.55 and 0.60 M☉, consistent with the RV mass. The occultation depth implies T_WD ≈ 4,600–4,900 K (blackbodies), an old white dwarf. This fits the systemic velocity of −83 km/s.
+The 17-quarter Kepler photometry, folded on the Gajdoš et al. (2019) ephemeris, gives a 153 ± 16 ppm dip at the event and −23 ± 16 ppm at phase 0.5 (positive = dimming). A white dwarf crossing the star blocks (R_WD/R⋆)² of its light while its gravitational lens adds 2(R_E/R⋆)² (Agol 2003), where R_E is the Einstein radius. Using the Nauenberg (1972) radius, the net phase-0.5 signal is +45, −15 and −72 ppm for 0.50, 0.55 and 0.60 M☉, consistent with the measured −23 ± 16 ppm and the RV mass. The occultation depth implies T_WD ≈ 4,600–4,900 K (blackbodies), an old white dwarf. This fits the systemic velocity of −83 km/s.
 
 ## TOI-5761.01
 
