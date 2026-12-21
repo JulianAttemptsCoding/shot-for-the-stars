@@ -54,6 +54,7 @@ Lessons: (1) if SPOC already produced a TCE but no TOI exists, assume the TOI te
 OEIS: AI submissions forbidden. LJCR covering designs: frozen. Gordon AI Results: open but crowded (GSI, kzwrx, FRONTIER). VSX: Gaia DR4 classifies about 315 million variables, so few stars still qualify as new. CTOI: open, with a TFOP co-authorship norm. Details in [PUBLISHING.md](PUBLISHING.md).
 
 ## Queue
+0. [ ] **Running:** `toi_orbits/fetch_epoch_rv.py` in the background, about 3 h for unconfirmed TOIs and 5 h for all; log in `.moonshot-local/fetch_epoch_rv.log`, resumable. When it finishes: `python fetch_epoch_rv.py --concat`, then `python fit_epoch_rv.py`. QA on known planets (WASP-18 K = 1.78 vs 1.82) and on the SB1 matches (same K?). List PC/APC with K_sig > 5, |quad_sig| < 3 and m2 > 13 M_J. Add the result to README and NOTE.
 1. [ ] TOI orbits: check the literature for each of the 15 brown-dwarf TOIs (arXiv and ADS by TOI/TIC). Extend the matching to CTOIs and to Gaia DR4 `EclipsingBinary` photometric orbits vs TOI periods; P_EB = 2·P_TOI or P_TOI flags EBs. Also extend to astrometric `Orbital` solutions.
 2. [ ] TOI orbits: build a validation table against the published brown-dwarf catalogue (Grieves/Carmichael/Vowell lists), comparing K and mass.
 3. [ ] CTOI packet for TIC 388560514 if the S57/S77 problem resolves (try TGLC). Otherwise drop it.
@@ -63,4 +64,5 @@ OEIS: AI submissions forbidden. LJCR covering designs: frozen. Gordon AI Results
 ## Log
 - 21 Dec 00:40 UTC: worktree set up and credit routes checked.
 - 21 Dec 01:20 UTC: Gaia DR4 transit pipeline built and validated on controls. Candidate 1 demoted (SPOC DV says grazing and 2.2 RJ); candidate 2 is the lead.
+- 21 Dec ~04:00 UTC: 219 CTOIs with Gaia orbits (1 SB1 brown dwarf, CTOI 397510904.01). exofop_notes.csv (248 notes ready to paste). Epoch-RV pipeline validated on WASP-18; download running.
 - 21 Dec ~03:00 UTC: fetch complete (512). Ran ephem/analyze/rank. Gaia DR4 SB1 check. TOI × Gaia orbit catalogue (394). Draft note. CTOI packet for TIC 190943559. Commits e41c9a5, 0ed70a3.
