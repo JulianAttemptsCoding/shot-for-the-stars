@@ -35,8 +35,19 @@ Known from its genome sequence only. The genome is 1,723,528 bp in 3 contigs:
 
 The type genome is GCA_965263415.1 (= GCF_965263415.1), from the same host sample.
 
+## Phylogeny and 16S rRNA (`placement_16s.py`)
+- **GTDB R232 archaeal tree** (species representatives):
+  - *N. medusicola* is sister to *N. maritimus* (support 60; patristic distance 0.014).
+  - *N. cotylorhizae* is sister to the unnamed *Nitrosopumilus* sp016125975 (support 38). Its nearest named species are
+    *N. piranensis* (0.025) and *N. maritimus* (0.027).
+- **16S rRNA** (1,471 bp, from the RefSeq annotation):
+  - 99.66% (*cotylorhizae*) and 99.73% (*medusicola*) identity to *N. maritimus*; 99.39% to each other.
+  - 16S is known to be too conserved to separate *Nitrosopumilus* species, so the species boundary rests on ANI
+    (89–91% < 95%), as in the SeqCode and GTDB.
+- **Ecology caveat:** both nest among free-living marine *Nitrosopumilus*. The genomes may come from seawater or mucus
+  carried with the jellyfish rather than from a stable symbiont. The descriptions must say so.
+
 ## Still to do before submission
-- A phylogenomic tree with all *Nitrosopumilus* type genomes, e.g. GTDB-Tk de novo or the GTDB R232 tree.
-- AAI and 16S identity to the nearest named species.
+- AAI to *N. maritimus* SCM1 and *N. piranensis* D3C.
 - A fuller metabolic comparison with *N. maritimus*.
-- Read coverage, to judge whether these archaea are abundant in the host.
+- Read coverage relative to the host, from the ASG raw reads.
