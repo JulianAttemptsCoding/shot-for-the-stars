@@ -43,9 +43,12 @@ variation at 2.7 d distorts the detrending. Needs a dedicated light-curve model.
 - 1322.01: secondary detected; TFOP FP.
 - 6936.01: TFOP FP; companion 1.07 M☉.
 - 7556.01: secondary 3.5σ.
-- 6598.01 and 7310.01: phase-0.5 limits too loose (σ ≈ 600–900 ppm); left open.
+- 6598.01 (e = 0.23 [0.17, 0.31], M₂ ≈ 0.42 M☉) and 7310.01 (e = 0.26 [0.18, 0.40], M₂ ≈ 0.37 M☉): Keplerian fits put the occultation at the dip in 100% of bootstraps, but the orbits are eccentric. A single occultation of an M dwarf is natural there (the other conjunction is at a different separation), so these are eccentric single-eclipse EBs, not WD candidates.
+- 5269.01 (re-check): the Keplerian fit needs 9.7 km/s of jitter (A-star RVS) and gives e = 0.26 [0.19, 0.34], while the catalogue SB1 gives e = 0.06. A 2.7 d binary should be circular. Ambiguous; stays a weak candidate.
+
+**Discriminant:** an antiphase dip with no second eclipse means a white dwarf only when the orbit is circular. TOI-5761.01 (e = 0.03 [0.02, 0.04]) is the only clean case among the TOIs.
 
 ## Kepler/K2 antiphase screen (interim, 1,988 fitted)
 
 - Kepler-1541 (K04024.01) is recovered independently.
-- EPIC 211897272.01: P = 11.24 d, K_lock = −14.3 ± 1.2 km/s, R_p = 2.25 R⊕. The Gaia SB1 orbit has e = 0.33, and with that much eccentricity a single occultation by a main-sequence companion is possible (the other conjunction can miss). Left open; it needs the SB1 ω to predict the other conjunction.
+- EPIC 211897272.01: P = 11.24 d, K_lock = −14.3 ± 1.2 km/s, R_p = 2.25 R⊕. The Gaia SB1 orbit has e = 0.33, and with that much eccentricity a single occultation by a main-sequence companion is possible (the other conjunction can miss). Keplerian fit at the K2 ephemeris: e = 0.41 [0.31, 0.55], ω = 288°, M₂ ≈ 0.19 M☉, occultation at the dip in 98% of bootstraps, transit at phase 0.43. The orbital separation at transit is about twice that at occultation, so the transit misses. This is an eccentric EB with an M dwarf (a K2 false positive), not a WD.
