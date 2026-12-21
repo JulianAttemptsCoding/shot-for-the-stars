@@ -17,7 +17,8 @@ Search: TOI PC/APC with K_lock < −5σ, |quad| < 3, χ²_red < 3 and ephemeris 
 | Host | K1 V, Teff 5,221 K, log g 4.62, R 0.77–0.79 R☉, M 0.85–0.89 M☉ (TIC / FLAME), d = 193 pc, T = 11.7. TFOP: APC; TRES spectra in 2022 (no published orbit). |
 | Gaia DR4 SB1 | P = 19.5426 d (TOI 19.5422), K₁ = 35.98 ± 0.39 km/s, e = 0.025, significance 92. |
 | Phase | K_lock = −35.9 ± 0.4 km/s: antiphase. The dip happens when the K dwarf is in front. |
-| Companion mass | 0.59 M☉ (sin i ≈ 1 because it eclipses). This is a typical C/O white-dwarf mass. |
+| Keplerian fit (`../tools/keplerian_fixedP.py`, 52 epochs, P fixed, 200 bootstraps) | K₁ = 35.94 [35.61, 36.31] km/s, e = 0.03 [0.02, 0.04], χ² = 42.5/47. The occultation falls at phase +0.002, with |phase| < 0.1 in 100% of bootstraps; the transit is at −0.496. In a near-circular orbit both conjunctions have the same geometry, so a main-sequence companion would show both eclipses. |
+| Companion mass | 0.58 [0.576, 0.591] M☉ (0.59 from the circular phase-locked fit) (sin i ≈ 1 because it eclipses). This is a typical C/O white-dwarf mass. |
 | Dip (phase 0) | 3,580 ± 280 ppm (per-event median, 10 events) and 3,786–3,847 ppm (trapezoid). T14 = 3.6 h, which is the time a point-like body takes to cross behind the 0.79 R☉ disk (3.4 h for b = 0). The edges are sharp: on the 2-min and 200-s data, ingress ≤ 10 min is preferred over 45–80 min by Δχ² = 15–24. An M-dwarf companion would need ≥ 75 min (or a V shape if grazing). |
 | Phase 0.5 | −57 ± 135 ppm (per-event median) and +519 ± 414 ppm (box with empirical σ, fast cadence). A 0.59 M☉ main-sequence companion would give ≥ 10,000 ppm here. Excluded. |
 | WD temperature | With R_WD ≈ 0.0125 R☉, a 3,600–3,800 ppm occultation needs T_WD ≈ 15,000 K (blackbody, TESS band): a young white dwarf (a few hundred Myr). |
@@ -43,3 +44,8 @@ variation at 2.7 d distorts the detrending. Needs a dedicated light-curve model.
 - 6936.01: TFOP FP; companion 1.07 M☉.
 - 7556.01: secondary 3.5σ.
 - 6598.01 and 7310.01: phase-0.5 limits too loose (σ ≈ 600–900 ppm); left open.
+
+## Kepler/K2 antiphase screen (interim, 1,988 fitted)
+
+- Kepler-1541 (K04024.01) is recovered independently.
+- EPIC 211897272.01: P = 11.24 d, K_lock = −14.3 ± 1.2 km/s, R_p = 2.25 R⊕. The Gaia SB1 orbit has e = 0.33, and with that much eccentricity a single occultation by a main-sequence companion is possible (the other conjunction can miss). Left open; it needs the SB1 ω to predict the other conjunction.
