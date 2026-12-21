@@ -40,3 +40,15 @@ mass, the occultation geometry, the self-lensing cancellation and the WD tempera
 - The WD temperature is a blackbody estimate; real cool-WD atmospheres differ.
 - The self-lensing prediction depends on R⋆ (0.81 R☉) and the WD mass–radius relation, so it is used as a consistency check, not a measurement.
 - An eccentric orbit would shift the second conjunction from phase 0.5. The scan over 0.40–0.60 covers this.
+
+## Doppler beaming test (`beaming_test.py`, 22 Dec): consistent, not significant
+- **Prediction:** K₁ = 47 km/s gives A_beam ≈ 4 α K/c ≈ 650 ppm (α ≈ 1.05 for a ~5,800 K star in the Kepler band). In
+  the antiphase geometry the maximum falls at phase 0.75 (−sin 2πφ, phase angle 180°).
+- **Kepler PDCSAP, 17 quarters, events masked, per-quarter cubic trend:**
+  - sin 2πφ = −698 ± 323 ppm, cos 2πφ = +57 ± 168. That is 701 ppm at a phase angle of 175°, matching the predicted
+    amplitude and phase.
+  - P/2 (ellipsoidal) terms are < 130 ppm, as expected (predicted ~100 ppm).
+- **But not significant:**
+  - Single quarters range from −2,656 to +2,751 ppm.
+  - The same fit at 120 random periods (3–20 d) gives a median amplitude of 255 ppm and a 95th percentile of 1,583 ppm.
+  - So multi-day variability or systematics dominate. Not used in the note.

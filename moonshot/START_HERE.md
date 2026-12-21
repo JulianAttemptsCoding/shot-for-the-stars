@@ -21,4 +21,4 @@ account, and your own read-through. Journals and the AAS ask you to disclose AI 
 - Julian's Knight cannot exist in any Life-like rule (`knight/README.md`). Your other agent owns the main Knight work.
 - XP spectra cannot detect TOI-5761's white dwarf (`xp_excess/README.md`). A UV observation is the real test.
 
-Full running log and queue: `STATE.md`. Publishing details and links: `PUBLISHING.md`.
+Draft courtesy emails (not sent): `OUTREACH.md`. Full running log and queue: `STATE.md`. Publishing details and links: `PUBLISHING.md`.
