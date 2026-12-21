@@ -64,5 +64,6 @@ OEIS: AI submissions forbidden. LJCR covering designs: frozen. Gordon AI Results
 ## Log
 - 21 Dec 00:40 UTC: worktree set up and credit routes checked.
 - 21 Dec 01:20 UTC: Gaia DR4 transit pipeline built and validated on controls. Candidate 1 demoted (SPOC DV says grazing and 2.2 RJ); candidate 2 is the lead.
+- 21 Dec ~05:00 UTC: phase check withdraws TOI-1139. TOI-1818 and 6285 pass. TOI-2597 and 7697 are new phase-locked brown-dwarf candidates. The brown-dwarf RV fetch is running (`fetch_bd_rv.py`). NOTE.md still lists TOI-1139 and must be updated once all brown-dwarf TOIs are checked.
 - 21 Dec ~04:00 UTC: 219 CTOIs with Gaia orbits (1 SB1 brown dwarf, CTOI 397510904.01). exofop_notes.csv (248 notes ready to paste). Epoch-RV pipeline validated on WASP-18; download running.
 - 21 Dec ~03:00 UTC: fetch complete (512). Ran ephem/analyze/rank. Gaia DR4 SB1 check. TOI × Gaia orbit catalogue (394). Draft note. CTOI packet for TIC 190943559. Commits e41c9a5, 0ed70a3.
