@@ -9,13 +9,15 @@ Each route needs Julian's own account and a final human check. Nothing here has 
 * **Needed:** an ExoFOP login, plus per candidate: TIC, period, epoch (BJD), depth (ppm), duration, the evidence, and a note. The candidate must not already be a TOI or CTOI.
 * **Disclosure:** state in the notes that the search was AI-assisted.
 
-## 1b. Research Notes of the AAS (RNAAS): route for the TOI × Gaia-orbit result
+## 1b. Research Notes of the AAS (RNAAS): route for the TOI × Gaia result (15 new transiting brown-dwarf candidates)
 - **The journal.** It is open access, has no publication charges, and is not peer reviewed; the editors only moderate notes. It is indexed in ADS with a DOI.
 - **Format.** At most 1,500 words including the title, headers, captions and references. That includes an abstract of up to 150 words. One figure *or* one table.
 - **AI disclosure.** The AAS LLM guidelines require one. AI-generated content must never be presented as original data, and the author must verify all results and references.
 - **Sources:** https://journals.aas.org/research-note-preparation-guidelines , https://journals.aas.org/article-charges-and-copyright , https://journals.aas.org/author-llm-guidelines
-- **Draft:** [toi_orbits/NOTE.md](toi_orbits/NOTE.md). Julian must be the author, check every number, add an affiliation (or "independent researcher") and submit through the AAS system.
+- **Draft:** [toi_orbits/NOTE.md](toi_orbits/NOTE.md): 1,483 words counting the table, so under the limit even if the table counts. Extra figures are in the repo: `toi_orbits.png`, `bd_rv_phase.png`. Julian must be the author, check every number, add an affiliation (or "independent researcher") and submit through the AAS system.
 - **Speed.** Gaia DR4 came out in December 2026, so TFOP teams will run the same cross-match soon.
+- **ExoFOP notes ready to paste:** `toi_orbits/exofop_notes.csv` (Gaia orbits) and `toi_orbits/exofop_notes_epoch.csv` (epoch-RV results, 121 TOIs).
+- **Optional courtesy.** Several candidates have 11–14 TRES spectra on ExoFOP, so a ground-based team is probably preparing orbits. Julian could email the TFOP SG2 contact before submitting. That avoids a clash and can lead to co-authorship. It is Julian's call.
 - **ExoFOP.** A registered user can also upload a per-TOI note or file giving the Gaia mass for each brown-dwarf and EB TOI. That puts the information where TFOP observers look.
 
 ## 2. Dan Gordon's AI Results page (combinatorics)
