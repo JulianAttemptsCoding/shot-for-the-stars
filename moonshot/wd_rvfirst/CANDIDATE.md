@@ -29,3 +29,9 @@ the eclipse and the combined identification. Motherway+2026 (arXiv:2601.14378) i
 
 Scripts: `followup.py`, `rv_5504808387274770944.py`, `shape.py`, `locate_dip.py`, `joint_da.py` (`wd_temperature.py` and
 `joint.py` are superseded blackbody versions).
+
+## Robustness test (22 Dec, `robust_238067278.py`)
+- 36 variants (2 core widths x 3 baselines x 2 polynomial orders x 3 quality cuts), 42 off-eclipse phases each as the null. Quality cut uses out-of-dip noise only.
+- Dip: 1,504-1,826 ppm, 10.8-15.6 null-sd, 30 events. T from the dip: 17,800-20,200 K (0.60 Msun DA), against 19,100 K from the FUV.
+- Phase 0.5: -86 to +91 ppm, errors 108-202. **The -349 +- 182 ppm "brightening" quoted earlier is not reproduced and should not be used.**
+- Without a quality cut two scattered-light events (51,593 and 7,203 ppm) dominate the mean.

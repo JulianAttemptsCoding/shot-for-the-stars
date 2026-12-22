@@ -60,3 +60,7 @@ Unvetted: 6220039159250649472, 2750468576430947712 and 389926925322205824 (deepe
   M2 0.61 +- 0.03, b about 0.66 (driven by the dip duration and the R1 prior). A cool 0.61 Msun white dwarf should have about 0.0125 Rsun: QLP agrees, SPOC is ~2 sigma high.
 - Injection: adding a second 0.0125 Rsun transit raises the SPOC depth by 955 ppm (1,618 to 2,573), as the model predicts.
 - The white-dwarf identification does not rest on this dip: it rests on the reversed timing, M2 > M1 with no light seen, and the flat 0.5% occultation.
+
+## Same robustness test on the other systems (`robust_all.py`, 12 variants each)
+- TOI-5307: dip 3,316-3,662 ppm; phase 0.5 -168 to +50 ppm. TOI-6493: 3,242-3,522; -668 to +55 (a 2-sigma brightening in two variants with the shortest baseline only).
+  TOI-5761: 3,863-4,441; -103 to +264. No significant dip at phase 0.5 in any variant.
