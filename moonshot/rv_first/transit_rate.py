@@ -24,6 +24,9 @@ for a, b in zip(i_s, i_c):
 R = S.radius_flame.fillna(1.0); M = S.mass_flame.fillna(1.0)
 S['ptr'] = R / (215.03 * (M * (S.period / 365.25) ** 2) ** (1 / 3))
 S['depth_1RJ'] = (0.10045 / R) ** 2
+import os
+if os.path.exists('transit_rate.csv'):   # keep quality and sector columns merged in later
+    o=pd.read_csv('transit_rate.csv'); S=S.merge(o[['source_id']+[c for c in o if c not in S]],on='source_id',how='left')
 S.to_csv('transit_rate.csv', index=False)
 def row(g, lab):
     return dict(subset=lab, N=len(g), expected=round(g.ptr.sum(), 1), observed=int(g.tess_pmatch.sum()), any_tess_nearby=int(g.tess_any.sum()),

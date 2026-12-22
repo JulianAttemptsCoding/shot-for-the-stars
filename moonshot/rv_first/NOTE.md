@@ -51,17 +51,17 @@ most DR4 SB1 brown-dwarf orbits with P < 2 d are spurious.
 - **Contamination can't explain it:** stars at low inclination account for only 32% of the short-period
   brown-dwarf-range orbits, so the deconvolution predicts more transits, about 115, not fewer.
 - **Quality cuts don't rescue them:**
-  - Requiring rv_n_good_obs_primary ≥ 20 leaves 141 systems: 28 transits expected with the deconvolution estimate, or 8
+  - Requiring rv_n_good_obs_primary ≥ 20 leaves 138 systems: 28 transits expected with the deconvolution estimate, or 8
     with the 3–10 d rate; 0 observed.
   - The 29 systems with significance > 20 give 6 expected (or 1.7); 0 observed.
-- **Period distribution:** the number of orbits rises toward the shortest periods (190 at 0.5–0.75 d), where real
+- **Period distribution:** the number of orbits rises toward the shortest periods (168 at 0.5–0.75 d), where real
   brown dwarfs are rarest.
 
 ### Eccentricity check
 
 - **Expectation:** tides circularize real binaries with P < 2 d. Gaia's stellar-mass SB1 orbits there show this: 41%
   have e < 0.05 (median e = 0.06).
-- **Brown-dwarf range:** only 3% have e < 0.05 (median e = 0.31).
+- **Brown-dwarf range:** only 3% of the 601 Gaia orbits have e < 0.05 (median e = 0.31).
 - **80–150 M_J:** median e = 0.29, so this range looks affected too. Transits confirm it: low-mass stellar companions
   of 80–150 M_J give planet-like dips, and at 3–10 d 28% of Σ R⋆/a transit (29 of 104.5). At P < 2 d, only 1 of the
   35 transits expected at that rate is seen (`control_match.py`).
@@ -75,7 +75,7 @@ most DR4 SB1 brown-dwarf orbits with P < 2 d are spurious.
 - **P < 2 d:** treat Gaia DR4 SB1 orbits with P < 2 d and m₂ sin i ≲ 150 M_J as unconfirmed, whatever their
   significance, unless TESS shows a transit or eclipse at the Gaia period.
 - **3–10 d:** brown-dwarf-range SB1 orbits are mostly genuine binaries, and many are stars seen at low inclination.
-- **Small untested subset:** 23 short-period systems with rv_n_good_obs_primary ≥ 25 and gof > −1 predict 4.3 transits
+- **Small untested subset:** 22 short-period systems with rv_n_good_obs_primary ≥ 25 and gof > −1 predict 4.2 transits
   (1.2 with the 3–10 d rate), and 0 are seen. This subset is too small to judge on its own.
 
 ## Caveats

@@ -38,17 +38,17 @@ CTOI 290048573.01 (56 pc; Feliz et al. 2021) is a 0.38 M☉ M dwarf with K₁ = 
 
 ## TIC 238067278
 
-The same search of 498 FGK dwarfs (P = 8–30 d) recovered TOI-5761.01 as its strongest hit. One more system passed all tests: TIC 238067278 (Gaia DR4 5504808387274770944, G = 11.9), a G dwarf at 291 pc.
+The same search of 498 FGK dwarfs (P = 8–30 d) recovered TOI-5761.01 as its strongest hit. One more passed all tests: TIC 238067278 (Gaia DR4 5504808387274770944, G = 11.9), a G dwarf at 291 pc.
 
 The 35 epoch RVs, folded on the TESS period, give K₁ = 42.3 ± 0.6 km/s with the companion behind the star at the dip. For M₁ = 1.03 M☉, M₂ = 0.60 ± 0.02 M☉. The dip lasts 2.9 h and repeats with P = 10.2869 d and T₀ = BTJD 2993.870. Difference images from nine sectors place it on this star, not its similarly bright neighbor 30″ away, with a depth of 1,543 ± 63 ppm. Other reductions give 1,500–1,830 ppm. Half an orbit later nothing significant is seen (−90 to +90 ppm, each ± 110–200), whereas a 0.6 M☉ dwarf would cause an eclipse deeper than 10%.
 
 GALEX detects the star at FUV = 17.66 ± 0.05, far brighter than a G dwarf. For a 0.60 M☉ hydrogen-atmosphere white dwarf (Bédard et al. 2020 models), the dip implies 17,800–20,200 K (the full depth range) and the FUV flux 19,100 [18,200, 20,000] K, in agreement. The star is not in the TESS or Gaia DR3 eclipsing-binary catalogs (Prša et al. 2022; Gaia Collaboration 2022), but may appear in UV-excess samples.
 
-**Figure 1.** Rows, top to bottom: Kepler-1541, TOI-5761.01, TOI-5307.01, TOI-6493.01, CTOI 290048573.01 and TIC 238067278 (TESS-SPOC flux for TOI-5761.01, QLP for the last four). (a) Gaia DR4 velocities folded on the photometric ephemeris (phase 0 = dip), with a circular fit. (b) Photometry at the dip, in 8- to 30-minute bins. (c) The same at phase 0.5. The grey band marks the dip duration.
+**Figure 1.** Rows, top to bottom: Kepler-1541, TOI-5761.01, TOI-5307.01, TOI-6493.01, CTOI 290048573.01 and TIC 238067278 (TESS-SPOC flux for TOI-5761.01, QLP for the last four). (a) Gaia DR4 velocities folded on the photometric ephemeris (phase 0 = dip), with a circular fit. (b) Photometry at the dip (8–30 min bins). (c) The same at phase 0.5. The grey band marks the dip duration.
 
 **Data and code:** Gaia DR4, MAST (Kepler, TESS, GALEX), ExoFOP-TESS. Scripts: https://github.com/JulianAttemptsCoding/shot-for-the-stars/tree/claude/moonshot/moonshot (folders kepler1541, wd_candidates and wd_rvfirst).
 
-**AI disclosure:** An AI assistant (Claude, Anthropic) produced the data queries, analysis code and first draft. The author checked the results and is responsible for the content.
+**AI disclosure:** An AI assistant (Claude, Anthropic) produced the data queries, analysis code and first draft. The author checked the results and is responsible.
 
 ## References
 
