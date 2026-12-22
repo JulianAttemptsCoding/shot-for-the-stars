@@ -35,3 +35,7 @@
 - Two near-misses settled with `local_dip.py` (raw flux, local quadratic baseline): 3654954878986052224 is starspot modulation (99 +- 458 ppm at the
   conjunction; reconfirms the earlier rejection); 4555173255366404224 is an ordinary EB (2.4% behind, 14% in front).
 - `tools/tic_by_cone.py` replaces the slow Gaia-to-TIC lookup (25/25 agreement).
+- **Rest of the wide sample (`targets_rest.csv`, `search_results_rest.csv`): null.** 8,362 stars, 8,207 searched, 6,650 usable (2 sectors each). 49 hits against 34 and 42
+  false alarms. The 13 hits whose deepest dip lay near the predicted time, or that looked odd, were re-measured on raw all-sector data (`auto_vet.sh`): none survives.
+  Control: CTOI 290048573 is recovered by the same script. 2012927893204445440 is an ordinary EB with a constant ~15% eclipse.
+- **Overall tally:** about 12,000 SB1 stars, giving TOI-5761.01, TIC 238067278, TOI-5307.01, CTOI 290048573.01 and the published TOI-6936.
