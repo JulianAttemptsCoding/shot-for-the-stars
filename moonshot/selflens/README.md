@@ -18,5 +18,5 @@ Same orbits, companion BEHIND, P 30-300 d (`targets_back.csv`, `plan_BACK.csv`):
   5516816050681968000 has no front data; a white dwarf would need ~77,000 K, so an ordinary companion is far likelier.
 - Correction made on the way: `search.py` ppm values saturate at 12 sigma per event; `classify.py` re-measures them uncapped.
 - **By-product:** long-period eclipsing pairs with Gaia velocity orbits (`eb_known.csv`), checked against 5 EB catalogues, VSX, and the Gaia DR4 EB and classifier tables; column `new` = in none. SIMBAD not checked (down).
-  Status 22 Dec 06h45: 78 systems, **30 in none of the lists** (P 30.3-144.7 d); 13 of the 30 have a deep front eclipse as well. The Gaia classifier check failed on the first run and was redone; `new` was added only then.
+  Status 22 Dec 06h45: 78 systems, **30 in none of the lists** (P 30.3-144.7 d); 12 of the 30 are classed as having a deep front eclipse as well. The Gaia classifier check failed on the first run and was redone; `new` was added only then.
   These 30 are leads, not discoveries yet: 6070462898783268480 is weak, and no centroid test (is the eclipse on this star or a neighbour?) has been done.
