@@ -15,7 +15,8 @@ def job(a):
     return r
 if __name__=='__main__':
     k=sys.argv[1]; d=pd.read_csv('moonshot/selflens/targets_back.csv' if k=='BACK' else 'moonshot/selflens/targets.csv')
-    if k=='BACK': d['Tfront']=d.Tback   # plan around companion-behind; c=d[d.source_id.isin(CTRL)]; print('controls in target list:',c[['source_id','solution_type','period','m2min','net_ppm','sT','Tfront']].round(3).to_string())
+    if k=='BACK': d['Tfront']=d.Tback
+    c=d[d.source_id.isin(CTRL)]; print('controls in target list:',c[['source_id','solution_type','period','m2min','net_ppm','sT','Tfront']].round(3).to_string())
     s=d[(d.solution_type.str.startswith('SB1') if k=='SB1' else True)&(d.sT<1.5)]; s=pd.concat([s,c]).drop_duplicates('source_id'); n=len(s); J=[]
     for q in np.array_split(np.arange(n),24): z=s.iloc[q]; J.append((z.source_id.values,z.ra.values,z.dec.values,z.period.values,z.Tfront.values,z.sT.values,z.T14_h.values))
     with ProcessPoolExecutor(4) as ex: R=[x for r in ex.map(job,J) for x in r]
