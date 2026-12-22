@@ -7,9 +7,10 @@ rows = [dict(name='Kepler-1541', rv='data/gaia_dr4_epoch_rv.csv', P=8.4069941, T
         dict(name='TOI-5761.01', rv='../wd_candidates/data/toi5761_gaia_epoch_rv.csv', P=19.541815, T0=2459722.31075, Prv=19.5422056, T0rv=2459722.313637,
              lc=L + 'toi5761_lc.npy', toff=0, dur=3.6, binh=0.5, ylim=(-4800, 1200), hw=10),
         dict(name='TOI-5307.01', rv='../wd_rvfirst/epoch_rv_2581395161599229952.csv', P=5.29799, T0=2457943.9564, lc=L + 'toi5307_lc.npy', toff=2457000, dur=1.53, binh=0.35, ylim=(-5000, 1500), hw=5),
+        dict(name='TOI-6493.01', rv='../wd_rvfirst/epoch_rv_5505926113861515392.csv', P=3.066699, T0=2460007.949, lc=L + 'toi6493_lc.npy', toff=2457000, dur=1.49, binh=0.3, ylim=(-4800, 1500), hw=4.5),
         dict(name='CTOI 290048573.01', rv='../wd_rvfirst/epoch_rv_6803255276634099456.csv', P=1.483388, T0=2457938.0130, lc=L + 'ctoi290048573_lc.npy', toff=2457000, dur=0.53, binh=0.13, ylim=(-7500, 2000), hw=2),
         dict(name='TIC 238067278', rv='../wd_rvfirst/epoch_rv_5504808387274770944.csv', P=10.2869, T0=2459993.870, lc=L + 'tic238067278_lc.npy', toff=2457000, dur=2.9, binh=0.5, ylim=(-2300, 900), hw=9)]
-fig, AX = plt.subplots(5, 3, figsize=(11, 12.6), gridspec_kw=dict(width_ratios=[1.4, 1, 1]))
+fig, AX = plt.subplots(6, 3, figsize=(11, 15), gridspec_kw=dict(width_ratios=[1.4, 1, 1]))
 for ax, R in zip(AX, rows):
     e_ = pd.read_csv(R['rv'])
     ok = (e_.rv_validity_flag.astype(str).str.lower()=='true') & np.isfinite(e_.radial_velocity) & (e_.radial_velocity_error>0) & (e_.rv_outlier_condition.fillna(0)==0)

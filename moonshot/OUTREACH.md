@@ -39,3 +39,15 @@ Subject: Gaia DR4 epoch-RV vetting notes for ~400 TOIs/CTOIs
 > tables and code are public: https://github.com/JulianAttemptsCoding/shot-for-the-stars/tree/claude/moonshot/moonshot/toi_orbits
 > Happy to adjust the format if another one would be more useful.
 > Julian [surname]
+
+## 4. ExoFOP observers whose colour data identify two of the white dwarfs (send before submitting the note)
+To: F. Murgas (MuSCAT2 report on TOI-5307.01); separately to R. Schwarz and K. Barkaoui (MuSCAT4 notes on TOI-6493.01)
+Subject: Your chromatic transit of TOI-5307.01 / TOI-6493.01: Gaia DR4 velocities point to a white dwarf
+
+> Dear Dr. [name],
+> Your public ExoFOP photometry of [TOI] shows a dip much deeper in blue than in red. Gaia DR4 epoch velocities put the star
+> in front of its companion at the dip, with a companion of about [0.65 / 0.53] solar masses, so I think it is a white dwarf
+> being occulted. [Murgas: your 2022 report already suggested this.] I'm preparing a short RNAAS note that cites your
+> observation. Are you already publishing this object, and how would you like to be credited or involved?
+> Draft: https://github.com/JulianAttemptsCoding/shot-for-the-stars/tree/claude/moonshot/moonshot/kepler1541
+> Julian [surname]

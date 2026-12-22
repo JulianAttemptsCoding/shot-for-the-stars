@@ -41,3 +41,14 @@ SIMBAD still down.
 
 **Not real:** 3654954878986052224, 3596544698150947456, 5888624566270747648: broad starspot modulation, not dips.
 Unvetted: 6220039159250649472, 2750468576430947712 and 389926925322205824 (deepest dip not at conjunction).
+
+## TOI-6493.01 (TIC 445522339, Gaia DR4 5505926113861515392): a further case, found by `toi_orbits/rescreen_free.py`
+- M dwarf (M1 0.56-0.62), 105 pc, G 13.47. Gaia SB1 P 3.0665, e 0.12 +- 0.05. TESS P 3.066699, T0 BTJD 3007.949.
+- Epoch RVs (37): companion BEHIND at the dip in all 2,000 bootstraps; K 71.9 (67.8-75.5), M2 about 0.53. Raw chi2r 7.2: one epoch is off by 94 km/s, and removing nothing but adding 12 km/s jitter gives chi2r 2.0 with the same phase.
+- Dip 3,200 +- 182 ppm (58 events), on target in 6 sectors; phase 0.5 -124 +- 175 ppm (62 events).
+- **MuSCAT4 (Schwarz & Barkaoui, ExoFOP, 2024-10-31): 15.5 / 7.0 / 3.5 / 3.2 ppt in g/r/i/z.** With SkyMapper or APASS host magnitudes, one DA model at the Gaia distance fits: 5,860-6,570 K, chi2 0.2-2.3 (`toi6493_sed.py`; 0.15 mag systematic assumed, so chi2 is only a loose test).
+- Prior art: arXiv:2607.23781 notes the transit is strongly chromatic but, per a search summary, does not say what the object is (paper not read in full). Not in 5 EB catalogues. SIMBAD not checked (down). Credit the observers and contact them first.
+
+## Rejected in the same re-screen (56 reversed-timing TOIs/CTOIs vetted, `rescreen_vet.csv`)
+- TOI-5200.01, 5372.01, 5497.01, 6566.01, 6548.01: dips on F/G stars would need very hot white dwarfs (32,000-67,000 K for the first four), far brighter in the UV than GALEX sees (e.g. TOI-5200 FUV 21.8 against 16.2 predicted). Likely grazing or eccentric EBs showing one eclipse.
+- TOI-1149.01, 3728.01: hot or evolved primaries, e 0.16 and 0.12. Not white-dwarf cases on this evidence. The rest are eccentric, show both eclipses, or have no significant dip.
