@@ -36,3 +36,9 @@ Same orbits, companion BEHIND, P 30-300 d (`targets_back.csv`, `plan_BACK.csv`):
 - Catalogues: `tools/eb_bulk.py` (20", positive control in every request); agrees with the one-by-one check for 54 of 54 stars. An earlier run with failed controls (0 of 131, 2 of 131) was discarded.
 - "In no list" = 5 EB catalogues, VSX, TOI/CTOI, Gaia DR4 EB/transit tables and DR4 classifier. SIMBAD and recent papers are NOT covered by that.
 - `m2` is the minimum mass from the orbit. No radii measured yet.
+## CORRECTION: most of these pairs were already listed on Zenodo (`priorart/zenodo_sweep.py`, `priorart/zenodo_hits.csv`)
+- Journal catalogues are not enough: several people deposited near-identical searches in Oct-Dec 2026 (Chopard-Vilhem 23405354, Banyal 24547891, Wallner 24677051, Mukhanov 24876885 and 24923266, Kadlec 24881307 and 25320279, Tekulapally 25226268).
+- After reading 1,763 of 1,937 relevant files (174 still unread): of the 72 passing systems **24 are not listed anywhere found** (17 with two or more front eclipses, 7 resting on one); of the earlier 30, 8 (not all independent of the 24, and 2 of the 30 had failed vetting).
+- "Listed" means the ID appears in a file; some entries are only flags, not claimed eclipses. Counted against us anyway.
+- `front_final.csv` has the flag `listed_elsewhere`. Any note must cite the records above and claim only what is left.
+- White-dwarf note: its TOI/CTOI systems appear in Zenodo files only as transit-timing entries, vetting rows, or (CTOI 290048573, Kadlec 25320279) "no eclipse"; no white-dwarf claim found in the files read. Kepler-1541 b was not in the ID list and still needs the same check.
