@@ -39,3 +39,7 @@
   false alarms. The 13 hits whose deepest dip lay near the predicted time, or that looked odd, were re-measured on raw all-sector data (`auto_vet.sh`): none survives.
   Control: CTOI 290048573 is recovered by the same script. 2012927893204445440 is an ordinary EB with a constant ~15% eclipse.
 - **Overall tally:** about 12,000 SB1 stars, giving TOI-5761.01, TIC 238067278, TOI-5307.01, CTOI 290048573.01 and the published TOI-6936.
+- **Deep dips near companion-behind (`deep_behind.py`, 95 stars with >3,000 ppm): null.** 81 measured (15 of 96 rows, incl. the added TOI-5307 control, had too little data). Both known systems recovered (TOI-5307, CTOI 290048573).
+  5413777831047062016, 2166153699041263360, 4820137033458952960 eclipse on both sides; 1418326710857091840 vanishes with all sectors; 6720708616566593920 has equal dips on both sides (from the 2-sector data).
+  4702867967963393664 is an EB with P = 7.1977 d and two unequal eclipses per orbit; Gaia's SB1 period, 3.6215 d, is close to but not exactly half of that.
+- Predicted net phase-0.5 dimming (transit minus self-lensing): TOI-6493 +200 to +370 ppm, TOI-5307 -73 to +11 ppm. Neither is testable with the present TESS data.
