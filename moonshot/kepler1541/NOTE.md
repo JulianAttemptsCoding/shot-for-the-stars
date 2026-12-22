@@ -42,7 +42,7 @@ The 35 epoch RVs, folded on the TESS period, give K₁ = 42.3 ± 0.6 km/s with t
 
 GALEX detects the star at FUV = 17.66 ± 0.05, far brighter than a G dwarf. For a 0.60 M☉ hydrogen-atmosphere white dwarf (Bédard et al. 2020 models), the dip implies 18,100 [17,300, 18,900] K and the FUV flux 19,100 [18,200, 20,000] K, consistent within 1σ. The star is not in the TESS or Gaia DR3 eclipsing-binary catalogs (Prša et al. 2022; Gaia Collaboration 2022), but it may appear in UV-excess samples. A spectrum in the blue or ultraviolet would confirm it.
 
-**Figure 1.** Rows, top to bottom: Kepler-1541, TOI-5761.01, TOI-5307.01, CTOI 290048573.01 and TIC 238067278 (last three: TESS QLP flux, not corrected for the neighbor's light). (a) Gaia DR4 RVS velocities folded on the photometric ephemeris (phase 0 = observed dip), with a circular fit. (b) Photometry at the dip, in 30-minute bins. (c) The same at phase 0.5. The grey band marks the dip duration.
+**Figure 1.** Rows, top to bottom: Kepler-1541, TOI-5761.01, TOI-5307.01, CTOI 290048573.01 and TIC 238067278 (last three: TESS QLP flux, not corrected for the neighbor's light). (a) Gaia DR4 RVS velocities folded on the photometric ephemeris (phase 0 = observed dip), with a circular fit. (b) Photometry at the dip, in 8- to 30-minute bins. (c) The same at phase 0.5. The grey band marks the dip duration.
 
 **Data and code:** Gaia DR4 (nss_two_body_orbit, epoch RVS), Kepler and TESS light curves (MAST), GALEX, ExoFOP-TESS (MuSCAT2). Scripts: https://github.com/JulianAttemptsCoding/shot-for-the-stars/tree/claude/moonshot/moonshot (folders kepler1541, wd_candidates and wd_rvfirst).
 
