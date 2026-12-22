@@ -51,3 +51,5 @@ Subject: Your chromatic transit of TOI-5307.01 / TOI-6493.01: Gaia DR4 velocitie
 > observation. Are you already publishing this object, and how would you like to be credited or involved?
 > Draft: https://github.com/JulianAttemptsCoding/shot-for-the-stars/tree/claude/moonshot/moonshot/kepler1541
 > Julian [surname]
+
+Addition to item 4 (22 Dec): also write to D. Latham (TRES velocities of TOI-5761, 2022) and R. Schwarz (g and i depths of TOI-5761, 2024) before submitting the white-dwarf note; it quotes their public ExoFOP notes. For anything on the brown-dwarf candidates, D. Latham's team has unpublished orbits for several (TOI-6974, 6218, 6887, 6117, 6285, 1818): contact them first.

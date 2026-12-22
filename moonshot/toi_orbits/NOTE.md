@@ -1,10 +1,10 @@
-# DRAFT Research Note (RNAAS format): for Julian to review, edit and submit, or not
+# DRAFT Research Note: DO NOT SUBMIT AS IT STANDS. Its main claim shrank on 22 Dec 2026 (3 of 15 candidates have no earlier report)
 
-**Title:** Gaia DR4 Radial Velocities Weigh TESS Objects of Interest: Fifteen New Transiting Brown-Dwarf Candidates
+**Title:** Gaia DR4 Radial Velocities Weigh TESS Objects of Interest: Independent Masses for Transiting Brown-Dwarf Candidates
 
 **Author:** Julian [surname, affiliation or "Independent researcher"]
 
-**Abstract (≤150 words):** I matched Gaia DR4 spectroscopic orbits (P < 100 d) and Gaia DR4 epoch radial velocities (RVs) to the TESS Objects of Interest (TOIs). 394 TOIs have a Gaia orbit at the transit period, against about three expected by chance. Fits of the epoch RVs locked to the TESS ephemeris measure an RV amplitude for 6,672 TOIs; they agree with the orbital amplitudes to 2% (241 TOIs). Gaia masses of ten published transiting companions agree with the literature to about 10%. Fifteen planet candidates have transiting companions of 30–80 M_J: their RV phasing matches the transit, TESS shows no odd–even or secondary-eclipse signal, and they have no published mass. Seven have no ground-based spectroscopy recorded on ExoFOP. Another 231 candidates have stellar-mass companions in Gaia orbits, and 88 more show stellar-mass RV signals at the transit phase, so they are likely eclipsing binaries.
+**Abstract (≤150 words):** I matched Gaia DR4 spectroscopic orbits (P < 100 d) and Gaia DR4 epoch radial velocities (RVs) to the TESS Objects of Interest (TOIs). 394 TOIs have a Gaia orbit at the transit period. Fits of the epoch RVs locked to the TESS ephemeris measure an RV amplitude for 6,672 TOIs; they agree with the orbital amplitudes to 2% (241 TOIs). Gaia masses of ten published transiting companions agree with the literature to about 10%. Fifteen planet candidates have apparent companion masses of 30–80 M_J, but nine were already reported by observers or in recent deposits, and three are blended binaries with unreliable masses. I found no earlier mass report for TOI-299, 2817 and 4820. Another 231 candidates have stellar-mass companions in Gaia orbits, and 88 more show stellar-mass RV signals at the transit phase, so they are likely eclipsing binaries.
 
 ## Method
 
@@ -55,7 +55,14 @@
 | 3276.01 | 7.0327 | 9.41 ± 1.65 (epoch) | 83 ± 15 | 86 | 1.02 | pass | +1.5 / +2.0 | chi2 | — | — |
 | 5478.01 | 8.3027 | 8.45 ± 1.08 (epoch) | 89 ± 12 | 98 | 1.31 | pass | -0.9 / +0.4 | chi2 | — | — |
 
-Fifteen candidates have no literature mass, pass the phase test, and carry no hard flag: TOI-2597, 7728, 3232, 4775, 7584, 1818, 299, 6974, 305, 6218, 5946, 7891, 2817, 4820 and 3529. Of these, 3232, 7728, 7584, 305, 2817 and 3529 have no spectra on ExoFOP, and 299 and 7891 have one each. Several others have 11–14 TRES spectra, so unpublished ground-based orbits likely exist. TOI-4820 and 3529 (79–80 M_J) sit at the hydrogen-burning limit. Replacing the catalog host masses with Gaia DR4 FLAME masses changes m₂ by −8% to +29%. TOI-5946 (68 → 86 M_J) and TOI-6218 (66 → 75 M_J) then also reach the limit, and TOI-3232, a subgiant host, rises from 36 to 46 M_J. For the controls, the FLAME masses give 53 (TOI-852 b, published 53.7), 73 (TOI-2533 b, 74.9) and 81 M_J (TOI-2521 b, 77.5).
+Fifteen candidates have no refereed mass, pass the phase test, and carry no hard flag. Their status, from ExoFOP observing notes and Zenodo:
+
+- **Unreliable masses (blended light).** TOI-2597 and TOI-3529 are near-equal pairs at 0.09″ and 0.08″ (SOAR, Gemini and, for 3529, Palomar imaging), and the TRES spectrum of TOI-4775 is composite (D. Latham). Blending dilutes K, so these companions may be stars.
+- **Already identified by observers (ExoFOP).** TOI-1818 (listed as a brown dwarf), 6974 (orbit called ready to publish), 6218 (near the substellar limit, with an outer companion), 5946 (near the limit, evolved host), 7584 (brown dwarf or very-low-mass star, from the Gaia DR3 orbit).
+- **Already posted from the same Gaia velocities.** TOI-3232, 7728 and 305 (Badul 2026a) and 7891 (Badul 2026b). TOI-3232 and 305 are described there as blended or diluted.
+- **No earlier mass report found.** TOI-299, 2817 and 4820. Other teams have spectra of 299 and 4820.
+
+TOI-6887 and 6117 (Table) also have unpublished TRES orbits, and TOI-6244 and 7697 have double-lined or composite spectra. TOI-4820 and 3529 (79–80 M_J) sit at the hydrogen-burning limit. Replacing the catalog host masses with Gaia DR4 FLAME masses changes m₂ by −8% to +29%. TOI-5946 (68 → 86 M_J) and TOI-6218 (66 → 75 M_J) then also reach the limit, and TOI-3232, a subgiant host, rises from 36 to 46 M_J. For the controls, the FLAME masses give 53 (TOI-852 b, published 53.7), 73 (TOI-2533 b, 74.9) and 81 M_J (TOI-2521 b, 77.5).
 
 TOI-1139.01 is withdrawn: its RV signal is in antiphase with the transit (K = −4.9 ± 0.6 km s⁻¹). TOI-2473.01 shows a 690 ± 60 ppm secondary eclipse, deep for a 68 M_J companion. TOI-7697.01, around an A7 star, has a 410 ± 90 ppm secondary, which is compatible with a strongly irradiated brown dwarf.
 
@@ -65,8 +72,8 @@ TOI-1139.01 is withdrawn: its RV signal is in antiphase with the transit (K = �
 
 - Masses scale as M₁^{2/3} with the catalog stellar mass.
 - Low-significance orbits tend to overestimate K₁.
-- An unresolved twin binary blending the RVS lines would dilute K and could imitate a brown-dwarf mass. A secondary eclipse would be expected, and none is seen for the fifteen.
-- The literature search covered arXiv titles and abstracts only.
+- An unresolved binary blending the RVS lines dilutes K and can imitate a brown-dwarf mass. At least three of the fifteen are such blends, and the light-curve tests did not flag them. Candidates without high-resolution imaging (TOI-7584, 6974) could be too.
+- The prior-art search covered arXiv titles and abstracts, ExoFOP observing notes, and the text files of about 640 Zenodo records from 2026. Unpublished work by the TRES team is likely.
 
 ## Data
 
@@ -74,4 +81,4 @@ Code and tables: https://github.com/JulianAttemptsCoding/shot-for-the-stars/tree
 
 **AI disclosure:** Data queries, analysis code and a first draft of this note were produced with an AI assistant (Claude, Anthropic). The author checked the results and is responsible for the content.
 
-**References:** Gaia Collaboration 2026 (arXiv:2612.03385, 2612.07386, 2612.15775); Guerrero et al. 2021, ApJS 254, 39; Carmichael et al. 2020 (TOI-852 b; arXiv:2009.13515); Lin et al. 2022 (TOI-1608 b, TOI-2336 b, TOI-2521 b; arXiv:2210.13939).
+**References:** Gaia Collaboration 2026 (arXiv:2612.03385, 2612.07386, 2612.15775); Guerrero et al. 2021, ApJS 254, 39; Carmichael et al. 2020 (TOI-852 b; arXiv:2009.13515); Lin et al. 2022 (TOI-1608 b, TOI-2336 b, TOI-2521 b; arXiv:2210.13939); Badul 2026a, doi:10.5281/zenodo.24969301; Badul 2026b, doi:10.5281/zenodo.24988002; ExoFOP-TESS observing notes (D. Latham and others).

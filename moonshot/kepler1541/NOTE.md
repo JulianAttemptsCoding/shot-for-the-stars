@@ -20,7 +20,7 @@ The 17-quarter Kepler photometry, folded on the Gajdoš et al. (2019) ephemeris,
 
 ## TOI-5761.01
 
-TOI-5761.01 (TIC 428703516, T = 11.7) is a K1 V star (5,220 K, 0.79 R☉) at 193 pc with a 19.54 d, 3,800 ppm dip. The 52 epoch RVs give K₁ = 35.94 [35.61, 36.31] km/s and e = 0.03 [0.02, 0.04], so M₂ = 0.58 M☉. In every bootstrap the star is in front at the dip, with the companion's occultation at phase +0.002.
+TOI-5761.01 (TIC 428703516, T = 11.7) is a K1 V star (5,220 K, 0.79 R☉) at 193 pc with a 19.54 d, 3,800 ppm dip. The 52 epoch RVs give K₁ = 35.94 [35.61, 36.31] km/s and e = 0.03 [0.02, 0.04], so M₂ = 0.58 M☉. In every bootstrap the star is in front at the dip, with the companion's occultation at phase +0.002. Ground-based data agree: two TRES spectra differ by 68 km/s, out of phase with a transiting companion (D. Latham, ExoFOP-TESS, 2022), against 2K₁ = 72 km/s, and the dip is 19.5 ppt deep in g but 5.7 ppt in i (R. Schwarz, ExoFOP-TESS, 2024), so the hidden body is bluer than the star.
 
 In the TESS 2-min and 200-s data the dip lasts 3.6 h, matching a point-like body crossing behind the star. Its ingress is ≤ 10 min: 45–80 min is disfavoured by Δχ² = 15–24, and a 0.58 M☉ M dwarf would need ≳ 75 min. At phase 0.5 the flux dips by 519 ± 414 ppm (empirical error), whereas an M-dwarf companion in this nearly circular orbit would produce a transit of ≥ 10,000 ppm.
 
@@ -46,7 +46,7 @@ GALEX detects the star at FUV = 17.66 ± 0.05, far brighter than a G dwarf. For 
 
 **Figure 1.** Rows, top to bottom: Kepler-1541, TOI-5761.01, TOI-5307.01, TOI-6493.01, CTOI 290048573.01 and TIC 238067278 (last four: TESS QLP flux, not corrected for the neighbor's light). (a) Gaia DR4 RVS velocities folded on the photometric ephemeris (phase 0 = observed dip), with a circular fit. (b) Photometry at the dip, in 8- to 30-minute bins. (c) The same at phase 0.5. The grey band marks the dip duration.
 
-**Data and code:** Gaia DR4 (nss_two_body_orbit, epoch RVS), Kepler and TESS light curves (MAST), GALEX, ExoFOP-TESS (MuSCAT2, MuSCAT4). Scripts: https://github.com/JulianAttemptsCoding/shot-for-the-stars/tree/claude/moonshot/moonshot (folders kepler1541, wd_candidates and wd_rvfirst).
+**Data and code:** Gaia DR4 (nss_two_body_orbit, epoch RVS), Kepler and TESS light curves (MAST), GALEX, ExoFOP-TESS (TRES, LCOGT, MuSCAT2, MuSCAT4). Scripts: https://github.com/JulianAttemptsCoding/shot-for-the-stars/tree/claude/moonshot/moonshot (folders kepler1541, wd_candidates and wd_rvfirst).
 
 **AI disclosure:** Data queries, analysis code and a first draft of this note were produced with an AI assistant (Claude, Anthropic). The author checked the results and is responsible for the content.
 
