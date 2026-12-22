@@ -32,7 +32,7 @@ I searched TESS light curves of late-type dwarfs with near-circular Gaia SB1 orb
 
 TOI-5307.01 (107 pc) has K₁ = 66.5 km/s at P = 5.29799 d, so M₂ = 0.65 M☉, equal to the star's own mass (0.66 M☉). The dip is 3,580 ± 180 ppm and falls at the companion-behind conjunction to 0.001 ± 0.002 in phase. At phase 0.5 the dip is −3 ± 201 ppm; the white dwarf's transit (≈390 ppm) and its self-lensing (≈400 ppm) should nearly cancel. Public MuSCAT2 observations show depths falling from 17.8 ppt in g to 3.1 ppt in z, and the observers suggested a white-dwarf companion (F. Murgas, ExoFOP-TESS, 2022). At the Gaia distance, a 0.65 M☉ hydrogen-atmosphere model (Bédard et al. 2020) of ≈7,650 K fits all four bands.
 
-CTOI 290048573.01 (56 pc; Feliz et al. 2021) is a 0.38 M☉ M dwarf with K₁ = 115 km/s at P = 1.48339 d. The companion's minimum mass, 0.61 M☉, exceeds the star's, yet it is not seen. TESS shows a flat 5,630 ± 230 ppm dip over 51 events, at the companion-behind conjunction to 0.001 ± 0.002 in phase, implying ≈4,300 K. At phase 0.5 there is a 1,600 ± 280 ppm dip, comparable to the ≈700–1,000 ppm expected for the white dwarf's transit minus self-lensing.
+CTOI 290048573.01 (56 pc; Feliz et al. 2021) is a 0.38 M☉ M dwarf with K₁ = 115 km/s at P = 1.48339 d. The companion's minimum mass, 0.61 M☉, exceeds the star's, yet it is not seen. TESS shows a flat 5,630 ± 230 ppm dip over 51 events, at the companion-behind conjunction to 0.001 ± 0.002 in phase, implying ≈4,300 K. At phase 0.5 there is a second dip, 1,260 ± 270 ppm in SPOC and 1,210 ± 270 ppm in QLP data, consistent with the ≈700–1,000 ppm expected for the white dwarf's transit minus self-lensing.
 
 ## TIC 238067278
 

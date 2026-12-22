@@ -23,7 +23,7 @@ Found blind in the red-dwarf part of the wide search (`search_results_red.csv`: 
 deep eclipse half an orbit later. Neither is seen.
 
 **CTOI 290048573, phase 0.5:** a 0.0125 Rsun white dwarf blocks ~1,100-1,500 ppm of a 0.32-0.36 Rsun star; self-lensing gives back ~430-550.
-Net ~700-1,000 expected, 1,605 +- 278 measured (~260 of that may be a baseline bias seen at phases 0.25 and 0.75). Plausible, not settled.
+Net ~700-1,000 expected, 1,605 +- 278 measured (~260 of that may be a baseline bias seen at phases 0.25 and 0.75). **Better measurement (raw flux, local quadratic baselines, `local_dip.py`): SPOC 1,258 +- 271 ppm (31 events), QLP 1,205 +- 266 ppm (50 events); 16 other phases scatter by 237-342 ppm, max 473 and 735.** The two share the same photons, so this is one ~4.6 sigma detection, consistent with the expected transit. On this method the main dip is 4,382 +- 269 (SPOC) and 4,478 +- 279 ppm (QLP).
 **TOI-5307, phase 0.5:** transit (~390 ppm) and lensing (~400 ppm) nearly cancel, as observed.
 
 **TOI-5307 colours (public ExoFOP files, MuSCAT2, 25 Nov and 11 Dec 2022, uploaded by F. Murgas):** dip depths g 18.6/16.9, r 6.7/6.1,
