@@ -42,3 +42,20 @@ Same orbits, companion BEHIND, P 30-300 d (`targets_back.csv`, `plan_BACK.csv`):
 - "Listed" means the ID appears in a file; some entries are only flags, not claimed eclipses. Counted against us anyway.
 - `front_final.csv` has the flag `listed_elsewhere`. Any note must cite the records above and claim only what is left.
 - White-dwarf note: its TOI/CTOI systems appear in Zenodo files only as transit-timing entries, vetting rows, or (CTOI 290048573, Kadlec 25320279) "no eclipse"; no white-dwarf claim found in the files read. Kepler-1541 b was not in the ID list and still needs the same check.
+## Masses and radii of the unlisted companions (`fit_mr.py`, `dilution.py`, `mass_radius.csv`)
+Joint fit of the front eclipses with the Gaia orbit (K, e, w) and Gaia FLAME M1 (7%) and R1 (5%) as priors.
+Injection controls (size ratio in -> out): 0.250 -> 0.2499±0.0003; 0.25 (b 0.85) -> 0.252±0.007; 0.20 (b 0.90) -> 0.203 +0.013 -0.010; 0.22 -> 0.220; 0.25 (b 0.80) -> 0.285 +0.061 -0.027.
+8 clean systems (radius error <6%, mass error <13%, good fit, neighbour light <3%):
+
+| Gaia DR4 | P (d) | e | eclipses fitted | M2 (Msun) | R2 (Rsun) | vs model |
+|---|---|---|---|---|---|---|
+| 2996021717990627328 | 43.062 | 0.10 | 2 | 0.237 ± 0.010 | 0.259 ± 0.006 | +7% |
+| 5194904540995596544 | 39.543 | 0.17 | 3 | 0.267 ± 0.014 | 0.280 ± 0.011 | +5% |
+| 2701727810087638016 | 32.135 | 0.22 | 1 | 0.268 ± 0.012 | 0.285 ± 0.007 | +7% |
+| 3192336529831629056 | 49.317 | 0.31 | 2 | 0.276 ± 0.021 | 0.298 ± 0.009 | +9% |
+| 5004789157961968640 | 30.478 | 0.55 | 3 | 0.353 ± 0.035 | 0.293 ± 0.014 | -13% |
+| 5028374919329160320 | 70.095 | 0.69 | 1 | 0.364 ± 0.030 | 0.382 ± 0.009 | +10% |
+| 1432286209266157696 | 36.162 | 0.61 | 4 | 0.396 ± 0.029 | 0.361 ± 0.011 | -3% |
+| 5089212645744372992 | 31.547 | 0.23 | 2 | 0.478 ± 0.018 | 0.471 ± 0.011 | +8% |
+
+Limits: M1 and R1 are Gaia model values, not measurements; "vs model" uses Baraffe 2015 radii typed from memory, TO BE CHECKED; no published system has been re-measured as a control yet; a system with one eclipse has no TESS period of its own; QLP fluxes may already be corrected for neighbours, so systems with neighbour light >3% are left out.
