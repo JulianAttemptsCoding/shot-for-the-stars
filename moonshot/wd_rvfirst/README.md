@@ -28,3 +28,10 @@
   star with a dip behind, none in front and z above every off-phase scan: 1,528 ppm observed, 1,641 ppm predicted from FUV.
   The large dips in other rows are ordinary eclipsing binaries (dips at both conjunctions; depths there are clipped at 3%).
 - 6307363571022853248 (FUV 16.5, very UV-bright): one noisy TESS sector, untestable.
+
+## Wide sample: UV-bright stars (22 Dec)
+- `targets_wide.csv`: 9,248 more SB1 stars (bp_rp to 3, G < 14.5, P 0.8-60 d, e < 0.08, m2min 0.3-1.4). 1,225 have a usable FUV magnitude, 61 are UV-bright.
+- `uv_targeted_wide.csv`: no new white-dwarf eclipse among the 61 (about 5 expected if every companion were a white dwarf).
+- Two near-misses settled with `local_dip.py` (raw flux, local quadratic baseline): 3654954878986052224 is starspot modulation (99 +- 458 ppm at the
+  conjunction; reconfirms the earlier rejection); 4555173255366404224 is an ordinary EB (2.4% behind, 14% in front).
+- `tools/tic_by_cone.py` replaces the slow Gaia-to-TIC lookup (25/25 agreement).

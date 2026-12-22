@@ -18,7 +18,7 @@ def one(r):
     sP=min(r['period_error'],sph*P*np.sqrt(12)/np.ptp(t)*P)
     a=215.03*((r['mass_flame']+r['m2min'])*(P/365.25)**2)**(1/3); w=.85*P/np.pi*r['radius_flame']/a
     mu=5*np.log10(100/r['parallax']); MT=r['phot_g_mean_mag']-.42*(r['bp_rp']/.8)-mu; Td=np.interp(-r['MF'],-X[:,1],TT); pred=1e6*10**(-.4*(np.interp(Td,TT,X[:,0])-MT))
-    t1,F=np.load(f'{L}uv_tess/{S}.npy'); k=np.isfinite(F)&(abs(F-1)<.03); t1,F=t1[k],F[k]; n=np.round((t1.mean()-tb)/P)
+    t1,F=np.load(f'{L}{os.environ.get('UVC','uv_tess')}/{S}.npy'); k=np.isfinite(F)&(abs(F-1)<.03); t1,F=t1[k],F[k]; n=np.round((t1.mean()-tb)/P)
     if len(t1)<500: return {**o,'pred':round(pred),'note':'no data'}
     st=np.hypot(np.hypot(sph*P,sP*abs(n)),r['eccentricity']*P/np.pi*.5); W=max(3*st,w/4)
     def ev(T0):
@@ -38,7 +38,7 @@ def one(r):
     b=scan(0); f=scan(.5); nu=np.array([scan(p)[0] for p in np.r_[np.arange(.12,.4,.035),np.arange(.62,.89,.035)]])
     return {**o,'Tuv':round(Td),'pred':round(pred),'win_h':round(W*24,1),'nev':b[3],'behind':round(b[1]),'z':round(b[0],1),'off_h':round(b[2],1),'front':round(f[1]),'zf':round(f[0],1),'nullmax':round(nu.max(),1),'nullmed':round(float(np.median(nu)),1)}
 if __name__=='__main__':
-    q=pd.read_csv(D+'uv_bright.csv'); q['source_id']=q.source_id.astype('int64')
-    a=pd.concat([pd.read_csv(D+'targets_sel.csv'),pd.read_csv(D+'targets_long.csv')]).drop_duplicates('source_id'); R=[{**x,'source_id':int(x['source_id'])} for x in q[['source_id','MF']].merge(a,on='source_id').fillna({'mass_flame':1.,'radius_flame':1.}).to_dict('records')]
+    q=pd.read_csv(D+os.environ.get('UVQ','uv_bright.csv')); q['source_id']=q.source_id.astype('int64')
+    a=pd.concat([pd.read_csv(D+'targets_sel.csv'),pd.read_csv(D+'targets_long.csv'),pd.read_csv(D+'targets_wide.csv')]).drop_duplicates('source_id'); R=[{**x,'source_id':int(x['source_id'])} for x in q[['source_id','MF']].merge(a,on='source_id').fillna({'mass_flame':1.,'radius_flame':1.}).to_dict('records')]
     with ProcessPoolExecutor(4) as ex: o=pd.DataFrame(list(ex.map(one,R)))
-    o.to_csv(D+'uv_targeted.csv',index=False); pd.set_option('display.width',250); print(o.sort_values('z',ascending=False).to_string(index=False))
+    o.to_csv(D+os.environ.get('UVO','uv_targeted.csv'),index=False); pd.set_option('display.width',250); print(o.sort_values('z',ascending=False).to_string(index=False))
