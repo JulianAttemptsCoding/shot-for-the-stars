@@ -4,10 +4,13 @@ usage: search.py cache out [k]  -> k injects k x the predicted net pulse at a ti
 import sys,os,numpy as np,pandas as pd,warnings; warnings.filterwarnings('ignore')
 from concurrent.futures import ProcessPoolExecutor
 CTRL=[4763604543604790272,5213080743808714112]; C,OUT=sys.argv[1],sys.argv[2]; INJ=float(sys.argv[3]) if len(sys.argv)>3 else 0
-T=pd.read_csv('moonshot/selflens/targets.csv').set_index('source_id'); STEP=1/144; from scipy.signal import fftconvolve
+BACK=os.environ.get('MODE')=='BACK'   # BACK: look for DIPS at companion-behind (flux inverted); INJ is then a dip depth in ppm
+T=pd.read_csv('moonshot/selflens/targets_back.csv' if BACK else 'moonshot/selflens/targets.csv').set_index('source_id')
+if BACK: T['Tfront']=T.Tback; T['net_ppm']=1.; STEP=1/144; from scipy.signal import fftconvolve
 def one(g):
     z=np.load(f'{C}/{g}.npz'); t,f,sec=z['t'],z['f'].copy(),z['sec']; r=T.loc[g]
     if len(t)<200: return
+    if BACK: f=2-f
     P,T0,sT,W=r.period,r.Tfront,min(max(r.sT,.08),1.5),max(r.T14_h/24*.85,.12); rng=np.random.default_rng(g%2**32)
     if INJ: ds=rng.normal(0,sT); x=(t-T0-ds+P/2)%P-P/2; f=f+INJ*r.net_ppm*1e-6*(abs(x)<W/2)
     G,A,S=[],[],[]; RM,a_all=[],[]
@@ -50,6 +53,6 @@ if __name__=='__main__':
     I=[int(f[:-4]) for f in os.listdir(C) if f.endswith('.npz')]
     if INJ: I=I[::3]
     with ProcessPoolExecutor(4) as ex: d=pd.DataFrame([x for x in ex.map(one,I,chunksize=16) if x]); d.to_csv(OUT,index=False)
-    d['ok']=(d.Z>5)&(d.Z>d.nullmax)&(d.nev>1)&(d.second>2)&(d.ppm<4*d.pred)&(d.ppm>.25*d.pred); print('searched',len(d),'events>=2:',(d.nev>1).sum(),'| Z>5: pulses',(d.Z>5).sum(),'dips',(d.Zdip>5).sum(),'null draw',(d.nullZ>5).sum(),'| passing all cuts',d.ok.sum())
+    d['ok']=(d.Z>5)&(d.Z>d.nullmax)&(d.nev>1)&(d.second>2)&(BACK|((d.ppm<4*d.pred)&(d.ppm>.25*d.pred))); print('searched',len(d),'events>=2:',(d.nev>1).sum(),'| Z>5: pulses',(d.Z>5).sum(),'dips',(d.Zdip>5).sum(),'null draw',(d.nullZ>5).sum(),'| passing all cuts',d.ok.sum())
     if INJ: q=d[d.nev>1]; print('recovered of nev>=2: %.2f'%q.ok.mean(),'| by predicted ppm:',{f'{lo}-{hi}':(round(q.ok[q.pred.between(lo,hi)].mean(),2),int(q.pred.between(lo,hi).sum())) for lo,hi in ((150,300),(300,600),(600,1200),(1200,9000))},'| fails: Z>5 %.2f, >nullmax %.2f, second>2 %.2f'%((q.Z>5).mean(),(q.Z>q.nullmax).mean(),(q.second>2).mean()))
     else: pd.set_option('display.width',250,'display.max_colwidth',90); print(d[d.source_id.isin(CTRL)].round(2).T.to_string()); print(d[d.ok].sort_values('Z',ascending=False).head(25)[['source_id','G','P','m2','pred','sT','nev','Z','nullmax','ppm','shift','second','Zdip','events']].round(2).to_string(index=False))

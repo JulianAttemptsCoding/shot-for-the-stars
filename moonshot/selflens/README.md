@@ -11,3 +11,10 @@ A white dwarf crossing in front of its star on a wide orbit briefly BRIGHTENS it
 - Injection at each star's own predicted height: **3% recovered** (1% at 150-300 ppm, 6% at 300-600, 28% at 600-1,200). So this does not constrain how common such systems are.
 ## Next: occultations on wide orbits
 Same orbits, companion BEHIND, P 30-300 d (`targets_back.csv`, `plan_BACK.csv`): a hot white dwarf gives a dip of up to ~0.1-0.5%. The earlier search (`wd_rvfirst/`) stopped at 30 d. Control for the ephemeris: ordinary EBs dip at companion-in-front.
+## Result: occultations on wide orbits, 30-300 d: no white dwarf
+- 5,285 stars searched, 2,534 with two or more covered crossings; 106 hits. Injected dips recovered (random third of the sample, two or more crossings): 32% at 1,000 ppm, 74% at 3,000 ppm.
+- Hits are ordinary eclipsing pairs or noise. On eccentric orbits an M dwarf can show only the companion-behind eclipse, so "no front dip" alone proves nothing: use rho = r_front/r_back (`geometry.py`), GALEX and a scan of all data (`vet_hot.py`).
+  Best-looking case, 4785405080341786368 (G 8.8, three ~2,300 ppm dips): a white dwarf would need 32,000 K and FUV 12.8, GALEX has 19.7. Rejected.
+  5516816050681968000 has no front data; a white dwarf would need ~77,000 K, so an ordinary companion is far likelier.
+- Correction made on the way: `search.py` ppm values saturate at 12 sigma per event; `classify.py` re-measures them uncapped.
+- **By-product:** long-period eclipsing pairs with Gaia velocity orbits (`eb_known.csv`), checked against 5 EB catalogues, VSX, and the Gaia DR4 EB and classifier tables; column `new` = in none. SIMBAD not checked (down).
