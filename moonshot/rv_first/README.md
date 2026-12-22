@@ -54,3 +54,15 @@ DATAMODEL_STANDARD zips of 50 stars each; `gaia_search.py`), with TESS confirmin
   epochs, so it is too weak for this.
 - **Running:** TESS check of the 256 clean targets (P ≥ 3 d, rv_n_good_obs ≥ 20, no TOI) for transits the TOI
   process missed (`tess_confirm.py`; log in `.moonshot-local/rvfirst_confirm.log`).
+
+## TESS check of the clean P ≥ 3 d targets (22 Dec, night)
+
+- **Fetching:** light curves come from `tools/tess_direct.py` (direct HLSP URLs, about 100× faster than the MAST portal).
+  Analysis uses `tess_confirm.py` in chunks (`rvf_chunk*.txt`), parsed by `parse_check.py` into `tess_check_results.csv`.
+- **Chunk 0 (62 stars):** two dips sat at the predicted conjunction. Both fail the per-event check
+  (`tools/event_check.py`):
+  - Gaia DR4 238895534228428800 (TIC 177993177): 404 ± 44 ppm comes entirely from one 4,848 ppm event at BTJD 3611.
+    Leaving it out gives 27 ± 46 ppm.
+  - Gaia DR4 5792509662116005504: 84 ± 29 ppm, or 18 ± 30 with the largest event left out.
+- **Lesson:** a mean-in-box statistic is driven by single-event systematics. Every flag must pass the leave-largest-out
+  test.
