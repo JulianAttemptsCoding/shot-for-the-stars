@@ -8,3 +8,9 @@
 - Brown-dwarf note: only TOI-299, 2817, 4820 have no earlier report. ON HOLD.
 - CTOI packets TIC 190943559 and 388560514: already posted by others. Withdrawn as new.
 - Long-period EBs: 24 of 72 unlisted.
+
+## SIMBAD and ground-based surveys (22 Dec, 11h30)
+- CDS Strasbourg is offline (security incident). Official mirrors work: simbad.idia.ac.za and simbad.cfa.harvard.edu (data to 14 Oct 2026). `simbad_check.py`: 3 of 3 controls found; none of the white-dwarf systems is identified there as a white-dwarf binary.
+- `ground_fp_check.py`: SuperWASP and KELT false positives, ATLAS, ASAS-SN, ZTF and WISE variables, all controls returned. TIC 198362901 = 1SWASP J170708.55+551303.5 is a known EBLM (catalogued P = 12.054 d = P/3). ASAS-SN lists TOI-5307 as a 6.16 d rotational variable.
+- EBLM IV (Triaud+2017) is not on the VizieR mirror; SIMBAD does not cite it for any of our stars.
+- TOI-5761.01 was used as a 5.25 R_Earth planet by Fairnington et al. 2025 (arXiv:2505.04106).

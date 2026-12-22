@@ -24,13 +24,13 @@ TOI-5761.01 (TIC 428703516, T = 11.7) is a K1 V star (5,220 K, 0.79 R☉, 0.87 M
 
 In the TESS 2-min and 200-s data the dip lasts 3.6 h, matching a point-like body crossing behind the star. Its ingress is ≤ 10 min: 45–80 min is disfavoured by Δχ² = 15–24, and a 0.58 M☉ M dwarf would need ≳ 75 min. At phase 0.5 the depth is 140 ± 250 or 370 ± 260 ppm, depending on the baseline, whereas a transiting M dwarf would give ≥ 10,000 ppm.
 
-The companion is therefore a white dwarf. At the Gaia distance, 0.55–0.60 M☉ hydrogen-atmosphere models (Bédard et al. 2020) fit the g, i and TESS depths jointly at T_WD ≈ 17,300–19,900 K (χ² ≈ 3.5 for three bands). The expected ~300 ppm net self-lensing brightening at phase 0.5 is not yet testable. Ultraviolet photometry (the white dwarf should be NUV ≈ 17) or a blue spectrum would confirm it.
+The companion is a white dwarf, not the 5.25 R⊕ planet assumed in a warm sub-Saturn study (Fairnington et al. 2025). At the Gaia distance, 0.55–0.60 M☉ hydrogen-atmosphere models (Bédard et al. 2020) fit the g, i and TESS depths jointly at T_WD ≈ 17,300–19,900 K (χ² ≈ 3.5 for three bands). Ultraviolet photometry (the white dwarf should be NUV ≈ 17) or a blue spectrum would confirm it.
 
 ## TOI-5307.01 and CTOI 290048573.01
 
 A search of late-type dwarfs with near-circular Gaia SB1 orbits for dips only at companion-behind conjunctions recovered the published white dwarf 2M07515777+1807352 (TOI-6936; Motherway et al. 2026) and two planet candidates.
 
-TOI-5307.01 (107 pc) has K₁ = 66.5 km/s at P = 5.29799 d, so M₂ = 0.65 M☉, equal to the star's own mass (0.66 M☉). The dip is 3,580 ± 180 ppm and falls at the companion-behind conjunction to 0.001 ± 0.002 in phase. At phase 0.5 the dip is −3 ± 201 ppm; transit (≈390 ppm) and self-lensing (≈400 ppm) should nearly cancel. Public MuSCAT2 observations show depths falling from 17.8 ppt in g to 3.1 ppt in z, and the observers suggested a white-dwarf companion (F. Murgas, ExoFOP-TESS, 2022). At the Gaia distance, a 0.65 M☉ hydrogen-atmosphere model (Bédard et al. 2020) of ≈7,650 K fits all four bands.
+TOI-5307.01 (107 pc) has K₁ = 66.5 km/s at P = 5.29799 d, so M₂ = 0.65 M☉, equal to the star's own mass (0.66 M☉). The dip is 3,580 ± 180 ppm and falls at the companion-behind conjunction to 0.001 ± 0.002 in phase. At phase 0.5 the dip is −3 ± 201 ppm; transit (≈390 ppm) and self-lensing (≈400 ppm) should nearly cancel. MuSCAT2 depths fall from 17.8 ppt in g to 3.1 ppt in z; the observers suggested a white dwarf (F. Murgas, ExoFOP-TESS, 2022). At the Gaia distance, a 0.65 M☉ hydrogen-atmosphere model (Bédard et al. 2020) of ≈7,650 K fits all four bands.
 
 TOI-6493.01 (105 pc), an M dwarf of ≈0.6 M☉, came from the candidate screen. At P = 3.06670 d, K₁ = 72 ± 4 km/s (bootstrap) gives M₂ ≈ 0.53 M☉, behind the star at the dip (phase offset 0.012 ± 0.009). TESS shows 3,200 ± 180 ppm at the dip and −124 ± 175 ppm at phase 0.5. MuSCAT4 depths fall from 15.5 ppt in g to 3.2 ppt in z (R. Schwarz & K. Barkaoui, ExoFOP-TESS, 2024), matching a white dwarf of ≈6,000–6,400 K at the Gaia distance.
 
@@ -54,6 +54,7 @@ GALEX detects the star at FUV = 17.66 ± 0.05, far brighter than a G dwarf. For 
 
 - Agol, E. 2003, ApJ, 594, 449
 - Bédard, A., et al. 2020, ApJ, 901, 93
+- Fairnington, T. R., et al. 2025, MNRAS, 540, 1144
 - Feliz, D. L., et al. 2021, arXiv:2103.05647
 - Gaia Collaboration 2022, VizieR Online Data Catalog, I/358
 - Gaia Collaboration 2026, arXiv:2612.06171

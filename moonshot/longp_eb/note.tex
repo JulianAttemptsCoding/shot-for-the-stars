@@ -10,7 +10,7 @@
 \email{[your e-mail]}
 
 \begin{abstract}
-I searched TESS photometry of 13,036 stars with Gaia DR4 single-lined spectroscopic orbits (periods 30--300 d) for eclipses at the predicted conjunctions. After vetting, 72 systems absent from standard catalogs show eclipses. At least 48 of them were listed in independent public deposits in October--December 2026, and I found no earlier listing for 24. For eight of these 24, little contaminating light and well-measured eclipses allow masses and radii, given Gaia model parameters for the primaries. The companions have masses of 0.24--0.48 M$_\odot$ and radii of 0.26--0.46 R$_\odot$ on orbits of 30--70 d, where tides and irradiation are weak. Their radii are on average 2.0 $\pm$ 1.9\% larger than a 5 Gyr model isochrone, which is not a significant excess.
+I searched TESS photometry of 13,036 stars with Gaia DR4 single-lined spectroscopic orbits (periods 30--300 d) for eclipses at the predicted conjunctions. After vetting, 72 systems absent from the main eclipsing-binary catalogs show eclipses. At least 48 were listed in independent public deposits in October--December 2026, one is a known SuperWASP binary, and I found no earlier listing for 23. For seven of these and the SuperWASP binary, whose catalogued period was a third of the true one, I derive masses and radii, given Gaia model parameters for the primaries. The companions have masses of 0.24--0.48 M$_\odot$ and radii of 0.26--0.46 R$_\odot$ on orbits of 30--70 d, where tides and irradiation are weak. Their radii are on average 2.0 $\pm$ 1.9\% larger than a 5 Gyr model isochrone, which is not a significant excess.
 \end{abstract}
 
 \keywords{[UAT concepts are chosen during submission]}
@@ -18,7 +18,7 @@ I searched TESS photometry of 13,036 stars with Gaia DR4 single-lined spectrosco
 \section{Search}
 Low-mass stars in close binaries are often larger than models predict, possibly because tides keep them active. Companions on wide orbits test this, but few with periods above 30 d have been measured (e.g., Lendl et al. 2020; Gill et al. 2020, 2022). I selected Gaia DR4 SB1-type orbits (\texttt{nss\_two\_body\_orbit}) with periods of 30--300 d, significance above 10 and minimum companion masses of 0.05--1.4 M$_\odot$, and predicted the times at which the companion passes in front. Up to four TESS sectors per star (TESS-SPOC or QLP) were searched for dips near those times. Candidates were then checked in all available sectors for repeated dips of equal depth at the Gaia period, or one very strong dip where only one crossing was observed, and in TESS pixels for dimming centered on the star.
 
-Systems were compared with five eclipsing-binary catalogs, the AAVSO VSX, the TOI and CTOI lists, the Gaia DR4 variability tables, and the text files of about 640 Zenodo records from 2026. Several groups ran closely related searches (Chopard-Vilhem 2026; Wallner 2026; Mukhanov 2026a, 2026b; Kadlec 2026; Tekulapally 2026). SIMBAD was unavailable.
+Systems were compared with five eclipsing-binary catalogs, the AAVSO VSX, the TOI and CTOI lists, the Gaia DR4 variability tables, and the text files of about 640 Zenodo records from 2026. Several groups ran closely related searches (Chopard-Vilhem 2026; Wallner 2026; Mukhanov 2026a, 2026b; Kadlec 2026; Tekulapally 2026). SIMBAD (mirror with data to October 2026) lists none of the remaining 24 as eclipsing. One of them, TIC 198362901, is an eclipsing low-mass binary in the SuperWASP false-positive catalog (Schanche et al. 2019), with P = 12.054 d. The true period is three times longer: TESS shows 6.4\% eclipses every 36.162 d, matching the Gaia orbit, and nothing in 35 windows at the other two thirds of the orbit.
 
 \section{Masses and radii}
 The eclipses were fitted jointly with the Gaia orbit. Priors were the Gaia semi-amplitude, eccentricity and argument of periastron, and the DR4 FLAME mass (7\%) and radius (5\%) of the primary. The size ratio and impact parameter were free, and the companion was assumed dark. TESS-SPOC light curves gave the adopted values; separate fits to QLP light curves changed the radii by at most 4\%, and half of each difference is included in the errors. Five synthetic eclipses added to the real sampling were recovered to within 1.3$\sigma$ in size ratio. As an external test, the same procedure applied to TIC 320687387 (Gill et al. 2022; 0.092 M$_\odot$, 0.117 R$_\odot$) gives 0.108 $\pm$ 0.017 M$_\odot$ and 0.109 $\pm$ 0.005 R$_\odot$, 0.9$\sigma$ and 1.5$\sigma$ from the published values.
@@ -68,8 +68,9 @@ Code and tables: \url{https://github.com/JulianAttemptsCoding/shot-for-the-stars
 \bibitem[Lendl et al.(2020)]{r5} Lendl et al. 2020, MNRAS 492, 1761
 \bibitem[Mukhanov(2026)]{r6} Mukhanov 2026a, doi:10.5281/zenodo.24876885
 \bibitem[Mukhanov(2026)]{r7} Mukhanov 2026b, doi:10.5281/zenodo.24923266
-\bibitem[Tekulapally(2026)]{r8} Tekulapally 2026, doi:10.5281/zenodo.25226268
-\bibitem[Wallner(2026)]{r9} Wallner 2026, doi:10.5281/zenodo.24677051.
+\bibitem[Schanche et al.(2019)]{r8} Schanche et al. 2019, MNRAS 488, 4905
+\bibitem[Tekulapally(2026)]{r9} Tekulapally 2026, doi:10.5281/zenodo.25226268
+\bibitem[Wallner(2026)]{r10} Wallner 2026, doi:10.5281/zenodo.24677051.
 \end{thebibliography}
 
 \end{document}

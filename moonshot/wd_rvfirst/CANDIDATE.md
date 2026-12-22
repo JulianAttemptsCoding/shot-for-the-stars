@@ -21,7 +21,7 @@ None is seen.
 odd/even and sector-to-sector depth differences are within ~2 sigma. Two QLP events are outliers.
 
 **Prior art (22 Dec 2026):** no web hit for the identifiers. Not in the TESS EB (Prsa+22), Gaia DR3 EB, TESS Ten Thousand or
-OBAF EB catalogues; a known entry was retrieved from each as a control (`tools/eb_catalogs.py`; Gaia EB by source ID). SIMBAD is down. The WD+FGK UV-excess sample of arXiv:2609.25216 (<350 pc, table
+OBAF EB catalogues; a known entry was retrieved from each as a control (`tools/eb_catalogs.py`; Gaia EB by source ID). SIMBAD (mirror, 22 Dec) knows it only as a Gaia spectroscopic binary. The WD+FGK UV-excess sample of arXiv:2609.25216 (<350 pc, table
 not yet public) probably lists this star as a UV-excess candidate, and Gaia published the orbit. The new part would be
 the eclipse and the combined identification. Motherway+2026 (arXiv:2601.14378) is a different 10.3 d system (1.08 Msun, 4,400 K star).
 
