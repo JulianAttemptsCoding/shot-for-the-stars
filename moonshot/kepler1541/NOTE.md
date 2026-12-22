@@ -1,10 +1,10 @@
 # DRAFT Research Note (RNAAS format): for Julian to review, edit and submit, or not
 
-**Title:** Three Occulted White Dwarfs in Gaia DR4 Orbits: Kepler-1541 b, TOI-5761.01 and TIC 238067278
+**Title:** White Dwarfs Posing as Transiting Planets: Five Occulted Companions in Gaia DR4 Orbits
 
 **Author:** Julian [surname, affiliation or "Independent researcher"]
 
-**Abstract (≤150 words):** A white dwarf orbiting a main-sequence star can produce a single shallow, planet-like dip: its own occultation. Gaia DR4 radial velocities reveal this by showing which body is in front. For the validated planet Kepler-1541 b, the star is in front at every Kepler event. The companion mass is 0.55 [0.49, 0.64] M☉, so the 150 ppm dip is the occultation of a cool (≈4,700 K) white dwarf. The planet candidate TOI-5761.01 shows the same pattern: a 0.58 M☉ companion in a circular 19.5 d orbit and a 3,800 ppm dip, implying ≈15,000 K. A search of other Gaia orbits recovered TOI-5761.01 and found a third system, TIC 238067278: a G dwarf with a 0.60 M☉ companion in a 10.29 d orbit and a 1,540 ppm dip. Its GALEX far-ultraviolet flux and its dip both imply a white dwarf near 18,000–21,000 K.
+**Abstract (≤150 words):** A white dwarf orbiting a main-sequence star can produce a single shallow, planet-like dip: its own occultation. Gaia DR4 radial velocities reveal this by showing which body is in front. The star is in front of its companion at every dip of the validated planet Kepler-1541 b and of the planet candidates TOI-5761.01, TOI-5307.01 and CTOI 290048573.01. The companion masses are 0.55, 0.58, 0.65 and 0.61 M☉, and near-circular orbits without a deep second eclipse exclude normal stars. In CTOI 290048573 the companion outweighs the visible M dwarf. A search of other Gaia orbits found a fifth system, TIC 238067278: a G dwarf with a 0.60 M☉ companion in a 10.29 d orbit, whose dip and GALEX far-ultraviolet flux both imply about 18,000–19,000 K. White-dwarf temperatures range from about 4,300 K to 19,000 K.
 
 ## Method
 
@@ -26,17 +26,25 @@ In the TESS 2-min and 200-s data the dip lasts 3.6 h, matching a point-like body
 
 The companion is therefore a white dwarf. Its TESS-band flux share implies T_WD ≈ 15,000 K. Self-lensing should make the white dwarf's transit a net ~300 ppm brightening at phase 0.5. The data lie 2σ below this, but the phase-0.5 flux is limited by systematics: single events differ by up to 1.5 ppt between TESS pipelines. So the lensing signal is not yet tested. Ultraviolet photometry (the white dwarf should be NUV ≈ 16) or a blue spectrum would confirm it.
 
+## TOI-5307.01 and CTOI 290048573.01
+
+I searched TESS light curves of late-type dwarfs with near-circular Gaia SB1 orbits for dips that occur only when the companion is behind the star. The search recovered the published white dwarf 2M07515777+1807352 (TOI-6936; Motherway et al. 2026) and two planet candidates.
+
+TOI-5307.01 (107 pc) has K₁ = 66.5 km/s at P = 5.29799 d, so M₂ = 0.65 M☉, equal to the star's own mass (0.66 M☉). The dip is 3,580 ± 180 ppm and falls at the companion-behind conjunction to 0.001 ± 0.002 in phase. At phase 0.5 the dip is −3 ± 201 ppm; the white dwarf's transit (≈390 ppm) and its self-lensing (≈400 ppm) should nearly cancel. Public MuSCAT2 observations show depths falling from 17.8 ppt in g to 3.1 ppt in z, and the observers suggested a white-dwarf companion (F. Murgas, ExoFOP-TESS, 2022). At the Gaia distance, a 0.65 M☉ hydrogen-atmosphere model (Bédard et al. 2020) of ≈7,650 K fits all four bands.
+
+CTOI 290048573.01 (56 pc; Feliz et al. 2021) is a 0.38 M☉ M dwarf with K₁ = 115 km/s at P = 1.48339 d. The companion's minimum mass, 0.61 M☉, exceeds the star's, yet it is not seen. TESS shows a flat 5,630 ± 230 ppm dip over 51 events, at the companion-behind conjunction to 0.001 ± 0.002 in phase, implying ≈4,300 K. At phase 0.5 there is a 1,600 ± 280 ppm dip, comparable to the ≈700–1,000 ppm expected for the white dwarf's transit minus self-lensing.
+
 ## TIC 238067278
 
-I also searched TESS light curves of 498 FGK dwarfs with near-circular Gaia SB1 orbits (P = 8–30 d) and minimum companion masses of 0.45–1.4 M☉, looking for dips only when the companion is behind the star. TOI-5761.01 was the strongest hit. One further system passed all follow-up tests: TIC 238067278 (Gaia DR4 5504808387274770944, G = 11.9), a G dwarf at 291 pc.
+The same search of 498 FGK dwarfs (P = 8–30 d) recovered TOI-5761.01 as its strongest hit. One further system passed all follow-up tests: TIC 238067278 (Gaia DR4 5504808387274770944, G = 11.9), a G dwarf at 291 pc.
 
 The 35 epoch RVs, folded on the TESS period, give K₁ = 42.3 ± 0.6 km/s with the companion behind the star at the dip. For M₁ = 1.03 M☉, M₂ = 0.60 ± 0.02 M☉. The dip lasts 2.9 h and repeats with P = 10.2869 d and T₀ = BTJD 2993.870. An ephemeris fitted only to data after BTJD 2900 recovers it in the earlier data. Difference images from nine sectors place it on this star, not on the similarly bright star 30″ away, with a depth of 1,543 ± 63 ppm. Half an orbit later the flux change is −349 ± 182 ppm (a brightening), whereas a 0.6 M☉ dwarf would cause an eclipse deeper than 10%.
 
-GALEX detects the star at FUV = 17.66 ± 0.05, far brighter than a G dwarf. For a 0.60 M☉ hydrogen-atmosphere white dwarf (Bédard et al. 2020 models), the dip implies 18,100 [17,300, 18,900] K and the FUV flux 20,700 [19,500, 22,100] K, consistent at about 1.6σ. The star is not in the TESS or Gaia DR3 eclipsing-binary catalogs (Prša et al. 2022; Gaia Collaboration 2022), but it may appear in UV-excess samples. A spectrum in the blue or ultraviolet would confirm it.
+GALEX detects the star at FUV = 17.66 ± 0.05, far brighter than a G dwarf. For a 0.60 M☉ hydrogen-atmosphere white dwarf (Bédard et al. 2020 models), the dip implies 18,100 [17,300, 18,900] K and the FUV flux 19,100 [18,200, 20,000] K, consistent within 1σ. The star is not in the TESS or Gaia DR3 eclipsing-binary catalogs (Prša et al. 2022; Gaia Collaboration 2022), but it may appear in UV-excess samples. A spectrum in the blue or ultraviolet would confirm it.
 
-**Figure 1.** Rows: Kepler-1541 (top), TOI-5761.01 (middle) and TIC 238067278 (bottom; TESS QLP flux, not corrected for the neighbor's light). (a) Gaia DR4 RVS velocities folded on the photometric ephemeris (phase 0 = observed dip), with a circular fit. (b) Photometry at the dip, in 30-minute bins. (c) The same at phase 0.5. The grey band marks the dip duration.
+**Figure 1.** Rows, top to bottom: Kepler-1541, TOI-5761.01, TOI-5307.01, CTOI 290048573.01 and TIC 238067278 (last three: TESS QLP flux, not corrected for the neighbor's light). (a) Gaia DR4 RVS velocities folded on the photometric ephemeris (phase 0 = observed dip), with a circular fit. (b) Photometry at the dip, in 30-minute bins. (c) The same at phase 0.5. The grey band marks the dip duration.
 
-**Data and code:** Gaia DR4 (nss_two_body_orbit, epoch RVS), Kepler and TESS light curves (MAST), GALEX. Scripts: https://github.com/JulianAttemptsCoding/shot-for-the-stars/tree/claude/moonshot/moonshot (folders kepler1541, wd_candidates and wd_rvfirst).
+**Data and code:** Gaia DR4 (nss_two_body_orbit, epoch RVS), Kepler and TESS light curves (MAST), GALEX, ExoFOP-TESS (MuSCAT2). Scripts: https://github.com/JulianAttemptsCoding/shot-for-the-stars/tree/claude/moonshot/moonshot (folders kepler1541, wd_candidates and wd_rvfirst).
 
 **AI disclosure:** Data queries, analysis code and a first draft of this note were produced with an AI assistant (Claude, Anthropic). The author checked the results and is responsible for the content.
 
@@ -44,9 +52,11 @@ GALEX detects the star at FUV = 17.66 ± 0.05, far brighter than a G dwarf. For 
 
 - Agol, E. 2003, ApJ, 594, 449
 - Bédard, A., et al. 2020, ApJ, 901, 93
+- Feliz, D. L., et al. 2021, arXiv:2103.05647
 - Gaia Collaboration 2022, VizieR Online Data Catalog, I/358
 - Gaia Collaboration 2026, arXiv:2612.06171
 - Gajdoš, P., Vaňko, M., & Parimucha, Š. 2019, RAA, 19, 41
 - Morton, T. D., et al. 2016, ApJ, 822, 86
+- Motherway, E., et al. 2026, arXiv:2601.14378
 - Nauenberg, M. 1972, ApJ, 175, 417
 - Prša, A., et al. 2022, ApJS, 258, 16

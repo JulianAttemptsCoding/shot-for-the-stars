@@ -25,6 +25,6 @@
 - **GALEX (`galex_all.py`, `galex.csv`):** 1,913 of 2,685 stars matched, 464 with a usable FUV magnitude. `uv_bright.csv`: 45 stars
   with M_FUV < 13.5 and FUV-NUV < 4.5. TIC 238067278 ranks 5th.
 - **Targeted test (`uv_targeted.py`, `uv_targeted.csv`):** dip searched only at the RV-predicted conjunction, all sectors. TIC 238067278 is the only
-  star with a dip behind, none in front and z above every off-phase scan: 1,528 ppm observed, 1,810 ppm predicted from FUV.
+  star with a dip behind, none in front and z above every off-phase scan: 1,528 ppm observed, 1,641 ppm predicted from FUV.
   The large dips in other rows are ordinary eclipsing binaries (dips at both conjunctions; depths there are clipped at 3%).
 - 6307363571022853248 (FUV 16.5, very UV-bright): one noisy TESS sector, untestable.

@@ -3,18 +3,8 @@ Predicted depth: M_FUV -> DA 0.60 Msun model I-band flux / host. Window scans +-
 import os,numpy as np,pandas as pd
 from concurrent.futures import ProcessPoolExecutor
 D='moonshot/wd_rvfirst/'; L='.moonshot-local/'
-def tab():
-    T={}
-    for l in open(L+'berg/M0.60').read().splitlines()[2:]:
-        p=l.split()
-        if len(p)<44 or p[0]=='Teff':
-            if T: break
-            continue
-        x=list(map(float,p))
-        if x[0] in T: break
-        T[x[0]]=(x[8],x[41])
-    t=np.array(sorted(T)); k=t>7000; return t[k],np.array([T[a] for a in t[k]])
-TT,X=tab()
+import sys as _s; _s.path.insert(0,'moonshot/wd_rvfirst'); from da_models import table
+_t,_x=table(); _k=_t>7000; TT=_t[_k]; X=np.c_[_x['I'][_k],_x['FUV'][_k]]
 def one(r):
     S=r['source_id']; o=dict(sid=S,P=round(r['period'],2),e=round(r['eccentricity'],3),m2=round(r['m2min'],2)); g=np.linspace(7000,60000,1500)
     d=pd.read_csv(f'{L}uvrv/{S}.csv',comment='#'); d=d[d.radial_velocity.notna()&(d.radial_velocity_error>0)&(d.rv_validity_flag.astype(str).str.lower()=='true')&(d.rv_outlier_condition.fillna(0)==0)]

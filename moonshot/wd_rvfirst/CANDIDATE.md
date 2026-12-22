@@ -12,7 +12,7 @@ Gaia DR4 5504808387274770944, 2MASS J06571107-5154366, G = 11.89, 291 pc. Not a 
 | Which star dims | the target, not the G = 11.7 star 30" away: 1543 +- 63 ppm in 9 sectors of difference images |
 | Companion mass | 0.60 +- 0.02 Msun (host 1.03 +- 0.06 assumed from Gaia FLAME) |
 | GALEX | FUV 17.66 +- 0.05, 0.35" away, single 112 s AIS exposure |
-| Temperature, 0.60 Msun DA models | 18,100 (17,300-18,900) K from the dip; 20,700 (19,500-22,100) K from FUV: agree at ~1.6 sigma |
+| Temperature, 0.60 Msun DA models | 18,100 (17,300-18,900) K from the dip; 19,100 (18,200-20,000) K from FUV: agree within 1 sigma (corrected 22 Dec: an earlier version read the wrong model column) |
 
 **Why not a normal star:** the orbit is near-circular and seen edge-on, so a 0.6 Msun dwarf would cause a >1% eclipse when in front.
 None is seen.
@@ -25,7 +25,7 @@ OBAF EB catalogues; a known entry was retrieved from each as a control (`tools/e
 not yet public) probably lists this star as a UV-excess candidate, and Gaia published the orbit. The new part would be
 the eclipse and the combined identification. Motherway+2026 (arXiv:2601.14378) is a different 10.3 d system (1.08 Msun, 4,400 K star).
 
-**UV cross-check:** its FUV flux predicts a 1,810 ppm dip (0.60 Msun DA); 1,528-1,543 ppm is observed.
+**UV cross-check:** its FUV flux predicts a 1,640-1,670 ppm dip (0.60 Msun DA); 1,528-1,543 ppm is observed.
 
 Scripts: `followup.py`, `rv_5504808387274770944.py`, `shape.py`, `locate_dip.py`, `joint_da.py` (`wd_temperature.py` and
 `joint.py` are superseded blackbody versions).

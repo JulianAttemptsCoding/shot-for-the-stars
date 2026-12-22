@@ -38,14 +38,6 @@ def im(sec):
         return f'S{sec}: {len(O)} ev, core depth {pe.mean():.0f} +- {pe.std(ddof=1)/len(pe)**.5:.0f} ppm, diff-centroid minus target ({(cd[0]-tx)*21:+.0f}",{(cd[1]-ty)*21:+.0f}"), direct ({(c(M)[0]-tx)*21:+.0f}",{(c(M)[1]-ty)*21:+.0f}")'
     except Exception as E: return f'S{sec}: {type(E).__name__} {str(E)[:50]}'
 with ThreadPoolExecutor(3) as ex: print('\n'.join(ex.map(im,sl)))
-X={}
-for l in open('.moonshot-local/berg/M0.60').read().splitlines()[2:]:
-    q=l.split()
-    if len(q)<44 or q[0]=='Teff':
-        if X: break
-        continue
-    q=list(map(float,q))
-    if q[0] in X: break
-    X[q[0]]=(q[8],q[41],q[42])
-T=np.array(sorted(X)); X=np.array([X[i] for i in T]); mu=5*np.log10(100/r.parallax); lo,mid,hi=[Tm-mu-2.5*np.log10(q*1e-6) for q in (max(D.mean()*.8,1),D.mean(),D.mean()*1.2)]; Q=[np.interp(-m,-X[:,0],T) for m in (lo,mid,hi)]
+import sys as _s; _s.path.insert(0,'moonshot/wd_rvfirst'); from da_models import table
+T,_x=table(); X=np.c_[_x['I'],_x['FUV'],_x['NUV']]; mu=5*np.log10(100/r.parallax); lo,mid,hi=[Tm-mu-2.5*np.log10(q*1e-6) for q in (max(D.mean()*.8,1),D.mean(),D.mean()*1.2)]; Q=[np.interp(-m,-X[:,0],T) for m in (lo,mid,hi)]
 print('T_WD from depth (0.60 Msun DA, +-20%% depth): %.0f [%.0f, %.0f] K -> predicted FUV %.1f [%.1f, %.1f], NUV %.1f [%.1f, %.1f] | GALEX FUV %s NUV %s'%(Q[1],Q[0],Q[2],*[np.interp(z,T,X[:,j])+mu for j in (1,2) for z in (Q[1],Q[2],Q[0])],fuv,nuv)); print('M2 (edge-on) %.2f for M1 %.2f'%(r.m2min,M1))

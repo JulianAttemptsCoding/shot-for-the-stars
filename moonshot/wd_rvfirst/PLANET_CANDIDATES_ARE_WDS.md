@@ -16,8 +16,8 @@ Found blind in the red-dwarf part of the wide search (`search_results_red.csv`: 
 | Phase 0.5 | **1,605 +- 278 ppm** (WD transit?) | -3 +- 201 ppm | 254 +- 194 ppm |
 | Both halves of the data | 5,639 / 5,607 | 3,671 / 3,370 | 3,634 / 3,498 |
 | Dip on target | yes, 4 sectors, within 3" | yes, 3 sectors, within 4" | yes |
-| T_WD from the dip (0.60 Msun DA) | ~4,300 K | ~6,900 K | (WD is more massive) |
-| NUV predicted / GALEX | 22.9 [22.3, 23.7] / 22.34 | 19.5 [19.1, 20.1] / 20.06 | - |
+| T_WD from the dip (0.60 Msun DA) | ~4,300 K | ~7,650 K (4-colour, below) | (WD is more massive) |
+| GALEX NUV | 22.3 +- 0.4 (star's own chromosphere; the WD is far too cool) | 20.06 (WD predicted 20.4) | - |
 
 **Why white dwarfs:** a normal star as heavy as these companions would be as bright as or brighter than the star we see, and would cause a very
 deep eclipse half an orbit later. Neither is seen.
@@ -26,12 +26,18 @@ deep eclipse half an orbit later. Neither is seen.
 Net ~700-1,000 expected, 1,605 +- 278 measured (~260 of that may be a baseline bias seen at phases 0.25 and 0.75). Plausible, not settled.
 **TOI-5307, phase 0.5:** transit (~390 ppm) and lensing (~400 ppm) nearly cancel, as observed.
 
+**TOI-5307 colours (public ExoFOP files, MuSCAT2, 25 Nov and 11 Dec 2022, uploaded by F. Murgas):** dip depths g 18.6/16.9, r 6.7/6.1,
+i 4.0/3.4, z 2.9/3.4 ppt. With Pan-STARRS host magnitudes and the Gaia distance, a 0.65 Msun DA model fits all four bands at
+7,660 +- 90 K (chi2 1.9 for 3 dof; `toi5307_sed.py`), the same mass as the velocities give. **The MuSCAT2 report already says "probably a M-dwarf + White
+Dwarf binary", so the white-dwarf idea is theirs.** New here: the orbit, the 0.65 Msun mass and the proof. Contact them before publishing.
+CTOI 290048573 has no follow-up files or notes on ExoFOP.
+
 **Prior art:** no identifier hits on the web, in 7 related papers' text and source, or in 5 EB/variable catalogues (positive controls passed).
 CTOI 290048573.01 was announced as a planet candidate (Feliz et al. 2021, arXiv:2103.05647). Gaia DR4 published both orbits.
 TOI-6936 = 2M07515777+1807352 is a **published** white dwarf (Motherway et al. 2026, arXiv:2601.14378): blind recovery, not a discovery.
 SIMBAD still down.
 
-**Still needed:** independent stellar parameters, light-curve model with lensing, and a red-optical or UV spectrum. NUV could also be chromospheric.
+**Still needed:** independent stellar parameters, light-curve model with lensing, and a red-optical or UV spectrum. 
 
 **Not real:** 3654954878986052224, 3596544698150947456, 5888624566270747648: broad starspot modulation, not dips.
 Unvetted: 6220039159250649472, 2750468576430947712 and 389926925322205824 (deepest dip not at conjunction).
