@@ -84,8 +84,10 @@ most DR4 SB1 brown-dwarf orbits with P < 2 d are spurious.
   (R > 0.7 R_J) with P < 2 d around G < 13.5 FGK stars as TOIs or CTOIs at their period (98%; NASA Exoplanet
   Archive). At 3–10 d it recovers 330 of 337 (98%). So TESS would not miss brown-dwarf transits at these periods.
 - **Deep stellar eclipses are different:** they are often vetted out before becoming TOIs, so the test only works for
-  planet-like depths. Stellar-mass SB1 orbits at P < 2 d match TOIs only 2% of the time, against an eclipse
-  probability of about 1.
+  planet-like depths. Among SB1 orbits with m₂ sin i > 300 M_J and P < 2 d, TOI matches are only 2% of Σ R⋆/a.
+- **Transits missed by the TOI process:** I searched TESS light curves of 216 systems with P ≥ 3 d,
+  rv_n_good_obs_primary ≥ 20 and no TOI, within ±0.06 in phase of the Gaia conjunction. No convincing transit was
+  found; 99% of injected 1% dips were recovered.
 - **Grazing transits:** these are shallower and V-shaped, and could be labelled EB. I count TOIs of any disposition,
   so those are included.
 - **Deconvolution assumptions:** it assumes equal detectability at fixed m₂ sin i. Selection on K would reduce the

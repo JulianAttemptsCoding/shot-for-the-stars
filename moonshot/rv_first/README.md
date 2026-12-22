@@ -66,3 +66,12 @@ DATAMODEL_STANDARD zips of 50 stars each; `gaia_search.py`), with TESS confirmin
   - Gaia DR4 5792509662116005504: 84 ± 29 ppm, or 18 ± 30 with the largest event left out.
 - **Lesson:** a mean-in-box statistic is driven by single-event systematics. Every flag must pass the leave-largest-out
   test.
+
+**Full sample (supersedes the chunked `tess_confirm.py` run, which was stopped):** `wd_rvfirst/search.py` on all 256
+targets (env TARGETS/CACHE), results in `fast_search_results.csv`.
+- 231 stars searched, 216-218 with at least 4 events.
+- Injected dips at the predicted conjunction (after detrending, so slightly optimistic): 87% recovered at 1,000 ppm,
+  98% at 3,000 ppm, 99.5% at 10,000 ppm.
+- Hits (z > 5, > 150 ppm, largest event left out): 1 at the prediction, against 4 and 1 at the empty phases 0.25 and
+  0.75. The one hit, Gaia DR4 1339949536300166784 (433 ppm), has a deeper dip elsewhere and is not a detection.
+- **Verdict: no missed transits** within +-0.06 in phase. Systems whose Gaia ephemeris is off by more are not tested.

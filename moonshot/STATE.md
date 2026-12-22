@@ -114,3 +114,7 @@ Done: published-K validation (toi_orbits/validate_published_K.py, 21 Dec ~16:30 
   - The analysis was stopped before it finished. 29 stars analysed earlier showed no dip at the predicted conjunction.
   - To finish, run in moonshot/rv_first: `../../.moonshot-local/venv/Scripts/python tess_confirm.py $(cat ../../.moonshot-local/rvfirst_list.txt)`
 - Waiting on others: SIMBAD/CDS (down all session) and the Shahaf+2026 living-catalog DOI.
+
+## RESUMED 22 Dec 00:31 PST (Julian): budget = stop at 65% weekly (35% left), paced linearly to 12:30 PST; 5-h window cap 85%. Gate: `python .moonshot-local/pace.py` (GO / SLOW s / PAUSE5H s / STOP).
+- Queue: (1) finish TESS check of 256 clean BD orbits from cache (rvf_chunk*.txt); (2) next search TBD.
+- 22 Dec 01h: TESS check of 256 clean BD orbits DONE, null (99.5% recovery of 1% dips in 216 stars). Queue: (1) wd_rvfirst: 2,001 targets, fetch running (.moonshot-local/wdrv_fetch.log; relaunch tools/tess_direct.py if killed, it resumes), then `python search.py`; first 250 stars: 1 hit = false-alarm level; recovery ~12/32/71% at 500/1000/3000 ppm. (2) improve recovery if cheap.
