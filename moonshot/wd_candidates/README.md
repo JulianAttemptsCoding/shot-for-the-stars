@@ -41,12 +41,12 @@ variation at 2.7 d distorts the detrending. Needs a dedicated light-curve model.
 
 - 701.01: the deep eclipse sits at the other phase; already FP.
 - 1322.01: secondary detected; TFOP FP.
-- 6936.01: TFOP FP; companion 1.07 M☉.
+- 6936.01: TFOP FP; companion 1.07 M☉. **Correction (22 Dec):** wrongly dismissed. It is a published white dwarf (Motherway et al. 2026).
 - 7556.01: secondary 3.5σ.
 - 6598.01 (e = 0.23 [0.17, 0.31], M₂ ≈ 0.42 M☉) and 7310.01 (e = 0.26 [0.18, 0.40], M₂ ≈ 0.37 M☉): Keplerian fits put the occultation at the dip in 100% of bootstraps, but the orbits are eccentric. A single occultation of an M dwarf is natural there (the other conjunction is at a different separation), so these are eccentric single-eclipse EBs, not WD candidates.
 - 5269.01 (re-check): the Keplerian fit needs 9.7 km/s of jitter (A-star RVS) and gives e = 0.26 [0.19, 0.34], while the catalogue SB1 gives e = 0.06. A 2.7 d binary should be circular. Ambiguous; stays a weak candidate.
 
-**Discriminant:** an antiphase dip with no second eclipse means a white dwarf only when the orbit is circular. TOI-5761.01 (e = 0.03 [0.02, 0.04]) is the only clean case among the TOIs.
+**Discriminant:** an antiphase dip with no second eclipse means a white dwarf only when the orbit is circular. TOI-5761.01 (e = 0.03 [0.02, 0.04]) is the only clean case this screen found. **Correction (22 Dec):** TOI-5307.01 is a second one, missed because its TOI period is too imprecise (`../wd_rvfirst/PLANET_CANDIDATES_ARE_WDS.md`).
 
 ## Kepler/K2 antiphase screen (interim, 1,988 fitted)
 

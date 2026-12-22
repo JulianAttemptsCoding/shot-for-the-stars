@@ -1,8 +1,8 @@
 """GALEX (MAST) photometry within 4" for every dark-companion target; resumable. Output: galex.csv (best FUV and NUV detection per star)."""
-import os,json,threading,requests,pandas as pd
+import os,sys,json,threading,requests,pandas as pd
 from concurrent.futures import ThreadPoolExecutor
 os.chdir(os.path.dirname(os.path.abspath(__file__))); J='../../.moonshot-local/galex.jsonl'
-a=pd.concat([pd.read_csv('targets_sel.csv'),pd.read_csv('targets_long.csv')]).drop_duplicates('source_id')
+a=pd.concat([pd.read_csv(x) for x in (sys.argv[1:] or ['targets_sel.csv','targets_long.csv','targets_wide.csv'])]).drop_duplicates('source_id')
 done={json.loads(l)['sid'] for l in open(J)} if os.path.exists(J) else set(); lock=threading.Lock()
 def one(r):
     q={'service':'Mast.Galex.Catalog','params':{'ra':r.ra,'dec':r.dec,'radius':4/3600},'format':'json','pagesize':50,'page':1}
