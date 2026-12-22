@@ -14,7 +14,7 @@ def get(s):
     return o
 with ThreadPoolExecutor(6) as ex: R=[y for x in ex.map(get,S) for y in x]
 print('sectors on silicon',S,'data',[(a[0],a[1]) for a in R]); EV=[]
-for src,s,t,f in R:
+for src,s,t,f in [a for a in R if len(a[2])>100]:
     c=np.arange(t[0]+.4*W,t[-1]-.4*W,1/48); D=np.array([1-np.mean(f[abs(t-x)<.3*W])/np.median(f[(abs(t-x)>.75*W)&(abs(t-x)<2.2*W)]) if (abs(t-x)<.3*W).sum()>3 and ((abs(t-x)>.75*W)&(abs(t-x)<2.2*W)).sum()>8 else np.nan for x in c]); sg=1.4826*np.nanmedian(abs(D-np.nanmedian(D)))+1e-6; V=D.copy()
     while np.isfinite(V).any() and np.nanmax(V)>max(8*sg,.0015):
         k=np.nanargmax(V); x=c[k]; m=(abs(t-x)<2.2*W); pf=(x-r.Tfront+r.period/2)%r.period-r.period/2; pb=(x-r.Tback+r.period/2)%r.period-r.period/2; lo=1-f[m]/np.median(f[m&(abs(t-x)>.75*W)]); w=(lo>.5*D[k]).sum()/96*24; print(f'  {src} S{s} t {x:.3f} depth {1e6*D[k]:.0f} ppm z {D[k]/sg:.0f} FWHM {w:.1f} h | from front {pf:+.2f} d, from behind {pb:+.2f} d'); EV.append((s,x)); V[abs(c-x)<2*W]=np.nan
@@ -23,3 +23,4 @@ for s in sorted(set(e[0] for e in EV))[:4]:
     try:
         zf=zipfile.ZipFile(io.BytesIO(requests.get(f'https://mast.stsci.edu/tesscut/api/v0.1/astrocut?ra={r.ra}&dec={r.dec}&x=11&y=11&units=px&sector={s}',timeout=90).content)); H=fits.open(io.BytesIO(zf.read(zf.namelist()[0]))); d=H[1].data; t,f=d['TIME'],d['FLUX'].astype(float); k=np.isfinite(t)&(d['QUALITY']==0)&np.isfinite(f[:,5,5]); t,f=t[k],f[k]; f-=np.nanpercentile(f.reshape(len(f),-1),10,axis=1)[:,None,None]; D=f[(abs(t-x)>.75*W)&(abs(t-x)<2*W)].mean(0)-f[abs(t-x)<.25*W].mean(0); M=f[(abs(t-x)>.75*W)&(abs(t-x)<2*W)].mean(0); c=WCS(H[2].header).all_world2pix([[r.ra,r.dec]],0)[0]; Y,X=np.mgrid[:11,:11]; ne=(abs(X-c[0])<2.6)&(abs(Y-c[1])<2.6); a=np.clip(D*ne,0,None); a[a<.15*a.max()]=0; iy,ix=np.unravel_index(D.argmax(),D.shape); print(f'  S{s}: dimming centroid {21*np.hypot((a*X).sum()/a.sum()-c[0],(a*Y).sum()/a.sum()-c[1]):.0f}" from target, peak pixel {21*np.hypot(ix-c[0],iy-c[1]):.0f}", raw depth at target pixel {D[round(c[1]),round(c[0])]/M[round(c[1]),round(c[0])]:.3f}')
     except Exception as e: print('  S',s,type(e).__name__)
+print('DONE')

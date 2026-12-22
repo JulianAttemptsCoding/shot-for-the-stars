@@ -30,3 +30,9 @@ Same orbits, companion BEHIND, P 30-300 d (`targets_back.csv`, `plan_BACK.csv`):
 - All-sector vetting of the 24: **10 pass**, 12 fail, 2 to be re-run.
 - Rejected: 2351416842767999616 (TIC 268638594, m2min 0.08): noisy sector with many similar dips, dimming ~35" off target. Do not list it as a brown-dwarf candidate.
 - The repeat-dip cut alone is not enough: the same cut off-phase gives a similar number of "repeats" (73 against 79), so every system needs the all-sector check.
+## Full front-eclipse search, minimum companion mass 0.05-1.4 Msun (supersedes the low-mass counts above)
+- 13,036 stars searched -> 316 candidates -> 106 in no list -> **72 pass** all-sector vetting (`lowmass_vet.csv`, now all masses; catalogue flags in `front_known.csv`).
+- Of the 72: 58 have two or more front eclipses, 14 rest on ONE front eclipse; 46 also have a dip near companion-behind (phase match only, not vetted separately); 11 were already in the 30 vetted earlier.
+- Catalogues: `tools/eb_bulk.py` (20", positive control in every request); agrees with the one-by-one check for 54 of 54 stars. An earlier run with failed controls (0 of 131, 2 of 131) was discarded.
+- "In no list" = 5 EB catalogues, VSX, TOI/CTOI, Gaia DR4 EB/transit tables and DR4 classifier. SIMBAD and recent papers are NOT covered by that.
+- `m2` is the minimum mass from the orbit. No radii measured yet.
