@@ -18,3 +18,13 @@
 - **Positive control:** TOI-5761 is recovered blind as the top hit (z 12.5).
 - **New: TIC 238067278**, see `CANDIDATE.md`. The other five hits did not hold up in `followup.py` (few events, or a dip no
   deeper than elsewhere in the orbit); 6400914353937220608 has only 3 events and stays unresolved.
+
+## Deeper and UV-targeted follow-up (22 Dec)
+- **All sectors for 273 stars with weak hits or too little data (`search_results_deep.csv`):** 57 usable, nothing convincing.
+  6400914353937220608 has 3 uneven events 0.014 +- 0.002 in phase from the RV conjunction and no FUV data: not claimed.
+- **GALEX (`galex_all.py`, `galex.csv`):** 1,913 of 2,685 stars matched, 464 with a usable FUV magnitude. `uv_bright.csv`: 45 stars
+  with M_FUV < 13.5 and FUV-NUV < 4.5. TIC 238067278 ranks 5th.
+- **Targeted test (`uv_targeted.py`, `uv_targeted.csv`):** dip searched only at the RV-predicted conjunction, all sectors. TIC 238067278 is the only
+  star with a dip behind, none in front and z above every off-phase scan: 1,528 ppm observed, 1,810 ppm predicted from FUV.
+  The large dips in other rows are ordinary eclipsing binaries (dips at both conjunctions; depths there are clipped at 3%).
+- 6307363571022853248 (FUV 16.5, very UV-bright): one noisy TESS sector, untestable.
