@@ -1,4 +1,4 @@
-"""TESS sectors in which a companion-in-front conjunction is predicted (within sector +-13 d). usage (venv python, worktree root): visibility.py SB1|ALL ; writes selflens/plan_*.csv"""
+"""TESS sectors in which a companion-in-front conjunction is predicted (within sector +-13 d). usage (venv python, worktree root): visibility.py SB1|ALL|BACK ; writes selflens/plan_*.csv"""
 import sys,numpy as np,pandas as pd,warnings; warnings.filterwarnings('ignore')
 from concurrent.futures import ProcessPoolExecutor
 import tess_stars2px as T
@@ -14,8 +14,9 @@ def job(a):
         if L: r.append((i[k],sec,round(min(L,key=lambda x:abs(x-MID[sec])),3)))
     return r
 if __name__=='__main__':
-    d=pd.read_csv('moonshot/selflens/targets.csv'); c=d[d.source_id.isin(CTRL)]; print('controls in target list:',c[['source_id','solution_type','period','m2min','net_ppm','sT','Tfront']].round(3).to_string())
-    k=sys.argv[1]; s=d[(d.solution_type.str.startswith('SB1') if k=='SB1' else True)&(d.sT<1.5)]; s=pd.concat([s,c]).drop_duplicates('source_id'); n=len(s); J=[]
+    k=sys.argv[1]; d=pd.read_csv('moonshot/selflens/targets_back.csv' if k=='BACK' else 'moonshot/selflens/targets.csv')
+    if k=='BACK': d['Tfront']=d.Tback   # plan around companion-behind; c=d[d.source_id.isin(CTRL)]; print('controls in target list:',c[['source_id','solution_type','period','m2min','net_ppm','sT','Tfront']].round(3).to_string())
+    s=d[(d.solution_type.str.startswith('SB1') if k=='SB1' else True)&(d.sT<1.5)]; s=pd.concat([s,c]).drop_duplicates('source_id'); n=len(s); J=[]
     for q in np.array_split(np.arange(n),24): z=s.iloc[q]; J.append((z.source_id.values,z.ra.values,z.dec.values,z.period.values,z.Tfront.values,z.sT.values,z.T14_h.values))
     with ProcessPoolExecutor(4) as ex: R=[x for r in ex.map(job,J) for x in r]
     p=pd.DataFrame(R,columns=['source_id','sector','tc']); p.to_csv(f'moonshot/selflens/plan_{k}.csv',index=False); w=s[s.source_id.isin(p.source_id)]; open(f'.moonshot-local/sl_{k}_ids.txt','w').write(','.join(map(str,w.source_id))); print(k,'targets',n,'with a predicted conjunction in TESS',len(w),'star-sectors',len(p),'expected transits if all WD %.1f'%w.ptr.sum())

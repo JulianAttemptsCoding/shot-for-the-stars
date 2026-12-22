@@ -5,3 +5,9 @@ A white dwarf crossing in front of its star on a wide orbit briefly BRIGHTENS it
 - **This search:** SB1-type orbits, P 15-1000 d, G<13, R<1.8, M2min 0.45-1.4, predicted net pulse >150 ppm, conjunction error <1.5 d at the TESS epoch: 2,424 stars, 2,143 with a predicted crossing in a TESS sector.
 - **Controls:** both published systems pass the cuts (M2min 0.63 and 1.03; published ~0.64 and 1.04) and are searched blind.
 - Steps: `targets.py`, `visibility.py SB1`, `tools/tic_by_cone.py`, `fetch.py`, then the pulse search.
+## Result: no new self-lensing binary; weak limit
+- 2,128 stars searched with the first baseline model, 2,040 with the improved one (1,213 with two or more covered crossings). Both published systems recovered blind: 268 and 849 ppm (first model), 256 and 874 ppm (improved), against 276 and 940 predicted.
+- Other hits rejected by eye or by single-event dominance: 567074363272944256 (next to a ~40%-deep eclipse), 4640349053909420160, 4675941379172377984, 4771055457166056320 and 4955912842451917056.
+- Injection at each star's own predicted height: **3% recovered** (1% at 150-300 ppm, 6% at 300-600, 28% at 600-1,200). So this does not constrain how common such systems are.
+## Next: occultations on wide orbits
+Same orbits, companion BEHIND, P 30-300 d (`targets_back.csv`, `plan_BACK.csv`): a hot white dwarf gives a dip of up to ~0.1-0.5%. The earlier search (`wd_rvfirst/`) stopped at 30 d. Control for the ephemeris: ordinary EBs dip at companion-in-front.
