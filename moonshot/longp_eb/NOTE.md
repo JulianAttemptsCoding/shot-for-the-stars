@@ -4,7 +4,7 @@
 
 **Author:** Julian [surname, affiliation or "Independent researcher"]
 
-**Abstract (≤150 words):** I searched TESS photometry of 13,036 stars with Gaia DR4 single-lined spectroscopic orbits (periods 30–300 d) for eclipses at the predicted conjunctions. After vetting, 72 systems absent from standard catalogs show eclipses. At least 48 of them were listed in independent public deposits in October–December 2026, and I found no earlier listing for 24. For eight of these 24, little contaminating light and well-measured eclipses allow masses and radii, given Gaia model parameters for the primaries. The companions have masses of 0.24–0.48 M☉ and radii of 0.26–0.47 R☉ on orbits of 30–70 d, where tides and irradiation are weak. Their radii are on average 3.5 ± 1.9% larger than a 5 Gyr model isochrone, which is not a significant excess.
+**Abstract (≤150 words):** I searched TESS photometry of 13,036 stars with Gaia DR4 single-lined spectroscopic orbits (periods 30–300 d) for eclipses at the predicted conjunctions. After vetting, 72 systems absent from standard catalogs show eclipses. At least 48 of them were listed in independent public deposits in October–December 2026, and I found no earlier listing for 24. For eight of these 24, little contaminating light and well-measured eclipses allow masses and radii, given Gaia model parameters for the primaries. The companions have masses of 0.24–0.48 M☉ and radii of 0.26–0.46 R☉ on orbits of 30–70 d, where tides and irradiation are weak. Their radii are on average 2.0 ± 1.9% larger than a 5 Gyr model isochrone, which is not a significant excess.
 
 ## Search
 
@@ -14,22 +14,22 @@ Systems were compared with five eclipsing-binary catalogs, the AAVSO VSX, the TO
 
 ## Masses and radii
 
-The eclipses were fitted jointly with the Gaia orbit. Priors were the Gaia semi-amplitude, eccentricity and argument of periastron, and the DR4 FLAME mass (7%) and radius (5%) of the primary. The size ratio and impact parameter were free, and the companion was assumed dark. Five synthetic eclipses added to the real sampling were recovered to within 1.3σ in size ratio. As an external test, the same procedure applied to TIC 320687387 (Gill et al. 2022; 0.092 M☉, 0.117 R☉) gives 0.110 ± 0.019 M☉ and 0.109 ± 0.005 R☉, 1.0σ and 1.5σ from the published values.
+The eclipses were fitted jointly with the Gaia orbit. Priors were the Gaia semi-amplitude, eccentricity and argument of periastron, and the DR4 FLAME mass (7%) and radius (5%) of the primary. The size ratio and impact parameter were free, and the companion was assumed dark. TESS-SPOC light curves gave the adopted values; separate fits to QLP light curves changed the radii by at most 4%, and half of each difference is included in the errors. Five synthetic eclipses added to the real sampling were recovered to within 1.3σ in size ratio. As an external test, the same procedure applied to TIC 320687387 (Gill et al. 2022; 0.092 M☉, 0.117 R☉) gives 0.108 ± 0.017 M☉ and 0.109 ± 0.005 R☉, 0.9σ and 1.5σ from the published values.
 
 | Gaia DR4 | TIC | G | P (d) | T₀ (BJD) | N | e | M₂ (M☉) | R₂ (R☉) |
 |---|---|---|---|---|---|---|---|---|
-| 2996021717990627328 | 46744354 | 11.2 | 43.062 | 2459226.30 | 2 | 0.10 | 0.237 ± 0.010 | 0.259 ± 0.006 |
-| 5194904540995596544 | 389013422 | 11.0 | 39.543 | 2459339.44 | 5 | 0.17 | 0.267 ± 0.014 | 0.280 ± 0.011 |
-| 2701727810087638016 | 466336052 | 11.5 | 32.14 | 2460557.67 | 2 | 0.22 | 0.268 ± 0.012 | 0.285 ± 0.007 |
-| 3192336529831629056 | 34308477 | 11.7 | 49.317 | 2458442.70 | 2 | 0.31 | 0.276 ± 0.021 | 0.298 ± 0.009 |
-| 5004789157961968640 | 115944079 | 12.6 | 30.478 | 2458374.57 | 3 | 0.55 | 0.353 ± 0.035 | 0.293 ± 0.014 |
-| 5028374919329160320 | 67669587 | 11.5 | 70.09* | 2459118.99 | 1 | 0.69 | 0.364 ± 0.030 | 0.382 ± 0.009 |
-| 1432286209266157696 | 198362901 | 11.9 | 36.162 | 2460584.84 | 20 | 0.61 | 0.396 ± 0.029 | 0.361 ± 0.011 |
-| 5089212645744372992 | 149847663 | 11.6 | 31.547 | 2458462.56 | 2 | 0.23 | 0.478 ± 0.018 | 0.471 ± 0.011 |
+| 2996021717990627328 | 46744354 | 11.2 | 43.062 | 2459226.30 | 2 | 0.10 | 0.238 ± 0.010 | 0.259 ± 0.006 |
+| 5194904540995596544 | 389013422 | 11.0 | 39.543 | 2459339.44 | 5 | 0.17 | 0.268 ± 0.012 | 0.277 ± 0.010 |
+| 2701727810087638016 | 466336052 | 11.5 | 32.139 | 2460557.67 | 2 | 0.22 | 0.264 ± 0.011 | 0.280 ± 0.009 |
+| 3192336529831629056 | 34308477 | 11.7 | 49.317 | 2458442.70 | 2 | 0.31 | 0.281 ± 0.022 | 0.298 ± 0.010 |
+| 5004789157961968640 | 115944079 | 12.6 | 30.478 | 2458374.57 | 3 | 0.55 | 0.359 ± 0.032 | 0.298 ± 0.011 |
+| 5028374919329160320 | 67669587 | 11.5 | 70.09* | 2459118.99 | 1 | 0.69 | 0.373 ± 0.031 | 0.380 ± 0.010 |
+| 1432286209266157696 | 198362901 | 11.9 | 36.162 | 2460584.84 | 20 | 0.61 | 0.389 ± 0.029 | 0.354 ± 0.012 |
+| 5089212645744372992 | 149847663 | 11.6 | 31.547 | 2458462.56 | 2 | 0.23 | 0.482 ± 0.017 | 0.462 ± 0.012 |
 
-N is the number of distinct eclipses seen in TESS. An asterisk marks a period from Gaia alone.
+N is the number of distinct eclipses seen in TESS (7 of the 20 of TIC 198362901 were fitted). An asterisk marks a period from Gaia alone.
 
-Compared with a 5 Gyr solar-metallicity isochrone (Baraffe et al. 2015), the weighted mean radius excess is 3.5 ± 1.9% (χ² = 9.0 for eight stars), so the sample is consistent with the models.
+Compared with a 5 Gyr solar-metallicity isochrone (Baraffe et al. 2015), the weighted mean radius excess is 2.0 ± 1.9% (χ² = 6.7 for eight stars), so the sample is consistent with the models.
 
 ## Caveats
 
@@ -40,7 +40,7 @@ Compared with a 5 Gyr solar-metallicity isochrone (Baraffe et al. 2015), the wei
 
 ## Data
 
-Code and tables: https://github.com/JulianAttemptsCoding/shot-for-the-stars/tree/claude/moonshot/moonshot/selflens (`front_final.csv` lists all 72 systems, `mass_radius.csv` the fits).
+Code and tables: https://github.com/JulianAttemptsCoding/shot-for-the-stars/tree/claude/moonshot/moonshot/selflens (`front_final.csv` lists all 72 systems, `final_mr.csv` the fits).
 
 **AI disclosure:** Data queries, analysis code and a first draft of this note were produced with an AI assistant (Claude, Anthropic). The author checked the results and is responsible for the content.
 

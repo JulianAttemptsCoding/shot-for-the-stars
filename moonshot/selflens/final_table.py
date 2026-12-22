@@ -1,0 +1,11 @@
+"""Final M2, R2: SPOC fit (PDCSAP is already corrected for neighbour light), error = fit error + half the SPOC-QLP difference in quadrature. Updates final_mr.csv and the table in longp_eb/NOTE.md."""
+import json,re,numpy as np,pandas as pd
+s=open('moonshot/selflens/dilution.py',encoding='utf-8').read(); BM=np.array(eval(re.search(r'BM=np.array\((.*?)\);',s)[1])); BR=np.array(eval(re.search(r'BR=np.array\((.*?)\);',s)[1])); d=pd.read_csv('moonshot/selflens/mass_radius.csv'); o=[]
+for r in d[d.clean].itertuples():
+    a,b=[json.load(open(f'.moonshot-local/mr2/{p}/{r.source_id}.json')) for p in ('SPOC','QLP')]; h=lambda j,k:(j[k][2]-j[k][0])/2; g=lambda k:np.hypot(h(a,k),(a[k][1]-b[k][1])/2); M,R,eM,eR=a['M2'][1],a['R2'][1],g('M2'),g('R2'); m=np.interp(M,BM,BR); de=(np.interp(M+eM,BM,BR)-np.interp(M-eM,BM,BR))/2; o.append(dict(source_id=r.source_id,P=a['P'][1],eP=h(a,'P'),nfit=a['n_events'],M2=M,eM=eM,R2=R,eR=eR,qlp_diff_pct=100*(b['R2'][1]/R-1),Rmodel=m,excess_pct=100*(R/m-1),w=1/(np.hypot(eR,de)/m)**2))
+o=pd.DataFrame(o).sort_values('M2'); x=(o.w*o.excess_pct).sum()/o.w.sum(); ex=100/np.sqrt(o.w.sum()); chi=(o.w*(o.excess_pct/100)**2).sum(); o.to_csv('moonshot/selflens/final_mr.csv',index=False); print(o.drop(columns='w').round(4).to_string(index=False)); print(f'excess {x:.1f} +- {ex:.1f} chi2 {chi:.1f}')
+n='moonshot/longp_eb/NOTE.md'; t=open(n,encoding='utf-8').read()
+for r in o.itertuples():
+    l=re.search(rf'\| {r.source_id} \|.*',t)[0]; c=l.strip('| ').split(' | '); c[3]=f'{r.P:.3f}' if r.eP<.005 else c[3]; c[7]=f'{r.M2:.3f} ± {r.eM:.3f}'; c[8]=f'{r.R2:.3f} ± {r.eR:.3f}'; t=t.replace(l,'| '+' | '.join(c)+' |')
+t=t.replace('3.5 ± 1.9%',f'{x:.1f} ± {ex:.1f}%').replace('χ² = 9.0',f'χ² = {chi:.1f}')
+u='The size ratio and impact parameter were free, and the companion was assumed dark.'; assert u in t; t=t.replace(u,u+' TESS-SPOC light curves gave the adopted values; separate fits to QLP light curves changed the radii by at most %.0f%%, and half of each difference is included in the errors.'%np.ceil(o.qlp_diff_pct.abs().max())); open(n,'w',encoding='utf-8').write(t); print([l[:170] for l in t.splitlines() if re.match(r'\| \d{17}',l)]); print('range M',o.M2.min(),o.M2.max(),'R',o.R2.min(),o.R2.max())

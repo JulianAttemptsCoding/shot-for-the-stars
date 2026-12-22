@@ -1,4 +1,4 @@
-"""Mass and radius of the companion in an SB1 + front-eclipse system. Free: R2/R1, b, T0 (epoch), P (TESS), M1, R1, K, e, w with Gaia priors (FLAME M1 and R1: 7% and 5%, Gaussian). Dark companion. 10-min bins, supersampled.
+"""Mass and radius of the companion in an SB1 + front-eclipse system. Free: R2/R1, b, T0 (epoch), P (TESS), M1, R1, K, e, w with Gaia priors (FLAME M1 and R1: 7% and 5%, Gaussian). Dark companion. 10-min bins (30-min in sectors 1-26), supersampled to the true exposure.
 usage (venv): fit_mr.py source_id [inject k b]  -> .moonshot-local/mr/<id>[_inj].json"""
 import sys,json,re,numpy as np,pandas as pd,batman,emcee,warnings; warnings.filterwarnings('ignore')
 g=int(sys.argv[1]); inj=[float(x) for x in sys.argv[3:5]] if len(sys.argv)>3 else None; r=pd.read_csv(__import__('os').environ.get('TF','moonshot/selflens/targets_front.csv')).set_index('source_id').loc[g]; z=np.load(__import__('os').environ.get('CA','.moonshot-local/sl_fall')+f'/{g}.npz'); rng=np.random.default_rng(1)
@@ -13,15 +13,17 @@ def m2of(K,P,e,M1,si):
     for _ in range(40): m=(f*(M1+m)**2)**(1/3)/si
     return m
 ev=[e for e in ev if ((S==e[0])&(abs(T-e[1])<.4*W)).sum()>2 and ((S==e[0])&(abs(T-e[1])<H)&(abs(T-e[1])>.75*W)).sum()>8]
+ev=ev[::max(1,-(-len(ev)//int(__import__('os').environ.get('NE','99'))))]   # NE caps the number of events, spread over the full time span
 n0=np.array([round((e[1]-ev[0][1])/r.period) for e in ev]); D=[]
 for e in ev:
     k=(S==e[0])&(abs(T-e[1])<H); D.append((T[k],F[k]/np.median(F[k])))
 teff_u=(.30,.22)
+def xt(t): return max(10.,float(np.median(np.diff(t)))*1440)/1440.   # 30-min exposures in sectors 1-26
 def model(p,t):
     k,b,t0,P,M1,R1,K,ec,w=p; cosfac=(1-ec*ec)/(1+ec*np.sin(w)); m2=m2of(K,P,ec,M1,1.); a=(G*(M1+m2)*Ms*(P*86400)**2/(4*np.pi**2))**(1/3)/Rs/R1; ci=b/(a*cosfac)
     if ci>=.2: return None
     q=batman.TransitParams(); q.t0=t0; q.per=P; q.rp=k; q.a=a; q.inc=np.degrees(np.arccos(ci)); q.ecc=ec; q.w=np.degrees(w); q.u=list(teff_u); q.limb_dark='quadratic'
-    return batman.TransitModel(q,t,supersample_factor=5,exp_time=10/1440.).light_curve(q)
+    return batman.TransitModel(q,t,supersample_factor=9 if xt(t)>.015 else 5,exp_time=xt(t)).light_curve(q)
 P0=r.period
 if len(set(n0))>1: P0=np.polyfit(n0,[e[1] for e in ev],1)[0]
 c0=np.array([np.sqrt(md*1e-6),.3,ev[0][1],P0,r.mass_flame,r.radius_flame,r.semi_amplitude_primary,r.eccentricity,np.radians(r.arg_periastron)])
@@ -56,4 +58,4 @@ E=emcee.EnsembleSampler(nw,9,lnp,moves=[(emcee.moves.DEMove(),.8),(emcee.moves.D
 hh=E.get_chain(discard=N//2); gr=float(np.max([np.sqrt(((h:=hh[:,:,j]).mean(0).var(ddof=1)*len(h)+h.var(0).mean())/h.var(0).mean()/1) if 0 else abs(hh[:len(hh)//2,:,j].mean()-hh[len(hh)//2:,:,j].mean())/hh[:,:,j].std() for j in range(9)]))
 m2=np.array([m2of(c[6],c[3],c[7],c[4],1.) for c in C[::7]]); c=C[::7]; R2=c[:,0]*c[:,5]; bp=C[LP.argmax()]; chi=sum((resid(bp,t,f,sg)**2).sum() for (t,f),sg in zip(D,SG)); npt=sum(len(t) for t,_ in D); q=lambda x:[round(float(v),4) for v in np.percentile(x,[16,50,84])]
 rho=c[:,4]/c[:,5]**3; o=dict(source_id=g,inject=inj,n_events=len(ev),chi2=round(float(chi),1),npt=npt,k=q(c[:,0]),b=q(c[:,1]),M2=q(m2),R2=q(R2),M1=q(c[:,4]),R1=q(c[:,5]),P=q(c[:,3]),grazing=round(float((c[:,1]>1-c[:,0]).mean()),3),R1_pull=round(float((np.median(c[:,5])-c0[5])/sd[5]),2),M1_pull=round(float((np.median(c[:,4])-c0[4])/sd[4]),2),e_pull=round(float((np.median(c[:,7])-c0[7])/sd[7]),2),drift=round(gr,2),acc=round(float(E.acceptance_fraction.mean()),2))
-json.dump(o,open(f'.moonshot-local/mr/{g}{"_inj" if inj else ""}.json','w')); print(json.dumps(o))
+json.dump(o,open(__import__('os').environ.get('OUT','.moonshot-local/mr')+f'/{g}{"_inj" if inj else ""}.json','w')); print(json.dumps(o))

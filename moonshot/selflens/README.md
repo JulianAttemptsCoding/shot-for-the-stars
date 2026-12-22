@@ -62,3 +62,9 @@ Update 10h40: "vs model" above used typed radii. With the real BHAC15 5-Gyr tabl
 Published control, TIC 320687387 (Gill et al. 2022: 0.0918 Msun, 0.1171 Rsun): I get 0.110 ± 0.019 and 0.109 ± 0.005 (1.0 and 1.5 sigma; radius 7% low), P 29.7737 d. Its sector 94 and 104 dips were artefacts and were removed by hand.
 Limits: M1 and R1 are Gaia model values; one external control only; systems with one eclipse have no TESS period; systems with neighbour light >3% are left out.
 Draft note: `../longp_eb/NOTE.md`.
+
+## Final values (`final_table.py`, `final_mr.csv`) supersede `mass_radius.csv`
+- Fixed: the fit assumed 10-min exposures in sectors 1-26 (30-min in reality). Effect on the eight and on the control: within the errors.
+- TESS-SPOC and QLP fitted separately with all available eclipses: radii agree within 4% for all eight. 2701727810087638016 now has two fitted eclipses and a TESS period of 32.1392 d.
+- Weighted mean excess over the 5-Gyr model: 2.0 ± 1.9%.
+- The five injection tests were run before the exposure fix (injected and fitted with the same exposure, so the test still holds).
