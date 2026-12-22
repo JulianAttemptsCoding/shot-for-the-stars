@@ -1,8 +1,8 @@
 """Mass and radius of the companion in an SB1 + front-eclipse system. Free: R2/R1, b, T0 (epoch), P (TESS), M1, R1, K, e, w with Gaia priors (FLAME M1 and R1: 7% and 5%, Gaussian). Dark companion. 10-min bins, supersampled.
 usage (venv): fit_mr.py source_id [inject k b]  -> .moonshot-local/mr/<id>[_inj].json"""
 import sys,json,re,numpy as np,pandas as pd,batman,emcee,warnings; warnings.filterwarnings('ignore')
-g=int(sys.argv[1]); inj=[float(x) for x in sys.argv[3:5]] if len(sys.argv)>3 else None; r=pd.read_csv('moonshot/selflens/targets_front.csv').set_index('source_id').loc[g]; z=np.load(f'.moonshot-local/sl_fall/{g}.npz'); rng=np.random.default_rng(1)
-s=open(f'.moonshot-local/as/{g}.txt',encoding='utf-8',errors='ignore').read(); W=max(r.T14_h/24*.85,.12); T=z['t']; F=z['f']; S=z['sec']
+g=int(sys.argv[1]); inj=[float(x) for x in sys.argv[3:5]] if len(sys.argv)>3 else None; r=pd.read_csv(__import__('os').environ.get('TF','moonshot/selflens/targets_front.csv')).set_index('source_id').loc[g]; z=np.load(__import__('os').environ.get('CA','.moonshot-local/sl_fall')+f'/{g}.npz'); rng=np.random.default_rng(1)
+s=open(__import__('os').environ.get('AS','.moonshot-local/as')+f'/{g}.txt',encoding='utf-8',errors='ignore').read(); W=max(r.T14_h/24*.85,.12); T=z['t']; F=z['f']; S=z['sec']
 ev=[]; tol=max(3.5*r.sT,.7)
 for sec,t,d,q,pf in re.findall(r'S(\d+) t ([\d.]+) depth (\d+) ppm z (\d+) .*?from front ([-+][\d.]+) d',s):
     if abs(float(pf))<tol and int(sec) in S and not any(abs(float(t)-e[1])<.4 for e in ev): ev.append((int(sec),float(t),float(d)))
@@ -12,6 +12,7 @@ def m2of(K,P,e,M1,si):
     f=(K*1e3)**3*P*86400*(1-e*e)**1.5/(2*np.pi*G)/Ms; m=.3
     for _ in range(40): m=(f*(M1+m)**2)**(1/3)/si
     return m
+ev=[e for e in ev if ((S==e[0])&(abs(T-e[1])<.4*W)).sum()>2 and ((S==e[0])&(abs(T-e[1])<H)&(abs(T-e[1])>.75*W)).sum()>8]
 n0=np.array([round((e[1]-ev[0][1])/r.period) for e in ev]); D=[]
 for e in ev:
     k=(S==e[0])&(abs(T-e[1])<H); D.append((T[k],F[k]/np.median(F[k])))

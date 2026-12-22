@@ -58,4 +58,7 @@ Injection controls (size ratio in -> out): 0.250 -> 0.2499±0.0003; 0.25 (b 0.85
 | 1432286209266157696 | 36.162 | 0.61 | 4 | 0.396 ± 0.029 | 0.361 ± 0.011 | -3% |
 | 5089212645744372992 | 31.547 | 0.23 | 2 | 0.478 ± 0.018 | 0.471 ± 0.011 | +8% |
 
-Limits: M1 and R1 are Gaia model values, not measurements; "vs model" uses Baraffe 2015 radii typed from memory, TO BE CHECKED; no published system has been re-measured as a control yet; a system with one eclipse has no TESS period of its own; QLP fluxes may already be corrected for neighbours, so systems with neighbour light >3% are left out.
+Update 10h40: "vs model" above used typed radii. With the real BHAC15 5-Gyr table the weighted mean excess is 3.5 ± 1.9% (chi2 9.0 for 8); `mass_radius.csv` holds the corrected values.
+Published control, TIC 320687387 (Gill et al. 2022: 0.0918 Msun, 0.1171 Rsun): I get 0.110 ± 0.019 and 0.109 ± 0.005 (1.0 and 1.5 sigma; radius 7% low), P 29.7737 d. Its sector 94 and 104 dips were artefacts and were removed by hand.
+Limits: M1 and R1 are Gaia model values; one external control only; systems with one eclipse have no TESS period; systems with neighbour light >3% are left out.
+Draft note: `../longp_eb/NOTE.md`.

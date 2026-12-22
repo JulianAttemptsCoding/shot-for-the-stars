@@ -1,5 +1,5 @@
 """Contamination check + mass-radius table. Dilution from Gaia DR3 neighbours: flux of all other sources within 63" (3 px) weighted by a TESS-like Gaussian PSF (sigma 0.85 px) in a 2-px-radius aperture, using G_RP; R2 scales as sqrt(1+c). Also RUWE and the double-peak fraction (unresolved binaries).
-M-R reference: Mann et al. 2015-like empirical R(M) approximated by the 5-Gyr Baraffe et al. 2015 solar-metallicity points typed below (check before publishing)."""
+M-R reference: replaced by the 5-Gyr Baraffe et al. 2015 (BHAC15_iso.2mass) solar-metallicity isochrone."""
 import json,glob,io,sys,time,requests,numpy as np,pandas as pd
 from concurrent.futures import ThreadPoolExecutor
 T=pd.read_csv('moonshot/selflens/targets_front.csv').set_index('source_id'); J=[json.load(open(f)) for f in glob.glob('.moonshot-local/mr/*.json') if '_inj' not in f]
@@ -17,7 +17,7 @@ def q(j):
     d['m']=d.phot_rp_mean_mag.fillna(d.phot_g_mean_mag); d['s']=np.hypot((d.ra-r.ra)*np.cos(np.radians(r.dec)),d.dec-r.dec)*3600; i=d.s.idxmin(); me=d.loc[i]; o=d.drop(i); sg=.85*21; yy,xx=np.mgrid[-42:43:3,-42:43:3]; A=(xx**2+yy**2)<42**2
     def ap(s): return (np.exp(-((xx-s)**2+yy**2)/2/sg**2)*A).sum()/(np.exp(-(np.mgrid[-150:151:3,-150:151:3]**2).sum(0)/2/sg**2)).sum()
     c=sum(10**(-.4*(m-me.m))*ap(s) for m,s in zip(o.m,o.s))/ap(0); return j,dict(c=c,ruwe=me.ruwe,multi=me.ipd_frac_multi_peak,near=o.s.min() if len(o) else np.nan,neardm=(o.loc[o.s.idxmin()].m-me.m) if len(o) else np.nan)
-BM=np.array([.075,.08,.09,.1,.11,.13,.15,.17,.2,.3,.4,.5,.6,.7,.8]); BR=np.array([.099,.103,.113,.124,.134,.153,.170,.187,.213,.293,.376,.455,.548,.644,.73]); O=[]
+BM=np.array([0.07, 0.072, 0.075, 0.08, 0.09, 0.1, 0.11, 0.13, 0.15, 0.17, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9, 1.0, 1.1]); BR=np.array([0.09, 0.091, 0.091, 0.099, 0.113, 0.124, 0.135, 0.156, 0.175, 0.192, 0.218, 0.299, 0.377, 0.467, 0.562, 0.648, 0.742, 0.863, 1.028, 1.281]); O=[]
 with ThreadPoolExecutor(5) as ex:
     for j,n in ex.map(q,J):
         if n is None: print('gaia failed',j['source_id']); continue

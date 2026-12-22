@@ -1,7 +1,7 @@
 """All-sector look at one star: every significant dip, phase on the Gaia orbit, and pixel location of each. usage (venv python): allsec.py source_id tic"""
 import sys,io,zipfile,requests,numpy as np,pandas as pd,warnings; warnings.filterwarnings('ignore')
 from astropy.io import fits; from astropy.wcs import WCS; from concurrent.futures import ThreadPoolExecutor; from tess_stars2px import tess_stars2px_function_entry as t2p
-g,tic=int(sys.argv[1]),int(sys.argv[2]); r=pd.read_csv('moonshot/selflens/targets_front.csv').set_index('source_id').loc[g]; print(r[['period','period_error','eccentricity','eccentricity_error','semi_amplitude_primary','semi_amplitude_primary_error','significance','phot_g_mean_mag','bp_rp','parallax','mass_flame','radius_flame','m2min','sT','T14_h','Tfront','Tback']].round(4).to_dict(),r.solution_type)
+g,tic=int(sys.argv[1]),int(sys.argv[2]); r=pd.read_csv(__import__('os').environ.get('TF','moonshot/selflens/targets_front.csv')).set_index('source_id').loc[g]; print(r[['period','period_error','eccentricity','eccentricity_error','semi_amplitude_primary','semi_amplitude_primary_error','significance','phot_g_mean_mag','bp_rp','parallax','mass_flame','radius_flame','m2min','sT','T14_h','Tfront','Tback']].round(4).to_dict(),r.solution_type)
 z=f'{tic:016d}'; q=f'{z[:4]}/{z[4:8]}/{z[8:12]}/{z[12:]}'; S=sorted(set(int(s) for s in t2p(np.array([1]),np.array([r.ra]),np.array([r.dec]))[3] if 0<s<107)); W=max(r.T14_h/24*.85,.12)
 def get(s):
     o=[]
