@@ -34,7 +34,7 @@ TOI-5307.01 (107 pc) has K₁ = 66.5 km/s at P = 5.29799 d, so M₂ = 0.65 M☉,
 
 TOI-6493.01 (105 pc), an M dwarf of ≈0.6 M☉, came from re-folding the epoch RVs of all TESS candidates. At P = 3.06670 d, K₁ = 72 ± 4 km/s (bootstrap) gives M₂ ≈ 0.53 M☉, behind the star at the dip (phase offset 0.012 ± 0.009). TESS shows 3,200 ± 180 ppm at the dip and −124 ± 175 ppm at phase 0.5. MuSCAT4 depths fall from 15.5 ppt in g to 3.2 ppt in z (R. Schwarz & K. Barkaoui, ExoFOP-TESS, 2024), matching a white dwarf of ≈6,000–6,400 K at the Gaia distance.
 
-CTOI 290048573.01 (56 pc; Feliz et al. 2021) is a 0.38 M☉ M dwarf with K₁ = 115 km/s at P = 1.48339 d. The companion's minimum mass, 0.61 M☉, exceeds the star's, yet it is not seen. TESS shows a flat 5,630 ± 230 ppm dip over 51 events, at the companion-behind conjunction to 0.001 ± 0.002 in phase, implying ≈4,300 K. At phase 0.5 there is a second dip, 1,260 ± 270 ppm in SPOC and 1,210 ± 270 ppm in QLP data, consistent with the ≈700–1,000 ppm expected for the white dwarf's transit minus self-lensing.
+CTOI 290048573.01 (56 pc; Feliz et al. 2021) is a 0.38 M☉ M dwarf with K₁ = 115 km/s at P = 1.48339 d. The companion's minimum mass, 0.61 M☉, exceeds the star's, yet it is not seen. TESS shows a flat 5,630 ± 230 ppm dip over 51 events, at the companion-behind conjunction to 0.001 ± 0.002 in phase, implying ≈4,300 K. At phase 0.5 there is a tentative second dip. Its depth depends on the pipeline and baseline (≈1,100–2,000 ppm in SPOC, ≈700–1,050 ppm in QLP; 1–6 times the off-eclipse scatter), against ≈700–1,000 ppm expected for the white dwarf's transit minus self-lensing. If real, a joint fit gives a companion radius of ≈0.012–0.018 R☉, as expected for a white dwarf.
 
 ## TIC 238067278
 

@@ -23,7 +23,7 @@ Found blind in the red-dwarf part of the wide search (`search_results_red.csv`: 
 deep eclipse half an orbit later. Neither is seen.
 
 **CTOI 290048573, phase 0.5:** a 0.0125 Rsun white dwarf blocks ~1,100-1,500 ppm of a 0.32-0.36 Rsun star; self-lensing gives back ~430-550.
-Net ~700-1,000 expected, 1,605 +- 278 measured (~260 of that may be a baseline bias seen at phases 0.25 and 0.75). **Better measurement (raw flux, local quadratic baselines, `local_dip.py`): SPOC 1,258 +- 271 ppm (31 events), QLP 1,205 +- 266 ppm (50 events); 16 other phases scatter by 237-342 ppm, max 473 and 735.** The two share the same photons, so this is one ~4.6 sigma detection, consistent with the expected transit. On this method the main dip is 4,382 +- 269 (SPOC) and 4,478 +- 279 ppm (QLP).
+Net ~700-1,000 expected, 1,605 +- 278 measured (~260 of that may be a baseline bias seen at phases 0.25 and 0.75). **Better measurement (raw flux, local quadratic baselines, `local_dip.py`): SPOC 1,258 +- 271 ppm (31 events), QLP 1,205 +- 266 ppm (50 events); 16 other phases scatter by 237-342 ppm, max 473 and 735.** The two share the same photons. **SUPERSEDED: the ~4.6 sigma quoted from this was too optimistic, see the robustness test at the end of this file.** On this method the main dip is 4,382 +- 269 (SPOC) and 4,478 +- 279 ppm (QLP).
 **TOI-5307, phase 0.5:** transit (~390 ppm) and lensing (~400 ppm) nearly cancel, as observed.
 
 **TOI-5307 colours (public ExoFOP files, MuSCAT2, 25 Nov and 11 Dec 2022, uploaded by F. Murgas):** dip depths g 18.6/16.9, r 6.7/6.1,
@@ -52,3 +52,11 @@ Unvetted: 6220039159250649472, 2750468576430947712 and 389926925322205824 (deepe
 ## Rejected in the same re-screen (56 reversed-timing TOIs/CTOIs vetted, `rescreen_vet.csv`)
 - TOI-5200.01, 5372.01, 5497.01, 6566.01, 6548.01: dips on F/G stars would need very hot white dwarfs (32,000-67,000 K for the first four), far brighter in the UV than GALEX sees (e.g. TOI-5200 FUV 21.8 against 16.2 predicted). Likely grazing or eccentric EBs showing one eclipse.
 - TOI-1149.01, 3728.01: hot or evolved primaries, e 0.16 and 0.12. Not white-dwarf cases on this evidence. The rest are eccentric, show both eclipses, or have no significant dip.
+
+## CTOI 290048573: robustness of the phase-0.5 dip, and joint fit (`phase5_robust.py`, `joint_double.py`)
+- Six choices of core width and baseline length, 36-44 off-eclipse phases each as the null. SPOC: 1,135-2,035 ppm, 3.0-6.1 null-sd. QLP: 669-1,054 ppm, 1.2-3.3 null-sd. Same photons, so not independent.
+  **Status: tentative.** Always a dip, but its depth is uncertain by a factor of ~2-3.
+- Joint fit (both eclipses, K1, self-lensing, limb darkening, exposure smearing; M1 and R1 have priors): R2 = 0.016-0.018 Rsun (SPOC, three baselines), 0.013 (QLP); 68% ranges span 0.0117-0.0198.
+  M2 0.61 +- 0.03, b about 0.66 (driven by the dip duration and the R1 prior). A cool 0.61 Msun white dwarf should have about 0.0125 Rsun: QLP agrees, SPOC is ~2 sigma high.
+- Injection: adding a second 0.0125 Rsun transit raises the SPOC depth by 955 ppm (1,618 to 2,573), as the model predicts.
+- The white-dwarf identification does not rest on this dip: it rests on the reversed timing, M2 > M1 with no light seen, and the flat 0.5% occultation.
