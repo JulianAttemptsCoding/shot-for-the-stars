@@ -1,5 +1,5 @@
-import pandas as pd, numpy as np
-L='../../.moonshot-local/'; d=pd.concat([pd.read_csv(L+f'wdr{k}.csv') for k in range(4)]); d.to_csv('search_results.csv',index=False)
+import sys, pandas as pd, numpy as np
+L='../../.moonshot-local/'; d=pd.concat([pd.read_csv(L+f'wdr{k}.csv') for k in range(4)]); d.to_csv(sys.argv[1] if len(sys.argv)>1 else 'search_results.csv',index=False)
 sel=lambda a,b:d[(d[a+'_z']>5)&d[a+'_ppm'].between(100,5000)&(d[b+'_ppm']<.35*d[a+'_ppm'])&(d.best_ppm<10000)]
 print('searched',len(d),'usable',d.loo_z.notna().sum()); q=d[d.best_ppm>10000]
 print('>1% dips',len(q),'front',round((q.best_phase.abs()<.08).mean(),3),'behind',((q.best_phase.abs()-.5).abs()<.08).sum())
