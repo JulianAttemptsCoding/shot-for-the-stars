@@ -20,11 +20,11 @@ The 17-quarter Kepler photometry, folded on the Gajdoš et al. (2019) ephemeris,
 
 ## TOI-5761.01
 
-TOI-5761.01 (TIC 428703516, T = 11.7) is a K1 V star (5,220 K, 0.79 R☉) at 193 pc with a 19.54 d, 3,800 ppm dip. The 52 epoch RVs give K₁ = 35.94 [35.61, 36.31] km/s and e = 0.03 [0.02, 0.04], so M₂ = 0.58 M☉. In every bootstrap the star is in front at the dip, with the companion's occultation at phase +0.002. Ground-based data agree: two TRES spectra differ by 68 km/s, out of phase with a transiting companion (D. Latham, ExoFOP-TESS, 2022), against 2K₁ = 72 km/s, and the dip is 19.5 ppt deep in g but 5.7 ppt in i (R. Schwarz, ExoFOP-TESS, 2024), so the hidden body is bluer than the star.
+TOI-5761.01 (TIC 428703516, T = 11.7) is a K1 V star (5,220 K, 0.79 R☉, 0.87 M☉) at 193 pc with a 19.54 d dip, 4,400 ± 360 ppm deep after correction for neighbors' light. The 52 epoch RVs give K₁ = 35.94 [35.61, 36.31] km/s and e = 0.03 [0.02, 0.04], so M₂ = 0.58 M☉. In every bootstrap the star is in front at the dip, with the companion's occultation at phase +0.002. Ground-based data agree: two TRES spectra differ by 68 km/s, out of phase with a transiting companion (D. Latham, ExoFOP-TESS, 2022), against 2K₁ = 72 km/s, and the dip is 19.5 ppt deep in g but 5.7 ppt in i (R. Schwarz, ExoFOP-TESS, 2024), so the hidden body is bluer than the star.
 
-In the TESS 2-min and 200-s data the dip lasts 3.6 h, matching a point-like body crossing behind the star. Its ingress is ≤ 10 min: 45–80 min is disfavoured by Δχ² = 15–24, and a 0.58 M☉ M dwarf would need ≳ 75 min. At phase 0.5 the flux dips by 519 ± 414 ppm (empirical error), whereas an M-dwarf companion in this nearly circular orbit would produce a transit of ≥ 10,000 ppm.
+In the TESS 2-min and 200-s data the dip lasts 3.6 h, matching a point-like body crossing behind the star. Its ingress is ≤ 10 min: 45–80 min is disfavoured by Δχ² = 15–24, and a 0.58 M☉ M dwarf would need ≳ 75 min. At phase 0.5 the depth is 140 ± 250 ppm (eight events), whereas an M-dwarf companion in this nearly circular orbit would produce a transit of ≥ 10,000 ppm.
 
-The companion is therefore a white dwarf. Its TESS-band flux share implies T_WD ≈ 15,000 K. Self-lensing should make the white dwarf's transit a net ~300 ppm brightening at phase 0.5. Systematics at phase 0.5 are too large to test this. Ultraviolet photometry (the white dwarf should be NUV ≈ 16) or a blue spectrum would confirm it.
+The companion is therefore a white dwarf. At the Gaia distance, 0.55–0.60 M☉ hydrogen-atmosphere models (Bédard et al. 2020) fit the g, i and TESS depths jointly at T_WD ≈ 17,300–19,900 K (χ² ≈ 3.5 for three bands). Self-lensing should make the white dwarf's transit a net ~300 ppm brightening at phase 0.5. Systematics at phase 0.5 are too large to test this. Ultraviolet photometry (the white dwarf should be NUV ≈ 17) or a blue spectrum would confirm it.
 
 ## TOI-5307.01 and CTOI 290048573.01
 
@@ -44,7 +44,7 @@ The 35 epoch RVs, folded on the TESS period, give K₁ = 42.3 ± 0.6 km/s with t
 
 GALEX detects the star at FUV = 17.66 ± 0.05, far brighter than a G dwarf. For a 0.60 M☉ hydrogen-atmosphere white dwarf (Bédard et al. 2020 models), the dip implies 17,800–20,200 K (the full depth range) and the FUV flux 19,100 [18,200, 20,000] K, in agreement. The star is not in the TESS or Gaia DR3 eclipsing-binary catalogs (Prša et al. 2022; Gaia Collaboration 2022), but it may appear in UV-excess samples. A spectrum in the blue or ultraviolet would confirm it.
 
-**Figure 1.** Rows, top to bottom: Kepler-1541, TOI-5761.01, TOI-5307.01, TOI-6493.01, CTOI 290048573.01 and TIC 238067278 (last four: TESS QLP flux, not corrected for the neighbor's light). (a) Gaia DR4 RVS velocities folded on the photometric ephemeris (phase 0 = observed dip), with a circular fit. (b) Photometry at the dip, in 8- to 30-minute bins. (c) The same at phase 0.5. The grey band marks the dip duration.
+**Figure 1.** Rows, top to bottom: Kepler-1541, TOI-5761.01, TOI-5307.01, TOI-6493.01, CTOI 290048573.01 and TIC 238067278 (last four: TESS QLP flux; the TOI-5761.01 panel mixes light curves with and without correction for neighbors' light, so it understates the depth). (a) Gaia DR4 RVS velocities folded on the photometric ephemeris (phase 0 = observed dip), with a circular fit. (b) Photometry at the dip, in 8- to 30-minute bins. (c) The same at phase 0.5. The grey band marks the dip duration.
 
 **Data and code:** Gaia DR4 (nss_two_body_orbit, epoch RVS), Kepler and TESS light curves (MAST), GALEX, ExoFOP-TESS (TRES, LCOGT, MuSCAT2, MuSCAT4). Scripts: https://github.com/JulianAttemptsCoding/shot-for-the-stars/tree/claude/moonshot/moonshot (folders kepler1541, wd_candidates and wd_rvfirst).
 

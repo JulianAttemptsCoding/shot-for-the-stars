@@ -22,3 +22,5 @@ flux at 400–450 nm and about 4–6% at 340–400 nm. Does the Gaia DR3 XP spec
 excess, so XP spectra can neither confirm nor exclude the 15,000 K white dwarf. TOI-5761 sits at −1.0σ from the
 prediction at 400–450 nm. A UV spectrum or photometry (Swift/UVOT, HST) remains the decisive test, and the white-dwarf
 note should not cite XP as support.
+
+**22 Dec:** the white dwarf is now put at about 18,000–19,000 K, not 15,000 K (`../wd_candidates/README.md`). The predicted excess above was not recomputed; the test stays inconclusive.
