@@ -14,7 +14,7 @@ def job(a):
         if L: r.append((i[k],sec,round(min(L,key=lambda x:abs(x-MID[sec])),3)))
     return r
 if __name__=='__main__':
-    k=sys.argv[1]; d=pd.read_csv('moonshot/selflens/targets_back.csv' if k=='BACK' else 'moonshot/selflens/targets.csv')
+    k=sys.argv[1]; d=pd.read_csv('moonshot/selflens/targets_back.csv' if k=='BACK' else 'moonshot/selflens/targets_front.csv' if k=='FRONTALL' else 'moonshot/selflens/targets.csv')
     if k=='BACK': d['Tfront']=d.Tback
     c=d[d.source_id.isin(CTRL)]; print('controls in target list:',c[['source_id','solution_type','period','m2min','net_ppm','sT','Tfront']].round(3).to_string())
     s=d[(d.solution_type.str.startswith('SB1') if k=='SB1' else True)&(d.sT<1.5)]; s=pd.concat([s,c]).drop_duplicates('source_id'); n=len(s); J=[]

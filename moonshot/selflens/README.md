@@ -20,3 +20,8 @@ Same orbits, companion BEHIND, P 30-300 d (`targets_back.csv`, `plan_BACK.csv`):
 - **By-product:** long-period eclipsing pairs with Gaia velocity orbits (`eb_known.csv`), checked against 5 EB catalogues, VSX, and the Gaia DR4 EB and classifier tables; column `new` = in none. SIMBAD not checked (down).
   Status 22 Dec 06h45: 78 systems, **30 in none of the lists** (P 30.3-144.7 d); 12 of the 30 are classed as having a deep front eclipse as well. The Gaia classifier check failed on the first run and was redone; `new` was added only then.
   These 30 are leads, not discoveries yet: 6070462898783268480 is weak, and no centroid test (is the eclipse on this star or a neighbour?) has been done.
+## Vetting of the 30 uncatalogued eclipsing pairs (`eb_vet.py`, `eb_vet.csv`)
+- 28 hold up: at least one dip type significant near a predicted conjunction, dimming within 5" of the star (window +-2.6 TESS pixels, so blends closer than ~10" are not excluded).
+  Where three or more clean events exist, the TESS period matches Gaia's.
+- Dropped: 3329562620430755712 and 6070462898783268480 (no significant dip).
+- Next: front-eclipse search of all SB1-type orbits, P 30-300 d, m2 0.05-1.4 (`targets_front.csv`, `plan_FRONTALL.csv`).
