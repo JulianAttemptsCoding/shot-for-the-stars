@@ -25,3 +25,8 @@ Same orbits, companion BEHIND, P 30-300 d (`targets_back.csv`, `plan_BACK.csv`):
   Where three or more clean events exist, the TESS period matches Gaia's.
 - Dropped: 3329562620430755712 and 6070462898783268480 (no significant dip).
 - Next: front-eclipse search of all SB1-type orbits, P 30-300 d, m2 0.05-1.4 (`targets_front.csv`, `plan_FRONTALL.csv`).
+## Front-eclipse search, low-mass part (minimum companion mass 0.05-0.3 Msun)
+- `front_search.py` -> `known_check.py` -> `allsec.py` + `verdict.py` (`lowmass_vet.csv`). First pass: 54 systems, 24 in no list (5 EB catalogues, VSX, TOI/CTOI, Gaia DR4 EB/transit/classifier; SIMBAD down).
+- All-sector vetting of the 24: **10 pass**, 12 fail, 2 to be re-run.
+- Rejected: 2351416842767999616 (TIC 268638594, m2min 0.08): noisy sector with many similar dips, dimming ~35" off target. Do not list it as a brown-dwarf candidate.
+- The repeat-dip cut alone is not enough: the same cut off-phase gives a similar number of "repeats" (73 against 79), so every system needs the all-sector check.
