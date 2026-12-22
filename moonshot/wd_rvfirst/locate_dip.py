@@ -1,7 +1,7 @@
 """Difference imaging: which star dims? For chosen sectors, TESScut 11x11, in-dip minus out-of-dip per event; pixel map, centroid and a 2-star PSF fit."""
 import sys,io,zipfile,requests,numpy as np,warnings; warnings.filterwarnings('ignore')
 from astropy.io import fits; from astropy.wcs import WCS; from concurrent.futures import ThreadPoolExecutor
-ra,dec,nra,ndec=104.29619,-51.91037,float(sys.argv[1]),float(sys.argv[2]); P,T0,w=10.28680,2993.900,3.4/24
+ra,dec,nra,ndec=104.29619,-51.91037,float(sys.argv[1]),float(sys.argv[2]); P,T0,w=10.28690,2993.870,2.9/24
 def one(s):
     try:
         r=requests.get(f'https://mast.stsci.edu/tesscut/api/v0.1/astrocut?ra={ra}&dec={dec}&x=11&y=11&units=px&sector={s}',timeout=100); z=zipfile.ZipFile(io.BytesIO(r.content)); return s,[z.read(n) for n in z.namelist()]

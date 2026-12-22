@@ -1,0 +1,29 @@
+# TIC 238067278: a G dwarf with an eclipsed ~0.6 Msun white dwarf in a 10.29 d orbit (candidate, strong)
+
+Gaia DR4 5504808387274770944, 2MASS J06571107-5154366, G = 11.89, 291 pc. Not a TOI or CTOI.
+
+| Check | Result |
+|---|---|
+| Gaia DR4 epoch RVs (35), period fixed to TESS | K1 = 42.3 +- 0.6 km/s, chi2r 1.2; companion BEHIND the star at the dip (offset 0.012 in phase) |
+| Period from RVs alone | 10.287 d |
+| TESS dip (32 events) | P = 10.2869 d, T0 = BTJD 2993.870, 2.9 h |
+| Held-out test | ephemeris from data after BTJD 2900; earlier data z = 9.8, against at most 5.1 at 30 other phases |
+| Dip at companion-in-front | none (-83 ppm in the first follow-up, phase-scan scatter 90) |
+| Which star dims | the target, not the G = 11.7 star 30" away: 1543 +- 63 ppm in 9 sectors of difference images |
+| Companion mass | 0.60 +- 0.02 Msun (host 1.03 +- 0.06 assumed from Gaia FLAME) |
+| GALEX | FUV 17.66 +- 0.05, 0.35" away, single 112 s AIS exposure |
+| Temperature, 0.60 Msun DA models | 18,100 (17,300-18,900) K from the dip; 20,700 (19,500-22,100) K from FUV: agree at ~1.6 sigma |
+
+**Why not a normal star:** the orbit is near-circular and seen edge-on, so a 0.6 Msun dwarf would cause a >1% eclipse when in front.
+None is seen.
+
+**Caveats:** DA atmosphere, no spectrum, TESS band approximated by Cousins I, extinction uncertain. Small
+odd/even and sector-to-sector depth differences are within ~2 sigma. Two QLP events are outliers.
+
+**Prior art (22 Dec 2026):** no hit for the identifiers on the web, nor in the TESS EB (Prsa+22), Gaia DR3 EB, TESS Ten Thousand
+and OBAF EB catalogues. SIMBAD is down. The WD+FGK UV-excess sample of arXiv:2609.25216 (<350 pc, table
+not yet public) probably lists this star as a UV-excess candidate, and Gaia published the orbit. The new part would be
+the eclipse and the combined identification. Motherway+2026 (arXiv:2601.14378) is a different 10.3 d system (1.08 Msun, 4,400 K star).
+
+Scripts: `followup.py`, `rv_5504808387274770944.py`, `shape.py`, `locate_dip.py`, `joint_da.py` (`wd_temperature.py` and
+`joint.py` are superseded blackbody versions).
