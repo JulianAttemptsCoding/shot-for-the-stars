@@ -101,3 +101,16 @@ Done: published-K validation (toi_orbits/validate_published_K.py, 21 Dec ~16:30 
 
 - 22 Dec: rv_first/ RV-first BD search -> transit-rate test: DR4 SB1 BD-mass orbits at P<2 d are mostly spurious (0 TOIs vs 32-115 expected; e control 3% vs 41% circular). Draft RNAAS #3 in rv_first/NOTE.md. TESS check of 256 clean P>=3 d targets running.
 - 22 Dec: dark companion 5996887295822366976: astrometric and SB1 orbits consistent (a1 0.149 vs 0.145 mas), inner binary ruled out, but probably in the Shahaf+2026 triage living catalog (AMRF ~0.8); low priority. LaTeX manuscripts for the 3 notes committed.
+
+## FINAL STATUS (22 Dec, stopped at Julian's request)
+- Ready for Julian, see START_HERE.md and PUBLISHING.md:
+  - 3 RNAAS drafts, each as NOTE.md + note.tex + note.pdf (AASTeX v7): kepler1541/ (white dwarfs posing as planets),
+    toi_orbits/ (15 brown-dwarf candidates), rv_first/ (short-period Gaia DR4 brown-dwarf orbits are mostly spurious).
+  - ExoFOP notes CSVs, CTOI packets (TIC 190943559, TIC 388560514), species protologue (new_species/), OUTREACH.md
+    drafts (unsent).
+- Unfinished: TESS check of the 256 clean P >= 3 d brown-dwarf orbits.
+  - Light curves are now all cached in .moonshot-local/rvfirst_tess, fetched by moonshot/tools/tess_direct.py: direct
+    HLSP URLs, about 100x faster than the portal.
+  - The analysis was stopped before it finished. 29 stars analysed earlier showed no dip at the predicted conjunction.
+  - To finish, run in moonshot/rv_first: `../../.moonshot-local/venv/Scripts/python tess_confirm.py $(cat ../../.moonshot-local/rvfirst_list.txt)`
+- Waiting on others: SIMBAD/CDS (down all session) and the Shahaf+2026 living-catalog DOI.
