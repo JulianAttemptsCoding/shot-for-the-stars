@@ -1,12 +1,13 @@
 """Figure for the note: one row per system. (a) Gaia DR4 epoch RVs folded on the photometric ephemeris
 (phase 0 = the observed dip) with a circular fit; (b) photometry folded at phase 0; (c) at phase 0.5.
-Rows: Kepler-1541 (Kepler PDCSAP) and TOI-5761.01 (TESS SPOC/TESS-SPOC/QLP)."""
+Rows: Kepler-1541 (Kepler PDCSAP), TOI-5761.01 (TESS SPOC/TESS-SPOC/QLP), TIC 238067278 (TESS QLP simple aperture)."""
 import numpy as np, pandas as pd, matplotlib; matplotlib.use('Agg'); import matplotlib.pyplot as plt
 L = '../../.moonshot-local/single/'
 rows = [dict(name='Kepler-1541', rv='data/gaia_dr4_epoch_rv.csv', P=8.4069941, T0=2457934.0865, lc=L + 'k1541_lc.npy', toff=2454833, dur=1.866, binh=0.5, ylim=(-260, 120), hw=8),
         dict(name='TOI-5761.01', rv='../wd_candidates/data/toi5761_gaia_epoch_rv.csv', P=19.541815, T0=2459722.31075, Prv=19.5422056, T0rv=2459722.313637,
-             lc=L + 'toi5761_lc.npy', toff=0, dur=3.6, binh=0.5, ylim=(-4800, 1200), hw=10)]
-fig, AX = plt.subplots(2, 3, figsize=(11, 6.6), gridspec_kw=dict(width_ratios=[1.4, 1, 1]))
+             lc=L + 'toi5761_lc.npy', toff=0, dur=3.6, binh=0.5, ylim=(-4800, 1200), hw=10),
+        dict(name='TIC 238067278', rv='../wd_rvfirst/epoch_rv_5504808387274770944.csv', P=10.2869, T0=2459993.870, lc=L + 'tic238067278_lc.npy', toff=2457000, dur=2.9, binh=0.5, ylim=(-2300, 900), hw=9)]
+fig, AX = plt.subplots(3, 3, figsize=(11, 9.6), gridspec_kw=dict(width_ratios=[1.4, 1, 1]))
 for ax, R in zip(AX, rows):
     e_ = pd.read_csv(R['rv'])
     ok = (e_.rv_validity_flag.astype(str).str.lower()=='true') & np.isfinite(e_.radial_velocity) & (e_.radial_velocity_error>0) & (e_.rv_outlier_condition.fillna(0)==0)
@@ -30,6 +31,6 @@ for ax, R in zip(AX, rows):
         a.axhline(0, color='#bbbbbb', lw=0.8, ls=':'); a.axvspan(-R['dur']/2, R['dur']/2, color='#eeeeee', zorder=0)
         a.set_ylim(*R['ylim']); a.set_title(title, fontsize=9, loc='left')
     ax[1].set_ylabel('relative flux (ppm)')
-for a in AX[1]: a.set_xlabel('hours from conjunction')
-AX[1][0].set_xlabel('orbital phase (0 = observed dip)')
+for a in AX[-1]: a.set_xlabel('hours from conjunction')
+AX[-1][0].set_xlabel('orbital phase (0 = observed dip)')
 fig.tight_layout(); fig.savefig('kepler1541.png', dpi=150)
