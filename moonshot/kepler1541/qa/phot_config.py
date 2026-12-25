@@ -1,9 +1,9 @@
 """Targets and paths shared by the phot_*.py checks. Ephemerides are the ones the note uses (they are re-fitted in phot_depths.py)."""
 import os
-SCR='C:/Users/bubga.JULIAN-LAPTOPE2/AppData/Local/Temp/claude/s/229317986143/scratchpad/phot_qa'
-LOC='C:/Users/bubga.JULIAN-LAPTOPE2/OneDrive/Desktop/coding/shot-for-the-stars-moonshot/.moonshot-local/phot_qa'
+SCR=__import__('os').path.expanduser('~') + r'/AppData/Local/Temp/claude/s/229317986143/scratchpad/phot_qa'
+LOC=__import__('os').path.expanduser('~') + r'/OneDrive/Desktop/coding/shot-for-the-stars-moonshot/.moonshot-local/phot_qa'
 QA=os.path.dirname(os.path.abspath(__file__))
-BERG='C:/Users/bubga.JULIAN-LAPTOPE2/OneDrive/Desktop/coding/shot-for-the-stars-moonshot/.moonshot-local/berg/'
+BERG=__import__('os').path.expanduser('~') + r'/OneDrive/Desktop/coding/shot-for-the-stars-moonshot/.moonshot-local/berg/'
 # P (d), T0 (BJD_TDB of the dip), dur = claimed full duration in hours
 T={
  'Kepler-1541':dict(kic=10714072,tic=None,gaia=2131643641112197888,P=8.4069941,T0=2457934.0865,dur=1.866),
