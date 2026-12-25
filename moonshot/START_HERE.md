@@ -1,28 +1,36 @@
-# Start here, Julian (moonshot branch, 21 Dec 2026)
+# Start here, Julian (updated 24 Dec 2026)
 
-Everything below is a draft or candidate. **Nothing has been submitted anywhere.** Every route needs your name, your
-account, and your own read-through. Journals and the AAS ask you to disclose AI assistance.
+**Do not submit any paper yet.** All of them are being checked again, and the journal I had picked (RNAAS) no longer
+takes this kind of paper. Nothing has been submitted or sent so far.
 
-## Ready to submit after your review
-| # | What | Where | Route | Your action |
-|---|---|---|---|---|
-> **Upload-ready:** each note folder now also has `note.tex` + `note.pdf` (AASTeX v7). See `PUBLISHING.md` → "Upload-ready LaTeX".
+## What changed
+- **Journal:** on 29 October 2026 the RNAAS editors stopped taking notes that present one or a few planet candidates,
+  flares or eclipsing binaries found in TESS or Kepler data. They say this matches how they already treat AI-assisted
+  notes about a few Gaia stars ([editorial](https://doi.org/10.3847/2515-5172/aeba86)). Earlier versions of this page
+  told you to submit there. That was a mistake: the rule was already in force.
+- **New plan:** if papers 1 and 2 pass the checks, they become full-length papers for a peer-reviewed journal. The
+  journal is not chosen yet.
+- **Credit:** other people posted closely related results in mid-December. See the table.
 
-| 1 | **Kepler-1541 b is not a planet:** the dip is a cool white dwarf passing behind its star. TOI-5761.01 is a second, hotter case, **CTOI 290048573.01, TOI-5307.01 and TOI-6493.01 are three more** (`wd_rvfirst/PLANET_CANDIDATES_ARE_WDS.md`), and **TIC 238067278** is a sixth, not on any planet list (`wd_rvfirst/CANDIDATE.md`). Before submitting, email F. Murgas, who suspected TOI-5307 first, and R. Schwarz and K. Barkaoui, who measured the colours of TOI-6493 (text in `OUTREACH.md`, item 4). | `kepler1541/NOTE.md`, figure `kepler1541/kepler1541.png` | RNAAS (free, citable DOI) | Add your surname, read and check the numbers, submit through the AAS journals portal |
-| 1b | **Eight red dwarfs eclipsing Sun-like stars on 30–70 day orbits**, masses and radii measured (two light-curve pipelines agree within 4%). Seven are not listed anywhere I could find; the eighth is a known SuperWASP binary whose published period was wrong by a factor of 3. Many similar pairs were posted by others in Oct–Dec 2026, so submit soon or not at all | `longp_eb/NOTE.md`, `note.pdf` | RNAAS | Add surname and affiliation, check the numbers |
-| 2 | **Hold, do not submit as it stands.** Gaia DR4 masses for TESS candidates. Of the 15 "brown dwarfs", 3 are blended binaries, 9 were already reported by observers or on Zenodo, and only TOI-299, 2817 and 4820 have no earlier report I could find | `toi_orbits/NOTE.md` | none yet | Decide with me whether to reshape it as a methods or validation note |
-| 2b | **Most short-period brown-dwarf orbits in Gaia DR4 are spurious:** TESS shows 0 transits where 32–115 are expected; the orbits also aren't circular as tides require. A quality check, not a discovery, but useful to anyone using DR4 | `rv_first/NOTE.md` | RNAAS (lower priority than 1–2) | Same as above |
-| 3 | **Planet candidates that are binary stars:** ExoFOP notes for TOIs, community TOIs and Kepler/K2 | `toi_orbits/exofop_notes.csv`, `ctoi_rv/exofop_notes_ctoi.csv`, `kepler_rv/exofop_notes_kepler.csv` | ExoFOP comments | Make an ExoFOP account, paste the notes. Skip the 6 rows marked "tentative (SB1ScanAngleK1, low reliability)" in `toi_orbits/exofop_notes.csv`. Duplicates and empty notes were checked: none |
-| 4 | **Withdrawn as new:** TIC 190943559 and TIC 388560514 were posted on Zenodo by others on 5 and 12 December (records 24842222, 25112916) | `ctoi/` | none | Do not submit as your own find |
-
-## Needs an expert partner
-| # | What | Where | Next step |
+## Papers
+| # | Topic | PDF | Status on 24 Dec |
 |---|---|---|---|
-| 5 | **Two new archaea species** from a jellyfish: *Nitrosopumilus cotylorhizae* and *N. medusicola*, plus 33 more unnamed species with complete genomes | `new_species/README.md`, `new_species/PROTOLOGUE.md` | Check the private registry draft flagged in the README; courtesy email to the Darwin Tree of Life team; a microbiologist checks the Latin names; peer-reviewed paper; SeqCode Registry |
-| 6 | **Dark 1.27 M☉ companion** (white dwarf or neutron star) to a spotted K dwarf on a 2.75-day orbit, Gaia DR4 5996887295822366976 | `hidden_wd/README.md` | Needs spectra; literature check still pending (CDS was down) |
+| 1 | Six dips caused by a white dwarf passing behind its star; five of the six were listed as planets or candidates | `kepler1541/note.pdf` | Being re-checked. It must credit Zenodo 25228568 (Daniel) and 25304384 (van Dam), which list three of the stars with star-mass companions |
+| 2 | Eight red dwarfs that eclipse larger stars, with masses and radii | `longp_eb/note.pdf` | Being re-checked. TIC 46744354 may already be flagged in Gaia DR4 |
+| 3 | Short Gaia orbits that look spurious | `rv_first/note.pdf` | **Main claim in doubt.** A similar study (Zenodo 25245690) finds that many of these orbits are real. It may be withdrawn |
+| 4 | Gaia masses for TESS candidates | `toi_orbits/note.pdf` | On hold. Most of its results were reported earlier by others |
 
-## Side results
-- Julian's Knight cannot exist in any Life-like rule (`knight/README.md`). Your other agent owns the main Knight work.
-- XP spectra cannot detect TOI-5761's white dwarf (`xp_excess/README.md`). A UV observation is the real test.
+## New projects (started 24 Dec, no results yet)
+`doubles/` double stars, `clusters/` star clusters, `dwarfs/` dwarf galaxies, `vsx/` variable stars, `packings/` and
+`tables/` maths records, `ca_ships/` moving patterns in cellular automata.
 
-Draft courtesy emails (not sent): `OUTREACH.md`. Full running log and queue: `STATE.md`. Publishing details and links: `PUBLISHING.md`.
+## Other material
+| What | Where | Status |
+|---|---|---|
+| Notes for ExoFOP on planet candidates that are binary stars | `toi_orbits/exofop_notes.csv`, `ctoi_rv/exofop_notes_ctoi.csv`, `kepler_rv/exofop_notes_kepler.csv` | Drafts. Needs your own ExoFOP account. Skip the 6 rows marked "tentative (SB1ScanAngleK1, low reliability)" |
+| Two new archaea species, *Nitrosopumilus cotylorhizae* and *N. medusicola* | `new_species/README.md`, `new_species/PROTOLOGUE.md` | Needs a microbiologist, a courtesy email to the Darwin Tree of Life team, and a peer-reviewed paper |
+| Dark 1.27-solar-mass companion of a spotted K dwarf (Gaia DR4 5996887295822366976) | `hidden_wd/README.md` | Probably already in a published catalogue. Needs spectra |
+| TIC 190943559 and TIC 388560514 | `ctoi/` | Withdrawn: others posted them on 5 and 12 December (Zenodo 24842222, 25112916) |
+| Julian's Knight cannot exist in any Life-like rule | `knight/README.md` | Small side result. Your other agent owns the main Knight work |
+
+Draft emails (not sent): `OUTREACH.md`. Publishing routes: `PUBLISHING.md`. Running log: `STATE.md`.

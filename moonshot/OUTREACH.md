@@ -24,7 +24,7 @@ Subject: Kepler-1541: Gaia epoch RVs put the white dwarf behind the star at the 
 > Dear Dr. [name],
 > Your Sect. 6.2 suggests the dark companion of Kepler-1541 is a white dwarf. The Gaia DR4 epoch RVs show the star in
 > front of its companion at every Kepler event (K₁ = 47 km/s, antiphase at 14σ), so the 153 ppm "planet" dip is the
-> white dwarf's occultation. TOI-5761.01 appears to be a second, hotter case. I'm preparing a short RNAAS note and would
+> white dwarf's occultation. TOI-5761.01 appears to be a second, hotter case. I'm preparing a short paper and would
 > welcome any comment before I submit it.
 > Draft: https://github.com/JulianAttemptsCoding/shot-for-the-stars/tree/claude/moonshot/moonshot/kepler1541
 > Best regards, Julian [surname]
@@ -47,7 +47,7 @@ Subject: Your chromatic transit of TOI-5307.01 / TOI-6493.01: Gaia DR4 velocitie
 > Dear Dr. [name],
 > Your public ExoFOP photometry of [TOI] shows a dip much deeper in blue than in red. Gaia DR4 epoch velocities put the star
 > in front of its companion at the dip, with a companion of about [0.65 / 0.53] solar masses, so I think it is a white dwarf
-> being occulted. [Murgas: your 2022 report already suggested this.] I'm preparing a short RNAAS note that cites your
+> being occulted. [Murgas: your 2022 report already suggested this.] I'm preparing a short paper that cites your
 > observation. Are you already publishing this object, and how would you like to be credited or involved?
 > Draft: https://github.com/JulianAttemptsCoding/shot-for-the-stars/tree/claude/moonshot/moonshot/kepler1541
 > Julian [surname]

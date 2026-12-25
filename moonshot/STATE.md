@@ -158,3 +158,5 @@ Shared rules for agents: `.moonshot-local/BRIEF.md`. Heavy jobs go through `.moo
 **Agents, wave 1:** paper checks in `rv_first/qa`, `kepler1541/qa` (rv_, phot_, novelty_), `longp_eb/qa` (fit_, novelty_). New projects: `doubles`, `clusters`, `dwarfs`, `vsx`, `packings`, `tables`, `ca_ships`.
 **Closed route:** OEIS forbids AI-assisted submissions (oeis.org/wiki/Use_of_AI_for_OEIS_Submissions_is_Forbidden).
 **Wave 2 ideas:** species names (SeqCode), elliptic curves of given torsion and rank (Dujella's lists), peculiar galaxies, named graphs, chaotic flows, planetary nebulae.
+
+**24 Dec, 17:55 PST. RNAAS is closed to papers 1 and 2.** Editorial of 29 Oct 2026 (doi 10.3847/2515-5172/aeba86), read in full: no small sets of TESS/Kepler candidates or eclipsing binaries; same practice for AI-assisted notes on a few Gaia stars. Both become full-length papers if they pass the checks; `START_HERE.md`, `PUBLISHING.md` and `OUTREACH.md` corrected. VSX accounts reported closed since 14 Dec (agent report; pages refused my requests, so unconfirmed). La Jolla covering repository froze on 1 March 2026.
