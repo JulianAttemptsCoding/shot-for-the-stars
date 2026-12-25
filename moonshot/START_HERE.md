@@ -15,9 +15,9 @@ takes this kind of paper. Nothing has been submitted or sent so far.
 ## Papers
 | # | Topic | PDF | Status on 24 Dec |
 |---|---|---|---|
-| 1 | Six dips caused by a white dwarf passing behind its star; five of the six were listed as planets or candidates | `kepler1541/note.pdf` | Being re-checked. It must credit Zenodo 25228568 (Daniel) and 25304384 (van Dam), which list three of the stars with star-mass companions |
-| 2 | Eight red dwarfs that eclipse larger stars, with masses and radii | `longp_eb/note.pdf` | Being re-checked. TIC 46744354 may already be flagged in Gaia DR4 |
-| 3 | Short Gaia orbits that look spurious | `rv_first/note.pdf` | **Main claim in doubt.** A similar study (Zenodo 25245690) finds that many of these orbits are real. It may be withdrawn |
+| 1 | Six dips caused by a white dwarf passing behind its star | `kepler1541/note.pdf` | **Mostly not first.** Others named the white dwarf earlier in four of the six systems. Still ours: the correct reading of the Kepler-1541 dip, TIC 238067278 (no earlier report found) and CTOI 290048573 (listed by others only as a dark companion). To be rewritten around these three, with credit for the rest |
+| 2 | Eight red dwarfs that eclipse larger stars, with masses and radii | `longp_eb/note.pdf` | **Three of the eight were listed earlier:** TIC 46744354 (Mukhanov, 5 Dec 2026), TIC 67669587 (Planet Hunters TESS volunteers, 2020) and TIC 198362901 (SuperWASP, 2019). No earlier listing found so far for the other five. The masses and radii are still new measurements |
+| 3 | Short Gaia orbits that look spurious | `rv_first/note.pdf` | **Looks right so far, but for a different reason than the draft gives.** A tidal test on our own stars supports the claim; the missing transits alone do not prove it. To be checked by a second program, then rewritten |
 | 4 | Gaia masses for TESS candidates | `toi_orbits/note.pdf` | On hold. Most of its results were reported earlier by others |
 
 ## New projects (started 24 Dec, no results yet)
