@@ -198,3 +198,5 @@ Shared rules for agents: `.moonshot-local/BRIEF.md`. Heavy jobs go through `.moo
 - **Patterns**: 26 confirmed by a second simulator. **Packings**: see `packings/records.csv`.
 - Unfinished folders moved to `parked/`. Finished files are in `FINAL/` (`tools/build_final.py`).
 - Still open: old commit 57f226f shows the Windows folder name; removing it means rewriting history, which needs Julian's yes.
+- **Packings, 00:46:** 243 of 243 improved packings pass both checks (`check50.py`, `lead_check.py`). The search was stopped by the system for lack of memory after 51 of 90 minutes; results were saved.
+- No jobs, agents or timers left.

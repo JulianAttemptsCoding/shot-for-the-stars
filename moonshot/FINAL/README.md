@@ -3,7 +3,7 @@
 Nothing here has been sent. Do the steps in this order.
 
 ## 1. Circle packings: before 31 December, German time
-Files: `circle_packings.zip`, `circle_packings_list.csv`.
+Files: `circle_packings.zip` (243 packings), `circle_packings_list.csv`. All pass two separate checks.
 1. Choose the name you want to be credited under. The coordinate files have the word NAME in line 2. Tell your assistant the name, or
    run `python moonshot/packings/set_name.py "Your Name"`, which rebuilds the zip.
 2. E-mail the zip to the address at the bottom of https://www.packomania.com/. The text is in `../packings/HOWTO.md`.

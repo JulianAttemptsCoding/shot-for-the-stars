@@ -15,8 +15,15 @@ Read on 24 Dec 2026 from the site's own pages (`hints.html`, `pending-requests.h
 - Just before sending, run `python moonshot/packings/run_batch.py --finish` after a fresh read of the tables (the unattended run does both),
   drop every file whose gain in `records.csv` is not above 1e-9, and look at the pending list for the same category.
 
-Suggested text: "Dear Prof. Specht, here are N candidates for chp, coc, cno, cdc, chd and cdd in the .pck format. They were found
-with a basin-hopping program written with the help of an AI system (Claude) and checked in 60-digit arithmetic. Best regards, ..."
+## E-mail text
+> Subject: 243 candidates for chp, coc, cno, cdc, chd and cdd
+>
+> Dear Prof. Specht,
+> please find attached 243 candidates in .pck format: chp 56, coc 54, chd 53, cdc 49, cno 20 and cdd 11, all with N between 53 and 120. Each radius was
+> larger than the value on your pages on 25 December 2026. I found them with a basin-hopping program written with the help of
+> an AI system (Claude) and checked them with two separate programs, one of them in 50-digit arithmetic. Some may overlap with
+> requests that are already pending.
+> Best regards, [name]
 
 ## Friedman's Packing Center
 E-mail with a picture in the same orientation, colour, pixel size, file type and name as the one it replaces, the side or radius to
