@@ -20,9 +20,11 @@ takes this kind of paper. Nothing has been submitted or sent so far.
 | 3 | Most short Gaia orbits with brown-dwarf masses around dwarf stars are not real | `rv_first/note.pdf` | **New text and PDF (24 Dec).** Read it and check the numbers. Two of its three tests were repeated with separate code; the repeat of the third is still open. The October rule of RNAAS does not clearly cover it, so ask the editors first |
 | 4 | Gaia masses for TESS candidates | `toi_orbits/note.pdf` | On hold. Most of its results were reported earlier by others |
 
-## New projects (started 24 Dec, no results yet)
-`doubles/` double stars, `clusters/` star clusters, `dwarfs/` dwarf galaxies, `vsx/` variable stars, `packings/` and
-`tables/` maths records, `ca_ships/` moving patterns in cellular automata.
+## New projects (stopped on 24 Dec, nothing verified yet)
+- **`packings/` circle packing records: the best lead.** 34 short test runs gave 30 values above the listed ones. Not verified: a rate this high can also mean an error. The packings are in `packings/unverified/`.
+- **`ca_ships/` moving patterns:** a short search listed about 15 speeds that look new or smaller. Not verified. They are in `ca_ships/unverified/`.
+- **Barely started:** `doubles/`, `primes/`, `polyforms/`, `tables/` (its search program fails a control test), `new_species/` (two older name proposals).
+- **Parked:** `clusters/`, `dwarfs/`, `vsx/`.
 
 ## Other material
 | What | Where | Status |

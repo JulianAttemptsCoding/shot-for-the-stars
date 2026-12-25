@@ -1,0 +1,1962 @@
+[
+ {
+  "acc": "GCA_965262695.1",
+  "ncbi_name": "Candidatus Nitrosopumilus sp.",
+  "level": "Complete Genome",
+  "status": "current",
+  "date": "2025-04-24",
+  "method": "various",
+  "bioproject": "PRJEB88471",
+  "coverage": "45",
+  "n50": 1588109,
+  "contigs": 1,
+  "size": "1588109",
+  "submitter": "WELLCOME SANGER INSTITUTE",
+  "chain": [
+   [
+    "SAMEA117994253",
+    "b6ab8db1-e288-4189-af5a-9604fbca7118",
+    {
+     "GAL": "University of California",
+     "assembly software": "metaMDBG (version 0.3)",
+     "binning software": "MAGScoT (version 1.0.0); MetaBat (version 2.15); MaxBin (version 2.2.7)",
+     "broad-scale environmental context": "aquatic biome",
+     "collecting institution": "ICMAN-CSIC",
+     "collection date": "2022-09-19T13:00:00",
+     "completeness score": "100",
+     "completeness software": "checkM (version 1.2.2); checkM_DB (release 2015-01-16)",
+     "contamination score": "0.97",
+     "environmental medium": "adult jellyfish tissue",
+     "geographic location (country and/or sea)": "Spain",
+     "geographic location (latitude)": "36.53",
+     "geographic location (longitude)": "-6.21",
+     "geographic location (region and locality)": "C\u221a\u00c5DIZ | PUERTO REAL | ICMAN-CSIC",
+     "habitat": "LABORATORY",
+     "host scientific name": "Cotylorhiza tuberculata",
+     "isolation_source": "Jellyfish: Cotylorhiza tuberculata",
+     "local environmental context": "marine biome",
+     "organism": "Nitrosopumilus sp.",
+     "project name": "ASG",
+     "sample derived from": "SAMEA117994215",
+     "sequencing method": "Pacbio Sequel II",
+     "specimen_voucher": "NOT_COLLECTED",
+     "tolid": "jsCotTube1.Nitrosopumilus_sp_1"
+    }
+   ],
+   [
+    "SAMEA117994215",
+    "b4381b3b-09ce-4cd9-ad12-3c4ea1bdf736",
+    {
+     "GAL": "University of California",
+     "broad-scale environmental context": "aquatic biome",
+     "collecting institution": "ICMAN-CSIC",
+     "collection date": "2022-09-19T13:00:00",
+     "environmental medium": "adult jellyfish tissue",
+     "geographic location (country and/or sea)": "Spain",
+     "geographic location (latitude)": "36.53",
+     "geographic location (longitude)": "-6.21",
+     "geographic location (region and locality)": "C\u221a\u00c5DIZ | PUERTO REAL | ICMAN-CSIC",
+     "habitat": "LABORATORY",
+     "host scientific name": "Cotylorhiza tuberculata",
+     "local environmental context": "marine biome",
+     "organism": "jellyfish metagenome",
+     "project name": "ASG",
+     "sample derived from": "SAMEA114771553",
+     "specimen_voucher": "NOT_COLLECTED",
+     "tolid": "jsCotTube1.metagenome"
+    }
+   ],
+   [
+    "SAMEA114771553",
+    "656858da16017b9c9b268064",
+    {
+     "GAL": "University of California",
+     "collecting institution": "ICMAN-CSIC",
+     "collection date": "2022-09-19T13:00:00",
+     "geographic location (country and/or sea)": "Spain",
+     "geographic location (latitude)": "36.532159",
+     "geographic location (longitude)": "-6.21022",
+     "geographic location (region and locality)": "C\u221a\u00c5DIZ | PUERTO REAL | ICMAN-CSIC",
+     "habitat": "LABORATORY",
+     "organism": "Cotylorhiza tuberculata",
+     "project name": "ASG",
+     "specimen_voucher": "NOT_COLLECTED",
+     "tolid": "jsCotTube1"
+    }
+   ]
+  ],
+  "gtdb_now": "d__Archaea; p__Thermoproteota; c__Nitrososphaeria; o__Nitrososphaerales; f__Nitrosopumilaceae; g__Nitrosopumilus; s__Nitrosopumilus sp965262695",
+  "ssu_count": "1",
+  "lsu_23s_count": "1",
+  "lsu_5s_count": "1",
+  "trna_aa_count": "19",
+  "checkm2_completeness": 99.51,
+  "checkm2_contamination": 0.04,
+  "ambiguous_bases": "0",
+  "coding_density": 91.88279897664457,
+  "protein_count": "1911",
+  "gc_percentage": 33.87582338491879,
+  "genome_size": "1588109",
+  "near": [
+   [
+    0.025,
+    "Nitrosopumilus piranensis",
+    "GCA_000875775",
+    "type strain of species"
+   ],
+   [
+    0.027,
+    "Nitrosopumilus maritimus",
+    "GCA_000018465",
+    "type strain of species"
+   ],
+   [
+    0.031,
+    "Nitrosopumilus koreensis",
+    "GCA_000299365",
+    "type strain of species"
+   ],
+   [
+    0.107,
+    "Nitrosopumilus brisbanensis",
+    "GCA_038152885",
+    "type strain of species"
+   ]
+  ],
+  "cluster_n": 1,
+  "members": [
+   [
+    "GCF_965262695.1",
+    "none",
+    "none"
+   ]
+  ]
+ },
+ {
+  "acc": "GCA_965263415.1",
+  "ncbi_name": "Candidatus Nitrosopumilus sp.",
+  "level": "Chromosome",
+  "status": "current",
+  "date": "2025-04-26",
+  "method": "various",
+  "bioproject": "PRJEB88471",
+  "coverage": "44",
+  "n50": 1642448,
+  "contigs": 3,
+  "size": "1723528",
+  "submitter": "WELLCOME SANGER INSTITUTE",
+  "chain": [
+   [
+    "SAMEA117994254",
+    "a7174fe6-efbc-48e7-936d-e4c6e82819a1",
+    {
+     "GAL": "University of California",
+     "assembly software": "metaMDBG (version 0.3)",
+     "binning software": "MAGScoT (version 1.0.0); MetaBat (version 2.15); MaxBin (version 2.2.7)",
+     "broad-scale environmental context": "aquatic biome",
+     "collecting institution": "ICMAN-CSIC",
+     "collection date": "2022-09-19T13:00:00",
+     "completeness score": "100",
+     "completeness software": "checkM (version 1.2.2); checkM_DB (release 2015-01-16)",
+     "contamination score": "0.97",
+     "environmental medium": "adult jellyfish tissue",
+     "geographic location (country and/or sea)": "Spain",
+     "geographic location (latitude)": "36.53",
+     "geographic location (longitude)": "-6.21",
+     "geographic location (region and locality)": "C\u221a\u00c5DIZ | PUERTO REAL | ICMAN-CSIC",
+     "habitat": "LABORATORY",
+     "host scientific name": "Cotylorhiza tuberculata",
+     "isolation_source": "Jellyfish: Cotylorhiza tuberculata",
+     "local environmental context": "marine biome",
+     "organism": "Nitrosopumilus sp.",
+     "project name": "ASG",
+     "sample derived from": "SAMEA117994215",
+     "sequencing method": "Pacbio Sequel II",
+     "specimen_voucher": "NOT_COLLECTED",
+     "tolid": "jsCotTube1.Nitrosopumilus_sp_2"
+    }
+   ],
+   [
+    "SAMEA117994215",
+    "b4381b3b-09ce-4cd9-ad12-3c4ea1bdf736",
+    {
+     "GAL": "University of California",
+     "broad-scale environmental context": "aquatic biome",
+     "collecting institution": "ICMAN-CSIC",
+     "collection date": "2022-09-19T13:00:00",
+     "environmental medium": "adult jellyfish tissue",
+     "geographic location (country and/or sea)": "Spain",
+     "geographic location (latitude)": "36.53",
+     "geographic location (longitude)": "-6.21",
+     "geographic location (region and locality)": "C\u221a\u00c5DIZ | PUERTO REAL | ICMAN-CSIC",
+     "habitat": "LABORATORY",
+     "host scientific name": "Cotylorhiza tuberculata",
+     "local environmental context": "marine biome",
+     "organism": "jellyfish metagenome",
+     "project name": "ASG",
+     "sample derived from": "SAMEA114771553",
+     "specimen_voucher": "NOT_COLLECTED",
+     "tolid": "jsCotTube1.metagenome"
+    }
+   ],
+   [
+    "SAMEA114771553",
+    "656858da16017b9c9b268064",
+    {
+     "GAL": "University of California",
+     "collecting institution": "ICMAN-CSIC",
+     "collection date": "2022-09-19T13:00:00",
+     "geographic location (country and/or sea)": "Spain",
+     "geographic location (latitude)": "36.532159",
+     "geographic location (longitude)": "-6.21022",
+     "geographic location (region and locality)": "C\u221a\u00c5DIZ | PUERTO REAL | ICMAN-CSIC",
+     "habitat": "LABORATORY",
+     "organism": "Cotylorhiza tuberculata",
+     "project name": "ASG",
+     "specimen_voucher": "NOT_COLLECTED",
+     "tolid": "jsCotTube1"
+    }
+   ]
+  ],
+  "gtdb_now": "d__Archaea; p__Thermoproteota; c__Nitrososphaeria; o__Nitrososphaerales; f__Nitrosopumilaceae; g__Nitrosopumilus; s__Nitrosopumilus sp965263415",
+  "ssu_count": "1",
+  "lsu_23s_count": "1",
+  "lsu_5s_count": "1",
+  "trna_aa_count": "19",
+  "checkm2_completeness": 99.61,
+  "checkm2_contamination": 0.02,
+  "ambiguous_bases": "0",
+  "coding_density": 91.22776073263678,
+  "protein_count": "2068",
+  "gc_percentage": 33.75895256706013,
+  "genome_size": "1723528",
+  "near": [
+   [
+    0.014,
+    "Nitrosopumilus maritimus",
+    "GCA_000018465",
+    "type strain of species"
+   ],
+   [
+    0.041,
+    "Nitrosopumilus piranensis",
+    "GCA_000875775",
+    "type strain of species"
+   ],
+   [
+    0.047,
+    "Nitrosopumilus koreensis",
+    "GCA_000299365",
+    "type strain of species"
+   ],
+   [
+    0.123,
+    "Nitrosopumilus brisbanensis",
+    "GCA_038152885",
+    "type strain of species"
+   ]
+  ],
+  "cluster_n": 1,
+  "members": [
+   [
+    "GCF_965263415.1",
+    "none",
+    "none"
+   ]
+  ]
+ },
+ {
+  "acc": "GCA_965223805.1",
+  "ncbi_name": "Nitrosarchaeum sp.",
+  "level": "Complete Genome",
+  "status": "current",
+  "date": "2025-03-20",
+  "method": "various",
+  "bioproject": "PRJEB85507",
+  "coverage": "1455",
+  "n50": 2159759,
+  "contigs": 1,
+  "size": "2159759",
+  "submitter": "WELLCOME SANGER INSTITUTE",
+  "chain": [
+   [
+    "SAMEA115926046",
+    "6c44fd2d-09a9-4874-8e7b-1c6d34cb83b8",
+    {
+     "GAL": "Queen Mary University of London",
+     "assembly software": "metaMDBG (version 0.3)",
+     "binning software": "MAGScoT (version 1.0.0); MetaBat (version 2.15); bin3C (version 0.3.3); MaxBin (version 2.2.7)",
+     "broad-scale environmental context": "aquatic biome",
+     "collecting institution": "former Smithsonian Institute",
+     "collection date": "2021-07-01",
+     "completeness score": "99.51",
+     "completeness software": "checkM (version 1.2.2); checkM_DB (release 2015-01-16)",
+     "contamination score": "0.0",
+     "environmental medium": "adult annelid tissue",
+     "geographic location (country and/or sea)": "USA",
+     "geographic location (latitude)": "27.46",
+     "geographic location (longitude)": "-80.31",
+     "geographic location (region and locality)": "FLORIDA | FORT PIERCE | INDIAN LAGOON | MANGROOVE",
+     "habitat": "between rock and dead oyster bed crevices",
+     "host scientific name": "Themiste lageniformis",
+     "isolation_source": "Annelid: Themiste lageniformis",
+     "local environmental context": "marine biome",
+     "organism": "Nitrosarchaeum sp.",
+     "project name": "ASG",
+     "sample derived from": "SAMEA115925830",
+     "sequencing method": "Pacbio Sequel II",
+     "specimen_voucher": "NOT_PROVIDED",
+     "tolid": "wgTheLage1.Nitrosarchaeum_sp_5"
+    }
+   ],
+   [
+    "SAMEA115925830",
+    "16a246f7-85ed-4040-9df1-5e3c998c4917",
+    {
+     "GAL": "Queen Mary University of London",
+     "broad-scale environmental context": "aquatic biome",
+     "collecting institution": "former Smithsonian Institute",
+     "collection date": "2021-07-01",
+     "environmental medium": "adult annelid tissue",
+     "geographic location (country and/or sea)": "USA",
+     "geographic location (latitude)": "27.46",
+     "geographic location (longitude)": "-80.31",
+     "geographic location (region and locality)": "FLORIDA | FORT PIERCE | INDIAN LAGOON | MANGROOVE",
+     "habitat": "between rock and dead oyster bed crevices",
+     "host scientific name": "Themiste lageniformis",
+     "local environmental context": "marine biome",
+     "organism": "annelid metagenome",
+     "project name": "ASG",
+     "sample derived from": "SAMEA112769072",
+     "specimen_voucher": "NOT_PROVIDED",
+     "tolid": "wgTheLage1.metagenome"
+    }
+   ],
+   [
+    "SAMEA112769072",
+    "640ede067d0ca3bcb5332de4",
+    {
+     "GAL": "Queen Mary University of London",
+     "collecting institution": "former Smithsonian Institute",
+     "collection date": "2021-07-01",
+     "geographic location (country and/or sea)": "USA",
+     "geographic location (latitude)": "27.460289",
+     "geographic location (longitude)": "-80.311477",
+     "geographic location (region and locality)": "FLORIDA | FORT PIERCE | INDIAN LAGOON | MANGROOVE",
+     "habitat": "between rock and dead oyster bed crevices",
+     "organism": "Themiste lageniformis",
+     "project name": "ASG",
+     "specimen_voucher": "NOT_PROVIDED",
+     "tolid": "wgTheLage1"
+    }
+   ]
+  ],
+  "gtdb_now": "d__Archaea; p__Thermoproteota; c__Nitrososphaeria; o__Nitrososphaerales; f__Nitrosopumilaceae; g__HKST03; s__HKST03 sp965223805",
+  "ssu_count": "1",
+  "lsu_23s_count": "1",
+  "lsu_5s_count": "1",
+  "trna_aa_count": "19",
+  "checkm2_completeness": 99.98,
+  "checkm2_contamination": 0.11,
+  "ambiguous_bases": "0",
+  "coding_density": 85.50278063432077,
+  "protein_count": "2635",
+  "gc_percentage": 34.01356355037761,
+  "genome_size": "2159759",
+  "near": [
+   [
+    0.142,
+    "Nitrosopumilus piranensis",
+    "GCA_000875775",
+    "type strain of species"
+   ],
+   [
+    0.143,
+    "Nitrosarchaeum limnae",
+    "GCA_000204585",
+    "type strain of species"
+   ],
+   [
+    0.153,
+    "Nitrosomaritimum aestuarii",
+    "GCA_013867335",
+    "type strain of species"
+   ],
+   [
+    0.155,
+    "Nitrosopumilus koreensis",
+    "GCA_000299365",
+    "type strain of species"
+   ]
+  ],
+  "cluster_n": 1,
+  "members": [
+   [
+    "GCA_965223805.1",
+    "none",
+    "none"
+   ]
+  ]
+ },
+ {
+  "acc": "GCA_965223865.1",
+  "ncbi_name": "Nitrosarchaeum sp.",
+  "level": "Chromosome",
+  "status": "current",
+  "date": "2025-03-23",
+  "method": "various",
+  "bioproject": "PRJEB85507",
+  "coverage": "343",
+  "n50": 1985365,
+  "contigs": 4,
+  "size": "2012789",
+  "submitter": "WELLCOME SANGER INSTITUTE",
+  "chain": [
+   [
+    "SAMEA115926045",
+    "551d757b-9719-43ce-af74-18e6fc1aa08f",
+    {
+     "GAL": "Queen Mary University of London",
+     "assembly software": "metaMDBG (version 0.3)",
+     "binning software": "MAGScoT (version 1.0.0); MetaBat (version 2.15); bin3C (version 0.3.3); MaxBin (version 2.2.7)",
+     "broad-scale environmental context": "aquatic biome",
+     "collecting institution": "former Smithsonian Institute",
+     "collection date": "2021-07-01",
+     "completeness score": "100",
+     "completeness software": "checkM (version 1.2.2); checkM_DB (release 2015-01-16)",
+     "contamination score": "0.0",
+     "environmental medium": "adult annelid tissue",
+     "geographic location (country and/or sea)": "USA",
+     "geographic location (latitude)": "27.46",
+     "geographic location (longitude)": "-80.31",
+     "geographic location (region and locality)": "FLORIDA | FORT PIERCE | INDIAN LAGOON | MANGROOVE",
+     "habitat": "between rock and dead oyster bed crevices",
+     "host scientific name": "Themiste lageniformis",
+     "isolation_source": "Annelid: Themiste lageniformis",
+     "local environmental context": "marine biome",
+     "organism": "Nitrosarchaeum sp.",
+     "project name": "ASG",
+     "sample derived from": "SAMEA115925830",
+     "sequencing method": "Pacbio Sequel II",
+     "specimen_voucher": "NOT_PROVIDED",
+     "tolid": "wgTheLage1.Nitrosarchaeum_sp_1"
+    }
+   ],
+   [
+    "SAMEA115925830",
+    "16a246f7-85ed-4040-9df1-5e3c998c4917",
+    {
+     "GAL": "Queen Mary University of London",
+     "broad-scale environmental context": "aquatic biome",
+     "collecting institution": "former Smithsonian Institute",
+     "collection date": "2021-07-01",
+     "environmental medium": "adult annelid tissue",
+     "geographic location (country and/or sea)": "USA",
+     "geographic location (latitude)": "27.46",
+     "geographic location (longitude)": "-80.31",
+     "geographic location (region and locality)": "FLORIDA | FORT PIERCE | INDIAN LAGOON | MANGROOVE",
+     "habitat": "between rock and dead oyster bed crevices",
+     "host scientific name": "Themiste lageniformis",
+     "local environmental context": "marine biome",
+     "organism": "annelid metagenome",
+     "project name": "ASG",
+     "sample derived from": "SAMEA112769072",
+     "specimen_voucher": "NOT_PROVIDED",
+     "tolid": "wgTheLage1.metagenome"
+    }
+   ],
+   [
+    "SAMEA112769072",
+    "640ede067d0ca3bcb5332de4",
+    {
+     "GAL": "Queen Mary University of London",
+     "collecting institution": "former Smithsonian Institute",
+     "collection date": "2021-07-01",
+     "geographic location (country and/or sea)": "USA",
+     "geographic location (latitude)": "27.460289",
+     "geographic location (longitude)": "-80.311477",
+     "geographic location (region and locality)": "FLORIDA | FORT PIERCE | INDIAN LAGOON | MANGROOVE",
+     "habitat": "between rock and dead oyster bed crevices",
+     "organism": "Themiste lageniformis",
+     "project name": "ASG",
+     "specimen_voucher": "NOT_PROVIDED",
+     "tolid": "wgTheLage1"
+    }
+   ]
+  ],
+  "gtdb_now": "d__Archaea; p__Thermoproteota; c__Nitrososphaeria; o__Nitrososphaerales; f__Nitrosopumilaceae; g__HKST03; s__HKST03 sp965223865",
+  "ssu_count": "1",
+  "lsu_23s_count": "1",
+  "lsu_5s_count": "1",
+  "trna_aa_count": "19",
+  "checkm2_completeness": 99.98,
+  "checkm2_contamination": 0.56,
+  "ambiguous_bases": "0",
+  "coding_density": 85.32866584624618,
+  "protein_count": "2476",
+  "gc_percentage": 34.06601486792704,
+  "genome_size": "2012789",
+  "near": [
+   [
+    0.142,
+    "Nitrosopumilus piranensis",
+    "GCA_000875775",
+    "type strain of species"
+   ],
+   [
+    0.143,
+    "Nitrosarchaeum limnae",
+    "GCA_000204585",
+    "type strain of species"
+   ],
+   [
+    0.153,
+    "Nitrosomaritimum aestuarii",
+    "GCA_013867335",
+    "type strain of species"
+   ],
+   [
+    0.155,
+    "Nitrosopumilus koreensis",
+    "GCA_000299365",
+    "type strain of species"
+   ]
+  ],
+  "cluster_n": 1,
+  "members": [
+   [
+    "GCA_965223865.1",
+    "none",
+    "none"
+   ]
+  ]
+ },
+ {
+  "acc": "GCA_965248185.1",
+  "ncbi_name": "Candidatus Nitrosopumilus sp.",
+  "level": "Complete Genome",
+  "status": "current",
+  "date": "2025-04-16",
+  "method": "various",
+  "bioproject": "PRJEB87740",
+  "coverage": "19",
+  "n50": 1892032,
+  "contigs": 1,
+  "size": "1892032",
+  "submitter": "WELLCOME SANGER INSTITUTE",
+  "chain": [
+   [
+    "SAMEA117929622",
+    "1ff4eb3d-b9ef-4315-8156-e0ce16ae0cce",
+    {
+     "GAL": "Queen Mary University of London",
+     "assembly software": "metaMDBG (version 0.3)",
+     "binning software": "MAGScoT (version 1.0.0); MetaBat (version 2.15); bin3C (version 0.3.3); MaxBin (version 2.2.7)",
+     "broad-scale environmental context": "aquatic biome",
+     "collecting institution": "SCRIPPS INSTITUTION OF OCEANOGRAPHY AT THE UNIVERSITY OF CALIFORNIA SAN DIEGO",
+     "collection date": "2022-02-05",
+     "completeness score": "100",
+     "completeness software": "checkM (version 1.2.2); checkM_DB (release 2015-01-16)",
+     "contamination score": "0.97",
+     "environmental medium": "adult annelid tissue",
+     "geographic location (country and/or sea)": "USA",
+     "geographic location (latitude)": "32.66",
+     "geographic location (longitude)": "-117.37",
+     "geographic location (region and locality)": "California | offshore San Diego",
+     "habitat": "seafloor",
+     "host scientific name": "Aphrodita longipalpa",
+     "isolation_source": "Annelid: Aphrodita longipalpa",
+     "local environmental context": "marine benthic biome",
+     "organism": "Nitrosopumilus sp.",
+     "project name": "ASG",
+     "sample derived from": "SAMEA117929550",
+     "sequencing method": "Pacbio Sequel II",
+     "specimen_voucher": "NOT_APPLICABLE",
+     "tolid": "wpAphLong1.Nitrosopumilus_sp_1"
+    }
+   ],
+   [
+    "SAMEA117929550",
+    "b58d2757-0b56-40eb-9b8e-89cd27e8c6ba",
+    {
+     "GAL": "Queen Mary University of London",
+     "broad-scale environmental context": "aquatic biome",
+     "collecting institution": "SCRIPPS INSTITUTION OF OCEANOGRAPHY AT THE UNIVERSITY OF CALIFORNIA SAN DIEGO",
+     "collection date": "2022-02-05",
+     "environmental medium": "adult annelid tissue",
+     "geographic location (country and/or sea)": "USA",
+     "geographic location (latitude)": "32.66",
+     "geographic location (longitude)": "-117.37",
+     "geographic location (region and locality)": "California | offshore San Diego",
+     "habitat": "seafloor",
+     "host scientific name": "Aphrodita longipalpa",
+     "local environmental context": "marine benthic biome",
+     "organism": "annelid metagenome",
+     "project name": "ASG",
+     "sample derived from": "SAMEA111322516",
+     "specimen_voucher": "NOT_APPLICABLE",
+     "tolid": "wpAphLong1.metagenome"
+    }
+   ],
+   [
+    "SAMEA111322516",
+    "6315fcda4805ffc825569b3e",
+    {
+     "GAL": "Queen Mary University of London",
+     "collecting institution": "SCRIPPS INSTITUTION OF OCEANOGRAPHY AT THE UNIVERSITY OF CALIFORNIA SAN DIEGO",
+     "collection date": "2022-02-05",
+     "geographic location (country and/or sea)": "USA",
+     "geographic location (latitude)": "32.6617",
+     "geographic location (longitude)": "-117.3684",
+     "geographic location (region and locality)": "California | offshore San Diego",
+     "habitat": "seafloor",
+     "organism": "Aphrodita longipalpa",
+     "project name": "ASG",
+     "tolid": "wpAphLong1"
+    }
+   ]
+  ],
+  "gtdb_now": "d__Archaea; p__Thermoproteota; c__Nitrososphaeria; o__Nitrososphaerales; f__Nitrosopumilaceae; g__Nitrosopumilus; s__Nitrosopumilus sp965248185",
+  "ssu_count": "1",
+  "lsu_23s_count": "1",
+  "lsu_5s_count": "1",
+  "trna_aa_count": "19",
+  "checkm2_completeness": 98.93,
+  "checkm2_contamination": 0.57,
+  "ambiguous_bases": "0",
+  "coding_density": 85.97713992152353,
+  "protein_count": "2327",
+  "gc_percentage": 36.822527314548594,
+  "genome_size": "1892032",
+  "near": [
+   [
+    0.101,
+    "Nitrosopumilus cobalaminigenes",
+    "GCA_013407145",
+    "type strain of species"
+   ],
+   [
+    0.111,
+    "Nitrosopumilus sediminis",
+    "GCA_000299395",
+    "type strain of species"
+   ],
+   [
+    0.117,
+    "Nitrosopumilus oxyclinae",
+    "GCA_013407165",
+    "type strain of species"
+   ],
+   [
+    0.135,
+    "Nitrosopumilus salarius",
+    "GCA_000242875",
+    "type strain of species"
+   ]
+  ],
+  "cluster_n": 1,
+  "members": [
+   [
+    "GCA_965248185.1",
+    "none",
+    "none"
+   ]
+  ]
+ },
+ {
+  "acc": "GCA_963666025.1",
+  "ncbi_name": "uncultured Methanobacterium sp.",
+  "level": "Complete Genome",
+  "status": "current",
+  "date": "2023-11-17",
+  "method": "various",
+  "bioproject": "PRJEB66947",
+  "coverage": "17",
+  "n50": 2946973,
+  "contigs": 1,
+  "size": "2946973",
+  "submitter": "WELLCOME SANGER INSTITUTE",
+  "chain": [
+   [
+    "SAMEA114301966",
+    "3f2017ab-9e69-417f-80a5-32741c1572f8",
+    {
+     "GAL": "University of British Columbia",
+     "assembly software": "metaMDBG",
+     "binning software": "MAGScoT (version 1.0.0); MetaBat (version 2.15-15-gd6ea400); bin3C (version 0.3.3); MaxBin (version 2.7); MetaTOR",
+     "broad-scale environmental context": "aquatic biome",
+     "collecting institution": "CHARLES UNIVERSITY",
+     "collection date": "2021-09-17",
+     "completeness score": "98.93",
+     "completeness software": "checkM (version 1.2.1); checkM_DB (release 2015-01-16)",
+     "contamination score": "0.0",
+     "environmental medium": "ciliate culture",
+     "geographic location (country and/or sea)": "USA",
+     "geographic location (latitude)": "41.49",
+     "geographic location (longitude)": "-71.422",
+     "geographic location (region and locality)": "RHODE ISLAND | NARRAGANSETT | UNIVERSITY OF RHODE ISLAND",
+     "habitat": "freshwater pond sediment",
+     "host scientific name": "Heterometopus palaeformis",
+     "isolation_source": "Ciliate: Heterometopus palaeformis",
+     "local environmental context": "small freshwater lake biome",
+     "organism": "uncultured Methanobacterium sp.",
+     "project name": "ASG",
+     "sample derived from": "SAMEA114301908",
+     "sequencing method": "Pacbio Sequel II",
+     "specimen_voucher": "NOT PROVIDED",
+     "tolid": "piHetPala1.Methanobacterium_sp_2"
+    }
+   ],
+   [
+    "SAMEA114301908",
+    "5e22263e-f6b6-4a08-a7ca-63b89df04a4e",
+    {
+     "GAL": "University of British Columbia",
+     "broad-scale environmental context": "aquatic biome",
+     "collecting institution": "CHARLES UNIVERSITY",
+     "collection date": "2021-09-17",
+     "environmental medium": "ciliate culture",
+     "geographic location (country and/or sea)": "USA",
+     "geographic location (latitude)": "41.49",
+     "geographic location (longitude)": "-71.422",
+     "geographic location (region and locality)": "RHODE ISLAND | NARRAGANSETT | UNIVERSITY OF RHODE ISLAND",
+     "habitat": "freshwater pond sediment",
+     "host scientific name": "Heterometopus palaeformis",
+     "local environmental context": "small freshwater lake biome",
+     "organism": "ciliate metagenome",
+     "project name": "ASG",
+     "sample derived from": "SAMEA111454470",
+     "specimen_voucher": "NOT PROVIDED",
+     "tolid": "piHetPala1.metagenome"
+    }
+   ],
+   [
+    "SAMEA111454470",
+    "634568bc9caa18ee18d767b0",
+    {
+     "GAL": "University of British Columbia",
+     "collecting institution": "CHARLES UNIVERSITY",
+     "collection date": "2021-09-17",
+     "geographic location (country and/or sea)": "USA",
+     "geographic location (latitude)": "41.493056",
+     "geographic location (longitude)": "-71.422",
+     "geographic location (region and locality)": "RHODE ISLAND | NARRAGANSETT | UNIVERSITY OF RHODE ISLAND",
+     "habitat": "freshwater pond sediment",
+     "organism": "Heterometopus palaeformis",
+     "project name": "ASG",
+     "specimen_voucher": "NOT PROVIDED",
+     "tolid": "piHetPala1"
+    }
+   ]
+  ],
+  "gtdb_now": "d__Archaea; p__Methanobacteriota; c__Methanobacteria; o__Methanobacteriales; f__Methanobacteriaceae; g__Methanobacterium; s__Methanobacterium sp963666025",
+  "ssu_count": "2",
+  "lsu_23s_count": "2",
+  "lsu_5s_count": "3",
+  "trna_aa_count": "19",
+  "checkm2_completeness": 99.81,
+  "checkm2_contamination": 0.41,
+  "ambiguous_bases": "0",
+  "coding_density": 82.3265771352503,
+  "protein_count": "2717",
+  "gc_percentage": 38.28504706354622,
+  "genome_size": "2946973",
+  "near": [
+   [
+    0.019,
+    "Methanobacterium formicicum_A",
+    "GCA_000302455",
+    "not type material"
+   ],
+   [
+    0.044,
+    "Methanobacterium subterraneum",
+    "GCA_002813695",
+    "type strain of species"
+   ],
+   [
+    0.08,
+    "Methanobacterium ferruginis",
+    "GCA_030296715",
+    "type strain of species"
+   ],
+   [
+    0.086,
+    "Methanobacterium formicicum",
+    "GCA_029848115",
+    "type strain of species"
+   ]
+  ],
+  "cluster_n": 1,
+  "members": [
+   [
+    "GCA_963666025.1",
+    "none",
+    "none"
+   ]
+  ]
+ },
+ {
+  "acc": "GCA_963667985.1",
+  "ncbi_name": "uncultured Methanocorpusculum sp.",
+  "level": "Complete Genome",
+  "status": "current",
+  "date": "2023-11-17",
+  "method": "various",
+  "bioproject": "PRJEB67189",
+  "coverage": "18",
+  "n50": 1760986,
+  "contigs": 1,
+  "size": "1760986",
+  "submitter": "WELLCOME SANGER INSTITUTE",
+  "chain": [
+   [
+    "SAMEA114406824",
+    "0282024d-21ef-4c6f-9dc0-f34adc49ac06",
+    {
+     "GAL": "University of British Columbia",
+     "assembly software": "metaMDBG",
+     "binning software": "MAGScoT (version 1.0.0); MetaBat (version 2.15-15-gd6ea400); bin3C (version 0.3.3); MaxBin (version 2.7); MetaTOR",
+     "broad-scale environmental context": "aquatic biome",
+     "collecting institution": "UNIVERSITY OF RHODE ISLAND",
+     "collection date": "2021-10-02",
+     "completeness score": "99.54",
+     "completeness software": "checkM (version 1.2.1); checkM_DB (release 2015-01-16)",
+     "contamination score": "0.33",
+     "environmental medium": "ciliate culture",
+     "geographic location (country and/or sea)": "USA",
+     "geographic location (latitude)": "41.49",
+     "geographic location (longitude)": "-71.42",
+     "geographic location (region and locality)": "RHODE ISLAND | NARRAGANSETT | UNIVERSITY OF RHODE ISLAND",
+     "habitat": "salt marsh sediment",
+     "host scientific name": "Metopus sp. strain SALT15A",
+     "isolation_source": "Ciliate: Metopus sp. strain SALT15A",
+     "local environmental context": "marine salt marsh biome",
+     "organism": "uncultured Methanocorpusculum sp.",
+     "project name": "ASG",
+     "sample derived from": "SAMEA114406788",
+     "sequencing method": "Pacbio Sequel II",
+     "specimen_voucher": "NOT PROVIDED",
+     "tolid": "piMetSpec1.Methanocorpusculum_sp_1"
+    }
+   ],
+   [
+    "SAMEA114406788",
+    "e0c7be06-7fc1-4af0-af16-795a79f780a3",
+    {
+     "GAL": "University of British Columbia",
+     "broad-scale environmental context": "aquatic biome",
+     "collecting institution": "UNIVERSITY OF RHODE ISLAND",
+     "collection date": "2021-10-02",
+     "environmental medium": "ciliate culture",
+     "geographic location (country and/or sea)": "USA",
+     "geographic location (latitude)": "41.49",
+     "geographic location (longitude)": "-71.42",
+     "geographic location (region and locality)": "RHODE ISLAND | NARRAGANSETT | UNIVERSITY OF RHODE ISLAND",
+     "habitat": "salt marsh sediment",
+     "host scientific name": "Metopus sp. strain SALT15A",
+     "local environmental context": "marine salt marsh biome",
+     "organism": "ciliate metagenome",
+     "project name": "ASG",
+     "sample derived from": "SAMEA111454474",
+     "specimen_voucher": "NOT PROVIDED",
+     "tolid": "piMetSpec1.metagenome"
+    }
+   ],
+   [
+    "SAMEA111454474",
+    "634568c09caa18ee18d767b4",
+    {
+     "GAL": "University of British Columbia",
+     "collecting institution": "UNIVERSITY OF RHODE ISLAND",
+     "collection date": "2021-10-02",
+     "geographic location (country and/or sea)": "USA",
+     "geographic location (latitude)": "41.493056",
+     "geographic location (longitude)": "-71.422",
+     "geographic location (region and locality)": "RHODE ISLAND | NARRAGANSETT | UNIVERSITY OF RHODE ISLAND",
+     "habitat": "salt marsh sediment",
+     "organism": "Metopus sp. strain SALT15A",
+     "project name": "ASG",
+     "specimen_voucher": "NOT PROVIDED",
+     "tolid": "piMetSpec1"
+    }
+   ]
+  ],
+  "gtdb_now": "d__Archaea; p__Halobacteriota; c__Methanomicrobia; o__Methanomicrobiales; f__Methanocorpusculaceae; g__Methanocorpusculum; s__Methanocorpusculum sp963667985",
+  "ssu_count": "3",
+  "lsu_23s_count": "3",
+  "lsu_5s_count": "3",
+  "trna_aa_count": "19",
+  "checkm2_completeness": 98.12,
+  "checkm2_contamination": 0.33,
+  "ambiguous_bases": "0",
+  "coding_density": 87.40569203843755,
+  "protein_count": "1931",
+  "gc_percentage": 50.03299288012512,
+  "genome_size": "1760986",
+  "near": [
+   [
+    0.013,
+    "Methanocorpusculum labreanum",
+    "GCA_000015765",
+    "type strain of species"
+   ],
+   [
+    0.045,
+    "Methanocorpusculum parvum",
+    "GCA_002287215",
+    "type strain of species"
+   ],
+   [
+    0.132,
+    "Methanocorpusculum petauri",
+    "GCA_026891975",
+    "not type material"
+   ],
+   [
+    0.133,
+    "Methanocorpusculum faecipullorum",
+    "GCA_018883755",
+    "type strain of species"
+   ]
+  ],
+  "cluster_n": 1,
+  "members": [
+   [
+    "GCA_963667985.1",
+    "none",
+    "none"
+   ]
+  ]
+ },
+ {
+  "acc": "GCA_963676235.1",
+  "ncbi_name": "Candidatus Methanomethylophilaceae archaeon",
+  "level": "Complete Genome",
+  "status": "current",
+  "date": "2023-11-18",
+  "method": "various",
+  "bioproject": "PRJEB69759",
+  "coverage": "12",
+  "n50": 1656407,
+  "contigs": 1,
+  "size": "1656407",
+  "submitter": "WELLCOME SANGER INSTITUTE",
+  "chain": [
+   [
+    "SAMEA114407640",
+    "11c15bc4-9f39-4069-9170-00aaf79b19ed",
+    {
+     "GAL": "University of British Columbia",
+     "assembly software": "metaMDBG",
+     "binning software": "MAGScoT (version 1.0.0); MetaBat (version 2.15-15-gd6ea400); bin3C (version 0.3.3); MaxBin (version 2.7); MetaTOR",
+     "broad-scale environmental context": "aquatic biome",
+     "collecting institution": "CHARLES UNIVERSITY",
+     "collection date": "2022-09-02",
+     "completeness score": "99.6",
+     "completeness software": "checkM (version 1.2.1); checkM_DB (release 2015-01-16)",
+     "contamination score": "0.0",
+     "environmental medium": "ciliate culture",
+     "geographic location (country and/or sea)": "USA",
+     "geographic location (latitude)": "41.49",
+     "geographic location (longitude)": "-71.42",
+     "geographic location (region and locality)": "RHODE ISLAND | NARRAGANSETT | UNIVERSITY OF RHODE ISLAND",
+     "habitat": "marine",
+     "host scientific name": "Plagiopyla sp. strain OYSTR",
+     "isolation_source": "Ciliate: Plagiopyla sp. strain OYSTR",
+     "local environmental context": "marine biome",
+     "organism": "Candidatus Methanomethylophilaceae archaeon",
+     "project name": "ASG",
+     "sample derived from": "SAMEA114407608",
+     "sequencing method": "Pacbio Sequel II",
+     "specimen_voucher": "NOT PROVIDED",
+     "tolid": "piPlaSpea1.Candidatus_Methanomethylophilaceae_archaeon_1"
+    }
+   ],
+   [
+    "SAMEA114407608",
+    "2002cabe-a65e-4050-a8de-d3d8ea34da20",
+    {
+     "GAL": "University of British Columbia",
+     "broad-scale environmental context": "aquatic biome",
+     "collecting institution": "CHARLES UNIVERSITY",
+     "collection date": "2022-09-02",
+     "environmental medium": "ciliate culture",
+     "geographic location (country and/or sea)": "USA",
+     "geographic location (latitude)": "41.49",
+     "geographic location (longitude)": "-71.42",
+     "geographic location (region and locality)": "RHODE ISLAND | NARRAGANSETT | UNIVERSITY OF RHODE ISLAND",
+     "habitat": "marine",
+     "host scientific name": "Plagiopyla sp. strain OYSTR",
+     "local environmental context": "marine biome",
+     "organism": "ciliate metagenome",
+     "project name": "ASG",
+     "sample derived from": "SAMEA111454464",
+     "specimen_voucher": "NOT PROVIDED",
+     "tolid": "piPlaSpea1.metagenome"
+    }
+   ],
+   [
+    "SAMEA111454464",
+    "634568b69caa18ee18d767aa",
+    {
+     "GAL": "University of British Columbia",
+     "collecting institution": "CHARLES UNIVERSITY",
+     "collection date": "2022-09-02",
+     "geographic location (country and/or sea)": "USA",
+     "geographic location (latitude)": "41.493056",
+     "geographic location (longitude)": "-71.422",
+     "geographic location (region and locality)": "RHODE ISLAND | NARRAGANSETT | UNIVERSITY OF RHODE ISLAND",
+     "habitat": "marine",
+     "organism": "Plagiopyla sp. strain OYSTR",
+     "project name": "ASG",
+     "specimen_voucher": "NOT PROVIDED",
+     "tolid": "piPlaSpea1"
+    }
+   ]
+  ],
+  "gtdb_now": "d__Archaea; p__Thermoplasmatota; c__Thermoplasmata; o__Methanomassiliicoccales; f__Methanomethylophilaceae; g__JALNYB01; s__JALNYB01 sp963676235",
+  "ssu_count": "1",
+  "lsu_23s_count": "1",
+  "lsu_5s_count": "2",
+  "trna_aa_count": "19",
+  "checkm2_completeness": 99.66,
+  "checkm2_contamination": 0.49,
+  "ambiguous_bases": "0",
+  "coding_density": 88.9976316207309,
+  "protein_count": "1566",
+  "gc_percentage": 42.45943177009032,
+  "genome_size": "1656407",
+  "near": [
+   [
+    0.155,
+    "Methanoplasma porotermitis",
+    "GCA_031290095",
+    "type strain of species"
+   ],
+   [
+    0.16,
+    "Methanogranum gryphiswaldense",
+    "GCA_019262145",
+    "type strain of species"
+   ],
+   [
+    0.163,
+    "Methanoplasma reticulitermitis",
+    "GCA_031287135",
+    "type strain of species"
+   ],
+   [
+    0.171,
+    "Methanoplasma glyptotermitis",
+    "GCA_031267895",
+    "type strain of species"
+   ]
+  ],
+  "cluster_n": 2,
+  "members": [
+   [
+    "GCA_963676235.1",
+    "none",
+    "none"
+   ],
+   [
+    "GCA_965229405.1",
+    "none",
+    "none"
+   ]
+  ]
+ },
+ {
+  "acc": "GCA_963676045.1",
+  "ncbi_name": "uncultured Candidatus Methanogranum sp.",
+  "level": "Complete Genome",
+  "status": "current",
+  "date": "2023-11-18",
+  "method": "various",
+  "bioproject": "PRJEB70030",
+  "coverage": "20",
+  "n50": 1594785,
+  "contigs": 1,
+  "size": "1594785",
+  "submitter": "WELLCOME SANGER INSTITUTE",
+  "chain": [
+   [
+    "SAMEA114409884",
+    "9d90576e-3f35-4afd-8682-ecdb60e67c32",
+    {
+     "GAL": "University of British Columbia",
+     "assembly software": "metaMDBG",
+     "binning software": "MAGScoT (version 1.0.0); MetaBat (version 2.15-15-gd6ea400); bin3C (version 0.3.3); MaxBin (version 2.7); MetaTOR",
+     "broad-scale environmental context": "aquatic biome",
+     "collecting institution": "Department of Biochemistry, University of Cambridge, Cambridge, UK",
+     "collection date": "2022-10-19",
+     "completeness score": "99.6",
+     "completeness software": "checkM (version 1.2.1); checkM_DB (release 2015-01-16)",
+     "contamination score": "0.0",
+     "environmental medium": "ciliate culture",
+     "geographic location (country and/or sea)": "United Kingdom",
+     "geographic location (latitude)": "52.20",
+     "geographic location (longitude)": "0.12",
+     "geographic location (region and locality)": "Cambridge | University of Cambridge | Department of Biochemistry | Hopkins Building",
+     "habitat": "Anoxic culture flask",
+     "host scientific name": "Urostomides striatus",
+     "isolation_source": "Ciliate: Urostomides striatus",
+     "local environmental context": "freshwater biome",
+     "organism": "uncultured Candidatus Methanogranum sp.",
+     "project name": "ASG",
+     "sample derived from": "SAMEA114409786",
+     "sequencing method": "Pacbio Sequel II",
+     "specimen_voucher": "NOT_PROVIDED",
+     "tolid": "piUroStri2.Candidatus_Methanogranum_sp_1"
+    }
+   ],
+   [
+    "SAMEA114409786",
+    "ab319e86-21bb-4a55-aed9-da868c7b7959",
+    {
+     "GAL": "University of British Columbia",
+     "broad-scale environmental context": "aquatic biome",
+     "collecting institution": "Department of Biochemistry, University of Cambridge, Cambridge, UK",
+     "collection date": "2022-10-19",
+     "environmental medium": "ciliate culture",
+     "geographic location (country and/or sea)": "United Kingdom",
+     "geographic location (latitude)": "52.20",
+     "geographic location (longitude)": "0.12",
+     "geographic location (region and locality)": "Cambridge | University of Cambridge | Department of Biochemistry | Hopkins Building",
+     "habitat": "Anoxic culture flask",
+     "host scientific name": "Urostomides striatus",
+     "local environmental context": "freshwater biome",
+     "organism": "ciliate metagenome",
+     "project name": "ASG",
+     "sample derived from": "SAMEA112180380",
+     "specimen_voucher": "NOT_PROVIDED",
+     "tolid": "piUroStri2.metagenome"
+    }
+   ],
+   [
+    "SAMEA112180380",
+    "638726d584c7aacaae0c9f2c",
+    {
+     "GAL": "University of British Columbia",
+     "collecting institution": "Department of Biochemistry, University of Cambridge, Cambridge, UK",
+     "collection date": "2022-10-19",
+     "geographic location (country and/or sea)": "United Kingdom",
+     "geographic location (latitude)": "52.201",
+     "geographic location (longitude)": "0.121",
+     "geographic location (region and locality)": "Cambridge | University of Cambridge | Department of Biochemistry | Hopkins Building",
+     "habitat": "Anoxic culture flask",
+     "organism": "Urostomides striatus",
+     "project name": "ASG",
+     "specimen_voucher": "NOT_PROVIDED",
+     "tolid": "piUroStri2"
+    }
+   ]
+  ],
+  "gtdb_now": "d__Archaea; p__Thermoplasmatota; c__Thermoplasmata; o__Methanomassiliicoccales; f__Methanomethylophilaceae; g__Methanogranum; s__Methanogranum sp963676045",
+  "ssu_count": "1",
+  "lsu_23s_count": "1",
+  "lsu_5s_count": "2",
+  "trna_aa_count": "19",
+  "checkm2_completeness": 99.97,
+  "checkm2_contamination": 0.28,
+  "ambiguous_bases": "0",
+  "coding_density": 91.69731343096404,
+  "protein_count": "1647",
+  "gc_percentage": 46.04451383728841,
+  "genome_size": "1594785",
+  "near": [
+   [
+    0.038,
+    "Methanogranum gryphiswaldense",
+    "GCA_019262145",
+    "type strain of species"
+   ],
+   [
+    0.197,
+    "Methanoplasma porotermitis",
+    "GCA_031290095",
+    "type strain of species"
+   ],
+   [
+    0.206,
+    "Methanoplasma reticulitermitis",
+    "GCA_031287135",
+    "type strain of species"
+   ],
+   [
+    0.214,
+    "Methanoplasma glyptotermitis",
+    "GCA_031267895",
+    "type strain of species"
+   ]
+  ],
+  "cluster_n": 2,
+  "members": [
+   [
+    "GCA_963676045.1",
+    "none",
+    "none"
+   ],
+   [
+    "GCA_963665795.1",
+    "none",
+    "none"
+   ]
+  ]
+ },
+ {
+  "acc": "GCA_963667555.1",
+  "ncbi_name": "uncultured Methanolobus sp.",
+  "level": "Complete Genome",
+  "status": "current",
+  "date": "2023-11-17",
+  "method": "various",
+  "bioproject": "PRJEB69056",
+  "coverage": "31",
+  "n50": 3293617,
+  "contigs": 1,
+  "size": "3293617",
+  "submitter": "WELLCOME SANGER INSTITUTE",
+  "chain": [
+   [
+    "SAMEA114406727",
+    "ac794f53-cb0e-4bbe-a7ce-f3218f4774c6",
+    {
+     "GAL": "University of British Columbia",
+     "assembly software": "metaMDBG",
+     "binning software": "MAGScoT (version 1.0.0); MetaBat (version 2.15-15-gd6ea400); bin3C (version 0.3.3); MaxBin (version 2.7); MetaTOR",
+     "broad-scale environmental context": "aquatic biome",
+     "collecting institution": "UNIVERSITY OF RHODE ISLAND",
+     "collection date": "2021-10-07",
+     "completeness score": "99.67",
+     "completeness software": "checkM (version 1.2.1); checkM_DB (release 2015-01-16)",
+     "contamination score": "0.65",
+     "environmental medium": "ciliate culture",
+     "geographic location (country and/or sea)": "USA",
+     "geographic location (latitude)": "41.49",
+     "geographic location (longitude)": "-71.42",
+     "geographic location (region and locality)": "RHODE ISLAND | NARRAGANSETT | UNIVERSITY OF RHODE ISLAND",
+     "habitat": "salt marsh sediment",
+     "host scientific name": "Metopus strain FRESH26",
+     "isolation_source": "Ciliate: Metopus strain FRESH26",
+     "local environmental context": "marine salt marsh biome",
+     "organism": "uncultured Methanolobus sp.",
+     "project name": "ASG",
+     "sample derived from": "SAMEA114406700",
+     "sequencing method": "Pacbio Sequel II",
+     "specimen_voucher": "NOT PROVIDED",
+     "tolid": "piMetSpea1.Methanolobus_sp_1"
+    }
+   ],
+   [
+    "SAMEA114406700",
+    "8e2f49a2-0249-4a21-9feb-48582945c57c",
+    {
+     "GAL": "University of British Columbia",
+     "broad-scale environmental context": "aquatic biome",
+     "collecting institution": "UNIVERSITY OF RHODE ISLAND",
+     "collection date": "2021-10-07",
+     "environmental medium": "ciliate culture",
+     "geographic location (country and/or sea)": "USA",
+     "geographic location (latitude)": "41.49",
+     "geographic location (longitude)": "-71.42",
+     "geographic location (region and locality)": "RHODE ISLAND | NARRAGANSETT | UNIVERSITY OF RHODE ISLAND",
+     "habitat": "salt marsh sediment",
+     "host scientific name": "Metopus strain FRESH26",
+     "local environmental context": "marine salt marsh biome",
+     "organism": "ciliate metagenome",
+     "project name": "ASG",
+     "sample derived from": "SAMEA111454476",
+     "specimen_voucher": "NOT PROVIDED",
+     "tolid": "piMetSpea1.metagenome"
+    }
+   ],
+   [
+    "SAMEA111454476",
+    "634568c19caa18ee18d767b6",
+    {
+     "GAL": "University of British Columbia",
+     "collecting institution": "UNIVERSITY OF RHODE ISLAND",
+     "collection date": "2021-10-07",
+     "geographic location (country and/or sea)": "USA",
+     "geographic location (latitude)": "41.493056",
+     "geographic location (longitude)": "-71.422",
+     "geographic location (region and locality)": "RHODE ISLAND | NARRAGANSETT | UNIVERSITY OF RHODE ISLAND",
+     "habitat": "salt marsh sediment",
+     "organism": "Metopus sp. strain FRESH26",
+     "project name": "ASG",
+     "specimen_voucher": "NOT PROVIDED",
+     "tolid": "piMetSpea1"
+    }
+   ]
+  ],
+  "gtdb_now": "d__Archaea; p__Halobacteriota; c__Methanosarcinia; o__Methanosarcinales; f__Methanosarcinaceae; g__Methanolobus; s__Methanolobus sp963667555",
+  "ssu_count": "3",
+  "lsu_23s_count": "3",
+  "lsu_5s_count": "3",
+  "trna_aa_count": "19",
+  "checkm2_completeness": 100.0,
+  "checkm2_contamination": 0.22,
+  "ambiguous_bases": "0",
+  "coding_density": 86.87591787387544,
+  "protein_count": "3008",
+  "gc_percentage": 41.11142856015135,
+  "genome_size": "3293617",
+  "near": [
+   [
+    0.025,
+    "Methanolobus sediminis",
+    "GCA_031312595",
+    "type strain of species"
+   ],
+   [
+    0.031,
+    "Methanolobus vulcani",
+    "GCA_900100715",
+    "not type material"
+   ],
+   [
+    0.036,
+    "Methanolobus vulcani_A",
+    "GCA_006546655",
+    "not type material"
+   ],
+   [
+    0.039,
+    "Methanolobus tindarius",
+    "GCA_000504205",
+    "type strain of species"
+   ]
+  ],
+  "cluster_n": 1,
+  "members": [
+   [
+    "GCA_963667555.1",
+    "none",
+    "none"
+   ]
+  ]
+ },
+ {
+  "acc": "GCA_963675495.1",
+  "ncbi_name": "uncultured Methanolobus sp.",
+  "level": "Complete Genome",
+  "status": "current",
+  "date": "2023-11-18",
+  "method": "various",
+  "bioproject": "PRJEB69548",
+  "coverage": "58",
+  "n50": 2874008,
+  "contigs": 1,
+  "size": "2874008",
+  "submitter": "WELLCOME SANGER INSTITUTE",
+  "chain": [
+   [
+    "SAMEA114409186",
+    "56865bd2-6141-42f0-955c-5236203a12ea",
+    {
+     "GAL": "University of British Columbia",
+     "assembly software": "metaMDBG",
+     "binning software": "MAGScoT (version 1.0.0); MetaBat (version 2.15-15-gd6ea400); bin3C (version 0.3.3); MaxBin (version 2.7); MetaTOR",
+     "broad-scale environmental context": "aquatic biome",
+     "collecting institution": "UNIVERSITY OF RHODE ISLAND",
+     "collection date": "2022-09-02",
+     "completeness score": "99.67",
+     "completeness software": "checkM (version 1.2.1); checkM_DB (release 2015-01-16)",
+     "contamination score": "0.0",
+     "environmental medium": "ciliate culture",
+     "geographic location (country and/or sea)": "USA",
+     "geographic location (latitude)": "41.49",
+     "geographic location (longitude)": "-71.42",
+     "geographic location (region and locality)": "RHODE ISLAND | NARRAGANSETT | UNIVERSITY OF RHODE ISLAND",
+     "habitat": "salt marsh sediment",
+     "host scientific name": "Trimyema sp. strain FRESH",
+     "isolation_source": "Ciliate: Trimyema sp. strain FRESH",
+     "local environmental context": "marine salt marsh biome",
+     "organism": "uncultured Methanolobus sp.",
+     "project name": "ASG",
+     "sample derived from": "SAMEA114409164",
+     "sequencing method": "Pacbio Sequel II",
+     "specimen_voucher": "NOT PROVIDED",
+     "tolid": "piTriSpea1.Methanolobus_sp_1"
+    }
+   ],
+   [
+    "SAMEA114409164",
+    "89cfa6eb-cfab-40c0-a70b-c740aa60109b",
+    {
+     "GAL": "University of British Columbia",
+     "broad-scale environmental context": "aquatic biome",
+     "collecting institution": "UNIVERSITY OF RHODE ISLAND",
+     "collection date": "2022-09-02",
+     "environmental medium": "ciliate culture",
+     "geographic location (country and/or sea)": "USA",
+     "geographic location (latitude)": "41.49",
+     "geographic location (longitude)": "-71.42",
+     "geographic location (region and locality)": "RHODE ISLAND | NARRAGANSETT | UNIVERSITY OF RHODE ISLAND",
+     "habitat": "salt marsh sediment",
+     "host scientific name": "Trimyema sp. strain FRESH",
+     "local environmental context": "marine salt marsh biome",
+     "organism": "ciliate metagenome",
+     "project name": "ASG",
+     "sample derived from": "SAMEA111454468",
+     "specimen_voucher": "NOT PROVIDED",
+     "tolid": "piTriSpea1.metagenome"
+    }
+   ],
+   [
+    "SAMEA111454468",
+    "634568ba9caa18ee18d767ae",
+    {
+     "GAL": "University of British Columbia",
+     "collecting institution": "UNIVERSITY OF RHODE ISLAND",
+     "collection date": "2022-09-02",
+     "geographic location (country and/or sea)": "USA",
+     "geographic location (latitude)": "41.493056",
+     "geographic location (longitude)": "-71.422",
+     "geographic location (region and locality)": "RHODE ISLAND | NARRAGANSETT | UNIVERSITY OF RHODE ISLAND",
+     "habitat": "salt marsh sediment",
+     "organism": "Trimyema sp. strain FRESH",
+     "project name": "ASG",
+     "specimen_voucher": "NOT PROVIDED",
+     "tolid": "piTriSpea1"
+    }
+   ]
+  ],
+  "gtdb_now": "d__Archaea; p__Halobacteriota; c__Methanosarcinia; o__Methanosarcinales; f__Methanosarcinaceae; g__Methanolobus; s__Methanolobus sp963675495",
+  "ssu_count": "3",
+  "lsu_23s_count": "3",
+  "lsu_5s_count": "3",
+  "trna_aa_count": "19",
+  "checkm2_completeness": 100.0,
+  "checkm2_contamination": 0.16,
+  "ambiguous_bases": "0",
+  "coding_density": 86.6269683313338,
+  "protein_count": "2685",
+  "gc_percentage": 40.54748629788087,
+  "genome_size": "2874008",
+  "near": [
+   [
+    0.054,
+    "Methanolobus mangrovi",
+    "GCA_031312535",
+    "type strain of species"
+   ],
+   [
+    0.089,
+    "Methanolobus profundi",
+    "GCA_900114835",
+    "type strain of species"
+   ],
+   [
+    0.091,
+    "Methanolobus tindarius",
+    "GCA_000504205",
+    "type strain of species"
+   ],
+   [
+    0.104,
+    "Methanolobus vulcani_A",
+    "GCA_006546655",
+    "not type material"
+   ]
+  ],
+  "cluster_n": 1,
+  "members": [
+   [
+    "GCA_963675495.1",
+    "none",
+    "none"
+   ]
+  ]
+ },
+ {
+  "acc": "GCA_963662735.1",
+  "ncbi_name": "uncultured Methanoregula sp.",
+  "level": "Complete Genome",
+  "status": "current",
+  "date": "2023-11-17",
+  "method": "various",
+  "bioproject": "PRJEB67204",
+  "coverage": "58",
+  "n50": 2821257,
+  "contigs": 1,
+  "size": "2821257",
+  "submitter": "WELLCOME SANGER INSTITUTE",
+  "chain": [
+   [
+    "SAMEA114301058",
+    "886132e6-e4d6-41f6-9985-2004ed7f3da7",
+    {
+     "GAL": "University of British Columbia",
+     "assembly software": "metaMDBG",
+     "binning software": "DASTOOL (version 1.1.5); MetaBat (version 2.15-15-gd6ea400); bin3C (version 0.3.3); MaxBin (version 2.7); MetaTOR",
+     "broad-scale environmental context": "aquatic biome",
+     "collecting institution": "Department of Biochemistry, University of Cambridge, Cambridge, UK",
+     "collection date": "2022-09-16",
+     "completeness score": "99.54",
+     "completeness software": "checkM (version 1.2.1); checkM_DB (release 2015-01-16)",
+     "contamination score": "2.29",
+     "environmental medium": "ciliate culture",
+     "geographic location (country and/or sea)": "United Kingdom",
+     "geographic location (latitude)": "52.20",
+     "geographic location (longitude)": "0.121",
+     "geographic location (region and locality)": "Cambridge | University of Cambridge | Department of Biochemistry | Hopkins Building",
+     "habitat": "Anoxic culture flask",
+     "host scientific name": "Cyclidium porcatum",
+     "isolation_source": "Ciliate: Cyclidium porcatum",
+     "local environmental context": "small freshwater lake biome",
+     "organism": "uncultured Methanoregula sp.",
+     "project name": "ASG",
+     "sample derived from": "SAMEA114300906",
+     "sequencing method": "Pacbio Sequel II",
+     "specimen_voucher": "NOT_PROVIDED",
+     "tolid": "piCycPorc2.Methanoregula_sp_3"
+    }
+   ],
+   [
+    "SAMEA114300906",
+    "3e21ef46-1499-435d-ac2e-e98416b99372",
+    {
+     "GAL": "University of British Columbia",
+     "broad-scale environmental context": "aquatic biome",
+     "collecting institution": "Department of Biochemistry, University of Cambridge, Cambridge, UK",
+     "collection date": "2022-09-16",
+     "environmental medium": "ciliate culture",
+     "geographic location (country and/or sea)": "United Kingdom",
+     "geographic location (latitude)": "52.20",
+     "geographic location (longitude)": "0.121",
+     "geographic location (region and locality)": "Cambridge | University of Cambridge | Department of Biochemistry | Hopkins Building",
+     "habitat": "Anoxic culture flask",
+     "host scientific name": "Cyclidium porcatum",
+     "local environmental context": "small freshwater lake biome",
+     "organism": "ciliate metagenome",
+     "project name": "ASG",
+     "sample derived from": "SAMEA112180381",
+     "specimen_voucher": "NOT_PROVIDED",
+     "tolid": "piCycPorc2.metagenome"
+    }
+   ],
+   [
+    "SAMEA112180381",
+    "638726d684c7aacaae0c9f2d",
+    {
+     "GAL": "University of British Columbia",
+     "collecting institution": "Department of Biochemistry, University of Cambridge, Cambridge, UK",
+     "collection date": "2022-09-16",
+     "geographic location (country and/or sea)": "United Kingdom",
+     "geographic location (latitude)": "52.201",
+     "geographic location (longitude)": "0.121",
+     "geographic location (region and locality)": "Cambridge | University of Cambridge | Department of Biochemistry | Hopkins Building",
+     "habitat": "Anoxic culture flask",
+     "organism": "Cyclidium porcatum",
+     "project name": "ASG",
+     "specimen_voucher": "NOT_PROVIDED",
+     "tolid": "piCycPorc2"
+    }
+   ]
+  ],
+  "gtdb_now": "d__Archaea; p__Halobacteriota; c__Methanomicrobia; o__Methanomicrobiales; f__Methanospirillaceae; g__Methanoregula; s__Methanoregula sp963662735",
+  "ssu_count": "1",
+  "lsu_23s_count": "1",
+  "lsu_5s_count": "2",
+  "trna_aa_count": "19",
+  "checkm2_completeness": 99.85,
+  "checkm2_contamination": 0.9,
+  "ambiguous_bases": "0",
+  "coding_density": 86.94245153844545,
+  "protein_count": "2812",
+  "gc_percentage": 53.078184653152825,
+  "genome_size": "2821257",
+  "near": [
+   [
+    0.086,
+    "Methanoregula sp11803u",
+    "GCA_013331015",
+    "not type material"
+   ],
+   [
+    0.136,
+    "Methanoregula formicica",
+    "GCA_000327485",
+    "type strain of species"
+   ],
+   [
+    0.172,
+    "Methanoregula boonei",
+    "GCA_000017625",
+    "type strain of species"
+   ],
+   [
+    0.324,
+    "Methanosphaerula subterraneus",
+    "GCA_052055875",
+    "not type material"
+   ]
+  ],
+  "cluster_n": 1,
+  "members": [
+   [
+    "GCA_963662735.1",
+    "none",
+    "none"
+   ]
+  ]
+ },
+ {
+  "acc": "GCA_963666555.1",
+  "ncbi_name": "Methanothrix sp.",
+  "level": "Complete Genome",
+  "status": "current",
+  "date": "2023-11-17",
+  "method": "various",
+  "bioproject": "PRJEB67204",
+  "coverage": "58",
+  "n50": 3599486,
+  "contigs": 1,
+  "size": "3599486",
+  "submitter": "WELLCOME SANGER INSTITUTE",
+  "chain": [
+   [
+    "SAMEA114301061",
+    "80880379-7421-4bc7-b5fd-f9f5169ec620",
+    {
+     "GAL": "University of British Columbia",
+     "assembly software": "metaMDBG",
+     "binning software": "DASTOOL (version 1.1.5); MetaBat (version 2.15-15-gd6ea400); bin3C (version 0.3.3); MaxBin (version 2.7); MetaTOR",
+     "broad-scale environmental context": "aquatic biome",
+     "collecting institution": "Department of Biochemistry, University of Cambridge, Cambridge, UK",
+     "collection date": "2022-09-16",
+     "completeness score": "98.86",
+     "completeness software": "checkM (version 1.2.1); checkM_DB (release 2015-01-16)",
+     "contamination score": "1.31",
+     "environmental medium": "ciliate culture",
+     "geographic location (country and/or sea)": "United Kingdom",
+     "geographic location (latitude)": "52.20",
+     "geographic location (longitude)": "0.121",
+     "geographic location (region and locality)": "Cambridge | University of Cambridge | Department of Biochemistry | Hopkins Building",
+     "habitat": "Anoxic culture flask",
+     "host scientific name": "Cyclidium porcatum",
+     "isolation_source": "Ciliate: Cyclidium porcatum",
+     "local environmental context": "small freshwater lake biome",
+     "organism": "Methanothrix sp.",
+     "project name": "ASG",
+     "sample derived from": "SAMEA114300906",
+     "sequencing method": "Pacbio Sequel II",
+     "specimen_voucher": "NOT_PROVIDED",
+     "tolid": "piCycPorc2.Methanothrix_sp_2"
+    }
+   ],
+   [
+    "SAMEA114300906",
+    "3e21ef46-1499-435d-ac2e-e98416b99372",
+    {
+     "GAL": "University of British Columbia",
+     "broad-scale environmental context": "aquatic biome",
+     "collecting institution": "Department of Biochemistry, University of Cambridge, Cambridge, UK",
+     "collection date": "2022-09-16",
+     "environmental medium": "ciliate culture",
+     "geographic location (country and/or sea)": "United Kingdom",
+     "geographic location (latitude)": "52.20",
+     "geographic location (longitude)": "0.121",
+     "geographic location (region and locality)": "Cambridge | University of Cambridge | Department of Biochemistry | Hopkins Building",
+     "habitat": "Anoxic culture flask",
+     "host scientific name": "Cyclidium porcatum",
+     "local environmental context": "small freshwater lake biome",
+     "organism": "ciliate metagenome",
+     "project name": "ASG",
+     "sample derived from": "SAMEA112180381",
+     "specimen_voucher": "NOT_PROVIDED",
+     "tolid": "piCycPorc2.metagenome"
+    }
+   ],
+   [
+    "SAMEA112180381",
+    "638726d684c7aacaae0c9f2d",
+    {
+     "GAL": "University of British Columbia",
+     "collecting institution": "Department of Biochemistry, University of Cambridge, Cambridge, UK",
+     "collection date": "2022-09-16",
+     "geographic location (country and/or sea)": "United Kingdom",
+     "geographic location (latitude)": "52.201",
+     "geographic location (longitude)": "0.121",
+     "geographic location (region and locality)": "Cambridge | University of Cambridge | Department of Biochemistry | Hopkins Building",
+     "habitat": "Anoxic culture flask",
+     "organism": "Cyclidium porcatum",
+     "project name": "ASG",
+     "specimen_voucher": "NOT_PROVIDED",
+     "tolid": "piCycPorc2"
+    }
+   ]
+  ],
+  "gtdb_now": "d__Archaea; p__Halobacteriota; c__Methanosarcinia; o__Methanotrichales; f__Methanotrichaceae; g__Methanothrix; s__Methanothrix sp028682845",
+  "ssu_count": "2",
+  "lsu_23s_count": "2",
+  "lsu_5s_count": "2",
+  "trna_aa_count": "19",
+  "checkm2_completeness": 98.92,
+  "checkm2_contamination": 0.87,
+  "ambiguous_bases": "0",
+  "coding_density": 82.77131790483419,
+  "protein_count": "3440",
+  "gc_percentage": 50.94380142053615,
+  "genome_size": "3599486",
+  "near": [
+   [
+    0.136,
+    "Methanothrix soehngenii",
+    "GCA_000204415",
+    "type strain of heterot"
+   ],
+   [
+    0.358,
+    "Methanothrix_B thermoacetophila",
+    "GCA_000014945",
+    "type strain of heterot"
+   ],
+   [
+    0.385,
+    "Methanocrinis harundinaceus",
+    "GCA_000235565",
+    "type strain of species"
+   ],
+   [
+    0.396,
+    "Methanocrinis harundinacea_D",
+    "GCA_001509375",
+    "not type material"
+   ]
+  ],
+  "cluster_n": 3,
+  "members": [
+   [
+    "GCA_028682845.1",
+    "freshwater wetland soil",
+    "USA: Ohio; Old Woman Cree"
+   ],
+   [
+    "GCA_963666555.1",
+    "none",
+    "none"
+   ],
+   [
+    "GCA_963677865.2",
+    "none",
+    "none"
+   ]
+  ]
+ },
+ {
+  "acc": "GCA_963682135.1",
+  "ncbi_name": "Methanothrix sp.",
+  "level": "Complete Genome",
+  "status": "current",
+  "date": "2023-12-05",
+  "method": "various",
+  "bioproject": "PRJEB67204",
+  "coverage": "103",
+  "n50": 3043341,
+  "contigs": 1,
+  "size": "3043341",
+  "submitter": "WELLCOME SANGER INSTITUTE",
+  "chain": [
+   [
+    "SAMEA114301060",
+    "d1628e35-7b52-4540-a147-c2ca1342adce",
+    {
+     "GAL": "University of British Columbia",
+     "assembly software": "metaMDBG",
+     "binning software": "DASTOOL (version 1.1.5); MetaBat (version 2.15-15-gd6ea400); bin3C (version 0.3.3); MaxBin (version 2.7); MetaTOR",
+     "broad-scale environmental context": "aquatic biome",
+     "collecting institution": "Department of Biochemistry, University of Cambridge, Cambridge, UK",
+     "collection date": "2022-09-16",
+     "completeness score": "100",
+     "completeness software": "checkM (version 1.2.1); checkM_DB (release 2015-01-16)",
+     "contamination score": "0.82",
+     "environmental medium": "ciliate culture",
+     "geographic location (country and/or sea)": "United Kingdom",
+     "geographic location (latitude)": "52.20",
+     "geographic location (longitude)": "0.121",
+     "geographic location (region and locality)": "Cambridge | University of Cambridge | Department of Biochemistry | Hopkins Building",
+     "habitat": "Anoxic culture flask",
+     "host scientific name": "Cyclidium porcatum",
+     "isolation_source": "Ciliate: Cyclidium porcatum",
+     "local environmental context": "small freshwater lake biome",
+     "organism": "Methanothrix sp.",
+     "project name": "ASG",
+     "sample derived from": "SAMEA114300906",
+     "sequencing method": "Pacbio Sequel II",
+     "specimen_voucher": "NOT_PROVIDED",
+     "tolid": "piCycPorc2.Methanothrix_sp_1"
+    }
+   ],
+   [
+    "SAMEA114300906",
+    "3e21ef46-1499-435d-ac2e-e98416b99372",
+    {
+     "GAL": "University of British Columbia",
+     "broad-scale environmental context": "aquatic biome",
+     "collecting institution": "Department of Biochemistry, University of Cambridge, Cambridge, UK",
+     "collection date": "2022-09-16",
+     "environmental medium": "ciliate culture",
+     "geographic location (country and/or sea)": "United Kingdom",
+     "geographic location (latitude)": "52.20",
+     "geographic location (longitude)": "0.121",
+     "geographic location (region and locality)": "Cambridge | University of Cambridge | Department of Biochemistry | Hopkins Building",
+     "habitat": "Anoxic culture flask",
+     "host scientific name": "Cyclidium porcatum",
+     "local environmental context": "small freshwater lake biome",
+     "organism": "ciliate metagenome",
+     "project name": "ASG",
+     "sample derived from": "SAMEA112180381",
+     "specimen_voucher": "NOT_PROVIDED",
+     "tolid": "piCycPorc2.metagenome"
+    }
+   ],
+   [
+    "SAMEA112180381",
+    "638726d684c7aacaae0c9f2d",
+    {
+     "GAL": "University of British Columbia",
+     "collecting institution": "Department of Biochemistry, University of Cambridge, Cambridge, UK",
+     "collection date": "2022-09-16",
+     "geographic location (country and/or sea)": "United Kingdom",
+     "geographic location (latitude)": "52.201",
+     "geographic location (longitude)": "0.121",
+     "geographic location (region and locality)": "Cambridge | University of Cambridge | Department of Biochemistry | Hopkins Building",
+     "habitat": "Anoxic culture flask",
+     "organism": "Cyclidium porcatum",
+     "project name": "ASG",
+     "specimen_voucher": "NOT_PROVIDED",
+     "tolid": "piCycPorc2"
+    }
+   ]
+  ],
+  "gtdb_now": "d__Archaea; p__Halobacteriota; c__Methanosarcinia; o__Methanotrichales; f__Methanotrichaceae; g__Methanothrix; s__Methanothrix sp963682135",
+  "ssu_count": "3",
+  "lsu_23s_count": "3",
+  "lsu_5s_count": "3",
+  "trna_aa_count": "19",
+  "checkm2_completeness": 99.87,
+  "checkm2_contamination": 0.8,
+  "ambiguous_bases": "0",
+  "coding_density": 87.93802600497283,
+  "protein_count": "3010",
+  "gc_percentage": 50.13506537716279,
+  "genome_size": "3043341",
+  "near": [
+   [
+    0.113,
+    "Methanothrix soehngenii",
+    "GCA_000204415",
+    "type strain of heterot"
+   ],
+   [
+    0.396,
+    "Methanothrix_B thermoacetophila",
+    "GCA_000014945",
+    "type strain of heterot"
+   ],
+   [
+    0.423,
+    "Methanocrinis harundinaceus",
+    "GCA_000235565",
+    "type strain of species"
+   ],
+   [
+    0.434,
+    "Methanocrinis harundinacea_D",
+    "GCA_001509375",
+    "not type material"
+   ]
+  ],
+  "cluster_n": 2,
+  "members": [
+   [
+    "GCA_963682135.1",
+    "none",
+    "none"
+   ],
+   [
+    "GCA_963678495.1",
+    "none",
+    "none"
+   ]
+  ]
+ },
+ {
+  "acc": "GCA_028279745.1",
+  "ncbi_name": "Candidatus Nanoarchaeia archaeon",
+  "level": "Contig",
+  "status": "current",
+  "date": "2023-01-30",
+  "method": "MegaHIT v. v1.2.9",
+  "bioproject": "PRJNA857095",
+  "coverage": "2311.06",
+  "n50": 1301350,
+  "contigs": 1,
+  "size": "1301350",
+  "submitter": "The University of Melbourne",
+  "chain": [
+   [
+    "SAMN29486670",
+    "Plutea.23a.bin96",
+    {
+     "collection_date": "2020-01",
+     "geo_loc_name": "Australia:Heron Island",
+     "host": "Porites lutea",
+     "isolation_source": "Coral skeleton",
+     "lat_lon": "23.44 S 151.91 E",
+     "organism": "Candidatus Nanoarchaeia archaeon"
+    }
+   ]
+  ],
+  "gtdb_now": "d__Archaea; p__Nanobdellota; c__Nanobdellia; o__Woesearchaeales; f__JANQNC01; g__JANQNC01; s__JANQNC01 sp028279745",
+  "ssu_count": "1",
+  "lsu_23s_count": "1",
+  "lsu_5s_count": "1",
+  "trna_aa_count": "18",
+  "checkm2_completeness": 100.0,
+  "checkm2_contamination": 0.16,
+  "ambiguous_bases": "0",
+  "coding_density": 93.1295961885734,
+  "protein_count": "1452",
+  "gc_percentage": 35.634149152802856,
+  "genome_size": "1301350",
+  "near": [
+   [
+    0.977,
+    "UBA10200 sp10200u",
+    "GCA_013331615",
+    "not type material"
+   ],
+   [
+    0.986,
+    "UBA9989 sp9989u",
+    "GCA_013329045",
+    "not type material"
+   ],
+   [
+    0.998,
+    "UBA12501 sp10192u",
+    "GCA_013331695",
+    "not type material"
+   ],
+   [
+    1.031,
+    "UBA11716 sp9638u",
+    "GCA_013329175",
+    "not type material"
+   ]
+  ],
+  "cluster_n": 1,
+  "members": [
+   [
+    "GCA_028279745.1",
+    "Coral skeleton",
+    "Australia: Heron Island"
+   ]
+  ]
+ }
+]

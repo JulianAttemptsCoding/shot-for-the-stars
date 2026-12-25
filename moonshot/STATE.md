@@ -182,3 +182,10 @@ Shared rules for agents: `.moonshot-local/BRIEF.md`. Heavy jobs go through `.moo
 - **Confirmed at the source:** Dmitriev, Zenodo 25322567, 17 Dec, lists TIC 389013422 (P 39.542 d).
 - **Priority dates are not proven yet:** `priorart/push_times.csv` shows the branch was public from 21 Dec 08:45 UT, but the first logged push that contains the Kepler-1541 and TIC 238067278 results is 25 Dec 02:56 UT. The log may be incomplete. Check before claiming priority over Canli (23 Dec).
 - **Ten agents** were started or resumed at 23:21-23:25 (paper 1 orbits and photometry, paper 2 refit, ca_ships, doubles, tables, packings, polyforms, primes, new_species). Their results are not reviewed.
+
+**24 Dec, 23:34 PST. Stopped at Julian's request: no agents, no jobs, no timers.** To continue, in this order:
+1. Packings: check the values in `packings/unverified/` with a separate program in 50-digit arithmetic and against the live page.
+2. Paper 3: run `rv_first/qa/lead_check_phase.py`, look at the PDF, re-check novelty on the day of submission.
+3. Paper 1: finish `kepler1541/qa/` for Kepler-1541, TIC 238067278 and CTOI 290048573, then rewrite around these three. Settle the public dates first.
+4. Paper 2: credit the four earlier listings, finish the refit in `longp_eb/qa/`, correct the text.
+5. Moving patterns: confirm the finds with a second simulator, then choose names.
