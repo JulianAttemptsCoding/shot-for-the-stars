@@ -146,3 +146,15 @@ Done: published-K validation (toi_orbits/validate_published_K.py, 21 Dec ~16:30 
 - 22 Dec: white-dwarf note cut to 1503 words including references; TOI-5761 panel redrawn from PDCSAP only (`wd_candidates/toi5761_pdcsap.py`). NEXT: (1) check rv_first/NOTE.md numbers against its scripts and its length; (2) SIMBAD when up.
 - 22 Dec: rv_first/NOTE.md verified: every tabulated number reproduces; three text counts changed to the TESS-observed sample (138, 168, 22). About 1,100 words, under the limit. White-dwarf note 1,497 words. NEXT: (1) SIMBAD when up, all notes; (2) bring START_HERE/PUBLISHING into line; (3) final status by 12:30 PST.
 - 22 Dec 11h30: SIMBAD check DONE through mirrors, all stars in notes 1 and 4. TIC 198362901 was already known (SuperWASP EBLM, wrong period); notes corrected; 23 systems remain unlisted. NEXT: final status, stop.
+
+## 24 Dec 2026, evening: new phase (Julian: many subagents, no usage limit, finish the papers, then more projects that carry Julian's name)
+Shared rules for agents: `.moonshot-local/BRIEF.md`. Heavy jobs go through `.moonshot-local/slot.py`. Agents write only in their own folders; the lead commits.
+
+**Open problems found by the novelty re-check on 22 Dec (`priorart/novelty_recheck.py`):**
+- Paper 3 (`rv_first`): Zenodo 25245690 (N. Daniel, 15 Dec) ran a similar test and finds from tidal brightness phases that most testable orbits are REAL. Our "spurious" claim is unproven until tested on our own sample. **Do not submit.**
+- Paper 1 (`kepler1541`): Zenodo 25228568 (Daniel) and 25304384 (van Dam) already list TOI-5761, 5307 and 6493 as stellar-mass companions. Credit needed.
+- Paper 2 (`longp_eb`): TIC 46744354 is "EP" in a Gaia DR4 classifier according to Zenodo 24876885. Check.
+
+**Agents, wave 1:** paper checks in `rv_first/qa`, `kepler1541/qa` (rv_, phot_, novelty_), `longp_eb/qa` (fit_, novelty_). New projects: `doubles`, `clusters`, `dwarfs`, `vsx`, `packings`, `tables`, `ca_ships`.
+**Closed route:** OEIS forbids AI-assisted submissions (oeis.org/wiki/Use_of_AI_for_OEIS_Submissions_is_Forbidden).
+**Wave 2 ideas:** species names (SeqCode), elliptic curves of given torsion and rank (Dujella's lists), peculiar galaxies, named graphs, chaotic flows, planetary nebulae.
