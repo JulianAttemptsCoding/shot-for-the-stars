@@ -189,3 +189,12 @@ Shared rules for agents: `.moonshot-local/BRIEF.md`. Heavy jobs go through `.moo
 3. Paper 1: finish `kepler1541/qa/` for Kepler-1541, TIC 238067278 and CTOI 290048573, then rewrite around these three. Settle the public dates first.
 4. Paper 2: credit the four earlier listings, finish the refit in `longp_eb/qa/`, correct the text.
 5. Moving patterns: confirm the finds with a second simulator, then choose names.
+
+**25 Dec, 00:45 PST. Finalized at Julian's request (no agents).**
+- **Paper 1** rewritten around Kepler-1541, CTOI 290048573 and TIC 238067278. Separate orbit and photometry programs agree with it. M dwarf mass of CTOI 290048573 corrected from 0.38 to 0.318 Msun, companion 0.58.
+- **Paper 2** rewritten. All eight systems refitted with a second program and Gaia epoch velocities; four show secondary eclipses. Control TIC 320687387: mass right, radius 8% low.
+- **Paper 3**: second program confirms the same 5 of 72 stars; two sentences corrected.
+- **Novelty sweep** `priorart/sameday.py`: 490 files of 135 Zenodo records since 22 Dec, no competing claim found.
+- **Patterns**: 26 confirmed by a second simulator. **Packings**: see `packings/records.csv`.
+- Unfinished folders moved to `parked/`. Finished files are in `FINAL/` (`tools/build_final.py`).
+- Still open: old commit 57f226f shows the Windows folder name; removing it means rewriting history, which needs Julian's yes.

@@ -31,6 +31,14 @@ def inline(t):
     while '$$' in t: t = t.replace('$$', ' ')
     return t
 
+def tabular(table):
+    hdr, rows = table[0], [r for r in table[1:] if not set(''.join(r)) <= set('-: ')]
+    n = len(hdr); wide = n > 4
+    tab = [r'\begin{table*}' if wide else r'\begin{table}', r'\centering', r'\tiny' if wide else r'\footnotesize',
+           (r'\resizebox{\textwidth}{!}{' if wide else '') + r'\begin{tabular}{' + 'l' * n + '}', r'\hline', ' & '.join(inline(h) for h in hdr) + r' \\', r'\hline']
+    tab += [' & '.join(inline(c) for c in r) + r' \\' for r in rows] + [r'\hline', r'\end{tabular}' + ('}' if wide else ''), r'\end{table*}' if wide else r'\end{table}']
+    return '\n'.join(tab)
+
 def convert(md, fig=None, cls='aastex701'):
     L = md.splitlines(); title = abstract = None; body, refs, figcap, table = [], [], None, []
     i = 0; section = None
@@ -49,7 +57,7 @@ def convert(md, fig=None, cls='aastex701'):
         elif l.startswith('### '): body.append(r'\subsection{' + inline(l[4:].strip()) + '}')
         elif l.startswith('|'):
             table.append([c.strip() for c in l.strip().strip('|').split('|')])
-            if not (i + 1 < len(L) and L[i + 1].startswith('|')): body.append('%TABLE%')
+            if not (i + 1 < len(L) and L[i + 1].startswith('|')): body.append(tabular(table)); table = []
         elif section and section.lower() == 'abstract' and l.strip():
             abstract = (abstract + ' ' if abstract else '') + l.strip()
         elif section and section.lower() == 'references' and l.strip().startswith('- '): refs.append(l.strip()[2:])
@@ -77,15 +85,8 @@ def convert(md, fig=None, cls='aastex701'):
                 i += 1; para.append(L[i].strip())
             body.append(inline(' '.join(para)) + '\n')
         i += 1
-    if table:
-        hdr, rows = table[0], [r for r in table[1:] if not set(''.join(r)) <= set('-: ')]
-        n = len(hdr); wide = n > 4
-        tab = [r'\begin{table*}' if wide else r'\begin{table}', r'\centering', r'\tiny' if wide else r'\footnotesize',
-               (r'\resizebox{\textwidth}{!}{' if wide else '') + r'\begin{tabular}{' + 'l' * n + '}', r'\hline', ' & '.join(inline(h) for h in hdr) + r' \\', r'\hline']
-        tab += [' & '.join(inline(c) for c in r) + r' \\' for r in rows] + [r'\hline', r'\end{tabular}' + ('}' if wide else ''), r'\end{table*}' if wide else r'\end{table}']
-        body = [('\n'.join(tab) if b == '%TABLE%' else b) for b in body]
     pre = [r'\documentclass{' + cls + '}', r'% RNAAS: <= 1,500 words incl. title, headers, captions, references; abstract <= 150 words;',
-           r'% one figure OR one table; single-author notes use "I". Submit at https://aas.msubmit.net (no fee).', '',
+           r'% (these limits hold for RNAAS only)', '',
            r'\begin{document}', r'\title{' + inline(title or 'TITLE') + '}', '',
            r'\author{Julian [Surname]}', r'\affiliation{[Affiliation, or Independent Researcher, City, Country]}', r'\email{[your e-mail]}', '',
            r'\begin{abstract}', inline(abstract or ''), r'\end{abstract}', '', r'\keywords{[UAT concepts are chosen during submission]}', '']

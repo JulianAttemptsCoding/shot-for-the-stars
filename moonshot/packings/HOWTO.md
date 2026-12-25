@@ -11,8 +11,7 @@ Read on 24 Dec 2026 from the site's own pages (`hints.html`, `pending-requests.h
   AI system or work with one, and I found no rule against it. Say plainly how the packings were found.
 - Files: one per packing, named like `chp120.pck`, zipped together. Line 1: radius. Line 2: name. From line 3: x y.
   The container has circumradius 1 and centre (0,0), flat side down, as in the site's own coordinate files.
-- The files in `pck/` have the word NAME in line 2. Put in the name Julian wants to be credited under:
-  `sed -i '2s/.*/The Name/' pck/*.pck`
+- The files in `pck/` have the word NAME in line 2. `python moonshot/packings/set_name.py "Your Name"` fills it in and rebuilds the zip.
 - Just before sending, run `python moonshot/packings/run_batch.py --finish` after a fresh read of the tables (the unattended run does both),
   drop every file whose gain in `records.csv` is not above 1e-9, and look at the pending list for the same category.
 

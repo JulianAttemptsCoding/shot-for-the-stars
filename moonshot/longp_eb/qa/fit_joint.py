@@ -9,7 +9,9 @@ HERE=os.path.dirname(os.path.abspath(__file__)); LOC=os.path.normpath(HERE+'/../
 G=6.6743e-11; MS=1.98841e30; RS=6.957e8; DAY=86400.
 #        gaia id, T0 (BTJD, from fit_dips.py), P start
 ST={466336052:('2701727810087638016',3557.68,32.1387),34308477:('3192336529831629056',1442.70,49.3167),115944079:('5004789157961968640',1374.58,30.4783),149847663:('5089212645744372992',1431.02,31.54),
-    320687387:('6641131183310690432',1678.72,29.7738),231005575:('4912474299133826560',1397.80,61.777)}
+    320687387:('6641131183310690432',1678.72,29.7738),231005575:('4912474299133826560',1397.80,61.777),
+    46744354:('2996021717990627328',2226.30,43.0623),389013422:('5194904540995596544',2339.44,39.5426),67669587:('5028374919329160320',2118.99,70.0903),198362901:('1432286209266157696',3584.84,36.1618)}
+PSIG={67669587:.035}   # one eclipse only: Gaia period as a prior
 X,Wg=np.polynomial.legendre.leggauss(32); TH=(X+1)*np.pi/2; WT=Wg*np.pi/2
 @njit(cache=True,fastmath=True)
 def nu_of(M,e):
@@ -118,7 +120,7 @@ def build(sets,T0,P,off,half,need=6,keep=None):
                 C=T0+off+n*P; u=np.abs(t-C)<half; core=np.abs(t-C)<half*.35
                 if core.sum()>=need*(1 if ex>.01 else 2) and u.sum()>=12 and flat(t[u]-C,f[u],half): R.append((sec,n,t[u],f[u]/np.median(f[u]),ex,c,C)); hit=True
             if hit: break
-    return R
+    k=int(os.environ.get('MAXEV','6')); return R if len(R)<=k else [R[i] for i in np.linspace(0,len(R)-1,k).round().astype(int)]
 def pack(R,half):
     t=np.concatenate([r[2] for r in R]); y=np.concatenate([r[3] for r in R]); ev=np.concatenate([np.full(len(r[2]),i) for i,r in enumerate(R)]); x=np.concatenate([(r[2]-r[6])/half for r in R]); dt=np.concatenate([np.full(len(r[2]),r[4]) for r in R]); cr=np.concatenate([np.full(len(r[2]),r[5]) for r in R])
     s=np.concatenate([np.full(len(r[2]),max(1.48*np.median(np.abs(np.diff(r[3])-np.median(np.diff(r[3]))))/2**.5,8e-5)) for r in R]); return t,y,s,ev.astype(np.int64),x,dt,np.where(dt>.01,7,3).astype(np.int64),cr,len(R)
@@ -143,10 +145,10 @@ if __name__=='__main__':
     pre='g_' if tic not in (320687387,231005575) else 'c_'; ap=pd.read_csv(LOC+f'/{pre}ap_xp.csv',dtype={'source_id':str}).set_index('source_id').loc[gid]; sp=pd.read_csv(LOC+f'/{pre}ap_rvs.csv',dtype={'source_id':str}).set_index('source_id').loc[gid]
     J={int(x['ID']):x for x in json.load(open(LOC+'/tic.json'))}
     if tic==231005575: J[tic]=json.load(open(LOC+'/tic_231005575.json'))
-    q=J[tic]; plx={466336052:(3.0242,.0095),34308477:(2.6211,.0113),115944079:(2.3726,.0105),149847663:(3.2756,.0682),320687387:(2.97654,.012),231005575:(2.761452,.012)}[tic]
+    q=J[tic]; plx={466336052:(3.0242,.0095),34308477:(2.6211,.0113),115944079:(2.3726,.0105),149847663:(3.2756,.0682),320687387:(2.97654,.012),231005575:(2.761452,.012),46744354:(3.6432,.0102),389013422:(5.0494,.0072),67669587:(8.5057,.0159),198362901:(2.0555,.0053)}[tic]
     # own primary radius: absolute Ks + bolometric correction (Pecaut & Mamajek table), companion light removed with BHAC15
     te=np.array([ap.teff_gspphot,sp.teff_gspspec_calib,q['Teff']],float); te=te[np.isfinite(te)]; teff=np.mean(te); eT=max(np.std(te),100); mm=mamajek(); bh=bhac(); mk=q['Kmag']+5*np.log10(plx[0]/100)-.01
-    m2g={466336052:.27,34308477:.28,115944079:.36,149847663:.48,320687387:.092,231005575:.128}[tic]; l2k=10**(-.4*(np.interp(m2g,bh[:,0],bh[:,8])-mk)); mk1=mk+2.5*np.log10(1+l2k)
+    m2g={466336052:.27,34308477:.28,115944079:.36,149847663:.48,320687387:.092,231005575:.128,46744354:.238,389013422:.268,67669587:.373,198362901:.389}[tic]; l2k=10**(-.4*(np.interp(m2g,bh[:,0],bh[:,8])-mk)); mk1=mk+2.5*np.log10(1+l2k)
     def Rsed(T,m): bc=np.interp(T,mm[:,0],mm[:,1]+mm[:,2]); return 10**(-.2*(m+bc-4.74))*(5772/T)**2
     r1=Rsed(teff,mk1); eR=np.hypot(np.hypot((Rsed(teff+eT,mk1)-Rsed(teff-eT,mk1))/2/r1,plx[1]/plx[0]),np.hypot(.46*.025,.02))*r1
     ms=np.array([ap.mass_flame,sp.mass_flame_spec,q['mass']],float); ms=ms[np.isfinite(ms)]; m1=np.mean(ms); eM=max(.07*m1,np.std(ms)); u=claret(teff,ap.logg_gspphot)
@@ -161,7 +163,7 @@ if __name__=='__main__':
     dat={(p,f):lc(D,L,tic,p,f) for p,f in (('TESS-SPOC','SAP'),('TESS-SPOC','PDC'),('QLP','SAP'))}; ts,pdc,qlp=dat.values()
     n14=lambda k,b,e,w,aR:P/np.pi*np.sqrt(max((1+k)**2-b*b,.05))/aR*np.sqrt(1-e*e)/(1+e*np.sin(w)); aR=solve(P,.2,.2,K0,e0,w0,m1,r1)[1]; half=max(.7,.8*n14(.25,.2,e0,w0,aR)+.3)
     prm=lambda:np.array([T0,P,r2g/r1,.3,K0,np.sqrt(e0)*np.cos(w0),np.sqrt(e0)*np.sin(w0),m1,r1,u[0],u[1],g0,.0,l2])
-    pri=np.array([0,0,0,0,0,0,0,m1,r1,u[0],u[1],0,0,l2]); sig=np.array([0,0,0,0,0,0,0,eM,eR,.08,.08,0,0,l2*.8])
+    pri=np.array([0,0,0,0,0,0,0,m1,r1,u[0],u[1],0,0,l2]); sig=np.array([0,0,0,0,0,0,0,eM,eR,.08,.08,0,0,l2*.8]); pri[1],sig[1]=(P,PSIG[tic]) if tic in PSIG else (0,0)
     def fit(R,pri,sig,p0,n,C0=None,tag=''):
         t,y,s,ev,x,dt,ns,cr,nev=pack(R,1.); x=(t-np.array([r[6] for r in R])[ev])/np.array([np.ptp(r[2])/2 for r in R])[ev]; o=np.zeros(t.size); mk=lambda s:(t,y,s,ev,x,dt,ns,cr,nev,tv,v,sv,pri,sig,TH,WT,o,0); fx=np.array([sig[i]==1e-9 for i in range(14)]); sc=np.where(fx,0,np.array([.01,2e-4,.01,.15,.4,.05,.05,.05,.04,.03,.03,.3,.2,l2*.3])); sg=sig.copy(); sg[fx]=0; pr=pri; bst=None
         mk=lambda s:(t,y,s,ev,x,dt,ns,cr,nev,tv,v,sv,pr,sg,TH,WT,o,0); opt=[]
