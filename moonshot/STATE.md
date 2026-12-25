@@ -163,7 +163,7 @@ Shared rules for agents: `.moonshot-local/BRIEF.md`. Heavy jobs go through `.moo
 
 **24 Dec, 18:25 PST.** All 13 agents were cut off by the 5-hour limit at 18:00; work saved, nothing left running. Julian asked for fewer agents at once. Now about 3 at a time, in this order: (1) paper 3 claim test, paper 1 novelty, paper 2 novelty; (2) paper 1 orbits and photometry, paper 2 refit; (3) projects one or two at a time.
 
-**24 Dec, 19:05 PST. Priority check at the sources (checked by the lead, not only by the agents).**
+**24 Dec, 18:56 PST. Priority check at the sources (checked by the lead, not only by the agents).**
 - TOI-5761.01 as a white dwarf behind its star: W. C. W. Fung, SkyDex, posted 17 Dec 12:20 UT (https://skydex.org/gaia-dr4-548058859427458688); MV2 of Munim, GitHub commit 88e7ecb2 of 16 Dec 08:17 UT (munimtechnologies/gaia-orbit-transits), which also has TOI-6493.01. Our first commit was 21 Dec 18:03 UT.
 - `gaiadr4.nss_orbital_alternative_validation_criteria_k1_a0.white_dwarf_candidate` is true for Kepler-1541, TOI-5761 and TOI-6493, false for CTOI 290048573; no row for TOI-5307 and TIC 238067278.
 - TIC 46744354: Zenodo 24874720 (Mukhanov, 5 Dec 20:44 UT, superseded version 1), P 43.06372 d, same eclipses. TIC 67669587: tagged #eclipsingbinary on Planet Hunters TESS Talk from 26 Nov 2020.
