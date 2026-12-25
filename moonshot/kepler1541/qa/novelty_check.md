@@ -147,3 +147,8 @@ Earlier project files say there is no earlier listing for TOI-5761 and TOI-6493.
 
 The second line goes on where it stopped; repeat it until "files not yet read" is 0. `novelty_hits.csv` marks what is new.
 Other scripts: `novelty_refs.py`, `novelty_vizier.py`, `novelty_gams.py`, `novelty_gaia_tables.py`. Journals: `novelty_journals.md`.
+
+## Repeat of 25 Dec 2026
+- New since 24 Dec: zenodo 25596820 (Kadlec, version 4.0) lists TIC 238067278 only in the input pool of 206 screened edge-on binaries, not among its 69 eclipsing binaries. No claim about a dip or a white dwarf.
+- zenodo 25622738 lists CTOI 290048573.01 as "no period match". No claim.
+- The Zenodo control failed with `--since 2026-12-24`, because the four control records are older than that. With all December records indexed (3,247) it passes. Seven files could not be opened in the short run.
