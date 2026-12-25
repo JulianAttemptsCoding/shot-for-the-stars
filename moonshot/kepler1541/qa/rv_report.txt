@@ -1,0 +1,20 @@
+CTOI 290048573: M_Ks = 6.791 -> M1 = 0.318 Msun (relation scatter 2.2%, plus Ks error)
+
+##### Kepler-1541: 20 valid epochs, dip P = 8.406943 +- 0.000033, T_dip = BJD 2457900.4501 +- 0.0088 (ephemeris error 0.21 h at the mean RV epoch)
+[free] P = 8.40597 +- 0.00150 d; K1 = 45.07 [41.19, 49.10]; e = 0.078 [0.023, 0.173] (95% < 0.247); e cos w = +0.059 +- 0.082; e sin w = -0.027 +- 0.065; gamma = -83.88 [-86.09, -81.59]; jitter = 3.1 [1.0, 6.0]
+       w = 335 deg, 68% half-width 67 deg
+       companion BEHIND minus dip = -0.20 +- 5.06 h (0.0 sigma);  companion IN FRONT minus dip = +95.4 +- 6.16 h (15 sigma); front window 99.7%: 67.8 to 107.7 h after the dip; samples nearer to front: 0.00000
+[phot] P = 8.40694 +- 0.00003 d; K1 = 46.38 [42.60, 50.19]; e = 0.054 [0.016, 0.121] (95% < 0.178); e cos w = +0.024 +- 0.055; e sin w = -0.020 +- 0.062; gamma = -83.38 [-85.46, -81.33]; jitter = 2.8 [0.9, 5.6]
+       w = 323 deg, 68% half-width 93 deg
+       companion BEHIND minus dip = -1.62 +- 3.66 h (0.4 sigma);  companion IN FRONT minus dip = +97.2 +- 4.33 h (22 sigma); front window 99.7%: 76.7 to 107.6 h after the dip; samples nearer to front: 0.00000
+best fit with companion behind at the dip: lnL -49.2 (e 0.06, K 46, jitter 0); in front, any e up to 0.9: lnL -72.1 (e 0.90, K 67, jitter 20); delta lnL = 22.9, likelihood ratio 10^9.9
+circular, locked to the dip: K(behind) = +46.4 +- 3.3 km/s (13.9 sigma); shuffled velocities reach this in 0 of 20000
+independent data: the 16 epochs Gaia flagged invalid, |v - gamma| < 150 km/s, never used above: K(behind) = +44.8 +- 7.7 km/s (5.8 sigma)
+e from the second harmonic = 0.049; a truly circular orbit gives this much or more in 0.79 of simulations (median spurious e 0.083)
+mass function = 0.0860 [0.0663, 0.1093] Msun; M1 = 0.850 +- 0.050: minimum M2 (edge-on) = 0.553 [0.489, 0.620]; 97.5% lower limit 0.431
+   from the dip length 1.866 h and R1 = 0.81: b = 0.72 [0.69, 0.74], i = 88.3 [88.2, 88.4] deg -> M2 = 0.553 [0.489, 0.620]
+   M2 for other M1: Fulton & Petigura 2018 0.813: 0.540; FLAME 0.886: 0.566; TIC 0.91: 0.574
+   Gaia astrometric orbit (OrbitalAlternative): P 8.4076, i = 88.7 +- 4.9 deg, a0 = 125 +- 46 uas; RV star orbit a1 = 86 [79, 93] uas; companion light fraction in G = -0.179 [-0.391, 0.034]; M2 at that i: 0.553
+   Gaia pipeline SB1: P 8.4060 +- 0.0027, K1 39.2 +- 4.7, e 0.132 +- 0.133; its own elements put the companion BEHIND +4.8 h from the dip
+
+##### TIC-238067278: 35 valid epochs, dip P = 10.286913 +- 0.000030, T_dip = BJD 2457915.9132 +- 0.0067 (ephemeris error 0.16 h at the mean RV epoch)

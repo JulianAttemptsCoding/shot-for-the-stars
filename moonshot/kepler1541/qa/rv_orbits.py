@@ -43,8 +43,8 @@ if __name__ == '__main__':
     od = sys.argv[1]; os.makedirs(od, exist_ok=True); names = sys.argv[2:] or list(SYS); E = pd.read_csv('rv_ephem.csv').set_index('system')
     for k in names:
         d = load(k); t, v, s = d.bjd.values, d.radial_velocity.values, d.radial_velocity_error.values; r = E.loc[k]; P0, Td, eP, eph = r.P, r.T_dip_at_RV_epoch, max(r.eP, 2e-6 * r.P), r.e_phase; res = dict(system=k, n=len(t), P=P0, T_dip=Td, e_phase=eph)
-        for mode in ('free', 'phot', 'mix', 'lock'):
-            c, lp, tau = run(t, v, s, P0, Td, (eP, eph), mode); g, K, h, kk, dd, p, j = c[:, :7].T; e = h ** 2 + kk ** 2; w = np.arctan2(kk, h); P = P0 + p; Tb = Td + dd * P; inf = ((other_conjunction(e, w, Tb, P) - Td) / P) % 1
+        for mode in os.environ.get('RV_MODES', 'free,phot,mix,lock').split(','):   # shorter runs: set RV_MODES, RV_BURN, RV_KEEP
+            c, lp, tau = run(t, v, s, P0, Td, (eP, eph), mode, burn=int(os.environ.get('RV_BURN', 2500)), keep=int(os.environ.get('RV_KEEP', 5000))); g, K, h, kk, dd, p, j = c[:, :7].T; e = h ** 2 + kk ** 2; w = np.arctan2(kk, h); P = P0 + p; Tb = Td + dd * P; inf = ((other_conjunction(e, w, Tb, P) - Td) / P) % 1
             b = np.argmax(lp); m = rv(t, *[c[b, i:i + 1] for i in (0, 1)], e[b:b + 1], w[b:b + 1], Tb[b:b + 1], P[b:b + 1])[0]; chi2 = float(np.sum(((v - m) / s) ** 2))
             res[mode] = dict(K=q(K), e=q(e), e95=float(np.percentile(e, 95)), e997=float(np.percentile(e, 99.7)), ecosw=[float((e * np.cos(w)).mean()), float((e * np.cos(w)).std())], esinw=[float((e * np.sin(w)).mean()), float((e * np.sin(w)).std())],
                              w_deg=q(np.degrees(w) % 360), gamma=q(g), jitter=q(j), P=[float(P.mean()), float(P.std())], dphi_behind=q(dd), dphi_sd=float(dd.std()), phase_front=q(inf), phase_front_997=q(inf, (0.15, 50, 99.85)), chi2_best=chi2, tau_max=float(tau.max()), nsamp=len(c), best=[float(x) for x in c[b]])

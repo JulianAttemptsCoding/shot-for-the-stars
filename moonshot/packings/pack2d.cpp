@@ -164,18 +164,18 @@ int main(int argc,char**argv){
   D st=sref/(1+over); // target container slightly smaller than the reference
   auto save=[&](){ ofstream o(out); o.precision(17); o<<best_r<<"\n"; for(int i=0;i<N;i++) o<<bestx[2*i]*best_r*2<<" "<<bestx[2*i+1]*best_r*2<<" "<<rho[i]*2*best_r<<"\n"; };
   vector<D> given; if(!start.empty()){ ifstream g(start); D a; g>>a; D rr=a; D b,c; while(g>>a>>b>>c){ given.push_back(a/(2*rr)); given.push_back(b/(2*rr)); } if((int)given.size()!=2*N) given.clear(); }
-  bool done=false;
+  bool done=false,usebest=false;
   while(!done&&now()-t0<tlim){ starts++; vector<D> x; 
-    if(!given.empty()&&starts%3==1) x=given; else if(equal_&&R.u()<0.5) init_hex(x,st); else init_random(x,st);
+    if(usebest){ x=bestx; usebest=false; } else if(!given.empty()&&starts%3==1) x=given; else if(equal_&&R.u()<0.5) init_hex(x,st); else init_random(x,st);
     relax(x,st*1.05,200,1e-5); D E=relax(x,st); D Eb=E; vector<D> xb=x; int no=0; D T=0.02;
     D runbest=0;
-    while(no<stall){ if(now()-t0>tlim){ done=true; break; }
+    while(no<stall&&Eb>1e-20){ if(now()-t0>tlim){ done=true; break; }
       vector<D> y=x; int kind; perturb(y,st,kind); D Ey=relax(y,st); hops++;
       if(Ey<E*(1+T)+1e-14){ x=y; E=Ey; } 
       if(Ey<Eb*(1-1e-7)-1e-22){ Eb=Ey; xb=y; no=0; } else no++;
       if(no>0&&no%100==0&&E>Eb){ x=xb; E=Eb; }
     }
-    { vector<D> y=xb; D s=st; polish(y,s); pol++; D r=0.5/s; runbest=r; if(r>best_r*(1+1e-11)){ if(r>best_r*(1+1e-9)){ hits=1; tbest=now()-t0; } best_r=r; bestx=y; save(); if(r>rref){ st=s/(1+over); } } else if(r>best_r*(1-1e-9)) hits++; }
+    { vector<D> y=xb; D s=st; polish(y,s); pol++; D r=0.5/s; runbest=r; if(r>best_r*(1+1e-11)){ if(r>best_r*(1+3e-8)){ hits=1; tbest=now()-t0; if(r>rref*(1+3e-8)){ usebest=true; } } else hits++; best_r=r; bestx=y; save(); if(r>rref){ st=s/(1+over); } } else if(r>best_r*(1-3e-8)) hits++; }
     if(!quiet) printf("  start %ld E=%.3e r=%.12f rel=%.3e hops %ld t %.1f\n",starts,Eb,runbest,runbest/rref-1,hops,now()-t0);
     if(best_r/rref-1>stop_gain) break;
   }

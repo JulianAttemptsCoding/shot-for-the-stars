@@ -176,3 +176,9 @@ Shared rules for agents: `.moonshot-local/BRIEF.md`. Heavy jobs go through `.moo
 - **Paper 2** (`longp_eb/qa/novelty_check.md`): four of eight listed earlier. Of all 72 systems: 46 listed, 6 unconfirmed candidates, 20 not found.
 - **tables:** the search program failed its control (10 words where 12 are known, 144 points), so it was not started. Fix first.
 - **ca_ships:** range-2 spaceship search runs unattended tonight. Its finds are unverified until a second simulator confirms them.
+
+**24 Dec, 23:30 PST. Weekly limit nearly used up (98%); next restart 26 Dec 08:07 PST.**
+- **Paper 3 rewritten** (`rv_first/NOTE.md`, 1,227 words, PDF built; old version kept as `NOTE_old_transit_version.md`). Wrong-period control at 1.0371 P: 0 of 72 sensitive stars show a signal, 5 of all 151 do (3 near the predicted phase). `qa/lead_check_phase.py` (second version of the tidal test) is written but has not run: too little free memory.
+- **Confirmed at the source:** Dmitriev, Zenodo 25322567, 17 Dec, lists TIC 389013422 (P 39.542 d).
+- **Priority dates are not proven yet:** `priorart/push_times.csv` shows the branch was public from 21 Dec 08:45 UT, but the first logged push that contains the Kepler-1541 and TIC 238067278 results is 25 Dec 02:56 UT. The log may be incomplete. Check before claiming priority over Canli (23 Dec).
+- **Ten agents** were started or resumed at 23:21-23:25 (paper 1 orbits and photometry, paper 2 refit, ca_ships, doubles, tables, packings, polyforms, primes, new_species). Their results are not reviewed.

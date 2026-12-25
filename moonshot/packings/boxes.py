@@ -34,9 +34,11 @@ def radii(kind, n):
     if p is None: return None
     r = sorted(i**p for i in range(1, n+1)); return [v/r[-1] for v in r]
 
-def table(kind, what='radius', root=WEB/'txt'):
+def table(kind, what='radius'):
+    """last copy read from the site (live/ first)"""
     d = {}
-    f = pathlib.Path(root)/f'{kind}_{what}.txt'
+    f = SCRATCH/'live'/f'{kind}_{what}.txt'
+    if not f.exists(): f = WEB/'txt'/f'{kind}_{what}.txt'
     for line in f.read_bytes().decode('latin-1').splitlines():
         q = line.split(None, 1)
         if len(q) == 2 and q[0].isdigit(): d[int(q[0])] = q[1].strip()
