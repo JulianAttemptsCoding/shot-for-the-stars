@@ -1,16 +1,13 @@
 """Figure for the note: one row per system. (a) Gaia DR4 epoch RVs folded on the photometric ephemeris
 (phase 0 = the observed dip) with a circular fit; (b) photometry folded at phase 0; (c) at phase 0.5.
-Rows: Kepler-1541 (Kepler PDCSAP), TOI-5761.01 (TESS-SPOC PDCSAP), TIC 238067278 (TESS QLP simple aperture)."""
+Rows: Kepler-1541 (Kepler PDCSAP), CTOI 290048573.01 and TIC 238067278 (TESS QLP).
+The six-system version of 22 Dec is in the git history."""
 import numpy as np, pandas as pd, matplotlib; matplotlib.use('Agg'); import matplotlib.pyplot as plt
 L = '../../.moonshot-local/single/'
 rows = [dict(name='Kepler-1541', rv='data/gaia_dr4_epoch_rv.csv', P=8.4069941, T0=2457934.0865, lc=L + 'k1541_lc.npy', toff=2454833, dur=1.866, binh=0.5, ylim=(-260, 120), hw=8),
-        dict(name='TOI-5761.01', rv='../wd_candidates/data/toi5761_gaia_epoch_rv.csv', P=19.541815, T0=2459722.31075, Prv=19.5422056, T0rv=2459722.313637,
-             lc=L + 'toi5761_pdc.npy', toff=0, dur=3.6, binh=0.5, ylim=(-6200, 1800), hw=10),
-        dict(name='TOI-5307.01', rv='../wd_rvfirst/epoch_rv_2581395161599229952.csv', P=5.29799, T0=2457943.9564, lc=L + 'toi5307_lc.npy', toff=2457000, dur=1.53, binh=0.35, ylim=(-5000, 1500), hw=5),
-        dict(name='TOI-6493.01', rv='../wd_rvfirst/epoch_rv_5505926113861515392.csv', P=3.066699, T0=2460007.949, lc=L + 'toi6493_lc.npy', toff=2457000, dur=1.49, binh=0.3, ylim=(-4800, 1500), hw=4.5),
         dict(name='CTOI 290048573.01', rv='../wd_rvfirst/epoch_rv_6803255276634099456.csv', P=1.483388, T0=2457938.0130, lc=L + 'ctoi290048573_lc.npy', toff=2457000, dur=0.53, binh=0.13, ylim=(-7500, 2000), hw=2),
         dict(name='TIC 238067278', rv='../wd_rvfirst/epoch_rv_5504808387274770944.csv', P=10.2869, T0=2459993.870, lc=L + 'tic238067278_lc.npy', toff=2457000, dur=2.9, binh=0.5, ylim=(-2300, 900), hw=9)]
-fig, AX = plt.subplots(6, 3, figsize=(11, 15), gridspec_kw=dict(width_ratios=[1.4, 1, 1]))
+fig, AX = plt.subplots(3, 3, figsize=(11, 7.6), gridspec_kw=dict(width_ratios=[1.4, 1, 1]))
 for ax, R in zip(AX, rows):
     e_ = pd.read_csv(R['rv'])
     ok = (e_.rv_validity_flag.astype(str).str.lower()=='true') & np.isfinite(e_.radial_velocity) & (e_.radial_velocity_error>0) & (e_.rv_outlier_condition.fillna(0)==0)
@@ -22,9 +19,9 @@ for ax, R in zip(AX, rows):
     ax[0].axhline(c[0], color='#bbbbbb', lw=0.8, ls=':')
     for xv in (0, 0.5, 1, 1.5): ax[0].axvline(xv, color='#999999', lw=0.8, ls='--')
     ax[0].set_xlim(0, 2); ax[0].set_ylabel('Gaia RVS velocity (km/s)')
-    ax[0].set_title(f'{R["name"]}  a) RV rises through γ at the dip: star in front', fontsize=9, loc='left')
+    ax[0].set_title(f'{R["name"]}  a) star in front at phase 0', fontsize=9, loc='left')
     lc = np.load(R['lc']); tt, ff = lc[:, 0] + R['toff'], lc[:, 1]
-    for a, c0, title in [(ax[1], 0.0, 'b) phase 0: white dwarf occulted'), (ax[2], 0.5, 'c) phase 0.5: white dwarf transit')]:
+    for a, c0, title in [(ax[1], 0.0, 'b) phase 0: white dwarf occulted'), (ax[2], 0.5, 'c) phase 0.5: white dwarf in front')]:
         d = (((((tt - R['T0'])/R['P']) - c0) + 0.5) % 1 - 0.5)*R['P']*24; m = np.abs(d) < R['hw']
         bins = np.arange(-R['hw'], R['hw'] + 0.01, R['binh']); idx = np.digitize(d[m], bins)
         xb = 0.5*(bins[1:] + bins[:-1]); n = np.array([(idx == i).sum() for i in range(1, len(bins))])

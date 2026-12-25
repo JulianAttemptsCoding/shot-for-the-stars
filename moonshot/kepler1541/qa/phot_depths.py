@@ -16,9 +16,12 @@ WS={'Kepler-1541':(.18,.25,.35),'TIC-238067278':(.24,.34,.48),'CTOI-290048573':(
 C=[c for c in np.round(np.arange(.06,.95,.02),3) if abs(c-.5)>.045]; res={}; rows=[]
 for name,fn in SETS.items():
     L=fn(); ref=(name=='neighbour star (PRF)')
+    if not sum(len(x[0]) for x in L.values()): print(name,'- no data'); continue
     var=list(itertools.product(WS,(1,2)))
     for W,od in (var if not ref else var[2:4]):
-        E={c:events(L,P,T0,c,T14,tau,W,od,clip=5) for c in [0.,.5]+C}; allr=np.concatenate([E[c][:,5]/np.sqrt(1) for c in E if len(E[c])]); 
+        E={c:events(L,P,T0,c,T14,tau,W,od,clip=5) for c in [0.,.5]+C}; 
+        if not any(len(E[c]) for c in E): print('no usable events for this reduction'); continue
+        allr=np.concatenate([E[c][:,5]/np.sqrt(1) for c in E if len(E[c])]); 
         # typical noise per sector (cadence differs), from all phases; an event is dropped if its OUT-of-dip rms is large
         med={}
         for s in L: v=np.concatenate([E[c][E[c][:,0]==s,5] for c in E if len(E[c])]); med[s]=np.median(v) if len(v) else np.nan
