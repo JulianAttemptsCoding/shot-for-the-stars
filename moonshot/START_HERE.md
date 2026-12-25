@@ -1,9 +1,10 @@
 # Start here, Julian (updated 25 Dec 2026)
 
-Everything finished is in the folder [`FINAL/`](FINAL/README.md). Nothing has been submitted or sent.
+Everything finished is in the folder [`FINAL/`](FINAL/README.md). To send it, open `READY_TO_SEND/START.html` on the laptop.
+The 26 moving patterns were submitted on 25 December. The packings and papers have not been sent.
 
 ## Do this first: circle packings, before 31 December (German time)
-See `FINAL/README.md`, step 1. The site ignores everything that arrives in January.
+The e-mail is ready in `READY_TO_SEND/START.html`. The site ignores everything that arrives in January.
 
 ## Papers
 | # | Topic | PDF | Status |
@@ -13,8 +14,8 @@ See `FINAL/README.md`, step 1. The site ignores everything that arrives in Janua
 | 3 | Most short Gaia orbits with brown-dwarf masses around dwarf stars are not real | `FINAL/paper3_false_gaia_orbits.pdf` | Finished |
 | 4 | Gaia masses for TESS candidates | `toi_orbits/note.pdf` | Do not submit. Most of its results were reported earlier by others |
 
-Journal: [CAOSP](https://www.astro.sk/caosp/caosp.php) (free, refereed) for papers 1 and 2. RNAAS no longer takes papers about one or a few
-stars ([editorial](https://doi.org/10.3847/2515-5172/aeba86)). Paper 3 may fit RNAAS: ask its editors first.
+Journal: [CAOSP](https://www.astro.sk/caosp/caosp.php) (free, refereed, submission by e-mail) for all three. The papers are already in its LaTeX format.
+RNAAS no longer takes papers about one or a few stars ([editorial](https://doi.org/10.3847/2515-5172/aeba86)).
 
 ## Folders
 | Folder | Content |

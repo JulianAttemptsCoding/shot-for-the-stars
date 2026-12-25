@@ -88,7 +88,7 @@ def convert(md, fig=None, cls='aastex701'):
     pre = [r'\documentclass{' + cls + '}', r'% RNAAS: <= 1,500 words incl. title, headers, captions, references; abstract <= 150 words;',
            r'% (these limits hold for RNAAS only)', '',
            r'\begin{document}', r'\title{' + inline(title or 'TITLE') + '}', '',
-           r'\author{Julian [Surname]}', r'\affiliation{[Affiliation, or Independent Researcher, City, Country]}', r'\email{[your e-mail]}', '',
+           r'\author{Julian Juan}', r'\affiliation{Independent researcher}', r'\email{[your e-mail]}', '',
            r'\begin{abstract}', inline(abstract or ''), r'\end{abstract}', '', r'\keywords{[UAT concepts are chosen during submission]}', '']
     post = []
     if figcap and fig:

@@ -14,8 +14,8 @@ The other 23 have no name yet. `named_ships.png` shows the three.
 **Check:** `r2search.cpp` found them. `verify.py`, a second simulator that shares no code with it, reproduces speed, period and cell count of all
 26. The same program reproduces 120 of 120 ships of the collection. All 31 raw finds stop working when a needed birth number is removed.
 
-**Limits:** "new" means not in the 5S collection for these rules. I could not search the ConwayLife forum (it refuses automated requests),
-so a ship could have been posted there without entering the collection. A larger ship at a multiple of the same speed is sometimes known; see
+**Limits:** "new" means not in the 5S collection on 25 Dec 2026. A search of the ConwayLife forum that day, and of the last three pages of its 5S thread,
+found none of the 26. The Discord server where 5S is discussed was not searched. A larger ship at a multiple of the same speed is sometimes known; see
 the column `velocity_in_5s_at_any_period`. These are separate from Julian's Knight, which lives on the main branch.
 
 | File | Content |
@@ -25,8 +25,6 @@ the column `velocity_in_5s_at_any_period`. These are separate from Julian's Knig
 | `julian_ships.zip`, `julians_bishop.rle` | patterns that open in Golly |
 | `raw/` | output of the search |
 
-## How to post them
-1. Make an account on https://conwaylife.com/forums/ and search the 5S thread for the three speeds above.
-2. Check the forum's rules on AI help first. I found none, but could not open the forum pages.
-3. Post `lines_5s.txt` in the thread "Smallest Spaceships Supporting Specific Speeds (5s) Project" with the three names, and say that the
-   search program was written with an AI assistant. The finder picks the name.
+## Posted
+Submitted to the 5S database on 25 Dec 2026 and announced in https://github.com/speedydelete/sssss/issues/24 under the name Julian Juan. A post in the
+forum thread "Smallest Spaceships Supporting Specific Speeds (5s) Project" is optional and needs a forum account.

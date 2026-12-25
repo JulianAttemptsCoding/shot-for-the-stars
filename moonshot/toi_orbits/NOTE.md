@@ -2,7 +2,7 @@
 
 **Title:** Gaia DR4 Radial Velocities Weigh TESS Objects of Interest: Independent Masses for Transiting Brown-Dwarf Candidates
 
-**Author:** Julian [surname, affiliation or "Independent researcher"]
+**Author:** Julian Juan (independent researcher)
 
 **Abstract (≤150 words):** I matched Gaia DR4 spectroscopic orbits (P < 100 d) and Gaia DR4 epoch radial velocities (RVs) to the TESS Objects of Interest (TOIs). 394 TOIs have a Gaia orbit at the transit period. Fits of the epoch RVs locked to the TESS ephemeris measure an RV amplitude for 6,672 TOIs; they agree with the orbital amplitudes to 2% (241 TOIs). Gaia masses of ten published transiting companions agree with the literature to about 10%. Fifteen planet candidates have apparent companion masses of 30–80 M_J, but nine were already reported by observers or in recent deposits, and three are blended binaries with unreliable masses. I found no earlier mass report for TOI-299, 2817 and 4820. Another 231 candidates have stellar-mass companions in Gaia orbits, and 88 more show stellar-mass RV signals at the transit phase, so they are likely eclipsing binaries.
 

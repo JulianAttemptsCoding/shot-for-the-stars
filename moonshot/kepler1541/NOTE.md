@@ -2,7 +2,7 @@
 
 **Title:** White Dwarfs Occulted by Their Stars in Kepler-1541, CTOI 290048573 and TIC 238067278
 
-**Author:** Julian [surname, affiliation or "Independent researcher"]
+**Author:** Julian Juan (independent researcher)
 
 **Abstract:** A white dwarf that passes behind its companion star causes a shallow dip that can look like a transiting planet. Radial velocities tell the two apart, because they show which body is in front at the dip. I used the epoch velocities of Gaia DR4 with Kepler and TESS photometry to study three such systems. In Kepler-1541 the companion is behind the star at the event that was validated as the planet Kepler-1541 b. The Gaia Collaboration had already argued from astrometry that this companion is a white dwarf; the velocities show that the event is its occultation and not a transit. For CTOI 290048573.01, a planet candidate around an M dwarf, and TIC 238067278, a G dwarf, I found no earlier white-dwarf identification. The companion masses are 0.55 ± 0.07, 0.58 ± 0.03 and 0.60 ± 0.02 M☉, given model or empirical masses of the visible stars. No deep eclipse is seen when the companion is in front, which excludes a normal star. The depths of the occultations imply white-dwarf temperatures of about 4,800, 4,700 and 17,600 K. For TIC 238067278 the GALEX far-ultraviolet flux gives 17,800–19,700 K independently.
 
@@ -24,22 +24,25 @@ I applied the test to TESS, community and Kepler/K2 candidates with Gaia epoch v
 
 ## Results
 
+Tab. 1 lists the results, and Fig. 1 shows the velocities and the dips. Kepler-1541 is Gaia DR4 2131643641112197888, CTOI 290048573 is Gaia DR4 6803255276634099456, and TIC 238067278 is Gaia DR4 5504808387274770944. The temperatures in the table are for hydrogen-atmosphere (DA) white dwarfs of 0.60 M☉.
+
+**Table 1.** Orbits, companion masses and depths of the dips.
+
 | | Kepler-1541 | CTOI 290048573 | TIC 238067278 |
 |---|---|---|---|
-| Gaia DR4 source | 2131643641112197888 | 6803255276634099456 | 5504808387274770944 |
 | P (d) | 8.406934 ± 0.000034 | 1.4833884 ± 0.0000005 | 10.286921 ± 0.000018 |
 | Mid-dip (BJD − 2,450,000) | 5714.6434 ± 0.0020 | 10173.4784 ± 0.0002 | 10004.1569 ± 0.0008 |
 | Velocities used | 20 | 28 | 35 |
 | K₁ (km/s) | 46.4 ± 3.8 | 116.1 ± 2.8 | 42.2 ± 0.6 |
 | e (95% limit) | < 0.18 | < 0.07 | < 0.05 |
-| Companion behind minus dip (h) | −1.6 ± 3.7 | +0.1 ± 0.2 | −0.7 ± 1.4 |
+| Time offset (h) | −1.6 ± 3.7 | +0.1 ± 0.2 | −0.7 ± 1.4 |
 | M₁ adopted (M☉) | 0.85 ± 0.05 | 0.318 ± 0.012 | 1.05 ± 0.06 |
 | M₂ (M☉) | 0.55 ± 0.07 | 0.58 ± 0.03 | 0.60 ± 0.02 |
 | Dip depth (ppm) | 168 ± 15 | 5,900 ± 400 | 1,560 ± 90 |
-| Depth half an orbit later (ppm) | −34 ± 15 | 1,300 ± 390 | −14 ± 82 |
-| T of white dwarf, 0.60 M☉ DA (K) | 4,840 ± 120 | 4,650 ± 110 | 17,640 ± 770 |
+| Depth at phase 0.5 (ppm) | −34 ± 15 | 1,300 ± 390 | −14 ± 82 |
+| White-dwarf temperature (K) | 4,840 ± 120 | 4,650 ± 110 | 17,640 ± 770 |
 
-In all three systems the companion is behind the star at the dip. A fit that forces it in front, with any eccentricity up to 0.9, is worse by 23, 54 and 70 in ln L.
+The time offset is the time at which the velocities put the companion behind the star, minus the time of the dip. It is consistent with zero, so in all three systems the companion is behind the star at the dip. A fit that forces it in front, with any eccentricity up to 0.9, is worse by 23, 54 and 70 in ln L.
 
 ### Kepler-1541
 
@@ -74,9 +77,9 @@ The orbits are nearly circular, so a companion that is hidden behind the star mu
 - The masses scale with the adopted masses of the visible stars, which are model or empirical values. The orbits were assumed to be close to edge-on, as the dips require.
 - The temperatures depend on the white-dwarf radius from the models. For 0.55 and 0.65 M☉ they change by about 130 K for the two cool white dwarfs and by 1,400 K for TIC 238067278.
 - Kepler-1541 and CTOI 290048573 have no ultraviolet or blue measurement of the white dwarf. A depth in the g band or a blue spectrum would test the identification.
-- Earlier claims were searched in ExoFOP, VizieR, the NASA Exoplanet Archive, arXiv and public Zenodo files up to 24 December 2026. The search was not complete, and tables that are not public yet may contain these stars.
+- Earlier claims were searched in ExoFOP, VizieR, the NASA Exoplanet Archive, arXiv and public Zenodo files up to 25 December 2026. The search was not complete, and tables that are not public yet may contain these stars.
 
-**Figure 1.** Rows, top to bottom: Kepler-1541, CTOI 290048573 and TIC 238067278. (a) Gaia DR4 velocities folded on the photometric period (phase 0 = dip) with a circular fit. (b) Photometry at the dip, from Kepler PDCSAP and TESS QLP light curves. (c) The same half an orbit later. The grey band marks the duration of the dip.
+**Figure 1.** (a) Gaia DR4 velocities folded on the photometric period, with a circular fit. The dip is at phase 0. (b) Kepler (top row) and TESS QLP photometry around the dip. The grey band marks its duration. (c) The same half an orbit later.
 
 **Data and code:** Gaia DR4, MAST (Kepler, TESS, GALEX). Scripts: https://github.com/JulianAttemptsCoding/shot-for-the-stars/tree/claude/moonshot/moonshot (folders kepler1541 and wd_rvfirst).
 

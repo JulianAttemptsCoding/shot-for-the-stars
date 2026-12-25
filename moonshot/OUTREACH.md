@@ -15,7 +15,7 @@ Subject: Naming two Nitrosopumilus species from the Cotylorhiza tuberculata (jsC
 > sequencing. Before I go ahead, is your team, or a collaborator, already planning to name them? I'd be glad to
 > coordinate or co-author.
 > My draft protologues: https://github.com/JulianAttemptsCoding/shot-for-the-stars/tree/claude/moonshot/moonshot/new_species
-> Best regards, Julian [surname]
+> Best regards, Julian Juan
 
 ## 2. Gaia Collaboration, brown-dwarf-desert paper (arXiv:2612.06171), about Kepler-1541
 To: the corresponding author of arXiv:2612.06171 (address on the arXiv PDF)
@@ -27,7 +27,7 @@ Subject: Kepler-1541: Gaia epoch RVs put the white dwarf behind the star at the 
 > the occultation of the white dwarf and not its transit. I am preparing a paper on this star and two similar systems
 > and would welcome any comment before I submit it.
 > Draft: https://github.com/JulianAttemptsCoding/shot-for-the-stars/tree/claude/moonshot/moonshot/kepler1541
-> Best regards, Julian [surname]
+> Best regards, Julian Juan
 
 ## 3. TFOP Working Group (after posting the ExoFOP notes)
 To: the TFOP SG2 chair (listed on the ExoFOP TFOP page)
@@ -38,7 +38,7 @@ Subject: Gaia DR4 epoch-RV vetting notes for ~400 TOIs/CTOIs
 > ephemeris, imply stellar or brown-dwarf companions. The method is checked against 69 published RV amplitudes. The
 > tables and code are public: https://github.com/JulianAttemptsCoding/shot-for-the-stars/tree/claude/moonshot/moonshot/toi_orbits
 > Happy to adjust the format if another one would be more useful.
-> Julian [surname]
+> Julian Juan
 
 ## 4. Circle packing records
 The e-mail is in `packings/HOWTO.md`. It has to arrive by 31 December 2026 (German time).

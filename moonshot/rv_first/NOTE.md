@@ -1,6 +1,6 @@
 # Most Gaia DR4 Spectroscopic Orbits of FGK Dwarfs with P < 2 Days and Brown-dwarf Minimum Masses Are Not Real
 
-*Draft note. Author: Julian [surname]. Status: for Julian to check; nothing submitted.*
+*Draft note. Author: Julian Juan. Status: for Julian to check; nothing submitted.*
 
 ## Abstract
 
@@ -16,9 +16,9 @@ I selected DR4 SB1 and AstroSpectroSB1 orbits with 0.5 < P < 2 d, significance >
 
 ## Tidal phase test
 
-A real close binary is faintest at both conjunctions, so its second harmonic has a phase that the Gaia orbit predicts. I fitted TESS-SPOC light curves (Caldwell et al. 2020), using the amplitude formula of Morris & Naftilan (1993) with the coefficients of Claret (2017), and kept the 141 stars whose predicted phase is known to 0.08 cycles. An orbit is confirmed if the signal exceeds 4 times the noise and lies within 45° of the predicted phase. A star is sensitive if the largest signal its orbit allows is at least 30 times the noise.
+A real close binary is faintest at both conjunctions, so its second harmonic has a phase that the Gaia orbit predicts. I fitted TESS-SPOC light curves (Caldwell et al. 2020), using the amplitude formula of Morris & Naftilan (1993) with the coefficients of Claret (2017), and kept the 141 stars whose predicted phase is known to 0.08 cycles. An orbit is confirmed if the signal exceeds 4 times the noise and lies within 45° of the predicted phase. A star is sensitive if the largest signal its orbit allows is at least 30 times the noise. Tab. 1 gives the results, with 95% intervals in brackets. "Excluded" means that there is no signal, although even a companion as heavy as the star at its lowest possible inclination would show one.
 
-**Table 1.** Tidal phase test for dwarfs with P < 2 d. Brackets give 95% intervals. "Excluded" means no signal, although even a companion as heavy as the star at its lowest possible inclination would show one.
+**Table 1.** Tidal phase test for dwarfs with P < 2 d.
 
 | Minimum mass (M_J) | Sensitive stars | Confirmed | Excluded |
 |---|---|---|---|
@@ -37,7 +37,7 @@ Low inclination does not explain the missing signals. I simulated stellar binari
 
 The DR4 pipeline dropped deblended transits of stars fainter than G_RVS = 12 (Damerdji et al. 2026). The epoch tables still list these velocities, marked by bit 56 of `radial_velocity_status`. I used only stars where removing them reproduces the catalogue number of epochs, and regressed them on the published orbit. A correct orbit gives a slope of 1 and a wrong one 0. For 54 of the 537 stars (501 velocities) the mean slope is −0.01 (−0.15 to 0.13). For 29 secure binaries with minimum masses above 150 M_J it is 0.92 (0.74 to 1.06).
 
-A second check needs no error model. I compared each orbit with the same orbit shifted to random phases. The left-out velocities of the secure binaries prefer the published phase by 4.9 standard deviations, those of the paper's stars by 0.3. Both tests work only on averages: 11 of the 29 secure binaries have individual slopes below 0.5.
+A second check needs no error model. I compared each orbit with the same orbit shifted to random phases. The left-out velocities of the secure binaries prefer the published phase by 4.9 standard deviations, those of the sample by 0.3. Both tests work only on averages: 11 of the 29 secure binaries have individual slopes below 0.5.
 
 ## Why the catalogue significance misleads
 
@@ -46,7 +46,7 @@ DR4 rescales each covariance matrix to a goodness of fit of zero, which can infl
 - **Below 10:** 456 of the 537 orbits. Of the 95 tested with TESS none is confirmed, where 54–59 would be if all were real. One of them, Gaia DR4 2023701767129898624 (original significance 9.5), lies at the detection limit: it passed in one of two runs of the second program.
 - **At 10 or more:** 81 orbits. Of the 46 tested, 10 are confirmed, a real fraction of 35–40% (18–66%). The second program confirms 11, of which 8 are the same. The wrong-period control suggests that up to 3 of the 10 could be chance.
 
-I chose the limit of 10 after seeing these stars. Daniel's (2026) published phase measurements, which I did not use for that choice, show the same trend: 1 of 32 orbits is confirmed below 10, 12 of 31 at 10–15, 21 of 32 at 15–20, and 86 of 107 above 20. This accounts for most of the difference between the two samples, whose median values are 21 (Daniel) and 4.5 (this note).
+I chose the limit of 10 after seeing these stars. Daniel's (2026) published phase measurements, which I did not use for that choice, show the same trend: 1 of 32 orbits is confirmed below 10, 12 of 31 at 10–15, 21 of 32 at 15–20, and 86 of 107 above 20. This accounts for most of the difference between the two samples, whose median values are 21 (Daniel) and 4.5 (this paper).
 
 Together these fractions imply that about 6% of the 537 orbits are real, and at most 16%.
 
@@ -62,7 +62,7 @@ For dwarfs with P < 2 d, use the original significance, not the catalogue value.
 
 - Only 191 of the 537 orbits were reached by either test.
 - The stars with left-out velocities have the poorest fits (median original significance 3.5).
-- I found no earlier use of left-out velocities or of the original significance to test DR4 SB1 orbits (Zenodo and arXiv, 2026 December 24).
+- I found no earlier use of left-out velocities or of the original significance to test DR4 SB1 orbits (Zenodo and arXiv, 25 December 2026).
 
 Code and tables: https://github.com/JulianAttemptsCoding/shot-for-the-stars/tree/claude/moonshot/moonshot/rv_first/qa. This work uses data from ESA Gaia DR4 and NASA TESS (MAST). The analysis code and this draft were produced with an AI assistant (Claude, Anthropic); the author checked the results.
 

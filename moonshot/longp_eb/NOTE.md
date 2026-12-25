@@ -2,7 +2,7 @@
 
 **Title:** Masses and Radii of Eight Low-mass Stars Eclipsing Sun-like Stars on 30–70 Day Orbits, from Gaia DR4 and TESS
 
-**Author:** Julian [surname, affiliation or "Independent researcher"]
+**Author:** Julian Juan (independent researcher)
 
 **Abstract:** I searched TESS photometry of 13,036 stars with Gaia DR4 single-lined spectroscopic orbits (periods 30–300 d) for eclipses at the predicted conjunctions. After vetting, 72 systems that are absent from the main eclipsing-binary catalogs show eclipses. Of these, 46 had been listed as eclipsing before, most of them in public deposits of September–December 2026, 6 more had been listed as unconfirmed candidates, and I found no earlier listing for 20. For eight systems, four of them without an earlier listing, I fitted the TESS eclipses together with the Gaia epoch velocities. The companions have masses of 0.24–0.48 M☉ and radii of 0.26–0.46 R☉, given model-based masses and radii of the primaries. Secondary eclipses are seen in four systems. On these wide orbits tides and irradiation are weak. The radii are on average 2.6 ± 1.5% larger than a 5 Gyr model isochrone. The same method applied to a published system reproduces its mass but gives a radius 8% too small, so this difference is within the systematic error.
 
@@ -29,13 +29,15 @@ I found no earlier listing for TIC 466336052, 34308477, 115944079 and 149847663.
 
 ## Masses and radii
 
-The eclipses were fitted jointly with the Gaia DR4 epoch velocities that are flagged valid and are not outliers. The free parameters were the time of eclipse, the period, the radius ratio, the impact parameter, the orbit, a velocity jitter, the limb darkening and the share of the companion in the light. Each eclipse had its own quadratic baseline. The TESS light curves were corrected for light from neighbors. The mass of the primary had a Gaussian prior from Gaia and TIC values, with an error of at least 7%. The radius had a prior from the K magnitude, the temperature and the Gaia parallax. The posterior was sampled with an ensemble sampler (emcee; Foreman-Mackey et al. 2013). For stars with more than six observed eclipses, six spread over the full time span were fitted. TIC 67669587 has only one, so its period was constrained by the Gaia value.
+Tab. 1, Tab. 2 and Fig. 1 show the results. The eclipses were fitted jointly with the Gaia DR4 epoch velocities that are flagged valid and are not outliers. The free parameters were the time of eclipse, the period, the radius ratio, the impact parameter, the orbit, a velocity jitter, the limb darkening and the share of the companion in the light. Each eclipse had its own quadratic baseline. The TESS light curves were corrected for light from neighbors. The mass of the primary had a Gaussian prior from Gaia and TIC values, with an error of at least 7%. The radius had a prior from the K magnitude, the temperature and the Gaia parallax. The posterior was sampled with an ensemble sampler (emcee; Foreman-Mackey et al. 2013). For stars with more than six observed eclipses, six spread over the full time span were fitted. TIC 67669587 has only one, so its period was constrained by the Gaia value.
 
 I also searched for secondary eclipses, in which the companion passes behind the primary, around the time that the velocities and the primary eclipses predict. Four systems show them, with similar depths in every sector. In TIC 46744354 and 198362901 they fall within 1.2σ of the predicted time. In TIC 115944079 and 149847663 they fall 0.7 d and 1.0 d from it, about 3σ, and the velocities of these two stars scatter by 2.5–3 km/s more than their errors. The secondary eclipses of TIC 46744354, 115944079 and 149847663 were included in the fit. TIC 198362901 shows them in 20 sectors; they were left out of its fit, because one of the six selected windows is damaged by a trend in the light curve.
 
-An earlier fit with separate code, which used the Gaia catalog orbits instead of the epoch velocities, gave the masses and radii of the eight companions to within 9% in mass and 4% in radius of the values in the table.
+An earlier fit with separate code, which used the Gaia catalog orbits instead of the epoch velocities, gave the masses and radii of the eight companions to within 9% in mass and 4% in radius of the values in Tab. 2.
 
 As an external test I applied the same program to TIC 320687387 (Gill et al. 2022). It gives 0.093 ± 0.008 M☉ and 0.107 ± 0.004 R☉. The published values are 0.092 M☉ and 0.117 R☉. The mass agrees. The radius is 8% too small, 2.7 times the formal error.
+
+**Table 1.** Eclipse times and orbits of the eight systems.
 
 | TIC | Gaia DR4 | G | P (d) | T₀ (BJD) | N₁ | N₂ | K₁ (km/s) | e |
 |---|---|---|---|---|---|---|---|---|
@@ -48,6 +50,8 @@ As an external test I applied the same program to TIC 320687387 (Gill et al. 202
 | 198362901 | 1432286209266157696 | 11.9 | 36.1618 | 2460584.840 | 6 | 0 | 24.2 ± 0.7 | 0.61 ± 0.01 |
 | 149847663 | 5089212645744372992 | 11.6 | 31.5467 | 2458431.015 | 2 | 2 | 24.6 ± 0.5 | 0.25 ± 0.01 |
 
+**Table 2.** Masses and radii of the eight systems.
+
 | TIC | M₁ (M☉) | R₁ (R☉) | M₂ (M☉) | R₂ (R☉) | Secondary depth (ppm) |
 |---|---|---|---|---|---|
 | 46744354 | 1.14 ± 0.07 | 1.42 ± 0.03 | 0.242 ± 0.012 | 0.261 ± 0.005 | 1,300 ± 170 |
@@ -59,7 +63,7 @@ As an external test I applied the same program to TIC 320687387 (Gill et al. 202
 | 198362901 | 1.25 ± 0.07 | 1.53 ± 0.03 | 0.415 ± 0.020 | 0.368 ± 0.008 | 5,300 ± 230 |
 | 149847663 | 1.09 ± 0.06 | 1.21 ± 0.02 | 0.477 ± 0.020 | 0.465 ± 0.009 | 6,900 ± 380 |
 
-P and T₀ are the period and the time of a primary eclipse. N₁ and N₂ are the numbers of primary and secondary eclipses in the fit. The asterisk marks a period from Gaia alone.
+In Tab. 1, P and T₀ are the period and the time of a primary eclipse. N₁ and N₂ are the numbers of primary and secondary eclipses in the fit. The asterisk marks a period from Gaia alone.
 
 Compared with a 5 Gyr solar-metallicity isochrone (Baraffe et al. 2015), the weighted mean radius excess is 2.6 ± 1.5% (χ² = 7.1 for 7 degrees of freedom). The formal errors do not include the systematic error of 5–10% that the external test allows. The sample therefore gives no evidence for radii different from the models.
 
@@ -70,7 +74,7 @@ Compared with a 5 Gyr solar-metallicity isochrone (Baraffe et al. 2015), the wei
 - Period, eclipse and orbit agree in each system, but spectra that show both stars would be needed for masses without a model.
 - The search for earlier listings was not complete. Being unlisted is not proof of novelty.
 
-**Figure 1.** Top: TESS primary eclipses of the eight systems (points) with the fitted model of one of them (line). Bottom: masses and radii of the companions, compared with the 5 Gyr isochrone of Baraffe et al. (2015).
+**Figure 1.** Top: TESS primary eclipses (points) and fitted models (lines). Panels a to h follow the order of Tab. 1. Bottom: masses and radii of the same companions, and the 5 Gyr isochrone of Baraffe et al. (2015).
 
 **Data and code:** https://github.com/JulianAttemptsCoding/shot-for-the-stars/tree/claude/moonshot/moonshot (folder longp_eb for the fits; selflens for the search, where `front_final.csv` lists all 72 systems).
 

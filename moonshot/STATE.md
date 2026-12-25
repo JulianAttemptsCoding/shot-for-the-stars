@@ -200,3 +200,11 @@ Shared rules for agents: `.moonshot-local/BRIEF.md`. Heavy jobs go through `.moo
 - Still open: old commit 57f226f shows the Windows folder name; removing it means rewriting history, which needs Julian's yes.
 - **Packings, 00:46:** 243 of 243 improved packings pass both checks (`check50.py`, `lead_check.py`). The search was stopped by the system for lack of memory after 51 of 90 minutes; results were saved.
 - No jobs, agents or timers left.
+
+**25 Dec, after 01:30 PST. Everything prepared for Julian to send. Nothing sent.**
+- `READY_TO_SEND/` (private, not in git): packings zip, three papers in CAOSP format, e-mail texts, `START.html`.
+- Papers now build with `tools/build_papers.py` (class caosp310, BibTeX, vector figures). References matched with Crossref, arXiv and Zenodo.
+- Same-day sweep since 24 Dec: 248 files searched, none names our stars.
+- Moving patterns are in the 5S database, issue 24 is open, no answer yet.
+- Gmail drafts: none, because the research account is not signed in in the Chrome profile that the assistant can reach.
+- VSX was down on 25 Dec, so the red dwarfs were checked against its October copy only. No other service lists the four unlisted ones.

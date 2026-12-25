@@ -77,5 +77,4 @@ Each route needs Julian's own account and a final human check. Nothing here has 
 - Not ready to publish until SIMBAD and literature checks are done (CDS was down) and the TESS photometry is clean.
 
 ## LaTeX files
-Each paper has `note.tex` and `note.pdf` next to `NOTE.md`, made by `tools/md2aastex.py` and compiled with tectonic and
-`tools/aastex701.cls`. Surname, affiliation and e-mail are placeholders. `python tools/build_final.py` rebuilds the `FINAL/` folder.
+`tools/build_papers.py` turns the `NOTE.md` of papers 1 to 3 into the LaTeX format of CAOSP. `tools/build_final.py` rebuilds the `FINAL/` folder.
