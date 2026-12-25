@@ -1,0 +1,4 @@
+#N Julian's Bishop (2,2)c/5, 3 cells
+#C Range-2 outer-totalistic rule. Works in every rule from R2,C2,S13,B3 to R2,C2,S3,6,10,13,18-24,B3,8,11-12,16,18-24.
+x = 2, y = 2, rule = R2,C2,S13,B3
+bo$2o!

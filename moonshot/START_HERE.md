@@ -22,7 +22,7 @@ takes this kind of paper. Nothing has been submitted or sent so far.
 
 ## New projects (stopped on 24 Dec, nothing verified yet)
 - **`packings/` circle packing records: the best lead.** 34 short test runs gave 30 values above the listed ones. Not verified: a rate this high can also mean an error. The packings are in `packings/unverified/`.
-- **`ca_ships/` moving patterns:** a short search listed about 15 speeds that look new or smaller. Not verified. They are in `ca_ships/unverified/`.
+- **`ca_ships/` moving patterns:** 19 patterns, listed in `ca_ships/unverified/finds.csv`: 7 with a speed missing from the public 5S collection, 12 smaller than the one listed there. Names so far: Julian's Rook (3,0)c/4, Julian's Bishop (2,2)c/5, Julian's Chariot (7,0)c/8. Not verified with a second simulator.
 - **Barely started:** `doubles/`, `primes/`, `polyforms/`, `tables/` (its search program fails a control test), `new_species/` (two older name proposals).
 - **Parked:** `clusters/`, `dwarfs/`, `vsx/`.
 
