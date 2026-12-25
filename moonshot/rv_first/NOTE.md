@@ -27,7 +27,9 @@ A real close binary is faintest at both conjunctions, so its second harmonic has
 | 150–300 | 54 | 46 [73–93%] | 5 |
 | > 300 | 117 | 109 [87–97%] | 0 |
 
-As a control I repeated the fit at a wrong period, 1.0371 P. None of the 72 stars then shows a signal. Among all 151 stars usable at that period, 5 do, 3 of them near the predicted phase.
+As a control I repeated the fit at a wrong period, 1.0371 P. None of the 72 stars then shows a signal. Among all 141 stars, 5 do, 3 of them near the predicted phase.
+
+I repeated the test with a second program that has its own detrending and takes the noise from neighbouring frequencies. It confirms the same 5 of the 72 stars, and 109 of 117 with companions above 300 M_J. At three wrong periods it finds 0, 0 and 1 signals at the predicted phase among 140 stars.
 
 Low inclination does not explain the missing signals. I simulated stellar binaries with random orientations, including Gaia's loss of velocity precision for fast rotators. If all 72 orbits were real, about 53 would be confirmed. The real fraction is 9% (3–21%). If every orbit had the lowest inclination allowed for a companion no heavier than the star, it would still be below 47%.
 
@@ -41,8 +43,8 @@ A second check needs no error model. I compared each orbit with the same orbit s
 
 DR4 rescales each covariance matrix to a goodness of fit of zero, which can inflate the significance of an overfitted orbit (Damerdji et al. 2026). This can be undone. With n = N − 6 for N = `rv_n_good_obs_primary`, x = 2/(9n) and F the goodness of fit, the reduced χ² is (F x^{1/2} + 1 − x)^{3}. The original significance is the catalogue value times the square root of the reduced χ². For the 65 stars where I also computed it from the epoch velocities, the two agree within a few percent.
 
-- **Below 10:** 456 of the 537 orbits. Of the 95 tested with TESS none is confirmed, where 54–59 would be if all were real.
-- **At 10 or more:** 81 orbits. Of the 46 tested, 10 are confirmed, a real fraction of 35–40% (18–66%). The wrong-period control suggests that up to 3 of the 10 could be chance.
+- **Below 10:** 456 of the 537 orbits. Of the 95 tested with TESS none is confirmed, where 54–59 would be if all were real. One of them, Gaia DR4 2023701767129898624 (original significance 9.5), lies at the detection limit: it passed in one of two runs of the second program.
+- **At 10 or more:** 81 orbits. Of the 46 tested, 10 are confirmed, a real fraction of 35–40% (18–66%). The second program confirms 11, of which 8 are the same. The wrong-period control suggests that up to 3 of the 10 could be chance.
 
 I chose the limit of 10 after seeing these stars. Daniel's (2026) published phase measurements, which I did not use for that choice, show the same trend: 1 of 32 orbits is confirmed below 10, 12 of 31 at 10–15, 21 of 32 at 15–20, and 86 of 107 above 20. This accounts for most of the difference between the two samples, whose median values are 21 (Daniel) and 4.5 (this note).
 

@@ -1,4 +1,4 @@
-# How Julian can publish and get credit (checked 21 Dec 2026, corrected 24 Dec 2026)
+# How Julian can publish and get credit (checked 21 Dec 2026, updated 25 Dec 2026)
 
 Each route needs Julian's own account and a final human check. Nothing here has been submitted.
 
@@ -17,8 +17,11 @@ Each route needs Julian's own account and a final human check. Nothing here has 
 - **Exception, at the board's discretion:** candidates from a systematic search, normally one documented in a
   peer-reviewed paper, with more validation than a check for confusion.
 - **Correction:** the 21 December version of this page recommended RNAAS. It missed this editorial.
-- **Now:** papers 1 and 2 are being reworked for a peer-reviewed journal. Candidates, fees and AI rules are being
-  collected in `kepler1541/qa/`.
+- **Papers 1 and 2:** send to a refereed journal. First choice is [CAOSP](https://www.astro.sk/caosp/caosp.php): free for authors,
+  refereed, eclipsing binaries are a normal topic, no arXiv paper needed. Other options, fees and AI rules are in
+  `kepler1541/qa/novelty_journals.md`. CAOSP has its own LaTeX style; the PDFs here use the AAS style.
+- **Paper 3** is a test of a whole sample and not of single candidates. The editorial does not clearly cover it. Ask the RNAAS
+  editors first, or send it to CAOSP too.
 - **ExoFOP notes** (separate from any paper): `toi_orbits/exofop_notes.csv` and `toi_orbits/exofop_notes_epoch.csv`.
 
 ## 2. Dan Gordon's AI Results page (combinatorics)
@@ -40,11 +43,15 @@ Each route needs Julian's own account and a final human check. Nothing here has 
 ## Citable record
 * A public GitHub repository with a `CITATION.cff`, optionally archived on Zenodo for a DOI. Keep AI disclosure and exact data provenance.
 
-## Second note: Kepler-1541 (moonshot/kepler1541/NOTE.md)
+## Circle packing records (moonshot/packings)
+- Free, by e-mail to the keeper of [Packomania](https://www.packomania.com/). Finders are credited by name. Steps in `packings/HOWTO.md`.
+- **Must arrive by 31 December 2026** (German time). The site ignores everything sent in January.
 
-- Now planned as a full-length paper on all six systems, not a research note (section 1b).
-- The claim corrects the interpretation in Gaia Collaboration 2026 (arXiv:2612.06171, Sect. 6.2): the Kepler dip is the white dwarf occultation, not its transit. Optional courtesy (Julian's call): tell the paper's Sect. 6.2 authors before or when submitting.
-- After publication the NASA Exoplanet Archive can be asked to update Kepler-1541 b's status (their helpdesk takes literature-based disposition changes).
+## Moving patterns (moonshot/ca_ships)
+- Post in the ConwayLife forum thread on the 5S project. Steps in `ca_ships/README.md`.
+
+## After paper 1 is published
+- Ask the NASA Exoplanet Archive helpdesk to add the reference to Kepler-1541 b.
 
 ## New species: naming archaea under the SeqCode (moonshot/new_species)
 - **What can be named:** prokaryotes described from a genome sequence alone (no culture) under the SeqCode. Names count
@@ -70,6 +77,5 @@ Each route needs Julian's own account and a final human check. Nothing here has 
 - Not ready to publish until SIMBAD and literature checks are done (CDS was down) and the TESS photometry is clean.
 
 ## LaTeX files
-Each draft has `note.tex` and `note.pdf` next to `NOTE.md` (AASTeX v7, made by `tools/md2aastex.py`, compiled with
-tectonic and `tools/aastex701.cls`). The placeholders for surname, affiliation and e-mail are still empty. The files
-will be rebuilt for the new journal once it is chosen. **Do not submit them as they are.**
+Each paper has `note.tex` and `note.pdf` next to `NOTE.md`, made by `tools/md2aastex.py` and compiled with tectonic and
+`tools/aastex701.cls`. Surname, affiliation and e-mail are placeholders. `python tools/build_final.py` rebuilds the `FINAL/` folder.

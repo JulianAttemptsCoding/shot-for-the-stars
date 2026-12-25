@@ -102,6 +102,11 @@ def lc(D,L,tic,pipe,flux):
         if ex<.005: b=np.floor(t*144).astype(int); _,i=np.unique(b,return_inverse=True); n=np.bincount(i); t,f=np.bincount(i,t)/n,np.bincount(i,f)/n; ex=1/144
         o[int(r.sequence_number)]=(t,f,ex,(h.header.get('CROWDSAP') or 1.) if flux!='PDC' else 1.)
     return o
+def flat(x,y,half):
+    """light outside the eclipse is a smooth parabola: scatter around it below 2.5 times the point-to-point noise"""
+    m=np.abs(x)>half*.45
+    if m.sum()<8: return False
+    x,y=x[m]/half,y[m]/np.median(y[m]); d=np.diff(y); return np.std(y-np.polyval(np.polyfit(x,y,2),x))<2.5*1.48*np.median(np.abs(d-np.median(d)))/2**.5+2e-4
 def build(sets,T0,P,off,half,need=6,keep=None):
     """points within half days of T0+off+nP, first pipeline in sets that covers the eclipse centre"""
     R=[]
@@ -111,7 +116,7 @@ def build(sets,T0,P,off,half,need=6,keep=None):
             t,f,ex,c=q[sec]; hit=False
             for n in range(int(np.floor((t[0]-T0-off)/P)),int(np.ceil((t[-1]-T0-off)/P))+1):
                 C=T0+off+n*P; u=np.abs(t-C)<half; core=np.abs(t-C)<half*.35
-                if core.sum()>=need*(1 if ex>.01 else 2) and u.sum()>=12: R.append((sec,n,t[u],f[u]/np.median(f[u]),ex,c,C)); hit=True
+                if core.sum()>=need*(1 if ex>.01 else 2) and u.sum()>=12 and flat(t[u]-C,f[u],half): R.append((sec,n,t[u],f[u]/np.median(f[u]),ex,c,C)); hit=True
             if hit: break
     return R
 def pack(R,half):
@@ -133,6 +138,7 @@ def claret(teff,logg):
     d=[l.split('\t') for l in open(LOC+'/claret.tsv') if re.match(r'^\s*\d+\t',l)]; a=np.array([[float(r[i]) for i in (1,2,3,5,6)] for r in d if r[-2].strip()=='q' and r[-1].strip()=='PC'or r[-2].strip()=='r']); a=a[a[:,2]==0]
     w=np.exp(-.5*(((a[:,0]-logg)/.25)**2+((a[:,1]-teff)/80)**2)); return (w@a[:,3])/w.sum(),(w@a[:,4])/w.sum()
 if __name__=='__main__':
+    NS=int(os.environ.get('NS','2500')); ONLY=os.environ.get('RUNS','qlp,pdc,ldfix,note').split(',')
     D,tic=sys.argv[1],int(sys.argv[2]); gid,T0,P=ST[tic]; L=pd.read_csv(D+'/products.csv'); rng=np.random.default_rng(tic)
     pre='g_' if tic not in (320687387,231005575) else 'c_'; ap=pd.read_csv(LOC+f'/{pre}ap_xp.csv',dtype={'source_id':str}).set_index('source_id').loc[gid]; sp=pd.read_csv(LOC+f'/{pre}ap_rvs.csv',dtype={'source_id':str}).set_index('source_id').loc[gid]
     J={int(x['ID']):x for x in json.load(open(LOC+'/tic.json'))}
@@ -158,24 +164,28 @@ if __name__=='__main__':
     pri=np.array([0,0,0,0,0,0,0,m1,r1,u[0],u[1],0,0,l2]); sig=np.array([0,0,0,0,0,0,0,eM,eR,.08,.08,0,0,l2*.8])
     def fit(R,pri,sig,p0,n,C0=None,tag=''):
         t,y,s,ev,x,dt,ns,cr,nev=pack(R,1.); x=(t-np.array([r[6] for r in R])[ev])/np.array([np.ptp(r[2])/2 for r in R])[ev]; o=np.zeros(t.size); mk=lambda s:(t,y,s,ev,x,dt,ns,cr,nev,tv,v,sv,pri,sig,TH,WT,o,0); fx=np.array([sig[i]==1e-9 for i in range(14)]); sc=np.where(fx,0,np.array([.01,2e-4,.01,.15,.4,.05,.05,.05,.04,.03,.03,.3,.2,l2*.3])); sg=sig.copy(); sg[fx]=0; pr=pri; bst=None
-        mk=lambda s:(t,y,s,ev,x,dt,ns,cr,nev,tv,v,sv,pr,sg,TH,WT,o,0)
+        mk=lambda s:(t,y,s,ev,x,dt,ns,cr,nev,tv,v,sv,pr,sg,TH,WT,o,0); opt=[]
         for bb0 in ((.15,.5,.8) if C0 is None else (p0[3],)):
             z=p0.copy(); z[3]=bb0; z[fx]=pri[fx]; fr=~fx
             def fn(a): q=z.copy(); q[fr]=a*sc[fr]; r=lnp(q,*mk(s)); return 1e12 if r<-1e200 else -r
             a=z[fr]/sc[fr]
             for _ in range(2): m=minimize(fn,a,method='Nelder-Mead',options=dict(maxfev=5000,maxiter=5000,initial_simplex=np.vstack([a]+[a+np.eye(a.size)[i]*2 for i in range(a.size)]),xatol=1e-3,fatol=1e-3)); a=m.x
-            if bst is None or m.fun<bst[0]: q=z.copy(); q[fr]=a*sc[fr]; bst=(m.fun,q)
+            q=z.copy(); q[fr]=a*sc[fr]; opt.append((m.fun,q)); bst=min(opt,key=lambda c:c[0])
         p=bst[1]; a=list(mk(s)); a[-1]=1; lnp(p,*a); r=y-o; s2=s.copy(); bet=[]
         for i in range(nev):                   # error per eclipse = rms of residuals times red-noise factor at 1.5 h
             u=ev==i; rr=r[u]; rr=rr[np.abs(rr)<5*1.48*np.median(np.abs(rr))+1e-9]; nb=max(2,int(round(.0625/dt[u][0]))); m=len(rr)//nb; be=max(1.,np.std(rr[:m*nb].reshape(m,nb).mean(1))*np.sqrt(nb)/np.std(rr)) if m>3 else 1.; s2[u]=np.std(rr)*be; bet.append((np.std(rr)*1e6,be))
-        s2=np.where(np.abs(r)>5*s2,1.,s2); fr=~fx; Cv=np.diag(sc**2)*.05 if C0 is None else C0; S=[]
-        for c in range(2):
-            z=p.copy(); cv=Cv.copy(); h=[]
-            for blk in range(9 if C0 is None else 4): q_,ac=chain(z,2.0/np.sqrt(fr.sum())*np.linalg.cholesky(cv+np.diag(np.where(fx,1e-30,(sc*1e-4)**2))),n//12 if C0 is None else n//10,int(rng.integers(1e6)),mk(s2)); z=q_[-1].copy(); h.append(q_); H=np.concatenate(h[-3:]); cv=np.cov(H.T)
-            q_,ac=chain(z,2.0/np.sqrt(fr.sum())*np.linalg.cholesky(cv+np.diag(np.where(fx,1e-30,(sc*1e-4)**2))),n,int(rng.integers(1e6)),mk(s2)); S.append(q_)
-        S=np.array(S); m=S.mean(1); W=S.var(1).mean(0)+1e-30; Rh=np.sqrt(1+m.var(0,ddof=1)/W); S=S.reshape(-1,14); p=S[np.argmax([lnp(q,*mk(s2)) for q in S[::50]])*50]; a=list(mk(s2)); a[-1]=1; lnp(p,*a); d=np.array([solve(q[1],q[2],q[3],q[4],q[5]**2+q[6]**2,np.arctan2(q[6],q[5]),q[7],q[8]) for q in S]); return S,d,Rh[fr].max(),ac,bet,np.cov(S.T),(t,y,s2,ev,o.copy(),p)
+        s2=np.where(np.abs(r)>5*s2,1.,s2); fr=~fx; import emcee   # ensemble sampler, walkers started around every optimum within 12 in ln L of the best
+        A2=mk(s2); full=lambda a:np.where(fx,pri,np.put_along_axis(zz:=np.zeros(14),np.where(fr)[0],a,0) or zz); f_=lambda a:(lambda r:-np.inf if r<-1e200 else r)(lnp(full(a),*A2))
+        ops=[q for l,q in opt if l<bst[0]+12]; nw=44; Z=[]
+        while len(Z)<nw:
+            q=ops[len(Z)%len(ops)][fr]+rng.normal(0,.35,fr.sum())*sc[fr]
+            if np.isfinite(f_(q)): Z.append(q)
+        es=emcee.EnsembleSampler(nw,int(fr.sum()),f_,moves=[(emcee.moves.DEMove(),.7),(emcee.moves.DESnookerMove(),.1),(emcee.moves.StretchMove(),.2)]); es.run_mcmc(np.array(Z),n); ch=es.get_chain(discard=n//3); ac=es.acceptance_fraction.mean(); tau=emcee.autocorr.integrated_time(ch,quiet=True).max()
+        h=ch.shape[0]//2; g_=np.array([ch[:h].reshape(-1,fr.sum()),ch[h:].reshape(-1,fr.sum())]); shift=np.abs(g_[0].mean(0)-g_[1].mean(0))/g_.std(1).mean(0); Rh=shift.max(); print(f'      steps {n}, longest autocorrelation {tau:.0f} steps, independent samples ~{ch.shape[0]*nw/tau:.0f}, largest drift between halves {Rh:.2f} sigma',flush=True)
+        S=np.array([full(a) for a in ch[::max(1,ch.shape[0]//400)].reshape(-1,fr.sum())])
+        p=S[np.argmax([lnp(q,*mk(s2)) for q in S[::10]])*10]; a=list(mk(s2)); a[-1]=1; lnp(p,*a); d=np.array([solve(q[1],q[2],q[3],q[4],q[5]**2+q[6]**2,np.arctan2(q[6],q[5]),q[7],q[8]) for q in S]); return S,d,Rh,ac,bet,np.cov(S.T),(t,y,s2,ev,o.copy(),p)
     rowf=lambda S,d,nm,N1,N2,Rh:dict(tic=tic,run=nm,N_prim=N1,N_sec=N2,M2=np.median(d[:,0]),M2_e=np.std(d[:,0]),R2=np.median(S[:,2]*S[:,8]),R2_e=np.std(S[:,2]*S[:,8]),k=np.median(S[:,2]),k_e=np.std(S[:,2]),b=np.median(S[:,3]),b_lo=np.percentile(S[:,3],16),b_hi=np.percentile(S[:,3],84),inc=np.median(np.degrees(np.arccos(d[:,2]))),M1=np.median(S[:,7]),M1_e=np.std(S[:,7]),R1=np.median(S[:,8]),R1_e=np.std(S[:,8]),P=np.median(S[:,1]),P_e=np.std(S[:,1]),T0=np.median(S[:,0]),T0_e=np.std(S[:,0]),K=np.median(S[:,4]),K_e=np.std(S[:,4]),e=np.median(S[:,5]**2+S[:,6]**2),e_e=np.std(S[:,5]**2+S[:,6]**2),w=np.degrees(np.arctan2(np.median(S[:,6]),np.median(S[:,5])))%360,l2=np.median(S[:,13]),l2_e=np.std(S[:,13]),u1=np.median(S[:,9]),u2=np.median(S[:,10]),jit=np.median(np.exp(S[:,12])),Rhat=Rh)
-    out=[]; R=build([ts,qlp],T0,P,0.,half); S,d,Rh,ac,bet,C,m=fit(R,pri,sig,prm(),24000)
+    out=[]; R=build([ts,qlp],T0,P,0.,half); S,d,Rh,ac,bet,C,m=fit(R,pri,sig,prm(),NS)
     # secondary: predicted offset from the primary-only fit, then a scan for a common dip in that range
     ee=S[::20,5]**2+S[::20,6]**2; ww=np.arctan2(S[::20,6],S[::20,5]); off=np.array([S[::20][i,1]*(((M_of(-np.pi/2-a,b)-M_of(np.pi/2-a,b))%(2*np.pi))/2/np.pi) for i,(a,b) in enumerate(zip(ww,ee))]); om,os_=np.median(off),max(np.std(off),.05); Pm,Tm=np.median(S[:,1]),np.median(S[:,0]); br=np.array([]); sc=[]; es=np.median(ee*np.sin(ww)); ds=n14(np.median(S[:,2]),min(np.median(S[:,3])*(1+es)/(1-es),1),np.median(ee),-np.median(ww),np.median(d[:,1]))
     for o_ in np.arange(om-4*os_,om+4*os_,.04):
@@ -188,14 +198,15 @@ if __name__=='__main__':
     if sec: txt+=f'; best dip at +{sec[0]:.2f} d: {sec[1]*1e6:.0f}+-{sec[2]*1e6:.0f} ppm in '+', '.join(f'S{a[0]} {a[1]*1e6:.0f}' for a in sec[3])
     if sec and sec[1]/sec[2]>6 and all(a[1]>.4*sec[1] for a in sec[3]):
         Rs=build([ts,qlp],Tm,Pm,sec[0],ds*.5+.45,need=5); RR=R+Rs; sgg[13]=0; w_=np.median(ww); ec=np.median(ee*np.cos(ww)); tgt=sec[0]/Pm
-        gr=[(abs(((M_of(-np.pi/2-a,b)-M_of(np.pi/2-a,b))%(2*np.pi))/2/np.pi-tgt)*400+((b*np.sin(a)-es)/.02)**2*.02,a,b) for b in np.arange(.02,.8,.004) for a in np.arange(0,2*np.pi,.02)]; _,a,b=min(gr); p0=np.median(S,0); p0[5],p0[6],p0[13]=np.sqrt(b)*np.cos(a),np.sqrt(b)*np.sin(a),sec[1]; S,d,Rh,ac,bet,C,m=fit(RR,prr,sgg,p0,24000)
+        gr=[(abs(((M_of(-np.pi/2-a,b)-M_of(np.pi/2-a,b))%(2*np.pi))/2/np.pi-tgt)*400+((b*np.sin(a)-es)/.02)**2*.02,a,b) for b in np.arange(.02,.8,.004) for a in np.arange(0,2*np.pi,.02)]; _,a,b=min(gr); p0=np.median(S,0); p0[5],p0[6],p0[13]=np.sqrt(b)*np.cos(a),np.sqrt(b)*np.sin(a),sec[1]; S,d,Rh,ac,bet,C,m=fit(RR,prr,sgg,p0,NS)
     out.append(rowf(S,d,'ref',len(R),len(RR)-len(R),Rh)); p0=np.median(S,0); lx=np.log(np.c_[S[:,7],S[:,8],1+S[:,13]]); X_=np.c_[np.ones(len(S)),S[:,7]/p0[7]-1,S[:,8]/p0[8]-1,S[:,9]-p0[9],S[:,3]-p0[3],S[:,13]-p0[13],S[:,4]/p0[4]-1]; cM=np.linalg.lstsq(X_,d[:,0]/np.median(d[:,0])-1,rcond=None)[0]; cR=np.linalg.lstsq(X_,S[:,2]*S[:,8]/np.median(S[:,2]*S[:,8])-1,rcond=None)[0]
     print(f'== TIC {tic} | Teff {teff:.0f}+-{eT:.0f} own R1 prior {r1:.3f}+-{eR:.3f} (FLAME {ap.radius_flame:.3f}, spec {sp.radius_flame_spec:.3f}, TIC {q["rad"]:.3f}) M1 prior {m1:.3f}+-{eM:.3f} | u {u[0]:.3f} {u[1]:.3f} | start e {e0:.2f} w {np.degrees(w0):.0f} K {K0:.1f} | primaries {[(r[0],r[1],round(r[5],3)) for r in R]}'); print('  ',txt); print('   rms ppm, beta:',[(round(a),round(b,2)) for a,b in bet],f'acc {ac:.2f}'); print('   error budget (dlnM2; dlnR2) from: M1 {:.1%};{:.1%}  R1 {:.1%};{:.1%}  u1 {:.1%};{:.1%}  b {:.1%};{:.1%}  L2 {:.1%};{:.1%}  K {:.1%};{:.1%}'.format(*[abs(c[i]*np.std(X_[:,i])) for i in range(1,7) for c in (cM,cR)]))
     np.savez(LOC+f'/fit_{tic}.npz',S=S[::16],d=d[::16],t=m[0],y=m[1],s=m[2],ev=m[3],mod=m[4],p=m[5],tv=tv,v=v,sv=sv,lab=np.array([f'S{r[0]}{"" if i<len(R) else " sec"}' for i,r in enumerate(RR)]))
     def again(nm,sets,pr,sg,rr=None,p=p0,C=C):
+        if nm not in ONLY: return
         rr=rr if rr is not None else build(sets,Tm,Pm,0.,half)+(build(sets,Tm,Pm,sec[0],ds*.5+.45,need=5) if len(RR)>len(R) else [])
         if not rr: return
-        S,d,Rh,*_=fit(rr,pr,sg,p.copy(),12000,C0=C); out.append(rowf(S,d,nm,sum(abs(r[6]-Tm-np.round((r[6]-Tm)/Pm)*Pm)<.2 for r in rr),0,Rh))
+        S,d,Rh,*_=fit(rr,pr,sg,p.copy(),NS,C0=C); out.append(rowf(S,d,nm,sum(abs(r[6]-Tm-np.round((r[6]-Tm)/Pm)*Pm)<.2 for r in rr),0,Rh))
     fixld=sgg.copy(); fixld[9]=fixld[10]=1e-9; pl=prr.copy(); pl[9],pl[10]=.30,.22; pn=pl.copy(); sn=fixld.copy(); pn[7],pn[8],pn[13]=ap.mass_flame,ap.radius_flame,0; sn[7],sn[8],sn[13]=.07*ap.mass_flame,.05*ap.radius_flame,1e-9
     again('qlp',[qlp],prr,sgg); again('pdc',[pdc],prr,sgg); again('ldfix',[ts,qlp],pl,fixld,RR); again('note',[pdc,qlp],pn,sn,build([pdc,qlp],Tm,Pm,0.,half))
     o=pd.DataFrame(out); o.to_csv(LOC+f'/fit_{tic}.csv',index=False); print(o[['run','N_prim','N_sec','M2','M2_e','R2','R2_e','k','k_e','b','M1','R1','R1_e','P','K','e','w','l2','Rhat']].round(4).to_string(index=False),flush=True)

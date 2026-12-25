@@ -1,7 +1,7 @@
 # New spaceships in range-2 cellular automata (checked 25 Dec 2026)
 
-26 moving patterns ("spaceships") in range-2 outer-totalistic rules. 9 have a speed that the public 5S collection (Smallest Spaceships
-Supporting Specific Speeds) did not contain, 17 are smaller than the ship listed there. The copy compared is from 25 Dec 2026, 01:01 UT.
+26 moving patterns ("spaceships") in range-2 outer-totalistic rules. 10 have a speed that the public 5S collection (Smallest Spaceships
+Supporting Specific Speeds) did not contain, 16 are smaller than the ship listed there. The copy compared is from 25 Dec 2026, 01:01 UT.
 
 | Name | Speed | Cells | Rule |
 |---|---|---|---|

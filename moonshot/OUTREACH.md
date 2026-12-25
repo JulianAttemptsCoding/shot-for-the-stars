@@ -22,10 +22,10 @@ To: the corresponding author of arXiv:2612.06171 (address on the arXiv PDF)
 Subject: Kepler-1541: Gaia epoch RVs put the white dwarf behind the star at the Kepler event
 
 > Dear Dr. [name],
-> Your Sect. 6.2 suggests the dark companion of Kepler-1541 is a white dwarf. The Gaia DR4 epoch RVs show the star in
-> front of its companion at every Kepler event (K₁ = 47 km/s, antiphase at 14σ), so the 153 ppm "planet" dip is the
-> white dwarf's occultation. TOI-5761.01 appears to be a second, hotter case. I'm preparing a short paper and would
-> welcome any comment before I submit it.
+> Your Sect. 6.2 argues that the dark companion of Kepler-1541 is a white dwarf. The Gaia DR4 epoch velocities put the
+> star in front of its companion at the Kepler event (K₁ = 46 ± 4 km/s, 14σ in the phase-locked fit), so the event is
+> the occultation of the white dwarf and not its transit. I am preparing a paper on this star and two similar systems
+> and would welcome any comment before I submit it.
 > Draft: https://github.com/JulianAttemptsCoding/shot-for-the-stars/tree/claude/moonshot/moonshot/kepler1541
 > Best regards, Julian [surname]
 
@@ -40,16 +40,7 @@ Subject: Gaia DR4 epoch-RV vetting notes for ~400 TOIs/CTOIs
 > Happy to adjust the format if another one would be more useful.
 > Julian [surname]
 
-## 4. ExoFOP observers whose colour data identify two of the white dwarfs (send before submitting the note)
-To: F. Murgas (MuSCAT2 report on TOI-5307.01); separately to R. Schwarz and K. Barkaoui (MuSCAT4 notes on TOI-6493.01)
-Subject: Your chromatic transit of TOI-5307.01 / TOI-6493.01: Gaia DR4 velocities point to a white dwarf
+## 4. Circle packing records
+The e-mail is in `packings/HOWTO.md`. It has to arrive by 31 December 2026 (German time).
 
-> Dear Dr. [name],
-> Your public ExoFOP photometry of [TOI] shows a dip much deeper in blue than in red. Gaia DR4 epoch velocities put the star
-> in front of its companion at the dip, with a companion of about [0.65 / 0.53] solar masses, so I think it is a white dwarf
-> being occulted. [Murgas: your 2022 report already suggested this.] I'm preparing a short paper that cites your
-> observation. Are you already publishing this object, and how would you like to be credited or involved?
-> Draft: https://github.com/JulianAttemptsCoding/shot-for-the-stars/tree/claude/moonshot/moonshot/kepler1541
-> Julian [surname]
-
-Addition to item 4 (22 Dec): also write to D. Latham (TRES velocities of TOI-5761, 2022) and R. Schwarz (g and i depths of TOI-5761, 2024) before submitting the white-dwarf note; it quotes their public ExoFOP notes. For anything on the brown-dwarf candidates, D. Latham's team has unpublished orbits for several (TOI-6974, 6218, 6887, 6117, 6285, 1818): contact them first.
+Removed on 25 December: e-mails to F. Murgas, R. Schwarz and K. Barkaoui. Paper 1 no longer uses their unpublished data.
