@@ -1,0 +1,6 @@
+star,source_id,solution_type,solution_origin,white_dwarf_candidate,tier,strict_sample,gold_sample,p_dark,c_bright,m2_dark,m1_g_rp_eem,gaia_candidate_id
+Kepler-1541,2131643641112197888,OrbitalAlternative,nss_two_body_orbit,true,T4,true,false,0.92838335,0.0043943,1015.69434,0.8237407,
+"control TOI-6936 (white dwarf, Motherway 2026)",668547707285277440,OrbitalAlternative,nss_two_body_orbit,true,T4,true,false,1.0,0.0,1049.3501,0.6593728,
+TOI-6493,5505926113861515392,OrbitalAlternative,nss_two_body_orbit,true,T4,true,false,1.0,0.0,567.8591,0.49595675,
+CTOI 290048573,6803255276634099456,OrbitalAlternative,nss_two_body_orbit,false,,true,false,,,639.6295,0.3671733,
+TOI-5761,548058859427458688,OrbitalAlternative,nss_two_body_orbit,true,T4,true,false,1.0,0.0,566.89044,0.827003,

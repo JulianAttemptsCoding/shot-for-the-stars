@@ -1,0 +1,5 @@
+SELECT v.source_id, v.frequency, v.reference_time, v.derived_primary_ecl_phase, v.derived_primary_ecl_depth, v.derived_secondary_ecl_phase, v.derived_secondary_ecl_depth, v.global_ranking, v.model_type,
+ n.solution_type, n.period, n.period_error, n.eccentricity, n.eccentricity_error, n.arg_periastron, n.t_periastron, n.t_periastron_error, n.semi_amplitude_primary, n.semi_amplitude_primary_error, n.significance, n.rv_n_good_obs_primary,
+ g.phot_g_mean_mag, g.bp_rp, g.parallax, g.parallax_over_error
+FROM gaiadr4.vari_eclipsing_binary AS v JOIN gaiadr4.nss_two_body_orbit AS n ON n.source_id = v.source_id JOIN gaiadr4.gaia_source AS g ON g.source_id = v.source_id
+WHERE n.solution_type IN ('SB1','AstroSpectroSB1','EclipsingSpectroSB1') AND ABS(n.period * v.frequency - 1) < 0.01

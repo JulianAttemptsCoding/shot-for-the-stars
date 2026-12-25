@@ -169,3 +169,10 @@ Shared rules for agents: `.moonshot-local/BRIEF.md`. Heavy jobs go through `.moo
 - TIC 46744354: Zenodo 24874720 (Mukhanov, 5 Dec 20:44 UT, superseded version 1), P 43.06372 d, same eclipses. TIC 67669587: tagged #eclipsingbinary on Planet Hunters TESS Talk from 26 Nov 2020.
 - Plan: paper 1 rewritten around Kepler-1541 (dip = occultation), TIC 238067278 and CTOI 290048573. Paper 2 keeps the measurements, credits three earlier listings. Paper 3: tidal phase test in `rv_first/qa/` replaces the transit count as the main argument.
 - The Gaia DR4 x TESS field is crowded with AI-assisted searches. New projects should favour other fields.
+
+**24 Dec, 19:28 PST. Three paper checks finished** (5-hour limit at 95%; pause until the reset at 23:20).
+- **Paper 3** (`rv_first/qa/VERDICT.md`): claim right for the sample, old argument insufficient. About 6% of the 537 orbits are real, at most 16%. Lead's own check (`lead_check_rv.py`): left-out velocities follow the published orbits no better than random phases (53 stars, +0.3 sigma; 29 secure binaries +4.9 sigma); K/sigma_K from the raw epochs agrees with the un-rescaling formula within 3% and is below 10 for 98% of those faint stars, against 0% in the catalogue. Open: wrong-period null test (queued), lead's own tidal check.
+- **Paper 1** (`kepler1541/qa/novelty_check.md`): four of six already called white dwarfs by others. Agent reports, not yet checked by the lead: Stinga (Zenodo, 5 Dec) marked TOI-5761 and TOI-5307 "occultation"; Canli noted the conjunction of Kepler-1541 on 23 Dec, after our commit of 21 Dec. The rewrite must explain the 180-degree ambiguity of the Gaia paper. Contact Schwarz, Barkaoui, Murgas and Latham before using their unpublished ExoFOP data.
+- **Paper 2** (`longp_eb/qa/novelty_check.md`): four of eight listed earlier. Of all 72 systems: 46 listed, 6 unconfirmed candidates, 20 not found.
+- **tables:** the search program failed its control (10 words where 12 are known, 144 points), so it was not started. Fix first.
+- **ca_ships:** range-2 spaceship search runs unattended tonight. Its finds are unverified until a second simulator confirms them.

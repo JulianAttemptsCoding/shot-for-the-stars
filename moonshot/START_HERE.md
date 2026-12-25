@@ -16,8 +16,8 @@ takes this kind of paper. Nothing has been submitted or sent so far.
 | # | Topic | PDF | Status on 24 Dec |
 |---|---|---|---|
 | 1 | Six dips caused by a white dwarf passing behind its star | `kepler1541/note.pdf` | **Mostly not first.** Others named the white dwarf earlier in four of the six systems. Still ours: the correct reading of the Kepler-1541 dip, TIC 238067278 (no earlier report found) and CTOI 290048573 (listed by others only as a dark companion). To be rewritten around these three, with credit for the rest |
-| 2 | Eight red dwarfs that eclipse larger stars, with masses and radii | `longp_eb/note.pdf` | **Three of the eight were listed earlier:** TIC 46744354 (Mukhanov, 5 Dec 2026), TIC 67669587 (Planet Hunters TESS volunteers, 2020) and TIC 198362901 (SuperWASP, 2019). No earlier listing found so far for the other five. The masses and radii are still new measurements |
-| 3 | Short Gaia orbits that look spurious | `rv_first/note.pdf` | **Looks right so far, but for a different reason than the draft gives.** A tidal test on our own stars supports the claim; the missing transits alone do not prove it. To be checked by a second program, then rewritten |
+| 2 | Eight red dwarfs that eclipse larger stars, with masses and radii | `longp_eb/note.pdf` | **Four of the eight were listed earlier:** TIC 46744354 (Mukhanov, 5 Dec 2026), TIC 67669587 (Planet Hunters TESS volunteers, 2020), TIC 198362901 (SuperWASP, 2019) and TIC 389013422 (Dmitriev, 17 Dec 2026, still to be confirmed at the source). No earlier listing found for the other four. The masses and radii are still new measurements |
+| 3 | Short Gaia orbits that are not real | `rv_first/note.pdf` (old), `rv_first/qa/NOTE_proposed.md` (new text) | **The claim holds, but the old draft must be replaced.** Two new tests support it, and the lead confirmed one of them and the significance correction with separate code. One control test is still running |
 | 4 | Gaia masses for TESS candidates | `toi_orbits/note.pdf` | On hold. Most of its results were reported earlier by others |
 
 ## New projects (started 24 Dec, no results yet)

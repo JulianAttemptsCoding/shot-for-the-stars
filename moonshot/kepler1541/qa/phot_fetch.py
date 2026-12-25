@@ -12,7 +12,7 @@ def prods(a):
         try: p=Observations.get_product_list(ids); break
         except Exception as e: p=None; err=e; time.sleep(3)
     if p is None: print(k,'products failed',err); return None
-    p=p['obsID','obs_collection','dataproduct_type','description','type','dataURI','productFilename','size','provenance_name'].to_pandas(); p.insert(0,'sys',k); return p
+    p=p.to_pandas(); p=p[[c for c in ('obsID','obs_collection','dataproduct_type','description','type','dataURI','productFilename','size','project') if c in p]]; p.insert(0,'sys',k); return p
 J=[(k,list(g.obsid)[i:i+15]) for k,g in d.groupby('sys',sort=False) for i in range(0,len(g),15)]
 with ThreadPoolExecutor(3) as ex: P=pd.concat([x for x in ex.map(prods,J) if x is not None])
 P.to_csv(LOC+'/products.csv',index=False)
@@ -32,4 +32,4 @@ def dl(r):
     return fn,e
 with ThreadPoolExecutor(4) as ex: R=list(ex.map(dl,P.itertuples()))
 P['status']=[r[1] for r in R]; P['path']=[r[0] for r in R]; P.to_csv(LOC+'/files.csv',index=False)
-print(P.groupby(['sys','provenance_name','status']).size().to_string())
+print(P.groupby(['sys','project','status']).size().to_string())
