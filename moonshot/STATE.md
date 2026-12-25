@@ -160,3 +160,5 @@ Shared rules for agents: `.moonshot-local/BRIEF.md`. Heavy jobs go through `.moo
 **Wave 2 ideas:** species names (SeqCode), elliptic curves of given torsion and rank (Dujella's lists), peculiar galaxies, named graphs, chaotic flows, planetary nebulae.
 
 **24 Dec, 17:55 PST. RNAAS is closed to papers 1 and 2.** Editorial of 29 Oct 2026 (doi 10.3847/2515-5172/aeba86), read in full: no small sets of TESS/Kepler candidates or eclipsing binaries; same practice for AI-assisted notes on a few Gaia stars. Both become full-length papers if they pass the checks; `START_HERE.md`, `PUBLISHING.md` and `OUTREACH.md` corrected. VSX accounts reported closed since 14 Dec (agent report; pages refused my requests, so unconfirmed). La Jolla covering repository froze on 1 March 2026.
+
+**24 Dec, 18:25 PST.** All 13 agents were cut off by the 5-hour limit at 18:00; work saved, nothing left running. Julian asked for fewer agents at once. Now about 3 at a time, in this order: (1) paper 3 claim test, paper 1 novelty, paper 2 novelty; (2) paper 1 orbits and photometry, paper 2 refit; (3) projects one or two at a time.
