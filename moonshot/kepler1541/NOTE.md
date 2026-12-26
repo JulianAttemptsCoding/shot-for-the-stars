@@ -4,7 +4,7 @@
 
 **Author:** Julian Juan (independent researcher)
 
-**Abstract:** A white dwarf that passes behind its companion star causes a shallow dip that can look like a transiting planet. Radial velocities tell the two apart, because they show which body is in front at the dip. I used the epoch velocities of Gaia DR4 with Kepler and TESS photometry to study three such systems. In Kepler-1541 the companion is behind the star at the event that was validated as the planet Kepler-1541 b. The Gaia Collaboration had already argued from astrometry that this companion is a white dwarf; the velocities show that the event is its occultation and not a transit. For CTOI 290048573.01, a planet candidate around an M dwarf, and TIC 238067278, a G dwarf, I found no earlier white-dwarf identification. The companion masses are 0.55 ± 0.07, 0.58 ± 0.03 and 0.60 ± 0.02 M☉, given model or empirical masses of the visible stars. No deep eclipse is seen when the companion is in front, which excludes a normal star. The depths of the occultations imply white-dwarf temperatures of about 4,800, 4,700 and 17,600 K. For TIC 238067278 the GALEX far-ultraviolet flux gives 17,800–19,700 K independently.
+**Abstract:** A white dwarf that passes behind its companion star causes a shallow dip that can look like a transiting planet. Radial velocities tell the two apart, because they show which body is in front at the dip. I used the epoch velocities of Gaia DR4 with Kepler and TESS photometry to study three such systems. The Gaia Collaboration has already shown that Kepler-1541 b is not a planet and argued that the companion is a white dwarf, whose transits they matched to the Kepler event. The velocities show that the event is instead the occultation of the white dwarf by the star. For CTOI 290048573.01, a planet candidate around an M dwarf, a dark companion was known from astrometry; I connect it to the dip. For TIC 238067278, a G dwarf, I found no earlier report of the dip or of a white dwarf. The companion masses are 0.55 ± 0.07, 0.58 ± 0.03 and 0.60 ± 0.02 M☉, given model or empirical masses of the visible stars. An ordinary star of the same mass is excluded: hidden completely it would give a dip at least 40 times deeper, and grazed it would give a dip much shorter than observed. The depths of the occultations imply white-dwarf temperatures of about 4,800, 4,700 and 17,600 K. For TIC 238067278 the GALEX far-ultraviolet flux gives 17,800–19,700 K independently.
 
 ## Introduction
 
@@ -12,7 +12,7 @@ A main-sequence star is brighter per unit area than a cooler companion. When a b
 
 Velocities resolve the ambiguity. At a transit the velocity of the star falls through the systemic value; at an occultation of the companion it rises. This test is not new. Santerne et al. (2013) described velocities in antiphase with the ephemeris for binaries that show only their secondary eclipse, and Muirhead et al. (2013) used the velocity phase to show that the planet candidate KOI-256.01 is a white dwarf passing behind an M dwarf. After Gaia DR4 released epoch velocities on 2 December 2026, several authors compared them with TESS and Kepler ephemerides. Binnenfeld et al. (2026) fitted velocities at TESS periods. Stinga (2026) marked on which side the companion lies for open TESS candidates, MV2 (2026) named six white-dwarf candidates in this way, Daniel (2026) treated hot companions of A and F stars, and Canli (2026) covered community, K2 and Kepler candidates.
 
-I applied the test to TESS, community and Kepler/K2 candidates with Gaia epoch velocities, and searched stars with Gaia single-lined orbits for dips that occur only when the companion is behind. The search also recovered TOI-5761.01, TOI-6493.01, TOI-5307.01 and TOI-6936.01. These are not discussed further, because others had proposed a white dwarf in each of them (MV2 2026; Fung 2026a; observers' notes on ExoFOP-TESS; Motherway et al. 2026). I did not study three further candidates of MV2 (TOI-6225.01, TOI-7689.01 and TOI-7723.01). This paper covers the three remaining systems.
+I applied the test to TESS, community and Kepler/K2 candidates with Gaia epoch velocities, and searched stars with Gaia single-lined orbits for dips that occur only when the companion is behind. The search also recovered TOI-5761.01, TOI-6493.01, TOI-5307.01 and TOI-6936.01. These are not discussed further, because others had proposed a white dwarf in each of them (MV2 2026; Fung 2026a; notes of the TESS follow-up observers on ExoFOP-TESS; Motherway et al. 2026). I did not study three further candidates of MV2 (TOI-6225.01, TOI-7689.01 and TOI-7723.01). This paper covers the three remaining systems.
 
 ## Data and method
 
@@ -46,9 +46,9 @@ The time offset is the time at which the velocities put the companion behind the
 
 ### Kepler-1541
 
-Kepler-1541 b (KOI-4024.01) was validated statistically as a planet (Morton et al. 2016). The Gaia Collaboration (2026a, Sect. 6.2) found a low-significance astrometric orbit at this period and argued that the companion is a white dwarf of about 0.5 M☉. A second Gaia paper lists a velocity orbit (Gaia Collaboration 2026b). The NASA Exoplanet Archive no longer lists the planet.
+Kepler-1541 b (KOI-4024.01) was validated statistically as a planet (Morton et al. 2016). The Gaia Collaboration (2026a, Sect. 6.2) found a low-significance astrometric orbit at this period and argued that the companion is a white dwarf of about 0.5 M☉. A second Gaia paper found from the velocity orbit, supported by six LAMOST velocities, that the object is an eclipsing binary and not a planet (Gaia Collaboration 2026b, Sect. 8.2). On 11 December 2026 the NASA Exoplanet Archive changed the status of the planet to false positive.
 
-The first Gaia paper matched a predicted transit to the Kepler epoch. Astrometry alone cannot make this distinction: adding 180° to both the ascending node and the argument of periastron leaves the orbit on the sky unchanged and swaps front and back. The velocities remove the ambiguity and put the star in front at the Kepler event. The event is the occultation of the white dwarf. The 16 epochs that Gaia flags as invalid were not used, but they show the same phase with K₁ = 45 ± 8 km/s. Canli (2026) also found the dip at the opposite conjunction and drew no conclusion, because the Gaia orbits of this star disagree. DR4 contains three: a velocity orbit with P = 8.4060 ± 0.0027 d and K₁ = 39.2 ± 4.7 km/s, and astrometric orbits with 8.4076 ± 0.0019 d and 11.460 ± 0.004 d. The first two agree with the Kepler period and with my fit. The third agrees with neither.
+The first Gaia paper compared the transit time predicted from the astrometry with the Kepler event, found agreement within 0.27 d, and concluded that the companion causes the Kepler transits. Astrometry alone cannot make this distinction: adding 180° to both the ascending node and the argument of periastron leaves the orbit on the sky unchanged and swaps front and back. The velocities remove the ambiguity and put the star in front at the Kepler event. The event is the occultation of the white dwarf. Canli (2026) also found the dip at the opposite conjunction and drew no conclusion, because the Gaia orbits of this star disagree. DR4 contains three: a velocity orbit with P = 8.4060 ± 0.0027 d and K₁ = 39.2 ± 4.7 km/s, and astrometric orbits with 8.4076 ± 0.0019 d and 11.460 ± 0.004 d. The first two agree with the Kepler period and with my fit. The third agrees with neither.
 
 When the white dwarf is in front, it blocks a part of the star's light, while its gravity magnifies the star by about 2(R_E/R⋆)², where R_E is the Einstein radius (Agol 2003). For 0.55 M☉ the two effects are 282 and 279 ppm and cancel. For 0.49 and 0.62 M☉ the net dimming is +83 and −70 ppm. The measured −34 ± 15 ppm agrees with the mass from the velocities.
 
@@ -58,7 +58,7 @@ This star lies at 56 pc. Its dip was listed as a planet candidate by Feliz et al
 
 The absolute K magnitude of 6.79 gives a stellar mass of 0.318 M☉ (Mann et al. 2019). The companion is 1.8 times as massive as the visible star, but its light is not seen in the Gaia spectra. An ordinary star of 0.58 M☉ would outshine the M dwarf. With the Gaia FLAME mass of 0.379 M☉ for the visible star, the companion mass would be 0.62 M☉.
 
-The dip has the same depth in four reductions (5,600–6,400 ppm) and in odd and even events. Half an orbit later there is a second, shallower dip of 1,300 ± 390 ppm in my light curves, and of 1,400 and 1,960 ppm in the QLP and TESS-SPOC data. The expected value for a 0.58 M☉ white dwarf crossing the star is about 1,100 ppm, from 1,560 ppm blocked and 460 ppm of lensing. The detection is only about three times the scatter, so I treat it as tentative. Kadlec (2026) reports no eclipse at the Gaia period; that search may not have been sensitive to dips this shallow.
+The dip has the same depth in four reductions (5,600–6,400 ppm) and in odd and even events. Half an orbit later there is a second, shallower dip of 1,300 ± 390 ppm in my light curves, and of 1,400 and 1,960 ppm in the QLP and TESS-SPOC data. The expected value for a 0.58 M☉ white dwarf crossing the star is about 1,100 ppm, from 1,560 ppm blocked and 460 ppm of lensing. The detection is only about three times the scatter. A search at all other phases (see below) nevertheless finds its deepest dip at phase 0.499 in both the QLP and the TESS-SPOC data. I treat it as probable, not as certain. Kadlec (2026) reports no eclipse at the Gaia period; that search may not have been sensitive to dips this shallow.
 
 ### TIC 238067278
 
@@ -70,12 +70,20 @@ GALEX measured a far-ultraviolet magnitude of 17.66 ± 0.05, much brighter than 
 
 ## Why the companions are white dwarfs
 
-The orbits are nearly circular, so a companion that is hidden behind the star must also pass in front of it. A main-sequence star with the mass found here would then block about 40% of the light of Kepler-1541 or TIC 238067278, and could cover the smaller CTOI 290048573 completely. The dimming seen at that time is below 0.03% in the first two systems and about 0.1% in the third. A close pair of low-mass stars would cause deep eclipses as well. Known neutron stars and black holes are heavier than about 1.1 M☉, and they would not supply the light that disappears in the dip. A white dwarf fits the masses, the missing eclipse, the depth and, for TIC 238067278, the ultraviolet flux.
+At the dip the companion goes behind the star, so the depth of the dip measures the light of the companion. I compared the dips with those of ordinary stars that have the masses of Tab. 1, with radii and temperatures from the 5 Gyr models of Baraffe et al. (2015) and black-body brightness.
+
+**Complete occultation.** An ordinary star of 0.55 M☉ next to Kepler-1541, or of 0.60 M☉ next to TIC 238067278, would supply about 7% of the light. Its occultation would be about 430 and 45 times deeper than the observed dips. A close pair of equal stars with the same total mass would supply about 2%, still 120 and 13 times too much. In CTOI 290048573 an ordinary star of 0.58 M☉ would supply about 84% of the light and a pair about 60%, but only one star is seen in the Gaia spectra, and the brightness is that of a single M dwarf.
+
+**Grazing occultation.** A brighter companion that is only grazed could give a shallow dip. I simulated four million orbits with random impact parameters and with the eccentricities that the velocities allow. For Kepler-1541, the grazing cases with the observed depth last 0.5–0.8 h from first to last contact, against 1.9 h observed. For TIC 238067278 they last 1.4–1.7 h, against 2.9 h observed. For CTOI 290048573 the length does not decide, but the brightness does.
+
+**The other eclipse.** An ordinary star would also cause a deep eclipse when it is in front. With an eccentric orbit this need not happen at phase 0.5. For Kepler-1541 the velocities allow it 77–108 h after the dip (99.7%), and half a period is 101 h. I therefore searched all phases from 0.06 to 0.94 for dips as long as the known one. In the allowed range the deepest is 33 ppm for Kepler-1541 and 295 ppm for TIC 238067278 (QLP), with 95% limits of 60 and 500 ppm. Neither differs from noise.
+
+Known neutron stars and black holes are heavier than about 1.1 M☉, and they would not supply the light that disappears in the dip. A white dwarf fits the masses, the depths and lengths of the dips, the missing deep eclipse and, for TIC 238067278, the ultraviolet flux.
 
 ## Limits
 
 - The masses scale with the adopted masses of the visible stars, which are model or empirical values. The orbits were assumed to be close to edge-on, as the dips require.
-- The temperatures depend on the white-dwarf radius from the models. For 0.55 and 0.65 M☉ they change by about 130 K for the two cool white dwarfs and by 1,400 K for TIC 238067278.
+- The temperatures assume that the dip hides all of the white dwarf's light. They depend on the white-dwarf radius from the models. For 0.55 and 0.65 M☉ they change by about 130 K for the two cool white dwarfs and by 1,400 K for TIC 238067278.
 - Kepler-1541 and CTOI 290048573 have no ultraviolet or blue measurement of the white dwarf. A depth in the g band or a blue spectrum would test the identification.
 - Earlier claims were searched in ExoFOP, VizieR, the NASA Exoplanet Archive, arXiv and public Zenodo files up to 25 December 2026. The search was not complete, and tables that are not public yet may contain these stars.
 
@@ -83,13 +91,14 @@ The orbits are nearly circular, so a companion that is hidden behind the star mu
 
 **Data and code:** Gaia DR4, MAST (Kepler, TESS, GALEX). Scripts: https://github.com/JulianAttemptsCoding/shot-for-the-stars/tree/claude/moonshot/moonshot (folders kepler1541 and wd_rvfirst).
 
-**AI disclosure:** An AI assistant (Claude, Anthropic) produced the data queries, the analysis code and the first draft. The author checked the results and is responsible for the content.
+**AI disclosure:** AI assistants (mainly Claude, Anthropic) wrote the data queries, the analysis code and the first draft. The main numbers were recomputed with separately written programs, in part by a second AI system (OpenAI Codex). The author is responsible for the content.
 
 **Acknowledgements:** This work has made use of data from the European Space Agency (ESA) mission Gaia, processed by the Gaia Data Processing and Analysis Consortium (DPAC), and of data collected by the Kepler, TESS and GALEX missions, obtained from the MAST archive. This research has made use of the NASA Exoplanet Archive and of the Exoplanet Follow-up Observation Program (ExoFOP; DOI: 10.26134/ExoFOP5) website.
 
 ## References
 
 - Agol, E. 2003, ApJ, 594, 449
+- Baraffe, I., et al. 2015, A&A, 577, A42
 - Bédard, A., et al. 2020, ApJ, 901, 93
 - Binnenfeld, A., et al. 2026, arXiv:2612.03385
 - Canli, A. 2026, Zenodo, doi:10.5281/zenodo.25580018

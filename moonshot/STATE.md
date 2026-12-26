@@ -208,3 +208,11 @@ Shared rules for agents: `.moonshot-local/BRIEF.md`. Heavy jobs go through `.moo
 - Moving patterns are in the 5S database, issue 24 is open, no answer yet.
 - Gmail drafts: none, because the research account is not signed in in the Chrome profile that the assistant can reach.
 - VSX was down on 25 Dec, so the red dwarfs were checked against its October copy only. No other service lists the four unlisted ones.
+
+**26 Dec 2026, 02:40 PST. Packings sent, papers corrected.**
+- **Packings**: 278 entries (batch 1: 243, batch 2: 35) sent to Packomania on 26 Dec, 01:54 PST, in the name of Julian Juan. A third separate check (integer arithmetic, live tables) passed all 278. A third search runs for one last e-mail before 31 December.
+- **Papers**: a second AI system (OpenAI Codex) reviewed all three and asked for changes; all were made. Not submitted yet.
+  - Paper 1: credit to both Gaia papers widened; an ordinary star is now excluded by depth and length of the dip (`kepler1541/qa/grazing_star.py`), and no other eclipse exists at any phase (`front_window.py`).
+  - Paper 2: three "not detected" secondary eclipses were in fact not observed; two others are called probable; fits without them or without the Gaia period agree (`longp_eb/qa/fit_sens.py`); credits to Awasthi, Liendo and Wurmser added.
+  - Paper 3: title and "at most 16%" withdrawn, because 346 of the 537 orbits were not tested.
+- From now on work follows the queue in the private team folder: mostly record tables that can be checked exactly.

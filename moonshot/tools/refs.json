@@ -1634,5 +1634,35 @@
   ],
   "year": "2026",
   "doi": "10.5281/zenodo.25579765"
+ },
+ {
+  "ref": "Awasthi, R. 2026, Zenodo, doi:10.5281/zenodo.20481440",
+  "kind": "zenodo",
+  "title": "Candidate Eclipsing Binary Catalogue from Ellipsoidal Variation Detection in TESS Sectors 1-100",
+  "authors": [
+   "Awasthi, Rahul"
+  ],
+  "year": "2026",
+  "doi": "10.5281/zenodo.20481440"
+ },
+ {
+  "ref": "Liendo, E. D. 2026, Zenodo, doi:10.5281/zenodo.25426672",
+  "kind": "zenodo",
+  "title": "New eclipsing binaries and a transit candidate in TESS and Gaia DR4 data",
+  "authors": [
+   "Liendo, Eduardo de Dios"
+  ],
+  "year": "2026",
+  "doi": "10.5281/zenodo.25426672"
+ },
+ {
+  "ref": "Wurmser, A. 2026, Zenodo, doi:10.5281/zenodo.25239103",
+  "kind": "zenodo",
+  "title": "Eclipsing binaries among bright southern stars in recent TESS sectors: 255 systems with newly reported eclipses, checked against Gaia DR4",
+  "authors": [
+   "Wurmser, Adham"
+  ],
+  "year": "2026",
+  "doi": "10.5281/zenodo.25239103"
  }
 ]

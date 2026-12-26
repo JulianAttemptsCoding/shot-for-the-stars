@@ -1,4 +1,5 @@
-"""NOTE.template.md + final_joint.csv -> NOTE.md"""
+"""NOTE.template.md + final_joint.csv -> NOTE.md. Do not run any more: NOTE.md was edited by hand on 26 Dec 2026 and would be overwritten."""
+raise SystemExit(__doc__)
 import numpy as np, pandas as pd, os
 H = os.path.dirname(os.path.abspath(__file__)); R = pd.read_csv(H + '/final_joint.csv').set_index('tic'); s = open(H + '/NOTE.template.md', encoding='utf-8').read()
 G = {46744354: ('2996021717990627328', 11.2), 389013422: ('5194904540995596544', 11.0), 466336052: ('2701727810087638016', 11.5), 34308477: ('3192336529831629056', 11.7), 115944079: ('5004789157961968640', 12.6), 67669587: ('5028374919329160320', 11.5), 198362901: ('1432286209266157696', 11.9), 149847663: ('5089212645744372992', 11.6)}
