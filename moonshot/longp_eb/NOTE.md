@@ -80,7 +80,7 @@ Compared with a 5 Gyr solar-metallicity isochrone (Baraffe et al. 2015), the wei
 
 **Data and code:** https://github.com/JulianAttemptsCoding/shot-for-the-stars/tree/claude/moonshot/moonshot (folder longp_eb for the fits; selflens for the search, where `front_final.csv` lists all 72 systems).
 
-**AI disclosure:** AI assistants (mainly Claude, Anthropic) wrote the data queries, the analysis code and the first draft. The main numbers were recomputed with separately written programs, in part by a second AI system (OpenAI Codex). The author is responsible for the content.
+**AI disclosure:** Under the direction of the author, AI assistants (mainly Claude, Anthropic) did the searches and the analysis and wrote the code and the text. The main numbers were recomputed with separately written programs, also by AI assistants, in part by a second system (OpenAI Codex). The author is responsible for the content.
 
 **Acknowledgements:** This work has made use of data from the European Space Agency (ESA) mission Gaia, processed by the Gaia Data Processing and Analysis Consortium (DPAC), and of data collected by the TESS mission, obtained from the MAST archive. It has made use of the VizieR catalogue access tool and of the International Variable Star Index (VSX) database, operated at AAVSO.
 

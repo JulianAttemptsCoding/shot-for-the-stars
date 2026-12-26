@@ -91,7 +91,7 @@ Known neutron stars and black holes are heavier than about 1.1 M☉, and they wo
 
 **Data and code:** Gaia DR4, MAST (Kepler, TESS, GALEX). Scripts: https://github.com/JulianAttemptsCoding/shot-for-the-stars/tree/claude/moonshot/moonshot (folders kepler1541 and wd_rvfirst).
 
-**AI disclosure:** AI assistants (mainly Claude, Anthropic) wrote the data queries, the analysis code and the first draft. The main numbers were recomputed with separately written programs, in part by a second AI system (OpenAI Codex). The author is responsible for the content.
+**AI disclosure:** Under the direction of the author, AI assistants (mainly Claude, Anthropic) did the searches and the analysis and wrote the code and the text. The main numbers were recomputed with separately written programs, also by AI assistants, in part by a second system (OpenAI Codex). The author is responsible for the content.
 
 **Acknowledgements:** This work has made use of data from the European Space Agency (ESA) mission Gaia, processed by the Gaia Data Processing and Analysis Consortium (DPAC), and of data collected by the Kepler, TESS and GALEX missions, obtained from the MAST archive. This research has made use of the NASA Exoplanet Archive and of the Exoplanet Follow-up Observation Program (ExoFOP; DOI: 10.26134/ExoFOP5) website.
 
