@@ -209,7 +209,7 @@ Shared rules for agents: `.moonshot-local/BRIEF.md`. Heavy jobs go through `.moo
 - Gmail drafts: none, because the research account is not signed in in the Chrome profile that the assistant can reach.
 - VSX was down on 25 Dec, so the red dwarfs were checked against its October copy only. No other service lists the four unlisted ones.
 
-**26 Dec 2026, 02:40 PST. Packings sent, papers corrected.**
+**26 Dec 2026, 02:04 PST. Packings sent, papers corrected.**
 - **Packings**: 278 entries (batch 1: 243, batch 2: 35) sent to Packomania on 26 Dec, 01:54 PST, in the name of Julian Juan. A third separate check (integer arithmetic, live tables) passed all 278. A third search runs for one last e-mail before 31 December.
 - **Papers**: a second AI system (OpenAI Codex) reviewed all three and asked for changes; all were made. Not submitted yet.
   - Paper 1: credit to both Gaia papers widened; an ordinary star is now excluded by depth and length of the dip (`kepler1541/qa/grazing_star.py`), and no other eclipse exists at any phase (`front_window.py`).
