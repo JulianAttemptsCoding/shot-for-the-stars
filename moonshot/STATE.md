@@ -216,3 +216,7 @@ Shared rules for agents: `.moonshot-local/BRIEF.md`. Heavy jobs go through `.moo
   - Paper 2: three "not detected" secondary eclipses were in fact not observed; two others are called probable; fits without them or without the Gaia period agree (`longp_eb/qa/fit_sens.py`); credits to Awasthi, Liendo and Wurmser added.
   - Paper 3: title and "at most 16%" withdrawn, because 346 of the 537 orbits were not tested.
 - From now on work follows the queue in the private team folder: mostly record tables that can be checked exactly.
+
+**26 Dec 2026, 02:17 PST. Paper 1 submitted.**
+- Paper 1 (white dwarfs in Kepler-1541, CTOI 290048573 and TIC 238067278) went to CAOSP by e-mail. Papers 2 and 3 wait for the answer.
+- The AI statement of all three papers now says that the searches, the analysis, the code and the text were made with an agent harness run by the author. "First draft" was too little.
