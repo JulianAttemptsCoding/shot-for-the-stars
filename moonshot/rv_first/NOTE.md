@@ -64,7 +64,7 @@ For dwarfs with P < 2 d, use the original significance, not the catalogue value.
 - The stars with left-out velocities have the poorest fits (median original significance 3.5).
 - I found no earlier use of left-out velocities or of the original significance to test DR4 SB1 orbits (Zenodo and arXiv, 25 December 2026).
 
-Code and tables: https://github.com/JulianAttemptsCoding/shot-for-the-stars/tree/claude/moonshot/moonshot/rv_first/qa. This work uses data from ESA Gaia DR4 and NASA TESS (MAST). AI assistants (mainly Claude, Anthropic) were used for the searches, the analysis, the code and the text. The main numbers were recomputed with separately written programs, in part by a second AI system (OpenAI Codex). The author is responsible for the content.
+Code and tables: https://github.com/JulianAttemptsCoding/shot-for-the-stars/tree/claude/moonshot/moonshot/rv_first/qa. This work uses data from ESA Gaia DR4 and NASA TESS (MAST). The searches, the analysis, the code and the text were made with an AI agent harness run by the author (mainly Claude, Anthropic). The main numbers were recomputed with separately written programs, in part by a second AI system (OpenAI Codex). The author is responsible for the content.
 
 ## References
 
