@@ -220,3 +220,8 @@ Shared rules for agents: `.moonshot-local/BRIEF.md`. Heavy jobs go through `.moo
 **26 Dec 2026, 02:17 PST. Paper 1 submitted.**
 - Paper 1 (white dwarfs in Kepler-1541, CTOI 290048573 and TIC 238067278) went to CAOSP by e-mail. Papers 2 and 3 wait for the answer.
 - The AI statement of all three papers now says that the searches, the analysis, the code and the text were made with an agent harness run by the author. "First draft" was too little.
+
+**27 Dec 2026, 00:35 PST. Heilbronn records accepted; Moonshot paused.**
+- **Heilbronn**: pull request 998 to heilbronn-site was merged on 26 Dec (3bb7723); all 6 improvements are in the table. Code: `heilbronn/`.
+- **Packings, third search**: finished, 310 raw entries above the listed radius. Not refined, not checked, not sent; some repeat entries already sent. `packings/batch3/finish.py` refines (tested on 2 entries) and checks (not run yet).
+- The owner paused this project on 27 Dec. Nothing new starts until they say so.
