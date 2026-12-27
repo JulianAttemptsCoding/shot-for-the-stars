@@ -225,3 +225,10 @@ Shared rules for agents: `.moonshot-local/BRIEF.md`. Heavy jobs go through `.moo
 - **Heilbronn**: pull request 998 to heilbronn-site was merged on 26 Dec (3bb7723); all 6 improvements are in the table. Code: `heilbronn/`.
 - **Packings, third search**: finished, 310 raw entries above the listed radius. Not refined, not checked, not sent; some repeat entries already sent. `packings/batch3/finish.py` refines (tested on 2 entries) and checks (not run yet).
 - The owner paused this project on 27 Dec. Nothing new starts until they say so.
+
+## 27 Dec 2026, 02:45 PST. Third packing batch sent to Packomania
+- Owner's yes for this one e-mail (27 Dec 00:34). Sent 02:29 PST to E. Specht: 114 .pck files, credit "Julian".
+- 37 new candidates (cno 16, cdd 7, coc 5, chd 4, chp 3, cdc 2; N 50-119) and 77 improvements of packings sent on 26 Dec (cno 20, chp 14, chd 14, coc 12, cdc 11, cdd 6; N 61-120).
+- Compared with the live tables of 27 Dec (re-read just before sending, unchanged). Smallest relative gain 2.47e-6 (cdd82); smallest gain over the 26 Dec file 4.3e-7.
+- Checks: `packings/batch3/finish.py check` (50 digits; first tested on an overlap, a circle outside and a radius below the table: all rejected), lead's exact-integer `packcheck` (0 bad), and an independent checker written from scratch by a fresh agent (114/114 pass, slacks >= 1.1e-22 at the last printed digit).
+- Pending list of 27 Dec: no request by others names these categories for N >= 50; several "polygons"/"all categories" requests give no radii and cannot be compared.
